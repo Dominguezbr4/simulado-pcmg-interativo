@@ -293,7 +293,78 @@ const LS=[
   {art:"CPP, art. 10",text:"O inquérito deverá terminar no prazo de ___ dias, quando o indiciado estiver solto, mediante fiança ou sem ela.",answers:["trinta","30"]},
   {art:"CPP, art. 158",text:"Quando a infração deixar vestígios, será indispensável o ___ de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.",answers:["exame"]}
 ];
+const LS_GUIDES=[
+  "A investigação deve ser conduzida sem favorecer ou prejudicar alguém. A palavra ausente nomeia essa postura.",
+  "O dispositivo trata de quem tem preferência na coleta de vestígios em locais de crime. Não confunda preferência com exclusividade.",
+  "Investigar é reunir elementos para apoiar o trabalho da Justiça. A lacuna pede o verbo usado para essa finalidade.",
+  "O trecho estabelece um requisito de tempo de serviço para a escolha do Chefe Adjunto da PCMG. Observe o número de anos.",
+  "A autonomia dos peritos envolve a forma especializada de realizar o trabalho, além das dimensões científica e funcional.",
+  "A norma prevê procedimento prévio para apurar fatos e garantir defesa na remoção por conveniência da disciplina. Identifique esse procedimento ou o processo administrativo.",
+  "Antes da remoção disciplinar, o procedimento deve assegurar que a pessoa possa apresentar sua defesa.",
+  "O dispositivo trata do direito de pedir nova análise do ato quando o policial comprova não ter cometido a infração.",
+  "Para essa remoção no interesse do serviço, a lei exige disponibilidade no quadro de pessoal.",
+  "Além de existir vaga e haver fundamentação, a proposta precisa ser aprovada por um órgão do Conselho Superior.",
+  "Observe se a lei expressa possibilidade ou obrigação de remover o policial à unidade de recursos humanos.",
+  "A hipótese depende de afastamento ou licença que inviabilize as atividades por período superior ao número de dias indicado.",
+  "Após afastamento remunerado para estudo ou aperfeiçoamento, o trecho prevê permanência mínima no serviço ou ressarcimento. Identifique o prazo.",
+  "A distribuição interna no mesmo município não equivale necessariamente à mudança funcional indicada na lacuna.",
+  "Estágio probatório é o período de avaliação do servidor após a posse. A lacuna pede sua duração no dispositivo.",
+  "O dispositivo distingue espécies de pena privativa de liberdade. Identifique a prevista para o afastamento do Chefe da PCMG.",
+  "O trecho impõe uma restrição a cargos de direção e chefia durante mandato eletivo. Observe a presença de negação.",
+  "A lacuna pede o verbo que indica uma obrigação para a conclusão do inquérito com indiciado preso.",
+  "Compare os prazos do CPP: este trecho trata de indiciado preso, não solto.",
+  "Compare os prazos do CPP: este trecho trata de indiciado solto, não preso.",
+  "Quando o crime deixa vestígios, a lei exige uma prova específica; a confissão, sozinha, não a substitui."
+];
 const GL=[
+  {area:"Língua Portuguesa",term:"Inferência",definition:"Conclusão sustentada pelas informações e pistas do texto, mesmo quando não está expressa literalmente."},
+  {area:"Língua Portuguesa",term:"Tipologia textual",definition:"Modo predominante de organização do texto, como narração, descrição, exposição, argumentação ou instrução."},
+  {area:"Língua Portuguesa",term:"Metáfora",definition:"Uso figurado de uma expressão por associação de sentidos, sem comparação explícita como «tal qual»."},
+  {area:"Língua Portuguesa",term:"Coesão",definition:"Relação entre elementos do texto construída por mecanismos como conectivos, pronomes e retomadas."},
+  {area:"Língua Portuguesa",term:"Substituição vocabular",definition:"Troca de uma expressão por outra; sua adequação depende da preservação do sentido e das relações no contexto."},
+  {area:"Raciocínio Lógico-Matemático",term:"Proposição",definition:"Enunciado declarativo ao qual se pode atribuir valor verdadeiro ou falso."},
+  {area:"Raciocínio Lógico-Matemático",term:"Probabilidade condicional",definition:"Probabilidade de um evento considerando que outro já ocorreu; o universo de referência passa a ser o evento dado."},
+  {area:"Raciocínio Lógico-Matemático",term:"Porcentagem",definition:"Razão expressa por cem; em variações sucessivas, cada percentual incide sobre a base da respectiva etapa."},
+  {area:"Raciocínio Lógico-Matemático",term:"Proporção inversa",definition:"Relação entre grandezas em que, mantidas as demais condições, o aumento de uma corresponde à redução proporcional da outra."},
+  {area:"Raciocínio Lógico-Matemático",term:"Mediana",definition:"Valor central dos dados ordenados; com quantidade par de valores, é a média dos dois centrais."},
+  {area:"Informática Básica",term:"Phishing",definition:"Tentativa de enganar uma pessoa para obter dados ou induzir uma ação, por exemplo com uma mensagem ou página fraudulenta."},
+  {area:"Informática Básica",term:"Malware",definition:"Programa malicioso; inclui categorias com comportamentos diferentes, como vírus, worm e cavalo de Troia."},
+  {area:"Informática Básica",term:"Criptografia assimétrica",definition:"Sistema baseado em um par de chaves relacionadas, pública e privada, com usos distintos para sigilo e assinatura digital."},
+  {area:"Informática Básica",term:"Backup",definition:"Cópia de dados mantida para recuperação em caso de perda, falha ou incidente."},
+  {area:"Informática Básica",term:"Referência de célula",definition:"Endereço usado em planilhas; pode ser relativo, absoluto ou misto, alterando-se de modo diferente quando uma fórmula é copiada."},
+  {area:"Lei Orgânica da PCMG",term:"Polícia judiciária",definition:"Atividade estatal ligada à investigação de infrações penais e à apuração de autoria, observadas as competências legais."},
+  {area:"Lei Orgânica da PCMG",term:"Remoção",definition:"Movimentação funcional disciplinada pela legislação aplicável, com requisitos e autoridade competente que variam conforme a hipótese."},
+  {area:"Lei Orgânica da PCMG",term:"Transgressão disciplinar",definition:"Conduta funcional prevista como infração na legislação disciplinar, apurada mediante o procedimento cabível."},
+  {area:"Lei Orgânica da PCMG",term:"Corregedoria",definition:"Órgão com funções de orientação, fiscalização e apuração disciplinar, conforme suas competências legais."},
+  {area:"Lei Orgânica da PCMG",term:"Ampla defesa",definition:"Garantia de que a pessoa tenha oportunidade efetiva de se defender e utilizar os meios de defesa admitidos no procedimento."},
+  {area:"Direito Administrativo",term:"Desconcentração",definition:"Distribuição interna de competências entre órgãos da mesma pessoa jurídica."},
+  {area:"Direito Administrativo",term:"Descentralização",definition:"Distribuição de uma atividade administrativa a outra pessoa jurídica, nos termos da lei."},
+  {area:"Direito Administrativo",term:"Anulação e revogação",definition:"A anulação decorre de ilegalidade; a revogação, em regra, retira ato válido por conveniência e oportunidade, respeitados os limites legais."},
+  {area:"Direito Administrativo",term:"Poder de polícia",definition:"Atividade administrativa de condicionar ou restringir direitos e atividades em benefício do interesse público, nos limites da lei."},
+  {area:"Direito Administrativo",term:"Responsabilidade civil do Estado",definition:"Dever de reparar danos nas hipóteses legais; a Constituição prevê responsabilidade objetiva das pessoas jurídicas indicadas no art. 37, § 6º, e ação regressiva contra o agente em caso de dolo ou culpa."},
+  {area:"Direito Constitucional",term:"Direitos fundamentais",definition:"Direitos e garantias reconhecidos pela Constituição, cuja interpretação deve considerar o caso concreto e os limites constitucionais."},
+  {area:"Direito Constitucional",term:"Igualdade formal e material",definition:"Igualdade formal exige tratamento isonômico perante a lei; igualdade material considera diferenças relevantes para enfrentar desigualdades."},
+  {area:"Direito Constitucional",term:"Escusa de consciência",definition:"Invocação de crença religiosa ou convicção filosófica ou política, com consequências previstas na Constituição e na lei para a obrigação a todos imposta."},
+  {area:"Direito Constitucional",term:"Intervenção federativa",definition:"Medida excepcional prevista na Constituição, sujeita a hipóteses, procedimentos e competências definidos conforme o ente envolvido."},
+  {area:"Direito Constitucional",term:"Direito ao silêncio",definition:"Garantia de não ser obrigado a produzir prova contra si, incluindo o direito de permanecer em silêncio nas situações protegidas pela Constituição."},
+  {area:"Direito Penal",term:"Dolo e culpa",definition:"No dolo, o agente quer o resultado ou assume o risco de produzi-lo; na culpa, dá-lhe causa por imprudência, negligência ou imperícia, nos termos legais."},
+  {area:"Direito Penal",term:"Crime consumado e tentativa",definition:"O crime é consumado quando reúne todos os elementos de sua definição legal; há tentativa quando iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente."},
+  {area:"Direito Penal",term:"Tipicidade",definition:"Adequação da conduta aos elementos de uma descrição legal de infração penal."},
+  {area:"Direito Penal",term:"Imputabilidade",definition:"Capacidade relevante para a culpabilidade de compreender o caráter ilícito do fato e de agir de acordo com esse entendimento, conforme as regras legais."},
+  {area:"Direito Penal",term:"Causa de aumento de pena",definition:"Circunstância prevista em lei que altera a pena segundo a fração ou regra aplicável ao caso."},
+  {area:"Direito Processual Penal",term:"Inquérito policial",definition:"Procedimento investigativo destinado à apuração de infrações penais e de sua autoria, sob as regras legais aplicáveis."},
+  {area:"Direito Processual Penal",term:"Prisão em flagrante",definition:"Medida de privação de liberdade nas hipóteses de flagrante previstas em lei, sujeita a comunicações e controle judicial."},
+  {area:"Direito Processual Penal",term:"Cadeia de custódia",definition:"Conjunto de procedimentos para manter e documentar a história cronológica do vestígio, permitindo rastrear sua posse e manuseio."},
+  {area:"Direito Processual Penal",term:"Prova pericial",definition:"Prova produzida mediante exame técnico por pessoa com conhecimento especializado, observadas as exigências legais."},
+  {area:"Direito Processual Penal",term:"Representação",definition:"Manifestação de vontade exigida por lei para o exercício da ação penal pública condicionada em determinados crimes."},
+  {area:"Legislação Penal Extravagante",term:"Legislação penal extravagante",definition:"Conjunto de leis penais e processuais penais especiais fora dos códigos, aplicado conforme suas regras e a legislação pertinente."},
+  {area:"Legislação Penal Extravagante",term:"Medida protetiva de urgência",definition:"Providência prevista em lei para proteger pessoa em situação de violência, com requisitos e procedimentos próprios."},
+  {area:"Legislação Penal Extravagante",term:"Organização criminosa",definition:"Associação de quatro ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informal, com as finalidades previstas na Lei 12.850/2013."},
+  {area:"Legislação Penal Extravagante",term:"Laudo de constatação",definition:"Exame usado nas hipóteses previstas na Lei de Drogas para constatação da natureza e quantidade da substância, sem substituir automaticamente a prova definitiva."},
+  {area:"Direitos Humanos",term:"Universalidade",definition:"Característica que reconhece os direitos humanos como pertencentes a todas as pessoas, sem prejuízo da consideração das circunstâncias de aplicação."},
+  {area:"Direitos Humanos",term:"Indivisibilidade",definition:"Ideia de que as diferentes categorias de direitos humanos se relacionam e não devem ser tratadas como blocos isolados."},
+  {area:"Direitos Humanos",term:"Controle de convencionalidade",definition:"Verificação da compatibilidade de normas e atos internos com tratados de direitos humanos aplicáveis."},
+  {area:"Direitos Humanos",term:"Comissão e Corte Interamericanas",definition:"Órgãos distintos do sistema interamericano: a Comissão promove e protege direitos humanos; a Corte exerce funções jurisdicional e consultiva conforme os instrumentos aplicáveis."},
   {area:"Medicina Legal",term:"Asfixia mecânica",definition:"Comprometimento da respiração por obstáculo mecânico à ventilação ou às trocas gasosas. A classificação didática inclui constrição cervical, sufocações e afogamento."},
   {area:"Medicina Legal",term:"Enforcamento",definition:"Constrição do pescoço por laço cuja força decorre da suspensão do corpo, total ou parcial."},
   {area:"Medicina Legal",term:"Estrangulamento",definition:"Constrição do pescoço por laço acionado por força externa, sem depender do peso do corpo."},
@@ -847,7 +918,7 @@ function originalPracticeResult(){
     review+=`<div class="box"><b>Resposta:</b> ${L[right]}. ${q.explanation}<p class="mut">Referência temática: ${q.source}. Questão autoral, não oficial; confira a legislação atualizada.</p></div></details>`
   });
   $("app").innerHTML=`<div class="row"><button onclick="openOriginalPractice()">← Treinos</button><button onclick="home()">Início</button></div>
-  <h1>Correção dos exercícios autorais</h1><div class="card"><div class="big">${correct}/${practiceState.ids.length}</div><p>${practiceState.ids.length-correct-blank} erro(s) · ${blank} em branco</p><p class="mut">Resultado de treino parcial, não representa aprovação nem usa gabarito oficial da FGV.</p><p class="mut" aria-live="polite">${practiceSaveWarning}</p></div>${review}`;
+  <h1>Correção dos exercícios autorais</h1><div class="card"><div class="big">${correct}/${practiceState.ids.length}</div><p>${practiceState.ids.length-correct-blank} erro(s) · ${blank} em branco</p><p class="mut">Resultado de treino parcial, não representa aprovação nem usa gabarito oficial da FGV.</p><p class="mut" aria-live="polite">${practiceSaveWarning}</p></div>${glossaryUI(practiceState.ids.map(id=>S[PRACTICE_BANK[id].subject][2]))}${review}`;
   window.scrollTo(0,0)
 }
 function startLeiSeca(){
@@ -859,11 +930,12 @@ function leiSecaUI(){
   clearInterval(tick);
   const respondidas=lsState.filter(v=>v!==null).length,certas=lsState.filter(v=>v===true).length;
   let h=`<div class="row"><button onclick="home()">← Início</button><span class="sp"></span><span class="tag" id="lei-score">${certas}/${LS.length} corretas · ${respondidas} respondidas</span></div>
-  <h1>Lei Seca Interativa</h1><p class="mut">Complete as lacunas com a expressão literal da LC 129/2013. A ordem muda a cada rodada; acentos e maiúsculas não alteram a correção.</p>`;
+  <h1>Lei Seca Interativa</h1><div class="card"><b>Comece aprendendo, depois pratique</b><p>Lei seca é o texto da lei. Você não precisa saber a resposta de antemão: leia a explicação de cada item, abra o texto completo para estudar e, quando quiser, feche-o e tente preencher a lacuna.</p><p class="mut">Os exercícios usam trechos da LC 129/2013 e do Código de Processo Penal (CPP). Digite a palavra ou expressão da lei; maiúsculas e acentos não alteram a correção. Você pode consultar o texto e tentar novamente sem penalidade. O progresso desta rodada não é salvo ao sair.</p></div>`;
   for(const i of lsOrder){
     const q=LS[i],state=lsState[i],blank=q.text.replace("___","<span class='tag'>lacuna</span>");
     const feedback=state===null?"":state?`Correto. ${q.answers[0]}`:`Confira a redação: ${q.answers[0]}`;
-    h+=`<div class="card"><span class="tag">${q.art}</span><p>${blank}</p><div class="row"><input class="law-input" id="lei-${i}" aria-label="Resposta para ${q.art}" autocomplete="off"><button class="p" onclick="checkLeiSeca(${i})">Conferir</button></div><p id="lei-feedback-${i}" class="law-feedback ${state===null?"":state?"law-correct":"law-wrong"}" aria-live="polite">${feedback}</p></div>`;
+    const law=q.art.startsWith("CPP")?"CPP":"LC 129/2013";
+    h+=`<div class="card"><span class="tag">${law} · ${q.art}</span><p><b>Entenda primeiro:</b> ${LS_GUIDES[i]}</p><details><summary>📖 Estudar trecho completo (mostra a resposta)</summary><p>${q.text.replace("___",`<b>${q.answers[0]}</b>`)}</p><p class="mut">Trecho para estudo; confira a redação vigente no texto oficial.</p></details><p><b>Agora pratique:</b> ${blank}</p><div class="row"><input class="law-input" id="lei-${i}" aria-label="Resposta para ${law}, ${q.art}" placeholder="Digite a expressão que falta" autocomplete="off"><button class="p" onclick="checkLeiSeca(${i})">Conferir resposta</button></div><p id="lei-feedback-${i}" class="law-feedback ${state===null?"":state?"law-correct":"law-wrong"}" aria-live="polite">${feedback}</p></div>`;
   }
   h+=`<div class="card"><p class="mut">Exercício de estudo com trechos da Lei Complementar nº 129/2013 e do Código de Processo Penal. Consulte os textos oficiais: <a href="https://www.almg.gov.br/legislacao-mineira/texto/LCP/129/2013/atualizado" target="_blank" rel="noopener">LC 129/2013 atualizada na ALMG</a> · <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm" target="_blank" rel="noopener">CPP no Planalto</a>.</p><div class="row"><button onclick="startLeiSeca()">Nova rodada (embaralhar)</button><button onclick="home()">Voltar ao início</button></div></div>`;
   $("app").innerHTML=h;window.scrollTo(0,0)
@@ -871,8 +943,10 @@ function leiSecaUI(){
 function checkLeiSeca(i){
   const input=$("lei-"+i);if(!input)return;
   const norm=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim().replace(/[.,;:!?]/g,"").replace(/\s+/g," ");
+  const feedback=$("lei-feedback-"+i);
+  if(!norm(input.value)){feedback.textContent="Digite uma resposta ou abra o trecho completo para estudar antes de tentar.";feedback.className="law-feedback law-wrong";return}
   lsState[i]=LS[i].answers.some(a=>norm(a)===norm(input.value));
-  const feedback=$("lei-feedback-"+i);feedback.textContent=(lsState[i]?"Correto. ":"Confira a redação: ")+LS[i].answers[0];feedback.className="law-feedback "+(lsState[i]?"law-correct":"law-wrong");
+  feedback.textContent=(lsState[i]?"Correto! Expressão da lei: ":"Ainda não. Estude a expressão e tente novamente: ")+LS[i].answers[0];feedback.className="law-feedback "+(lsState[i]?"law-correct":"law-wrong");
   $("lei-score").textContent=lsState.filter(v=>v===true).length+"/"+LS.length+" corretas · "+lsState.filter(v=>v!==null).length+" respondidas"
 }
 function redo(){const ids=st.ids.filter(n=>st.a[n]>=0&&st.a[n]!==L.indexOf(K[n])&&!AN.includes(n));if(!ids.length)return;st={a:Array(70).fill(-1),m:[],c:ids[0],end:0,done:false,ids,nt:true};save();exam()}
@@ -976,19 +1050,23 @@ function subtopicAnalysis(){
   });
   return h+`</details>`
 }
-function glossaryUI(){
-  let h=`<details class="card"><summary><b>📘 Glossário rápido: Medicina Legal e Criminologia</b></summary><p class="mut">Consulte e pesquise os conceitos sem sair desta revisão. Algumas classificações podem variar entre autores.</p><label style="display:flex;gap:8px;align-items:center;margin:8px 0">Buscar conceito <input class="law-input" id="glossary-search" type="search" oninput="filterGlossary(this.value)" placeholder="Ex.: enforcamento, vitimização, cifra negra"></label>`;
-  GL.forEach((g,i)=>{h+=`<details class="card glossary-item" data-index="${i}"><summary><span class="tag">${g.area}</span> <b>${g.term}</b></summary><p>${g.definition}</p></details>`});
-  return h+`<p id="glossary-empty" class="mut" hidden>Nenhum conceito encontrado.</p></details>`
+function glossaryUI(subjects){
+  return S.filter(s=>subjects.includes(s[2])).map(s=>{
+    const area=s[2],items=GL.map((g,i)=>({g,i})).filter(({g})=>g.area===area);
+    if(!items.length)return "";
+    let h=`<details class="card glossary"><summary><b>📘 Glossário rápido: ${area}</b></summary><p class="mut">Consulte conceitos desta matéria sem sair da revisão. Confira a legislação atualizada quando aplicável.</p><label style="display:flex;gap:8px;align-items:center;margin:8px 0">Buscar conceito <input class="law-input" type="search" oninput="filterGlossary(this)" placeholder="Buscar nesta matéria"></label>`;
+    items.forEach(({g,i})=>{h+=`<details class="card glossary-item" data-index="${i}"><summary><b>${g.term}</b></summary><p>${g.definition}</p></details>`});
+    return h+`<p class="mut glossary-empty" hidden>Nenhum conceito encontrado nesta matéria.</p></details>`
+  }).join("")
 }
-function filterGlossary(value){
-  const query=String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+function filterGlossary(input){
+  const query=input.value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim(),glossary=input.closest(".glossary");
   let visible=0;
-  document.querySelectorAll(".glossary-item").forEach(el=>{
+  glossary.querySelectorAll(".glossary-item").forEach(el=>{
     const g=GL[+el.dataset.index],text=(g.area+" "+g.term+" "+g.definition).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
     el.hidden=!text.includes(query);if(!el.hidden)visible++
   });
-  const empty=$("glossary-empty");if(empty)empty.hidden=visible!==0
+  glossary.querySelector(".glossary-empty").hidden=visible!==0
 }
 function result(){
   clearInterval(tick);flt="all";
@@ -1001,7 +1079,7 @@ function result(){
   h+=`</table></div><div class="card"><b>Diagnóstico de aprovação e linha de corte</b><p class="mut">O piso de referência é 35/70 (50%). A meta por disciplina abaixo é configurável; o padrão é 60%.</p><p id="cutline"></p><label>Meta por disciplina (%) <input id="diagGoal" class="law-input" type="number" min="0" max="100" value="60" oninput="updateDiagnosis()"></label><div id="diagAlerts"></div></div>
   <div class="card"><b>Análise de prioridade (80/20)</b><p class="mut">Impacto estimado = peso da disciplina na prova × taxa de erros. As prioridades são calculadas entre as disciplinas avaliadas nesta tentativa; o peso considera a prova completa de 70 questões.</p><div id="priorityList"></div></div>
   ${subtopicAnalysis()}<div class="card"><div class="row"><b>Revisão</b><span class="sp"></span>
-  <button onclick="setF('all')">Todas</button><button onclick="setF('er')">Só erros</button><button onclick="setF('bl')">Só brancas</button></div>${glossaryUI()}<div id="rv"></div></div>
+  <button onclick="setF('all')">Todas</button><button onclick="setF('er')">Só erros</button><button onclick="setF('bl')">Só brancas</button></div>${glossaryUI(st.ids.map(i=>sub(i+1)))}<div id="rv"></div></div>
   <div class="row"><button class="p" onclick="home()">Novo simulado</button><button onclick="redo()">Refazer só os erros</button><button onclick="home()">Início</button></div>`;
   $("app").innerHTML=h;updateDiagnosis();rev();window.scrollTo(0,0);
 }
