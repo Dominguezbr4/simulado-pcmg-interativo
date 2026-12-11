@@ -395,11 +395,21 @@ const OTHER_QUESTIONS=[
     explanation:"O trecho apresenta uma definição de investigação. Na classificação adotada pela FGV para esta questão, isso corresponde à alternativa D: texto descritivo, que define o termo.",
     trap:"A alternativa B chama o texto de expositivo, mas diz que ele mostra como fazer uma investigação. O trecho define o conceito; não ensina etapas ou procedimentos.",
     wrong:{A:"O trecho não defende uma tese por meio de argumentos.",B:"Embora apresente informação, o trecho não mostra como se faz a investigação, como afirma a alternativa.",C:"Não há relato de acontecimentos em sequência.",E:"O trecho não desenvolve uma argumentação para defender uma tese."}},
-  {exam:2,number:40,page:9,subject:"Direito Constitucional",topic:"Seguridade social"},
-  {exam:2,number:60,page:13,subject:"Direito Administrativo",topic:"Processo disciplinar"},
-  {exam:2,number:85,page:17,subject:"Legislação Penal Extravagante",topic:"Violência doméstica — acolhimento"},
-  {exam:2,number:91,page:18,subject:"Informática Básica",topic:"Planilhas"},
-  {exam:2,number:96,page:18,subject:"Informática Básica",topic:"Criptografia"}
+  {exam:2,number:40,page:9,subject:"Direito Constitucional",topic:"Seguridade social",answer:"D",
+    explanation:"O gabarito definitivo do caderno tipo 1 indica D. A seguridade social compreende um conjunto integrado de ações relativas à saúde, à previdência social e à assistência social (art. 194 da Constituição). Cada área tem princípios e formas de acesso próprios; saúde é direito de todos, enquanto previdência tem caráter contributivo e assistência é prestada a quem dela necessitar, nos termos legais.",
+    trap:"Não trate saúde, previdência e assistência como sinônimos nem atribua a todas elas o mesmo requisito de contribuição."},
+  {exam:2,number:60,page:13,subject:"Direito Administrativo",topic:"Processo disciplinar",answer:"C",
+    explanation:"O gabarito definitivo do caderno tipo 1 indica C. No processo administrativo disciplinar, observe a competência prevista na norma aplicável, a instauração formal e as garantias do contraditório e da ampla defesa. A autoridade julgadora deve decidir de forma motivada, considerando os fatos apurados e as provas.",
+    trap:"Não confunda investigação preliminar ou sindicância com o processo disciplinar, nem suponha que toda sindicância necessariamente aplique penalidade ou substitua o processo quando a lei exige sua instauração."},
+  {exam:2,number:85,page:17,subject:"Legislação Penal Extravagante",topic:"Violência doméstica — acolhimento",answer:"A",
+    explanation:"O gabarito definitivo do caderno tipo 1 indica A. No atendimento de mulheres em situação de violência doméstica, a Lei Maria da Penha orienta a assistência articulada e humanizada, com medidas para proteger a vítima e evitar repetição desnecessária do relato e exposição a constrangimentos. A providência concreta deve respeitar as atribuições legais dos órgãos envolvidos.",
+    trap:"Não transfira à vítima a responsabilidade pelo atendimento nem confunda acolhimento e encaminhamento com a decisão judicial sobre medidas protetivas."},
+  {exam:2,number:91,page:18,subject:"Informática Básica",topic:"Planilhas",answer:"C",
+    explanation:"O gabarito definitivo do caderno tipo 1 indica C. Em planilhas, acompanhe a referência de célula em cada etapa da fórmula: referências relativas se ajustam quando copiadas, referências absolutas permanecem fixas e referências mistas fixam apenas a linha ou a coluna indicada por cifrões.",
+    trap:"Ao copiar uma fórmula, não suponha que todos os endereços permaneçam iguais. Verifique o deslocamento e os sinais `$` antes de calcular o resultado."},
+  {exam:2,number:96,page:18,subject:"Informática Básica",topic:"Criptografia",answer:"D",
+    explanation:"O gabarito definitivo do caderno tipo 1 indica D. Criptografia protege a confidencialidade ao transformar dados mediante algoritmo e chave. Na criptografia assimétrica há um par de chaves relacionadas: a chave pública pode ser compartilhada, enquanto a privada deve permanecer sob controle de seu titular; seu uso depende do objetivo, como sigilo ou assinatura digital.",
+    trap:"Não inverta o uso das chaves: para sigilo, cifra-se normalmente com a chave pública do destinatário; para assinatura digital, a chave privada do signatário gera a assinatura, verificada com a chave pública correspondente."}
 ];
 const PRACTICE_BANK=[
   {subject:0,topic:"Inferência",source:"PCMG/FGV, prova de 2025, Q6",question:"Um relatório informa que três diligências foram realizadas em uma semana. Qual conclusão decorre necessariamente dessa informação?",options:["Foram realizadas três diligências nessa semana.","Todas as diligências tiveram sucesso.","As diligências ocorreram no mesmo dia.","Foram identificados três suspeitos.","Não houve diligências em outras semanas."],explanation:"O texto apenas informa a quantidade e o período. Sucesso, datas, suspeitos e semanas anteriores não foram informados."},
