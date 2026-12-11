@@ -34,6 +34,8 @@ button:disabled{opacity:.4}
 .nav .mk{border-color:var(--mk);box-shadow:inset 0 0 0 2px var(--mk)}
 .nav .cu{outline:2px solid var(--fg)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>label{min-width:0}
+.row select{max-width:100%;min-width:0}
 .sp{flex:1}
 .big{font-size:2.4rem;font-weight:800}
 table{width:100%;border-collapse:collapse}td,th{padding:6px 4px;border-bottom:1px solid var(--bd);text-align:left;font-size:.95rem}
@@ -41,6 +43,8 @@ details{margin:6px 0}summary{cursor:pointer}
 .tag{font-size:.75rem;padding:2px 8px;border-radius:99px;border:1px solid var(--bd);color:var(--mut)}
 .tag.ok{color:var(--ok);border-color:var(--ok)}.tag.er{color:var(--er);border-color:var(--er)}
 .ex{border-style:solid;border-width:2px;margin-top:12px}.ex.ok{border-color:var(--ok);background:var(--okb)}.ex.er{border-color:var(--er);background:var(--erb)}.ex.bl{border-color:var(--mk)}
+.law-input{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px;max-width:100%}
+.law-correct{color:var(--ok)}.law-wrong{color:var(--er)}.law-feedback:empty{display:none}
 </style>
 </head>
 <body>
@@ -194,7 +198,7 @@ const E=[
 "Dogmática penal (III) estuda as normas que definem crimes e penas; Política criminal (II) são as medidas do governo contra o crime; Criminologia (I) explica as causas do crime de forma empírica. Ordem: III-II-I. <b>Dica:</b> lei = dogmática; ação do Estado = política; ciência das causas = criminologia."
 ];
 const X=[
-"Cartaz de vacinação com a foto de uma criança sorrindo: a imagem reforça a ideia de saúde e proteção. Na prova, sempre ligue a imagem ao tema central do texto.",
+"Em um cartaz sobre o Dia Mundial da Água, a imagem reúne seres vivos dentro de uma gota e a legenda fala do valor da água. Leia imagem e texto em conjunto; não acrescente uma finalidade medicinal que o cartaz não afirma.",
 "«Estou morrendo de fome» = exagero (hipérbole). «Ele é uma raposa» = metáfora. «Comi dois pães» = literal. Se dá para imaginar ao pé da letra, não é figurada.",
 "Descrever: «A sala é ampla e clara.» Narrar: «Entrei na sala e abri a janela.» Instruir: «Entre e abra a janela.» Mesmo assunto, três tipologias.",
 "Direto: João disse: «Estou cansado.» Indireto: João disse que estava cansado. Atalho: se aparece «que» logo depois de disse, afirmou ou foi dito, é indireto.",
@@ -266,7 +270,162 @@ const X=[
 "Código Penal = dogmática. Plano de segurança do governo = política criminal. Pesquisa sobre por que as pessoas cometem crimes = criminologia."
 ];
 const AN=[58];
+const LS=[
+  {art:"Art. 4º",text:"Além dos princípios referidos no art. 3º, orientam a investigação criminal e o exercício das funções de polícia judiciária, a indisponibilidade do interesse público, a finalidade pública, a proporcionalidade, a obrigatoriedade de atuação, a autoridade, a oficialidade, o sigilo e a ___.",answers:["imparcialidade"]},
+  {art:"Art. 4º, § 3º",text:"A coleta de vestígios em locais de crime compete, com ___, ao Perito Criminal.",answers:["primazia"]},
+  {art:"Art. 8º",text:"A investigação criminal se destina à apuração de infrações penais e de atos infracionais, para ___ a realização da função jurisdicional do Estado.",answers:["subsidiar"]},
+  {art:"Art. 23",text:"O Chefe Adjunto da PCMG, escolhido pelo Chefe da PCMG dentre os integrantes, em atividade, do nível final da carreira de Delegado de Polícia que possuam, no mínimo, ___ anos de efetivo serviço policial, e nomeado pelo Governador do Estado, tem por função auxiliar o Chefe da PCMG no exercício de suas atribuições.",answers:["vinte","20"]},
+  {art:"Art. 43",text:"No exercício da atividade de perícia oficial criminal, é assegurada autonomia ___, científica e funcional ao Perito Criminal e ao Médico-Legista.",answers:["técnica","tecnica"]},
+  {art:"Art. 53",text:"A remoção ou transferência de lotação de Delegado de Polícia por conveniência da disciplina somente ocorrerá após a abertura da ___ ou processo administrativo que observarão a ampla defesa, cabendo seu processamento à Corregedoria-Geral de Polícia Civil, e depois de aprovada a proposta de remoção por maioria simples dos membros do Órgão Especial do Conselho Superior da PCMG, observado o interesse da administração.",answers:["sindicância","sindicancia"]},
+  {art:"Art. 53",text:"A remoção ou transferência de lotação de Delegado de Polícia por conveniência da disciplina somente ocorrerá após a abertura da sindicância ou processo administrativo que observarão a ___, cabendo seu processamento à Corregedoria-Geral de Polícia Civil.",answers:["ampla defesa"]},
+  {art:"Art. 54",text:"É assegurado ao policial civil, quando comprovar não ter sido o autor da infração disciplinar, o direito de ___ do ato de remoção ou transferência.",answers:["revisão","revisao"]},
+  {art:"Art. 55",text:"A remoção de Delegado de Polícia, ex officio, no interesse do serviço policial, depende da existência de ___ no quadro de distribuição de pessoal da PCMG.",answers:["vaga"]},
+  {art:"Art. 55",text:"A remoção de Delegado de Polícia, ex officio, no interesse do serviço policial, depende da existência de vaga no quadro de distribuição de pessoal da PCMG e somente ocorrerá depois de fundamentadas as razões e de aprovada a proposta de remoção por maioria simples dos membros do ___ do Conselho Superior da PCMG.",answers:["órgão especial"]},
+  {art:"Art. 55, § 2º",text:"O policial civil ___ ser removido para a unidade de recursos humanos da PCMG em casos de licença, afastamento ou disponibilidade que inviabilizem o exercício pleno das atividades por período superior a cento e oitenta dias.",answers:["poderá","podera"]},
+  {art:"Art. 55, § 2º",text:"O policial civil poderá ser removido para a unidade de recursos humanos da PCMG em casos de licença, afastamento ou disponibilidade que inviabilizem o exercício pleno das atividades por período superior a ___ dias.",answers:["cento e oitenta","180"]},
+  {art:"Art. 55, § 4º",text:"O policial civil que tenha se afastado das funções para estudo, especialização ou aperfeiçoamento, sem prejuízo da remuneração ou com ônus para a PCMG, ficará obrigado a prestar serviços pelo menos por mais ___ anos após o período do afastamento ou a ressarcir o Estado da importância despendida, inclusive com o custeio da viagem, em conformidade com o disposto em regulamento.",answers:["três","3"]},
+  {art:"Art. 57",text:"A distribuição de policial civil no âmbito interno de atuação da unidade policial, no mesmo município em que se encontra em exercício, pode ser determinada pelo seu titular e não implica ___, desde que formalizada por ato fundamentado.",answers:["remoção"]},
+  {art:"Art. 87",text:"O policial civil submeter-se-á a estágio probatório pelo prazo de ___ anos, a partir do ato da posse.",answers:["três","3"]},
+  {art:"Art. 21",text:"O Chefe da PCMG ficará afastado de suas funções pelo cometimento de infração penal cuja sanção cominada seja de ___.",answers:["reclusão"]},
+  {art:"§ 6º (mandato eletivo)",text:"Na hipótese do exercício de mandato eletivo, o policial civil ___ exercer, no âmbito da PCMG, cargos de direção, chefia, assessoramento e coordenação.",answers:["não poderá"]},
+  {art:"CPP, art. 10",text:"O inquérito ___ terminar no prazo de dez dias, se o indiciado tiver sido preso em flagrante ou estiver preso preventivamente.",answers:["deverá"]},
+  {art:"CPP, art. 10",text:"O inquérito deverá terminar no prazo de ___ dias, se o indiciado tiver sido preso em flagrante ou estiver preso preventivamente.",answers:["dez","10"]},
+  {art:"CPP, art. 10",text:"O inquérito deverá terminar no prazo de ___ dias, quando o indiciado estiver solto, mediante fiança ou sem ela.",answers:["trinta","30"]},
+  {art:"CPP, art. 158",text:"Quando a infração deixar vestígios, será indispensável o ___ de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.",answers:["exame"]}
+];
+const GL=[
+  {area:"Medicina Legal",term:"Asfixia mecânica",definition:"Comprometimento da respiração por obstáculo mecânico à ventilação ou às trocas gasosas. A classificação didática inclui constrição cervical, sufocações e afogamento."},
+  {area:"Medicina Legal",term:"Enforcamento",definition:"Constrição do pescoço por laço cuja força decorre da suspensão do corpo, total ou parcial."},
+  {area:"Medicina Legal",term:"Estrangulamento",definition:"Constrição do pescoço por laço acionado por força externa, sem depender do peso do corpo."},
+  {area:"Medicina Legal",term:"Esganadura",definition:"Compressão do pescoço pelas mãos ou antebraço, sem uso de laço."},
+  {area:"Medicina Legal",term:"Sufocação direta",definition:"Impedimento da passagem do ar por obstrução dos orifícios respiratórios ou das vias aéreas."},
+  {area:"Medicina Legal",term:"Sufocação indireta",definition:"Restrição dos movimentos respiratórios, geralmente por compressão torácica ou toracoabdominal."},
+  {area:"Medicina Legal",term:"Afogamento",definition:"Comprometimento respiratório decorrente de imersão ou submersão em meio líquido."},
+  {area:"Medicina Legal",term:"Confinamento",definition:"Asfixia em ambiente fechado ou restrito, associada à alteração da atmosfera respirável, como redução de oxigênio e acúmulo de dióxido de carbono."},
+  {area:"Criminologia",term:"Vitimização primária",definition:"Dano direto sofrido pela vítima em razão da infração penal."},
+  {area:"Criminologia",term:"Vitimização secundária",definition:"Dano adicional causado pela resposta institucional ou social ao crime, como atendimento insensível ou exposição repetida da vítima."},
+  {area:"Criminologia",term:"Vitimização terciária",definition:"Efeitos posteriores ligados à reação do entorno, ao estigma ou à internalização da experiência; a classificação pode variar entre autores."},
+  {area:"Criminologia",term:"Cifra negra",definition:"Parcela de crimes que não chega ao conhecimento ou ao registro oficial, por não ser comunicada, detectada ou contabilizada."}
+];
 const P=["Texto + imagem; mistura de tratamento (tu/você)","Linguagem figurada x literal","Tipologia: descritivo x opinião","Discurso indireto disfarçado (foi dito que…)","Estado x qualidade do adjetivo","Comando negativo (inadequada) + conclusão exagerada","Comando negativo + emissor x quem só entrega","Intensificar x mudar o sentido","Comando negativo + antônimo vendido como sinônimo","Substituição que muda o significado","Conta em cadeia: ir etapa por etapa","Probabilidade condicional: total certo no denominador","Tabela com dados faltando: achar a proporção","Proporção inversa: produto constante","Padrão que cresce a cada passo","Mediana com valor oculto (quantidade par)","Número errado (bits) e absoluto («elimina completamente»)","Absolutos: «imune», «exclusivamente»","Comando de exceção («à exceção de uma»)","Comando negativo («não nativamente»)","Características trocadas entre worm e cavalo de Troia","Termo genérico x termo específico (spoofing x phishing)","Chave pública x privada invertidas","Alternativas longas com «impede» e «exige»","Lei estadual: órgão competente trocado","Item com número de dias alterado","Atenuante x justificante","Valor e condição da verba alterados","Prazo e obrigação trocados","Comando negativo + «veda» onde a lei permite","Desconcentração x descentralização; órgão x autarquia","V/F: responsabilidade objetiva do Estado x subjetiva do agente","Cargo x emprego; agente de direito x de fato","Reforma de 2021 (reexame necessário extinto)","Poder regulamentar x disciplinar x de polícia","Todas corretas: não desconfiar demais","Igualdade formal x material","Escusa de consciência e prestação alternativa","Fins limitados x expansivos","Intervenção: nível federativo (União x Estado x município)","Quem comanda a polícia penal","Silêncio nunca prejudica o acusado","Crimes parecidos: tráfico de influência x exploração de prestígio","Crimes parecidos: importunação x assédio sexual","Consumado x tentado e majorante da arma","Aumento por ser policial no exercício da função","Denunciação x comunicação falsa; qualificadora inexistente","Prazo trocado (24h x 48h) e comunicação imediata","Comando de exceção + peritos trocados por investigadores","V/F com verbos de proibição («não poderá»)","Prazo e ato do MP trocados","Todas corretas na literalidade do CPP","Todas corretas: diretrizes da Lei Maria da Penha","Permissão de saída x saída temporária","V/F com número de pessoas (uma x duas)","Prazo: «uma única vez» onde a lei permite renovar","Característica trocada pelo antônimo","Órgão errado (CIJ x Corte IDH)","Questão ANULADA pela FGV","Supralegal x constitucional","«Sempre» e «sigiloso» em perícia","Relacionar etapas na ordem certa","Comando negativo + «sempre a melhor opção»","Anel de Fisch x tatuagem e esfumaçamento","Sinais precoces x tardios de morte","Nomes de cifras (negra, amarela, dourada...)","Autor e escola trocados","Autor e local trocados (Jakobs x Roxin; NY x Colômbia)","Níveis de prevenção trocados","Relacionar conceitos: dogmática, política, criminologia"];
+const TOPIC_OVERRIDES={
+  24:"PCMG — remoção e competência administrativa",
+  25:"PCMG — transgressões disciplinares e penalidades",
+  26:"Responsabilidade disciplinar — justificantes e atenuantes",
+  27:"PCMG — verbas indenizatórias e gratificações",
+  28:"Afastamento para estudos — prazos e ressarcimento",
+  29:"Processo disciplinar — revisão de penalidade",
+  30:"Administração Pública — órgão, autarquia e desconcentração",
+  31:"Responsabilidade civil do Estado e do agente",
+  32:"Agentes públicos — cargo, emprego e agente de fato",
+  33:"Improbidade administrativa — dolo e sanções",
+  34:"Poderes administrativos — regulamentar, disciplinar e de polícia",
+  35:"Improbidade administrativa — defesa e acordos",
+  36:"Direitos fundamentais — igualdade formal e material",
+  37:"Direitos fundamentais — escusa de consciência",
+  38:"Teoria do Estado — fins limitados e expansivos",
+  39:"Organização do Estado — intervenção federativa",
+  40:"Segurança pública — polícia penal",
+  41:"Direitos fundamentais — direito ao silêncio",
+  42:"Crimes contra a Administração Pública — tráfico de influência",
+  43:"Crimes contra a dignidade sexual — importunação sexual",
+  44:"Crimes contra o patrimônio — roubo e consumação",
+  45:"Crimes contra a pessoa — lesão corporal e causa de aumento",
+  46:"Crimes contra a Administração da Justiça — denunciação caluniosa",
+  47:"Processo Penal — prisão em flagrante e comunicações",
+  48:"Inquérito policial — diligências e vestígios",
+  49:"Inquérito policial — arquivamento e novas pesquisas",
+  50:"Ação penal — representação e prazo",
+  51:"Provas — contraditório e prova pericial",
+  52:"Violência doméstica — atendimento sem revitimização",
+  53:"Execução penal — permissão de saída e saída temporária",
+  54:"Lei de Drogas — flagrante e laudo de constatação",
+  55:"Organizações criminosas — infiltração de agentes",
+  61:"Cadeia de custódia — etapas e documentação do vestígio",
+  62:"Identificação humana — DNA, papiloscopia e odontologia",
+  63:"Balística forense — anel de Fisch e distância do disparo",
+  64:"Tanatologia — cronotanatognose e período de incerteza",
+  65:"Criminologia — cifras criminais e subnotificação",
+  66:"Criminologia — escolas e paradigma etiológico",
+  67:"Criminologia — políticas criminais e teorias penais",
+  68:"Criminologia — prevenção primária, secundária e terciária",
+  69:"Criminologia — objeto e relação com política criminal e dogmática"
+};
+const STYLE_OPTIONS=["Interpretação textual complexa","Cobrança combinada","Caso prático / contextualizado","Direta / literal"];
+const OTHER_EXAMS=[
+  {name:"PCPI — Oficial Investigador · edital 2025, prova 2026 · tipo 2 verde",pdf:"https://conhecimento.fgv.br/sites/default/files/concursos/oficial-investigador-cns100-tipo-2.pdf",key:null},
+  {name:"PCAM — Investigador · edital 2021, prova 2022 · tipo 1 branca",pdf:"https://conhecimento.fgv.br/sites/default/files/concursos/investigador_de_policia_-_4a_classens100_tipo_1.pdf",key:"https://conhecimento.fgv.br/sites/default/files/concursos/pcam2021e02_gabarito_definitivo.pdf"},
+  {name:"PCERJ — Investigador Policial · edital 2021, prova 2022 · tipo 1 branca",pdf:"https://conhecimento.fgv.br/sites/default/files/concursos/investigador_policial_de_3a_classeinvest_tipo_1_revisada.pdf",key:"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e2_gabarito_definitivo.pdf"}
+];
+const OTHER_QUESTIONS=[
+  {exam:0,number:15,page:5,subject:"Informática Básica",topic:"LGPD e cookies"},
+  {exam:0,number:31,page:10,subject:"Direito Penal",topic:"Perseguição e causas de aumento"},
+  {exam:0,number:41,page:12,subject:"Direito Processual Penal",topic:"Prisão temporária"},
+  {exam:0,number:45,page:13,subject:"Direito Processual Penal",topic:"Competência do Juizado Especial Criminal"},
+  {exam:0,number:73,page:19,subject:"Criminologia",topic:"Escolas criminológicas"},
+  {exam:0,number:77,page:20,subject:"Medicina Legal",topic:"Rigidez cadavérica"},
+  {exam:1,number:1,page:3,subject:"Língua Portuguesa",topic:"Metáfora"},
+  {exam:1,number:21,page:6,subject:"Informática Básica",topic:"Windows e Word"},
+  {exam:1,number:54,page:11,subject:"Direito Constitucional",topic:"Segurança pública e trânsito"},
+  {exam:1,number:58,page:12,subject:"Direito Penal",topic:"Teoria do crime e imputabilidade"},
+  {exam:1,number:71,page:15,subject:"Direito Administrativo",topic:"Ato administrativo"},
+  {exam:2,number:1,page:3,subject:"Língua Portuguesa",topic:"Tipologia textual",answer:"D",
+    explanation:"O trecho apresenta uma definição de investigação. Na classificação adotada pela FGV para esta questão, isso corresponde à alternativa D: texto descritivo, que define o termo.",
+    trap:"A alternativa B chama o texto de expositivo, mas diz que ele mostra como fazer uma investigação. O trecho define o conceito; não ensina etapas ou procedimentos.",
+    wrong:{A:"O trecho não defende uma tese por meio de argumentos.",B:"Embora apresente informação, o trecho não mostra como se faz a investigação, como afirma a alternativa.",C:"Não há relato de acontecimentos em sequência.",E:"O trecho não desenvolve uma argumentação para defender uma tese."}},
+  {exam:2,number:40,page:9,subject:"Direito Constitucional",topic:"Seguridade social"},
+  {exam:2,number:60,page:13,subject:"Direito Administrativo",topic:"Processo disciplinar"},
+  {exam:2,number:85,page:17,subject:"Legislação Penal Extravagante",topic:"Violência doméstica — acolhimento"},
+  {exam:2,number:91,page:18,subject:"Informática Básica",topic:"Planilhas"},
+  {exam:2,number:96,page:18,subject:"Informática Básica",topic:"Criptografia"}
+];
+const PRACTICE_BANK=[
+  {subject:0,topic:"Inferência",source:"PCMG/FGV, prova de 2025, Q6",question:"Um relatório informa que três diligências foram realizadas em uma semana. Qual conclusão decorre necessariamente dessa informação?",options:["Foram realizadas três diligências nessa semana.","Todas as diligências tiveram sucesso.","As diligências ocorreram no mesmo dia.","Foram identificados três suspeitos.","Não houve diligências em outras semanas."],explanation:"O texto apenas informa a quantidade e o período. Sucesso, datas, suspeitos e semanas anteriores não foram informados."},
+  {subject:0,topic:"Tipologia textual",source:"PCMG/FGV, prova de 2025, Q3",question:"A frase «A sala era pequena, silenciosa e iluminada» apresenta predominantemente qual tipo textual?",options:["Descritivo, pois apresenta características de um ambiente.","Narrativo, pois relata uma sequência de ações.","Injuntivo, pois dá uma ordem.","Argumentativo, pois defende uma tese com provas.","Dialogal, pois reproduz uma conversa."],explanation:"A frase caracteriza um ambiente; não narra uma sequência, dá instrução ou apresenta argumento."},
+  {subject:1,topic:"Porcentagens sucessivas",source:"PCMG/FGV, prova de 2025, Q11",question:"De 200 documentos, 40% foram selecionados. Em seguida, constatou-se erro em 25% dos selecionados. Quantos continham erro?",options:["20 documentos.","10 documentos.","25 documentos.","50 documentos.","80 documentos."],explanation:"Primeiro, 200 × 0,40 = 80 selecionados; depois, 80 × 0,25 = 20 com erro. A segunda taxa incide sobre os selecionados."},
+  {subject:1,topic:"Proporção inversa",source:"PCMG/FGV, prova de 2025, Q14",question:"Quatro servidores de produtividade igual executam uma tarefa em 12 dias. Mantidas as condições, seis servidores executarão a mesma tarefa em quantos dias?",options:["8 dias.","6 dias.","10 dias.","16 dias.","18 dias."],explanation:"A quantidade de trabalho é constante: 4 × 12 = 48 servidor-dias. Com seis servidores, 48 ÷ 6 = 8 dias."},
+  {subject:2,topic:"Segurança digital — phishing",source:"PCMG/FGV, prova de 2025, Q22",question:"Uma mensagem imita o banco e pede que o usuário informe sua senha em uma página falsa. Qual ameaça é descrita?",options:["Phishing, que tenta obter dados por meio de engano.","Firewall, que filtra conexões de rede.","Backup, que cria uma cópia de dados.","Compactação, que reduz o tamanho de arquivos.","Autenticação multifator, que acrescenta uma verificação."],explanation:"O objetivo é induzir a vítima a entregar credenciais a uma página fraudulenta. Não é necessário supor instalação de malware."},
+  {subject:2,topic:"Criptografia assimétrica",source:"PCMG/FGV, prova de 2025, Q23; PCERJ/FGV, 2021, p.18",question:"Para enviar uma mensagem sigilosa a um destinatário usando criptografia assimétrica, o remetente deve usar qual chave para cifrá-la?",options:["A chave pública do destinatário.","A chave privada do remetente.","A chave pública do remetente.","A chave privada do destinatário, fornecida a todos.","Uma chave pública de qualquer terceiro."],explanation:"A chave pública do destinatário permite cifrar; a chave privada correspondente é usada para decifrar. Assinatura digital tem finalidade distinta."},
+  {subject:3,topic:"Competência administrativa",source:"PCMG/FGV, prova de 2025, Q25; LC 129/2013",question:"Ao analisar uma norma da Lei Orgânica da PCMG sobre um ato administrativo, qual procedimento evita confundir competências?",options:["Identificar o ato, o âmbito e a autoridade indicados no dispositivo atualizado.","Atribuir todo ato da polícia ao órgão com o nome mais conhecido.","Ignorar se o ato é praticado dentro ou fora de um departamento.","Substituir a lei mineira pela norma de outro estado.","Presumir que a competência nunca muda após a edição do edital."],explanation:"A competência depende do ato, da autoridade e do âmbito previstos na norma. Confira a redação vigente antes de estudar nomes e atribuições."},
+  {subject:3,topic:"Disciplina — justificante e atenuante",source:"PCMG/FGV, prova de 2025, Q27; Lei 5.406/1969",question:"No estudo de responsabilidade disciplinar, qual distinção melhor descreve justificante e atenuante?",options:["Uma justificante pode afastar a responsabilidade; uma atenuante influencia a sanção sem necessariamente afastar a falta.","Ambas significam automaticamente demissão.","Atenuante transforma toda falta em crime.","Justificante e atenuante são sempre a mesma coisa.","Nenhuma pode ser considerada em processo disciplinar."],explanation:"Justificantes e atenuantes exercem funções distintas. A aplicação concreta depende das hipóteses legais e da apuração dos fatos."},
+  {subject:4,topic:"Organização administrativa",source:"PCMG/FGV, prova de 2025, Q31",question:"A criação de departamentos dentro de uma secretaria, sem criar pessoa jurídica, exemplifica:",options:["Desconcentração administrativa.","Descentralização por criação de autarquia.","Privatização de serviço público.","Criação de pessoa jurídica independente.","Delegação automática a uma empresa privada."],explanation:"Desconcentração distribui competências entre órgãos da mesma pessoa jurídica; descentralização envolve outra pessoa ou delegatário."},
+  {subject:4,topic:"Responsabilidade civil do Estado",source:"PCMG/FGV, prova de 2025, Q32",question:"Um veículo estatal causa dano a particular durante serviço. Comprovados conduta, dano e nexo, qual afirmação distingue a responsabilidade estatal da ação regressiva?",options:["A responsabilidade estatal pode ser objetiva; a ação regressiva contra o agente depende de dolo ou culpa.","Ambas exigem sempre prova de dolo do agente.","O particular deve processar apenas o agente público.","O Estado responde apenas se o agente tiver agido com dolo.","O nexo causal é dispensável para responsabilizar o Estado."],explanation:"A Constituição prevê responsabilidade objetiva do Estado nas hipóteses cabíveis e direito de regresso contra o agente nos casos de dolo ou culpa."},
+  {subject:5,topic:"Direitos fundamentais — silêncio",source:"PCMG/FGV, prova de 2025, Q42",question:"Uma pessoa investigada decide permanecer em silêncio durante o interrogatório. Qual consequência pode ser atribuída apenas a essa decisão?",options:["Não se pode presumir sua culpa somente pelo silêncio.","O silêncio prova automaticamente a autoria.","O silêncio substitui toda a investigação.","O silêncio obriga a pessoa a confessar depois.","O silêncio permite descartar todas as provas lícitas."],explanation:"O direito ao silêncio protege contra autoincriminação; seu exercício não equivale a confissão nem autoriza presunção de culpa."},
+  {subject:5,topic:"Igualdade material",source:"PCMG/FGV, prova de 2025, Q37",question:"Uma política pública busca reduzir desigualdades regionais com medidas adequadas às necessidades distintas das regiões. Qual conceito orienta essa escolha?",options:["Igualdade material, que considera desigualdades relevantes.","Igualdade exclusivamente formal, vedando qualquer diferenciação.","Supressão automática da autonomia estadual.","Proibição constitucional de políticas regionais.","Presunção de que todas as regiões têm as mesmas condições."],explanation:"Igualdade material admite diferenciações justificadas para reduzir desigualdades, observados os limites constitucionais."},
+  {subject:6,topic:"Crimes contra o patrimônio — consumação",source:"PCMG/FGV, prova de 2025, Q45",question:"Após empregar grave ameaça, o autor toma um celular e é preso logo depois, com recuperação do bem. A recuperação imediata, por si só, impede a consumação do roubo?",options:["Não; a inversão da posse pode consumar o roubo mesmo que breve e seguida de recuperação.","Sim; sempre transforma o crime em tentativa.","Sim; a consumação exige venda do objeto.","Não; porque a grave ameaça dispensa qualquer análise da posse.","Sim; a consumação exige posse tranquila por 24 horas."],explanation:"A jurisprudência admite a consumação com a inversão da posse, ainda que breve e seguida de recuperação; deve-se analisar o fato concreto."},
+  {subject:6,topic:"Crimes contra a Administração da Justiça",source:"PCMG/FGV, prova de 2025, Q47",question:"Uma pessoa dá causa à instauração de investigação ao atribuir crime a alguém que sabe inocente. Em tese, qual figura penal deve ser examinada?",options:["Denunciação caluniosa.","Comunicação falsa de crime sem indicação de pessoa inocente.","Exercício regular de direito em qualquer circunstância.","Roubo.","Desacato, necessariamente."],explanation:"A denunciação caluniosa envolve dar causa à investigação ou procedimento contra alguém imputando-lhe infração de que sabe ser inocente; compare o art. 339 do Código Penal."},
+  {subject:7,topic:"Prisão em flagrante — comunicação",source:"PCMG/FGV, prova de 2025, Q48; CPP art. 306",question:"Após prisão em flagrante, qual alternativa distingue corretamente a comunicação da prisão da remessa do auto ao juiz?",options:["A comunicação é imediata; o auto deve ser encaminhado ao juiz em até 24 horas.","Ambos os atos só ocorrem depois de 48 horas.","A comunicação depende de sentença condenatória.","O auto deve ser enviado apenas após 30 dias.","A família nunca pode ser comunicada."],explanation:"O CPP distingue a comunicação imediata da prisão da remessa do auto ao juiz em até 24 horas. Consulte a versão atualizada do art. 306."},
+  {subject:7,topic:"Provas — cadeia de custódia",source:"PCMG/FGV, prova de 2025, Q62; PCPI/FGV, 2025, p.13; PCERJ/FGV, 2021, p.17",question:"Ao recolher um vestígio, qual medida contribui para sua rastreabilidade?",options:["Documentar a coleta e as transferências, preservando identificação e integridade.","Deixar de registrar quem recebeu o vestígio.","Misturar vestígios sem identificação para economizar espaço.","Descartar a embalagem original sem registrar o ocorrido.","Tratar a identificação como desnecessária quando houver fotografia."],explanation:"A cadeia de custódia registra o histórico do vestígio e de sua posse, preservando rastreabilidade e integridade. Confira o CPP, arts. 158-A e seguintes."},
+  {subject:8,topic:"Violência doméstica — atendimento",source:"PCMG/FGV, prova de 2025, Q53; PCERJ/FGV, 2021, p.17",question:"Durante o atendimento a uma vítima de violência doméstica, qual conduta melhor atende à prevenção de revitimização?",options:["Evitar perguntas desnecessárias sobre a vida privada e repetição evitável do relato.","Exigir contato direto com o agressor antes do registro.","Divulgar o relato em rede social para confirmar os fatos.","Repetir a inquirição sem necessidade para testar a paciência da vítima.","Condicionar todo acolhimento à reconciliação com o agressor."],explanation:"A Lei Maria da Penha prevê salvaguarda da integridade e prevenção da revitimização na inquirição, inclusive evitando sucessivas oitivas desnecessárias."},
+  {subject:8,topic:"Lei de Drogas — laudo de constatação",source:"PCMG/FGV, prova de 2025, Q55; Lei 11.343/2006",question:"Para o laudo de constatação da natureza e quantidade de droga, na falta de perito oficial, a Lei de Drogas admite assinatura por:",options:["Pessoa idônea.","Duas pessoas idôneas necessariamente, em todos os casos.","Qualquer investigado, independentemente das circunstâncias.","Somente o juiz responsável pelo processo.","A vítima do crime, obrigatoriamente."],explanation:"O art. 50, §1º, da Lei 11.343/2006 prevê laudo firmado por perito oficial ou, na falta deste, por pessoa idônea. Confira o texto atualizado."},
+  {subject:9,topic:"Tratados de direitos humanos",source:"PCMG/FGV, prova de 2025, Q60; CF art. 5º, §3º",question:"Um tratado de direitos humanos aprovado em cada Casa do Congresso, em dois turnos, por três quintos dos votos dos respectivos membros equivale a:",options:["Emenda constitucional.","Lei municipal.","Decreto administrativo sem hierarquia normativa.","Lei ordinária federal em qualquer hipótese.","Sentença judicial estrangeira."],explanation:"O art. 5º, §3º, da Constituição atribui equivalência a emenda constitucional aos tratados de direitos humanos aprovados pelo rito qualificado indicado."},
+  {subject:9,topic:"Sistema interamericano",source:"PCMG/FGV, prova de 2025, Q58",question:"No sistema interamericano de direitos humanos, qual entidade recebe petições individuais, observados os requisitos aplicáveis?",options:["Comissão Interamericana de Direitos Humanos.","Corte Internacional de Justiça como órgão interamericano.","Conselho de Segurança da ONU como tribunal de recurso.","Supremo Tribunal Federal como órgão da OEA.","Tribunal de Contas da União."],explanation:"A Comissão Interamericana recebe petições individuais conforme os requisitos do sistema; não se deve confundi-la com a Corte Interamericana ou com a Corte Internacional de Justiça."},
+  {subject:10,topic:"Tanatologia — fenômenos cadavéricos",source:"PCMG/FGV, prova de 2025, Q65; PCPI/FGV, 2025, Q77",question:"Ao estimar o intervalo pós-morte, qual atitude pericial é mais adequada?",options:["Avaliar em conjunto os fenômenos cadavéricos e as condições ambientais, reconhecendo limitações.","Fixar a hora exata usando um único sinal, sem considerar o ambiente.","Concluir que todo corpo apresenta os mesmos sinais no mesmo minuto.","Ignorar temperatura e outras condições do local.","Presumir que a rigidez, isoladamente, fornece horário exato em todos os casos."],explanation:"A cronotanatognose envolve estimativa sujeita a variações individuais e ambientais; um único sinal não determina automaticamente uma hora exata."},
+  {subject:10,topic:"Balística — orifício de entrada",source:"PCMG/FGV, prova de 2025, Q64",question:"Sobre o anel de Fisch e os sinais de disparo, qual afirmação é adequada?",options:["O anel relaciona-se ao orifício de entrada; a distância exige análise de outros sinais e do contexto.","O anel, isoladamente, prova sempre um disparo encostado.","Tatuagem e esfumaçamento são sinônimos obrigatórios do anel de Fisch.","Todo orifício de saída apresenta necessariamente anel de Fisch.","A distância do disparo independe de avaliação pericial."],explanation:"O anel associa-se a orlas do orifício de entrada. Sinais adicionais e o contexto ajudam a avaliar a distância; não se deve concluir disparo encostado apenas por ele."},
+  {subject:11,topic:"Prevenção criminal",source:"PCMG/FGV, prova de 2025, Q69",question:"Um programa de reinserção social voltado a pessoas que cumpriram pena busca reduzir reincidência. Ele se aproxima de qual nível de prevenção?",options:["Prevenção terciária.","Prevenção primária geral.","Prevenção exclusivamente ambiental.","Prevenção primária escolar.","Não se relaciona com prevenção criminal."],explanation:"A prevenção terciária atua após o delito, com foco, por exemplo, na redução da reincidência e na reinserção social."},
+  {subject:11,topic:"Escolas criminológicas",source:"PCMG/FGV, prova de 2025, Q67; PCPI/FGV, 2025, Q73",question:"Qual escola criminológica é associada ao paradigma etiológico e à busca de causas da criminalidade com influência das ciências naturais?",options:["Escola positivista.","Teoria do etiquetamento, que se define pelo atavismo biológico.","Política criminal, exclusivamente como conjunto de leis.","Dogmática penal, como sinônimo de estatística criminal.","Teoria da prevenção terciária, como escola etiológica única."],explanation:"O positivismo criminológico associa-se à investigação das causas do comportamento delitivo e teve influência das ciências naturais; não se confunde com a teoria do etiquetamento."}
+];
+const COMPLEX_TEXT_IDS=new Set([0,5,6,9]);
+const INVESTIGATOR_IDS=new Set([24,28,31,45,47,48,49,54,55,61]);
+const EVIDENCE_IDS=new Set([48,51,54,60,61,62]);
+function topicOf(i){return TOPIC_OVERRIDES[i]||P[i]}
+function styleOf(i){
+  if(COMPLEX_TEXT_IDS.has(i))return STYLE_OPTIONS[0];
+  const stem=Q[i][0].replace(/<[^>]*>/g," ").toLowerCase();
+  if(/avalie|afirmativas|relacione|respectivamente|v\/f|enunciados|apresentações|itens\s+i|^i\./.test(stem))return STYLE_OPTIONS[1];
+  if((i>=10&&i<=15)||/jo[aã]o|maria|lucas|durante|ap[oó]s|delegacia|investiga[cç][aã]o|policial|munic[ií]pio|plant[aã]o/.test(stem))return STYLE_OPTIONS[2];
+  return STYLE_OPTIONS[3]
+}
+function tagsFor(i){
+  const p=P[i].toLowerCase(),tags=[];
+  if(/troc|alter|invert|prazo|n[uú]mero|valor|ant[oô]nimo|comando|exce[cç][aã]o|absolut|veda|todas corretas|reforma|[oó]rg[aã]o errado| x /.test(p))tags.push("Pegadinha");
+  if(/troc|alter|invert|prazo|n[uú]mero|valor|ant[oô]nimo|reforma|[oó]rg[aã]o errado/.test(p))tags.push("Troca de termo/prazo/competência");
+  if(/comando|exce[cç][aã]o|absolut|todas corretas/.test(p))tags.push("Comando ou exceção");
+  if(styleOf(i)===STYLE_OPTIONS[2])tags.push("Caso prático");
+  if(INVESTIGATOR_IDS.has(i))tags.push("Atribuições/diligências");
+  if(EVIDENCE_IDS.has(i))tags.push("Provas/vestígios");
+  return tags
+}
 const G=[
 ["1) Comando negativo","«Incorreta», «inadequada», «à exceção de» e «não» invertem a resposta. Leia o comando ANTES do texto e sublinhe.","Q6, 7, 9, 19, 20, 30, 49, 63"],
 ["2) Troca de prazo ou número","A banca copia a lei e muda 24h por 48h, «uma» por «duas», «seis meses» por outro prazo. Em lei seca, número é onde ela ataca.","Q26, 29, 48, 51, 55, 56"],
@@ -297,37 +456,405 @@ const G2=[
 ["A lei mudou","Cobra uma regra que foi alterada. Quem estudou material velho cai.","Q34: depois da reforma de 2021, acabou o reexame necessário nas ações de improbidade. Q45: o uso de arma branca voltou a aumentar a pena do roubo.","Use leis atualizadas. No resumo, anote o ano da mudança ao lado da regra nova."],
 ["Questão anulada","Às vezes a própria banca erra e anula a questão. O ponto vale para todos.","Q59 (Direitos Humanos) foi anulada no gabarito definitivo.","Se uma questão parecer impossível ou sem resposta certa, marque a que achar mais provável e siga. Não gaste tempo demais."]
 ];
+const STUDY_LESSONS=[
+  {subject:"Língua Portuguesa",focus:"Interpretação, inferência, coesão e gramática aplicada ao texto.",pcmg:"Prova PCMG/FGV, Q1–10: cartaz sobre água, relação texto-imagem, linguagem figurada, tipologia, discurso indireto e inferência.",comparative:"PCPI/FGV 2025, p.3: interpretação de texto informativo sobre feminicídio e dados; PCAM/FGV 2021, p.3, Q1: identificação de metáfora; PCERJ/FGV 2021, p.3, Q1: classificação de texto que define investigação.",lesson:"Separe o que o texto afirma do que o leitor deduz. Uma alternativa só é correta se tiver apoio textual; uma regra gramatical correta não salva uma conclusão que extrapola o texto.",activity:"Atividade: um relatório diz que a equipe chegou ao local às 22h20 e encontrou uma janela aberta. É possível concluir, só com esses dados, que a entrada ocorreu às 22h?",solution:"Resolução: não. Os fatos são o horário de chegada e a janela aberta; o horário e a forma de entrada não foram informados. A conclusão seria uma hipótese, não uma inferência obrigatória.",priority:"Peso máximo no edital (10/70). A prioridade alta decorre do peso e da leitura contextualizada observada na PCMG Q1–10; as outras provas confirmam exercícios de interpretação, mas não uma frequência estatística nem repetição do mesmo texto."},
+  {subject:"Raciocínio Lógico-Matemático",focus:"Porcentagem, proporção, probabilidade, tabelas, sequências e estatística.",pcmg:"Prova PCMG/FGV, Q11–16: porcentagens sucessivas, probabilidade condicional, tabela incompleta, proporção inversa, padrão e mediana.",comparative:"PCPI/FGV 2025, p.4, Q9: cálculo de combinações para listar possibilidades; é raciocínio quantitativo, não a mesma fórmula de probabilidade/tabela da PCMG.",lesson:"Em porcentagens encadeadas, cada taxa incide sobre uma base específica. Em probabilidade condicional, o denominador muda para o conjunto indicado por sabendo-se que. Em mediana, ordene os dados antes de calcular.",activity:"Atividade: de 80 relatórios, 25% foram sinalizados; um quinto dos sinalizados contém erro de cadastro. Quantos relatórios têm esse erro?",solution:"Resolução: 80 × 0,25 = 20 sinalizados; 20 ÷ 5 = 4 com erro. Não se aplica um quinto aos 80, porque o enunciado restringe a base aos sinalizados.",priority:"6/70 no edital. A PCMG traz vários formatos quantitativos; a PCPI acrescenta contagem de possibilidades. O foco em cálculo é inferência prática, não afirmação de que os mesmos subtópicos se repetirão."},
+  {subject:"Informática Básica",focus:"Redes e protocolos, segurança digital, ferramentas de escritório, planilhas e conceitos de software.",pcmg:"Prova PCMG/FGV, Q17–24: IPv4/IPv6, redes cabeadas e sem fio, Word/Writer, Excel/Calc, malware, phishing, criptografia e licenças.",comparative:"PCPI/FGV 2025, p.5, Q15: LGPD e cookies não essenciais; PCAM/FGV 2021, p.6: gerenciamento de cookies no Chrome; PCERJ/FGV 2021, p.18: planilhas e criptografia. Cookies são um ponto comum PCPI–PCAM.",lesson:"Classifique o problema antes de escolher a tecnologia: phishing é uma tentativa de enganar a pessoa para obter dados; malware é código malicioso. Em redes, compare estabilidade, mobilidade e exposição; em criptografia assimétrica, sigilo usa a chave pública do destinatário.",activity:"Atividade: chega uma mensagem de atualização bancária com link para uma página visualmente idêntica ao banco. O usuário digita a senha. Qual é a técnica principal e qual é a primeira ação segura?",solution:"Resolução: o cenário é phishing. Não use o link nem responda; acesse o banco por endereço/app conhecido, troque a senha por canal confiável e comunique o incidente à instituição.",priority:"Segundo maior peso (8/70). Cookies aparecem em dois cadernos comparativos e a PCMG cobra redes/segurança/ferramentas em Q17–24; ampliar o treino para esses eixos é inferência, sem previsão de questão idêntica."},
+  {subject:"Lei Orgânica da PCMG",focus:"LC 129/2013: estrutura, competências, atribuições, deveres, vedações e disciplina, conforme o programa.",pcmg:"Prova PCMG/FGV, Q25–30: competência de remoção, infrações e penalidades, justificantes/atenuantes, verbas e revisão disciplinar.",comparative:"Não há comparação direta com PCPI, PCAM ou PCERJ: leis orgânicas estaduais são próprias. A prova de outro estado não substitui a LC 129/2013.",lesson:"Resolva questões de competência em duas etapas: identifique o ato (por exemplo, remoção por permuta), depois procure na lei a unidade a quem o verbo competencial foi atribuído. Em disciplina, não misture justificante, que pode excluir a responsabilidade, com atenuante, que influencia a sanção.",activity:"Atividade resolvida: na questão PCMG Q25, dois investigadores pedem remoção por permuta dentro do mesmo departamento. O gabarito indica a Superintendência de Investigação e Polícia Judiciária. Como estudar o item sem decorar isoladamente?",solution:"Resolução: marque o fato decisivo (permuta dentro dos limites de um departamento), localize o dispositivo da LC 129/2013 e associe competência, autoridade e âmbito. Confira a redação vigente antes da prova.",priority:"6/70. A prioridade é alta por ser legislação institucional específica e por haver seis itens no exame-alvo; comparação interestadual não serve para inferir regra mineira."},
+  {subject:"Direito Administrativo",focus:"Organização administrativa, atos e poderes, agentes, responsabilidade civil e improbidade.",pcmg:"Prova PCMG/FGV, Q31–36: órgão/autarquia, desconcentração, responsabilidade do Estado e agente, agentes públicos, improbidade e poderes.",comparative:"PCAM/FGV 2021, p.15, Q71: ato administrativo praticado por investigador; PCERJ/FGV 2021, p.13, Q60: procedimento disciplinar para apurar falta punível com demissão. Ambos tratam de atuação e responsabilização administrativas, embora com leis estaduais diferentes.",lesson:"Separe órgão de entidade: órgão integra uma pessoa jurídica; autarquia tem personalidade própria. Em dano causado por agente no exercício da função, examine primeiro a responsabilidade objetiva estatal; eventual regresso contra o agente depende de dolo ou culpa.",activity:"Atividade: durante uma diligência, um veículo oficial danifica um portão. O morador prova dano e nexo com a atuação estatal, mas ainda não há prova de culpa do servidor. Qual análise vem primeiro?",solution:"Resolução: avaliar a responsabilidade da pessoa estatal pela conduta, dano e nexo causal, sem exigir inicialmente prova de culpa do agente. A responsabilidade pessoal do agente e o regresso são análise distinta e dependem de dolo ou culpa.",priority:"6/70 e questões aplicadas na PCMG Q31–35. Os cadernos externos trazem ato administrativo e processo disciplinar, reforçando o treino de aplicação; não medem a incidência futura."},
+  {subject:"Direito Constitucional",focus:"Direitos e garantias fundamentais, organização do Estado e segurança pública previstos no edital.",pcmg:"Prova PCMG/FGV, Q37–42: igualdade material, escusa de consciência, organização federativa, polícia penal e direito ao silêncio.",comparative:"PCAM/FGV 2021, p.11, Q54: agentes de trânsito e competência na segurança pública; PCERJ/FGV 2021, p.9, Q40: composição constitucional da seguridade social. O ponto comparável é a aplicação da Constituição a competências/serviços, não o mesmo dispositivo.",lesson:"Em caso prático, identifique o direito fundamental, o agente público e o limite imposto pela Constituição. O exercício do direito ao silêncio não pode ser tratado como confissão nem como elemento desfavorável ao investigado.",activity:"Atividade: em interrogatório, a pessoa investigada decide não responder. O silêncio, sozinho, demonstra participação no fato?",solution:"Resolução: não. O silêncio é garantia constitucional e não pode gerar presunção de culpa ou consequência probatória desfavorável. Analise as demais provas de forma independente.",priority:"6/70. O peso e os exemplos PCMG Q37–42 sustentam a prioridade; as páginas externas mostram questões constitucionais aplicadas, mas seus temas específicos não devem ser tratados como previsão para PCMG."},
+  {subject:"Direito Penal",focus:"Teoria do crime e crimes contra a pessoa, patrimônio, dignidade sexual e Administração Pública do edital.",pcmg:"Prova PCMG/FGV, Q43–47: tráfico de influência, importunação sexual, roubo, lesão corporal e denunciação caluniosa.",comparative:"PCPI/FGV 2025, p.10, Q31: perseguição reiterada com ameaça armada; PCAM/FGV 2021, p.12, Q58: conceito analítico do crime e causas de exclusão da imputabilidade. São conteúdos relacionados, não os mesmos delitos da PCMG.",lesson:"Leia o tipo penal em camadas: conduta, elemento subjetivo, resultado/consumação e circunstâncias. Para crimes semelhantes, procure o elemento que muda a classificação, não apenas o nome usado no enunciado.",activity:"Atividade: o autor toma um telefone mediante grave ameaça, foge, mas é capturado poucos minutos depois e o bem é recuperado. O crime fica tentado por causa da recuperação?",solution:"Resolução: não necessariamente. No roubo, a orientação consolidada considera a inversão da posse suficiente para a consumação, ainda que breve e seguida de recuperação. A análise depende dos fatos descritos e do entendimento aplicável.",priority:"5/70. A PCMG Q43–47 comprova cobranças de crimes específicos; PCPI e PCAM apresentam, respectivamente, aplicação de tipo penal e teoria do crime. A recomendação é revisar os elementos e distinções, não prever delitos iguais."},
+  {subject:"Direito Processual Penal",focus:"Inquérito, diligências, ação penal, provas, prisões/cautelares, perícia e cadeia de custódia.",pcmg:"Prova PCMG/FGV, Q48–52: comunicações da prisão, atribuições no inquérito, arquivamento, ação penal e prova pericial.",comparative:"PCPI/FGV 2025, p.12, Q41: prazo da prisão temporária; p.13, Q45: competência do Juizado Especial Criminal; PCAM/FGV 2021, p.13: instauração de inquérito; PCERJ/FGV 2021, p.17: cadeia de custódia. Os casos comparam procedimento/prova, não necessariamente o mesmo artigo.",lesson:"Monte uma linha do tempo do procedimento e anote quem pratica cada ato. Na prisão em flagrante, a comunicação às autoridades e à família é imediata; o envio do auto ao juiz segue o prazo legal de 24 horas previsto no CPP.",activity:"Atividade: após uma prisão em flagrante, um relatório propõe comunicar o juízo só no dia seguinte e enviar o auto em 48 horas. Qual ponto está errado?",solution:"Resolução: a comunicação da prisão é imediata, e não deve aguardar o dia seguinte; o auto de prisão em flagrante deve ser encaminhado ao juiz em até 24 horas. Diferencie o ato da comunicação do prazo para remessa do auto.",priority:"5/70. PCMG Q48–52 inclui prazos e atribuições; as provas comparativas apresentam prisão temporária, JECRIM, inquérito e cadeia de custódia em páginas indicadas. Isso sustenta treino procedimental, não previsão de repetição."},
+  {subject:"Legislação Penal Extravagante",focus:"Leis especiais do programa: drogas, organizações criminosas, violência doméstica e execução penal, entre outras listadas no edital.",pcmg:"Prova PCMG/FGV, Q53–56: Lei Maria da Penha e não revitimização (Q53), execução penal (Q54), Lei de Drogas (Q55) e infiltração de agentes (Q56).",comparative:"PCPI/FGV 2025, p.12, Q41: prisão temporária e Lei dos Crimes Hediondos; PCERJ/FGV 2021, p.17, Q85: atendimento no contexto da campanha Sinal Vermelho/violência doméstica. São temas legais específicos e não substituem o edital mineiro.",lesson:"Para cada lei, faça uma ficha com hipótese de incidência, autoridade competente, procedimento, prazo e exceções. Verifique a versão atualizada: legislação especial sofre alterações e o edital novo pode mudar o recorte.",activity:"Atividade: a prova PCMG Q56 afirma que a infiltração de agente só poderia ser renovada uma vez. Como verificar a pegadinha?",solution:"Resolução: confira o art. 10 da Lei 12.850/2013 e diferencie o prazo de cada autorização da possibilidade de renovação fundamentada. Na questão PCMG Q56, o limite de uma única renovação era o termo alterado.",priority:"4/70. A prova PCMG Q53–56 comprova a cobrança desses recortes; PCPI Q41 e PCERJ Q85 trazem exemplos distintos de lei especial. A recomendação é revisar prazos/autoridades das leis do edital, sem transpor regras estaduais."},
+  {subject:"Direitos Humanos",focus:"Sistemas de proteção, tratados, hierarquia normativa e garantias da pessoa sob custódia, conforme o programa.",pcmg:"Prova PCMG/FGV, Q57–60: cifras de direitos, sistema interamericano, caso Alyne Pimentel e status de tratados.",comparative:"PCPI/FGV 2025, p.17: aplicação da Declaração Universal dos Direitos Humanos e deveres de proteção do Poder Público.",lesson:"Distinga a aprovação comum de tratados de direitos humanos da aprovação pelo rito qualificado do art. 5º, §3º, da Constituição. No entendimento do STF, tratados de direitos humanos aprovados pelo rito comum têm status supralegal; pelo rito qualificado, equivalem a emenda constitucional.",activity:"Atividade: um tratado de direitos humanos foi aprovado em cada Casa do Congresso, em dois turnos, por três quintos dos votos. Qual é seu status constitucional?",solution:"Resolução: equivale a emenda constitucional, conforme o art. 5º, §3º. Se não cumprir esse rito qualificado, a resposta geral do STF é status supralegal, acima das leis e abaixo da Constituição.",priority:"4/70. O peso e os exemplos PCMG Q57–60 e PCPI p.17 são fatos verificáveis; a hierarquia de tratados é recomendada porque aparece como conteúdo e aplicação, não por previsão de repetição."},
+  {subject:"Medicina Legal",focus:"Traumatologia, asfixias, tanatologia, identificação e balística forense do programa.",pcmg:"Prova PCMG/FGV, Q61–65: perícia, cadeia de custódia (Q62), identificação (Q63), balística/anel de Fisch (Q64) e cronotanatognose (Q65).",comparative:"PCPI/FGV 2025, p.20, Q77: rigidez cadavérica e sequência dos fenômenos post mortem — mesmo eixo de tanatologia da PCMG Q65.",lesson:"Descreva primeiro o achado, depois o mecanismo provável e, por fim, os limites da conclusão pericial. O anel de Fisch é relacionado ao orifício de entrada e às orlas de contusão/escoriação e enxugo; tatuagem e esfumaçamento ajudam a avaliar resíduos e distância, mas não devem ser confundidos com o anel.",activity:"Atividade: uma questão descreve um anel periférico de contusão/escoriação e enxugo em ferimento por projétil. Isso, isoladamente, prova disparo encostado?",solution:"Resolução: não. O anel é associado ao orifício de entrada, mas a distância exige avaliar outros sinais, como zonas de tatuagem e esfumaçamento, além do contexto pericial. Na prova PCMG, esse contraste aparece na Q64.",priority:"5/70. PCMG Q61–65 e PCPI Q77 são evidências concretas de perícia/tanatologia. A estratégia de quadros comparativos é uma recomendação didática, não uma frequência estatística."},
+  {subject:"Criminologia",focus:"Objeto e métodos, escolas, teorias, prevenção, vitimização e cifras criminais do edital.",pcmg:"Prova PCMG/FGV: Q66, cifra amarela; Q67, escolas; Q68, teorias; Q69, prevenção; Q70, relação entre criminologia, dogmática e política criminal.",comparative:"PCPI/FGV 2025, p.19, Q73: enunciado sobre explicação biológica da delinquência e mudança do foco para o delinquente; alternativa correta identifica o Positivismo. Compara-se diretamente com escolas/paradigma etiológico na PCMG Q67.",lesson:"A criminologia é empírica e interdisciplinar; dogmática penal interpreta normas e política criminal orienta respostas públicas. Na prevenção, primária atua em condições sociais gerais; secundária foca contextos/grupos de risco; terciária busca reduzir reincidência e apoiar reintegração.",activity:"Atividade: associe (1) ampliar acesso à educação em toda a comunidade; (2) intervenção direcionada a área com concentração de ocorrências; (3) programa de reinserção após cumprimento de pena às categorias de prevenção.",solution:"Resolução: (1) primária, (2) secundária, (3) terciária. A questão PCMG Q69 cobra justamente a diferença entre níveis; não confunda política social geral com ação de ressocialização.",priority:"5/70. PCMG Q66–70 e PCPI Q73 mostram cobrança de cifra, escolas e prevenção. Revisar classificações é uma inferência útil; não se afirma que a mesma cifra ou teoria voltará a cair."}
+];
+function focusGuide(){
+  let h=`<details class="card"><summary><b>📚 Guia de foco do edital e aulas práticas por matéria</b></summary>
+  <p>O peso de cada matéria é fato do edital PCMG nº 04/2024. As questões PCMG e as páginas das provas PCPI 2025, PCAM 2021 e PCERJ 2021 são referências verificáveis. A recomendação de prioridade é uma inferência de estudo baseada no peso e nos exemplos observados — não uma contagem de frequência nem previsão do próximo concurso.</p>
+  <p class="mut">Cada aula separa evidência, explicação e atividade resolvida. As páginas citadas são do caderno enviado; Q identifica o número da questão na prova PCMG. Leis e entendimentos devem ser conferidos em fonte oficial atualizada e o próximo edital prevalece. Conteúdo regional e lei orgânica de outro estado não substituem o programa mineiro.</p>`;
+  STUDY_LESSONS.forEach(item=>{
+    const section=S.find(s=>s[2]===item.subject),count=section[1]-section[0]+1,weight=(count/70*100).toFixed(1).replace(".",",");
+    h+=`<details class="box"><summary><b>${item.subject}</b> · ${count}/70 (${weight}%)</summary>
+    <p><b>Foco previsto no edital:</b> ${item.focus}</p><p><b>Fato observado na prova PCMG:</b> ${item.pcmg}</p><p><b>Comparação verificável:</b> ${item.comparative}</p>
+    <p><b>Prioridade (inferência):</b> ${item.priority}</p><p><b>Aula:</b> ${item.lesson}</p>
+    <div class="box"><b>Atividade:</b> ${item.activity}<p><b>Resolução:</b> ${item.solution}</p></div></details>`
+  });
+  return h+`</details>`
+}
 function guide2(){
-  let h=`<details class="card"><summary><b>🎯 Guia de pegadinhas da FGV</b></summary><p>Pegadinha é o jeito que a banca usa para você errar mesmo sabendo a matéria. Todas as pegadinhas abaixo apareceram na prova de 2025. Toque em cada uma para ver o exemplo real.</p><p><b>Rotina de 3 passos para toda questão:</b><br>1. Leia o comando e escreva CERTA ou ERRADA.<br>2. Sublinhe números, prazos, palavras absolutas e quem faz a ação.<br>3. Marque V ou F em cada alternativa e escolha a que destoa.</p>`;
+  let h=`<details class="card"><summary><b>🎯 Guia de pegadinhas da FGV</b></summary><p>Pegadinha é o jeito que a banca usa para você errar mesmo sabendo a matéria. Os exemplos abaixo foram identificados na prova PCMG aplicada pela FGV em 2025. Toque em cada uma para ver o exemplo.</p><p><b>Rotina de 3 passos para toda questão:</b><br>1. Leia o comando e escreva CERTA ou ERRADA.<br>2. Sublinhe números, prazos, palavras absolutas e quem faz a ação.<br>3. Marque V ou F em cada alternativa e escolha a que destoa.</p>`;
   G2.forEach((g,k)=>{h+=`<details style="margin:8px 0;border-top:1px solid var(--bd);padding-top:6px"><summary><b>${k+1}) ${g[0]}</b></summary><p><b>O que a banca faz:</b> ${g[1]}</p><p><b>Exemplo da prova:</b> ${g[2]}</p><p><b>Como escapar:</b> ${g[3]}</p></details>`});
   return h+`</details>`}
-const L="ABCDE",KEY="pcmg_sim_v1",DUR=4*3600*1000;
+const L="ABCDE",KEY="pcmg_sim_v1",DUR=4*3600*1000,PLAN_DONE_KEY="pcmg_plan_done_v1",PLAN_SETTINGS_KEY="pcmg_plan_settings_v1",PRACTICE_KEY="pcmg_practice_original_v1",OTHER_ANSWERS_KEY="pcmg_other_exams_answers_v1";
 let st=null,tick=null,flt="all";
+let lsOrder=[],lsState=Array(LS.length).fill(null);
+let planDates=[],practiceState=null,practiceSaveWarning="",otherPdfUrl=null,otherAnswers={},otherSaveWarning="",otherRevealed={};
 const $=s=>document.getElementById(s);
 function load(){try{const r=localStorage.getItem(KEY);return r?JSON.parse(r):null}catch(e){return null}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function clr(){try{localStorage.removeItem(KEY)}catch(e){}}
 function fmt(ms){ms=Math.max(0,ms);const s=Math.floor(ms/1000);return [Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(x=>String(x).padStart(2,"0")).join(":")}
 function selUI(){
-  let h=`<div class="card"><b>Escolha as matérias</b><p class="mut">Marque só as que quer treinar. O tempo é proporcional ao número de questões.</p>`;
-  S.forEach((s,k)=>{h+=`<label style="display:flex;gap:8px;padding:4px 0"><input type="checkbox" class="sc" value="${k}" checked onchange="cntSel()"><span>${s[2]} <span class="mut">(${s[1]-s[0]+1} questões)</span></span></label>`});
+  let h=`<div class="card"><b>Escolha as matérias</b><p class="mut">Marque as matérias e refine por subtópico, estilo de cobrança, pegadinhas ou situações práticas. O tempo é proporcional às questões selecionadas.</p>`;
+  S.forEach((s,k)=>{h+=`<label style="display:flex;gap:8px;padding:4px 0"><input type="checkbox" class="sc" value="${k}" checked onchange="refreshStudyFilters()"><span>${s[2]} <span class="mut">(${s[1]-s[0]+1} questões)</span></span></label>`});
+  h+=`<div class="card"><b>Refinar o treino</b><div class="row"><label>Subtópico <select id="topicFilter" onchange="cntSel()"><option value="">Todos os subtópicos</option></select></label><label>Estilo de cobrança <select id="styleFilter" onchange="cntSel()"><option value="">Todos os estilos</option>${STYLE_OPTIONS.map(s=>`<option value="${s}">${s}</option>`).join("")}</select></label></div>
+  <div class="row" style="margin-top:8px"><label><input id="trapFilter" type="checkbox" onchange="cntSel()"> Só pegadinhas</label><label><input id="caseFilter" type="checkbox" onchange="cntSel()"> Casos práticos</label><label><input id="dutyFilter" type="checkbox" onchange="cntSel()"> Atribuições/diligências</label><label><input id="evidenceFilter" type="checkbox" onchange="cntSel()"> Provas/vestígios</label></div><p class="mut">Os rótulos de estilo e subtópico são editoriais. Filtros selecionados são combinados entre si.</p></div>`;
   h+=`<div class="row" style="margin-top:6px"><button onclick="selAll(true)">Todas</button><button onclick="selAll(false)">Nenhuma</button></div><label style="display:flex;gap:8px;margin-top:8px"><input type="checkbox" id="nt"> Sem cronômetro</label><p id="sn" class="mut"></p><p id="msg" style="color:var(--er)"></p></div>`;
   setTimeout(cntSel,0);return h}
-function selAll(v){document.querySelectorAll(".sc").forEach(c=>c.checked=v);cntSel()}
-function cntSel(){let n=0;document.querySelectorAll(".sc:checked").forEach(c=>{const s=S[+c.value];n+=s[1]-s[0]+1});const m=Math.round(n*DUR/70/60000);const e=$("sn");if(e)e.textContent=n+" questões · tempo: "+Math.floor(m/60)+"h"+String(m%60).padStart(2,"0")}
-function redo(){const ids=st.ids.filter(n=>st.a[n]!==L.indexOf(K[n])&&!AN.includes(n));if(!ids.length)return;st={a:Array(70).fill(-1),m:[],c:ids[0],end:0,done:false,ids,nt:true};save();exam()}
+function baseIds(){
+  const bx=document.querySelectorAll(".sc");
+  if(!bx.length)return Array.from({length:70},(_,i)=>i);
+  const ids=[];document.querySelectorAll(".sc:checked").forEach(c=>{const s=S[+c.value];for(let n=s[0]-1;n<s[1];n++)ids.push(n)});
+  return ids
+}
+function filteredIds(){
+  const topic=$("topicFilter"),style=$("styleFilter"),trap=$("trapFilter"),caso=$("caseFilter"),duty=$("dutyFilter"),evidence=$("evidenceFilter");
+  return baseIds().filter(i=>(!topic||!topic.value||topicOf(i)===topic.value)&&(!style||!style.value||styleOf(i)===style.value)&&(!trap||!trap.checked||tagsFor(i).includes("Pegadinha"))&&(!caso||!caso.checked||tagsFor(i).includes("Caso prático"))&&(!duty||!duty.checked||tagsFor(i).includes("Atribuições/diligências"))&&(!evidence||!evidence.checked||tagsFor(i).includes("Provas/vestígios")))
+}
+function refreshStudyFilters(){
+  const select=$("topicFilter");if(select){const previous=select.value,topics=[...new Set(baseIds().map(topicOf))].sort((a,b)=>a.localeCompare(b,"pt-BR"));select.innerHTML=`<option value="">Todos os subtópicos</option>`+topics.map(t=>`<option value="${t}">${t}</option>`).join("");select.value=topics.includes(previous)?previous:""}
+  cntSel()
+}
+function selAll(v){document.querySelectorAll(".sc").forEach(c=>c.checked=v);refreshStudyFilters()}
+function cntSel(){const n=filteredIds().length,m=Math.round(n*DUR/70/60000),e=$("sn");if(e)e.textContent=n?n+" questões · tempo: "+Math.floor(m/60)+"h"+String(m%60).padStart(2,"0"):"Nenhuma questão corresponde aos filtros."}
+function startDiferenciais(){
+  const materias=new Set(["Lei Orgânica da PCMG","Medicina Legal","Criminologia"]);
+  document.querySelectorAll(".sc").forEach(c=>{c.checked=materias.has(S[+c.value][2])});
+  ["topicFilter","styleFilter"].forEach(id=>{if($(id))$(id).value=""});
+  ["trapFilter","caseFilter","dutyFilter","evidenceFilter"].forEach(id=>{if($(id))$(id).checked=false});
+  refreshStudyFilters();start()
+}
+function dateValue(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
+function dateFromValue(s){const p=s.split("-").map(Number);return new Date(p[0],p[1]-1,p[2])}
+function openPlanner(){
+  clearInterval(tick);
+  const exam=new Date();exam.setHours(0,0,0,0);exam.setDate(exam.getDate()+90);
+  const settings=savedPlanSettings(),savedDate=/^\d{4}-\d{2}-\d{2}$/.test(settings.examDate||"")?settings.examDate:dateValue(exam),savedHours=Number(settings.hours)>=1&&Number(settings.hours)<=12?Number(settings.hours):3;
+  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button></div><h1>Cronograma inteligente de estudos</h1>
+  <div class="card"><p>Plano diário até a prova, com revisões, simulados e correções. O prazo padrão é de 90 dias; a distribuição dá mais espaço às disciplinas de maior peso e reforça as que ficaram abaixo de 60% no último resultado salvo.</p>
+  <div class="row"><label>Data da prova <input id="examDate" class="law-input" type="date" value="${savedDate}"></label><label>Horas médias por dia <input id="studyHours" class="law-input" type="number" min="1" max="12" step="0.5" value="${savedHours}"></label><button class="p" onclick="generateStudyPlan()">Gerar cronograma</button></div>
+  <p id="planMessage" class="mut"></p><p id="planProgress" class="mut"></p></div><div id="planResult"></div>`;
+}
+function savedPlanSettings(){try{const value=JSON.parse(localStorage.getItem(PLAN_SETTINGS_KEY)||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
+function savedPlanDays(){try{const value=JSON.parse(localStorage.getItem(PLAN_DONE_KEY)||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
+function togglePlanDay(date,checked){
+  const done=savedPlanDays();if(checked)done[date]=true;else delete done[date];
+  try{localStorage.setItem(PLAN_DONE_KEY,JSON.stringify(done))}catch(e){const m=$("planMessage");if(m)m.textContent="Não foi possível salvar o progresso neste navegador."}
+  const progress=$("planProgress");if(progress)progress.textContent=Object.keys(done).filter(d=>planDates.includes(d)).length+" de "+planDates.length+" dias concluídos."
+}
+function planSubjectWeights(){
+  const last=load(),stats={};
+  if(last&&last.done&&Array.isArray(last.ids)&&Array.isArray(last.a))for(const i of last.ids){
+    const name=sub(i+1),row=stats[name]||(stats[name]=[0,0]);
+    row[1]++;if(AN.includes(i)||last.a[i]===L.indexOf(K[i]))row[0]++
+  }
+  const weights=S.map(s=>{
+    const full=s[1]-s[0]+1,row=stats[s[2]];
+    const rate=row&&row[1]?(row[0]+1.8)/(row[1]+3):.6;
+    const factor=row&&row[1]?1+Math.max(0,.6-rate):1;
+    return {name:s[2],weight:full*factor}
+  });
+  return weights
+}
+function generateStudyPlan(){
+  const message=$("planMessage"),start=new Date();start.setHours(0,0,0,0);
+  const examValue=$("examDate").value,exam=examValue?dateFromValue(examValue):null,hours=Number($("studyHours").value);
+  if(!exam||Number.isNaN(exam.getTime())||dateValue(exam)!==examValue||exam<=start){message.textContent="Escolha uma data futura válida para a prova.";return}
+  if(!Number.isFinite(hours)||hours<1||hours>12){message.textContent="Informe de 1 a 12 horas médias por dia.";return}
+  const days=Math.ceil((exam-start)/86400000);
+  if(days>365){message.textContent="Para manter o plano útil, escolha uma prova dentro dos próximos 365 dias.";return}
+  let settingsSaved=true;try{localStorage.setItem(PLAN_SETTINGS_KEY,JSON.stringify({examDate:examValue,hours}))}catch(e){settingsSaved=false}
+  const weights=planSubjectWeights(),sumWeight=weights.reduce((n,s)=>n+s.weight,0),seen=Object.fromEntries(weights.map(s=>[s.name,0]));
+  let slots=0,previousFull=false;
+  function choose(exclude){
+    const slot=slots+1;
+    const eligible=weights.filter(s=>!exclude.includes(s.name));
+    eligible.sort((a,b)=>(slot*b.weight/sumWeight-seen[b.name])-(slot*a.weight/sumWeight-seen[a.name]));
+    const picked=eligible[0];slots++;seen[picked.name]++;return picked.name
+  }
+  const done=savedPlanDays(),weeks={},today=new Date(start);
+  planDates=[];
+  for(let offset=0;offset<days;offset++){
+    const date=new Date(today);date.setDate(today.getDate()+offset);
+    const key=dateValue(date),week=Math.floor(offset/7)+1,dayOfWeek=date.getDay(),fraction=offset/Math.max(1,days-1);
+    const phase=fraction<.5?"Base e cobertura":fraction<.8?"Consolidação":"Reta final";
+    let task;
+    if(dayOfWeek===0){
+      task=previousFull?"Correção do simulado integral: revisar cada erro, atualizar o caderno de erros e refazer as questões difíceis.":"Revisão espaçada leve (até 30 min) e descanso.";
+      previousFull=false
+    }else if(dayOfWeek===6&&week%3===0){
+      task="Simulado integral de 70 questões (reserve cerca de 4 horas). Marque dúvidas e não consulte o material.";
+      previousFull=true
+    }else if(dayOfWeek===6){
+      task="Simulado parcial de 25 questões (cerca de 1h25) + correção ativa e registro dos erros.";
+      previousFull=false
+    }else{
+      const first=choose([]),second=choose([first]),totalMinutes=Math.round(hours*60),review=Math.min(30,Math.round(totalMinutes*.15)),practice=Math.round(totalMinutes*.2),block=Math.max(15,Math.floor((totalMinutes-review-practice)/2));
+      const method=phase==="Base e cobertura"?"estudo ativo e resumo":phase==="Consolidação"?"revisão ativa e questões":"lei seca, flashcards e revisão de erros";
+      task=`Bloco 1: ${first} (${block} min, ${method}); bloco 2: ${second} (${block} min, ${method}); revisão espaçada (${review} min); questões e correção (${practice} min).`
+    }
+    planDates.push(key);(weeks[week]||(weeks[week]=[])).push({key,date,phase,task,done:!!done[key]})
+  }
+  const completed=planDates.filter(d=>done[d]).length;
+  const last=load();$("planMessage").textContent=`Cronograma de ${days} dias até ${exam.toLocaleDateString("pt-BR")}. ${last&&last.done?"O peso das disciplinas considera o último simulado salvo.":"Distribuição inicial ponderada pelo número de questões de cada matéria."}${settingsSaved?"":" As preferências não puderam ser salvas neste navegador."}`;
+  $("planProgress").textContent=completed+" de "+days+" dias concluídos.";
+  let h="";
+  Object.entries(weeks).forEach(([week,items])=>{
+    h+=`<details class="card"${week==="1"?" open":""}><summary><b>Semana ${week}</b> · ${items[0].date.toLocaleDateString("pt-BR")} – ${items[items.length-1].date.toLocaleDateString("pt-BR")}</summary>`;
+    items.forEach(item=>{h+=`<div class="box"><label><input type="checkbox" ${item.done?"checked":""} onchange="togglePlanDay('${item.key}',this.checked)"> <b>${item.date.toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit"})}</b> · ${item.phase}</label><p>${item.task}</p></div>`});
+    h+=`</details>`
+  });
+  $("planResult").innerHTML=h
+}
+function openExerciseGenerator(){
+  clearInterval(tick);
+  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button></div><h1>Gerar treino por matéria</h1>
+  <div class="card"><p>Monte uma nova sequência aleatória com questões de concursos já presentes no banco do aplicativo. As questões mantêm seus enunciados, alternativas e gabaritos originais.</p>
+  <div class="row"><label>Matéria <select id="genSubject" onchange="refreshGeneratorTopics()">${S.map((s,i)=>`<option value="${i}">${s[2]}</option>`).join("")}</select></label><label>Subtópico <select id="genTopic" onchange="updateGeneratorCount()"><option value="">Todos da matéria</option></select></label></div>
+  <div class="row"><label>Estilo <select id="genStyle" onchange="updateGeneratorCount()"><option value="">Todos</option>${STYLE_OPTIONS.map(s=>`<option value="${s}">${s}</option>`).join("")}</select></label><label>Tag <select id="genTag" onchange="updateGeneratorCount()"><option value="">Todas</option><option value="Pegadinha">Pegadinha</option><option value="Caso prático">Caso prático</option><option value="Atribuições/diligências">Atribuições/diligências</option><option value="Provas/vestígios">Provas/vestígios</option></select></label></div>
+  <div class="row"><label>Número de questões <input id="genCount" class="law-input" type="number" min="1" max="10" value="5" oninput="updateGeneratorCount()"></label><label><input id="genNoTimer" type="checkbox" checked> Sem cronômetro</label><button class="p" onclick="generateExercise()">Gerar treino</button></div>
+  <p id="genAvailable" class="mut"></p><p id="genMessage" style="color:var(--er)"></p>
+  <p class="mut">O banco atual reúne as 70 questões da prova PCMG usada no simulado. O gerador monta recortes aleatórios desse banco; os PDFs comparativos não são importados automaticamente e este recurso não cria questões inéditas.</p></div>`;
+  refreshGeneratorTopics()
+}
+function generatorCandidates(){
+  const s=S[Number($("genSubject").value)],topic=$("genTopic").value,style=$("genStyle").value,tag=$("genTag").value;
+  if(!s)return [];
+  const ids=[];for(let i=s[0]-1;i<s[1];i++)if((!topic||topicOf(i)===topic)&&(!style||styleOf(i)===style)&&(!tag||tagsFor(i).includes(tag)))ids.push(i);
+  return ids
+}
+function refreshGeneratorTopics(){
+  const subject=S[Number($("genSubject").value)],select=$("genTopic");
+  if(!subject)return;
+  const topics=[];for(let i=subject[0]-1;i<subject[1];i++)if(!topics.includes(topicOf(i)))topics.push(topicOf(i));
+  select.innerHTML=`<option value="">Todos da matéria</option>`+topics.map(t=>`<option value="${t}">${t}</option>`).join("");
+  updateGeneratorCount()
+}
+function updateGeneratorCount(){
+  const available=generatorCandidates(),count=$("genCount"),max=Math.max(1,available.length);
+  count.max=String(max);
+  if(available.length&&Number(count.value)>available.length)count.value=String(available.length);
+  $("genAvailable").textContent=available.length+" questão(ões) disponíveis com estes filtros."
+}
+function generateExercise(){
+  const available=generatorCandidates(),count=Number($("genCount").value),message=$("genMessage");
+  if(!available.length){message.textContent="Nenhuma questão corresponde à matéria e aos filtros escolhidos.";return}
+  if(!Number.isInteger(count)||count<1||count>available.length){message.textContent=`Escolha de 1 a ${available.length} questões disponíveis.`;return}
+  for(let i=available.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[available[i],available[j]]=[available[j],available[i]]}
+  const ids=available.slice(0,count),subject=S[Number($("genSubject").value)][2];
+  st={a:Array(70).fill(-1),m:[],c:ids[0],end:Date.now()+Math.round(ids.length*DUR/70),done:false,ids,nt:$("genNoTimer").checked,title:"Treino gerado — "+subject};save();exam()
+}
+function clearOtherPdf(){if(otherPdfUrl){URL.revokeObjectURL(otherPdfUrl);otherPdfUrl=null}}
+function openOtherExams(){
+  clearInterval(tick);clearOtherPdf();otherSaveWarning="";otherRevealed={};
+  try{const saved=JSON.parse(localStorage.getItem(OTHER_ANSWERS_KEY)||"{}");otherAnswers=saved&&typeof saved==="object"&&!Array.isArray(saved)?saved:{}}
+  catch(e){otherAnswers={};otherSaveWarning="Não foi possível carregar as respostas salvas neste navegador."}
+  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button></div><h1>Questões reais de outros concursos</h1>
+  <div class="card"><p>Acesse questões dos cadernos oficiais da FGV da PCPI, PCAM e PCERJ. Esta área é separada da prova PCMG e dos exercícios autorais. A lista é uma seleção inicial: os cadernos completos também podem ser abertos.</p>
+  <p class="mut">O edital e a legislação institucional de cada estado são diferentes. As questões refletem a data da prova; confira a lei atualizada e o edital aplicável. A correção comentada está disponível somente nas questões com gabarito definitivo conferido; as demais ainda exigem consulta ao gabarito oficial.</p>
+  <div class="row"><label>Concurso <select id="otherExam" onchange="changeOtherExam()">${OTHER_EXAMS.map((e,i)=>`<option value="${i}">${e.name}</option>`).join("")}</select></label>
+  <label>Matéria <select id="otherSubject" onchange="refreshOtherQuestions()"></select></label>
+  <label>Questão <select id="otherQuestion" onchange="showOtherQuestion()"></select></label></div>
+  <p class="mut">Se o PDF da FGV não abrir dentro do app, use o link para o caderno ou escolha no aparelho o PDF correspondente que você já possui. O arquivo escolhido fica no navegador e precisa ser selecionado novamente ao voltar.</p>
+  <label>Abrir PDF deste concurso no aparelho <input id="otherFile" type="file" accept="application/pdf,.pdf" onchange="selectOtherFile(this)"></label>
+  <p id="otherFileMessage" class="mut" aria-live="polite"></p><p id="otherSaveMessage" class="mut" aria-live="polite"></p></div><div id="otherContent"></div>`;
+  changeOtherExam()
+}
+function changeOtherExam(){
+  clearOtherPdf();
+  const exam=Number($("otherExam").value),file=$("otherFile");
+  if(file)file.value="";
+  $("otherFileMessage").textContent="";
+  const subjects=[...new Set(OTHER_QUESTIONS.filter(q=>q.exam===exam).map(q=>q.subject))];
+  $("otherSubject").innerHTML=subjects.map(s=>`<option value="${s}">${s}</option>`).join("");
+  $("otherSubject").value=subjects[0]||"";refreshOtherQuestions()
+}
+function refreshOtherQuestions(){
+  const exam=Number($("otherExam").value),subject=$("otherSubject").value;
+  const matches=OTHER_QUESTIONS.map((q,i)=>({q,i})).filter(({q})=>q.exam===exam&&q.subject===subject);
+  $("otherQuestion").innerHTML=matches.map(({q,i})=>`<option value="${i}">Q${q.number} — ${q.topic}</option>`).join("");
+  $("otherQuestion").value=matches.length?String(matches[0].i):"";showOtherQuestion()
+}
+function showOtherQuestion(){
+  const raw=$("otherQuestion").value,index=Number(raw),q=raw!==""?OTHER_QUESTIONS[index]:null,content=$("otherContent");
+  $("otherSaveMessage").textContent=otherSaveWarning;
+  if(!q||q.exam!==Number($("otherExam").value)||q.subject!==$("otherSubject").value){content.innerHTML=`<p class="mut">Não há questões selecionadas para este filtro.</p>`;return}
+  const exam=OTHER_EXAMS[q.exam],answer=otherAnswers[`${q.exam}:${q.number}`]||"",src=(otherPdfUrl||exam.pdf)+"#page="+q.page;
+  let buttons=`<option value="">Não respondida</option>`+Array.from(L,letter=>`<option value="${letter}"${answer===letter?" selected":""}>${letter}</option>`).join("");
+  const correction=q.answer?`<button onclick="correctOtherAnswer(${index})">Corrigir resposta</button><div id="otherFeedback" aria-live="polite"></div>`:`<p class="mut">Correção automática e comentário ainda não disponíveis para esta questão: consulte o gabarito oficial.</p>`;
+  content.innerHTML=`<div class="card"><b>${exam.name}</b><p>Questão ${q.number} · ${q.subject} · ${q.topic} · página ${q.page} do caderno</p>
+  <div class="row"><a href="${exam.pdf}#page=${q.page}" target="_blank" rel="noopener">Abrir caderno oficial na página ${q.page}</a>${exam.key?`<a href="${exam.key}" target="_blank" rel="noopener">Abrir gabarito definitivo oficial</a>`:`<span class="mut">Gabarito definitivo oficial ainda não disponível nesta área.</span>`}</div>
+  <p class="mut">Confira cargo e tipo do caderno no gabarito. Uma questão pode ter sido anulada ou alterada no resultado definitivo.</p>
+  <label>Sua resposta <select id="otherAnswer" onchange="saveOtherAnswer(${index},this.value)">${buttons}</select></label>
+  ${correction}
+  <p class="mut">Suas respostas nesta área não alteram o resultado PCMG.</p>
+  <iframe title="Caderno oficial — questão ${q.number}" src="${src}" style="width:100%;height:65vh;min-height:320px;border:1px solid var(--bd);margin-top:10px"></iframe></div>`;
+  if(q.answer&&otherRevealed[`${q.exam}:${q.number}`])correctOtherAnswer(index)
+}
+function selectOtherFile(input){
+  const file=input.files&&input.files[0];if(!file)return;
+  if(file.type!=="application/pdf"&&!/\.pdf$/i.test(file.name)){$("otherFileMessage").textContent="Escolha um arquivo PDF correspondente ao concurso selecionado.";input.value="";return}
+  clearOtherPdf();otherPdfUrl=URL.createObjectURL(file);
+  $("otherFileMessage").textContent="PDF local selecionado. Confira se ele corresponde ao concurso e tipo escolhidos.";
+  showOtherQuestion()
+}
+function saveOtherAnswer(index,value){
+  const q=OTHER_QUESTIONS[index];if(!q||q.exam!==Number($("otherExam").value)||!["","A","B","C","D","E"].includes(value))return;
+  const key=`${q.exam}:${q.number}`;if(value)otherAnswers[key]=value;else delete otherAnswers[key];
+  try{localStorage.setItem(OTHER_ANSWERS_KEY,JSON.stringify(otherAnswers));otherSaveWarning="Resposta salva neste navegador."}
+  catch(e){otherSaveWarning="Não foi possível salvar a resposta neste navegador."}
+  $("otherSaveMessage").textContent=otherSaveWarning;
+  if(q.answer&&otherRevealed[key])correctOtherAnswer(index)
+}
+function correctOtherAnswer(index){
+  const q=OTHER_QUESTIONS[index],feedback=$("otherFeedback");
+  if(!q||!q.answer||!feedback||String(index)!==$("otherQuestion").value)return;
+  const key=`${q.exam}:${q.number}`,answer=otherAnswers[key];
+  if(!answer){delete otherRevealed[key];feedback.innerHTML=`<p style="color:var(--er)">Escolha uma resposta antes de corrigir.</p>`;return}
+  otherRevealed[key]=true;
+  const hit=answer===q.answer;
+  feedback.innerHTML=`<div class="box ex ${hit?"ok":"er"}"><b>${hit?"✅ Você acertou":"❌ Você errou"}</b> · Sua resposta: ${answer} · Gabarito definitivo: ${q.answer}<p><b>${hit?"Por que acertou":"Por que errou"}:</b> ${hit?q.explanation:q.wrong[answer]}</p>${hit?"":`<p><b>Por que a correta é ${q.answer}:</b> ${q.explanation}</p>`}<p><b>Pegadinha:</b> ${q.trap}</p><p class="mut">Gabarito: FGV, PCERJ, Investigador, prova tipo 1. Comentário didático não oficial.</p></div>`
+}
+function loadPractice(){
+  try{
+    const raw=localStorage.getItem(PRACTICE_KEY);if(!raw)return null;
+    const state=JSON.parse(raw);
+    if(!state||!Array.isArray(state.ids)||!state.ids.length||new Set(state.ids).size!==state.ids.length||!Number.isInteger(state.current)||state.current<0||state.current>=state.ids.length||typeof state.finished!=="boolean"||!state.answers||!state.orders)return null;
+    for(const id of state.ids){
+      const order=state.orders[id],answer=state.answers[id];
+      if(!Number.isInteger(id)||!PRACTICE_BANK[id]||!Array.isArray(order)||order.length!==5||new Set(order).size!==5||!order.every(n=>Number.isInteger(n)&&n>=0&&n<5)||!Number.isInteger(answer)||answer< -1||answer>4)return null
+    }
+    return state
+  }catch(e){return null}
+}
+function savePractice(){
+  try{localStorage.setItem(PRACTICE_KEY,JSON.stringify(practiceState));practiceSaveWarning=""}
+  catch(e){practiceSaveWarning="Não foi possível salvar este treino neste navegador; ele pode ser perdido ao sair."}
+}
+function practiceShuffle(items){
+  const shuffled=items.slice();
+  for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}
+  return shuffled
+}
+function openOriginalPractice(){
+  clearInterval(tick);
+  const previous=loadPractice();
+  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button></div><h1>Exercícios inéditos por matéria</h1>
+  <div class="card"><p>Questões autorais de estudo inspiradas nos temas das provas enviadas, não questões nem gabaritos oficiais da FGV. Cada correção informa a referência temática e a explicação.</p>
+  <p class="mut">O banco é finito: há duas questões por matéria. O gerador embaralha as questões e alternativas; não importa PDFs nem cria itens ilimitados. O treino é sem cronômetro e iniciar outro substitui o treino autoral salvo, sem alterar o simulado oficial.</p>
+  <div class="row"><label>Matéria <select id="practiceSubject" onchange="refreshPracticeTopics()">${S.map((s,i)=>`<option value="${i}">${s[2]}</option>`).join("")}</select></label>
+  <label>Subtópico <select id="practiceTopic" onchange="updatePracticeCount()"><option value="">Todos da matéria</option></select></label>
+  <label>Quantidade <input id="practiceCount" class="law-input" type="number" min="1" value="2" oninput="updatePracticeCount()"></label></div>
+  <p id="practiceAvailable" class="mut"></p><p id="practiceMessage" style="color:var(--er)" aria-live="polite"></p>
+  <div class="row"><button class="p" onclick="startOriginalPractice()">Gerar exercícios inéditos</button>${previous?`<button onclick="resumeOriginalPractice()">${previous.finished?"Ver último treino autoral":"Continuar treino autoral"}</button>`:""}</div></div>`;
+  refreshPracticeTopics()
+}
+function originalCandidates(){
+  const subject=Number($("practiceSubject").value),topic=$("practiceTopic").value;
+  return PRACTICE_BANK.map((q,i)=>({q,i})).filter(({q})=>q.subject===subject&&(!topic||q.topic===topic)).map(({i})=>i)
+}
+function refreshPracticeTopics(){
+  const subject=Number($("practiceSubject").value),select=$("practiceTopic"),topics=[...new Set(PRACTICE_BANK.filter(q=>q.subject===subject).map(q=>q.topic))];
+  select.innerHTML=`<option value="">Todos da matéria</option>`+topics.map(topic=>`<option value="${topic}">${topic}</option>`).join("");
+  select.value="";updatePracticeCount()
+}
+function updatePracticeCount(){
+  const available=originalCandidates().length,count=$("practiceCount");
+  count.max=String(Math.max(1,available));
+  if(available&&Number(count.value)>available)count.value=String(available);
+  $("practiceAvailable").textContent=available+" questão(ões) autorais disponíveis para esses filtros."
+}
+function startOriginalPractice(){
+  const candidates=originalCandidates(),count=Number($("practiceCount").value),message=$("practiceMessage");
+  if(!candidates.length){message.textContent="Nenhuma questão autoral corresponde aos filtros.";return}
+  if(!Number.isInteger(count)||count<1||count>candidates.length){message.textContent=`Escolha de 1 a ${candidates.length} questões disponíveis.`;return}
+  const ids=practiceShuffle(candidates).slice(0,count),answers={},orders={};
+  ids.forEach(id=>{answers[id]=-1;orders[id]=practiceShuffle([0,1,2,3,4])});
+  practiceState={ids,answers,orders,current:0,finished:false};savePractice();drawOriginalPractice()
+}
+function resumeOriginalPractice(){
+  practiceState=loadPractice();
+  if(!practiceState){openOriginalPractice();$("practiceMessage").textContent="Não foi possível recuperar o treino salvo.";return}
+  practiceSaveWarning="";practiceState.finished?originalPracticeResult():drawOriginalPractice()
+}
+function drawOriginalPractice(){
+  const id=practiceState.ids[practiceState.current],q=PRACTICE_BANK[id],order=practiceState.orders[id],answer=practiceState.answers[id];
+  const answered=practiceState.ids.filter(i=>practiceState.answers[i]>=0).length;
+  let h=`<div class="row"><button onclick="openOriginalPractice()">← Treinos</button><span class="sp"></span><span class="tag">${answered}/${practiceState.ids.length} respondidas</span></div>
+  <h1>Exercícios autorais</h1><p class="mut">Sem cronômetro · questão ${practiceState.current+1} de ${practiceState.ids.length}</p>
+  <p class="mut" aria-live="polite">${practiceSaveWarning}</p><div class="card"><span class="tag">${S[q.subject][2]}</span> <span class="tag">${q.topic}</span><p>${q.question}</p>`;
+  order.forEach((option,i)=>{h+=`<button class="opt ${answer===i?"sel":""}" onclick="answerOriginalPractice(${i})"><b>(${L[i]})</b><span>${q.options[option]}</span></button>`});
+  h+=`<div class="row"><button onclick="moveOriginalPractice(-1)" ${practiceState.current===0?"disabled":""}>← Anterior</button><button onclick="answerOriginalPractice(-1)">Limpar resposta</button><span class="sp"></span><button onclick="moveOriginalPractice(1)" ${practiceState.current===practiceState.ids.length-1?"disabled":""}>Próxima →</button></div></div>
+  <div class="card"><button class="p" onclick="askOriginalPracticeFinish()">Finalizar e corrigir</button><div id="practiceConfirm"></div></div>`;
+  $("app").innerHTML=h
+}
+function answerOriginalPractice(answer){
+  if(!Number.isInteger(answer)||answer< -1||answer>4)return;
+  practiceState.answers[practiceState.ids[practiceState.current]]=answer;savePractice();drawOriginalPractice()
+}
+function moveOriginalPractice(step){
+  const next=practiceState.current+step;if(next<0||next>=practiceState.ids.length)return;
+  practiceState.current=next;savePractice();drawOriginalPractice();window.scrollTo(0,0)
+}
+function askOriginalPracticeFinish(){
+  const blank=practiceState.ids.filter(id=>practiceState.answers[id]===-1).length;
+  $("practiceConfirm").innerHTML=`<p>${blank?`${blank} questão(ões) em branco. `:""}Após corrigir, as respostas não poderão ser alteradas.</p><div class="row"><button class="p" onclick="finishOriginalPractice()">Sim, corrigir</button><button onclick="$('practiceConfirm').innerHTML=''">Continuar respondendo</button></div>`
+}
+function finishOriginalPractice(){practiceState.finished=true;savePractice();originalPracticeResult()}
+function originalPracticeResult(){
+  let correct=0,blank=0,review="";
+  practiceState.ids.forEach((id,index)=>{
+    const q=PRACTICE_BANK[id],order=practiceState.orders[id],answer=practiceState.answers[id],right=order.indexOf(0),hit=answer===right;
+    if(hit)correct++;else if(answer===-1)blank++;
+    review+=`<details class="card" open><summary><b>Questão ${index+1}</b> · ${hit?"Acertou":answer===-1?"Em branco":"Errou"} · ${q.topic}</summary><p>${q.question}</p>`;
+    order.forEach((option,i)=>{review+=`<div class="opt ${i===right?"ok":i===answer?"bad":""}"><b>(${L[i]})</b><span>${q.options[option]}</span></div>`});
+    review+=`<div class="box"><b>Resposta:</b> ${L[right]}. ${q.explanation}<p class="mut">Referência temática: ${q.source}. Questão autoral, não oficial; confira a legislação atualizada.</p></div></details>`
+  });
+  $("app").innerHTML=`<div class="row"><button onclick="openOriginalPractice()">← Treinos</button><button onclick="home()">Início</button></div>
+  <h1>Correção dos exercícios autorais</h1><div class="card"><div class="big">${correct}/${practiceState.ids.length}</div><p>${practiceState.ids.length-correct-blank} erro(s) · ${blank} em branco</p><p class="mut">Resultado de treino parcial, não representa aprovação nem usa gabarito oficial da FGV.</p><p class="mut" aria-live="polite">${practiceSaveWarning}</p></div>${review}`;
+  window.scrollTo(0,0)
+}
+function startLeiSeca(){
+  lsOrder=Array.from({length:LS.length},(_,i)=>i);
+  for(let i=lsOrder.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[lsOrder[i],lsOrder[j]]=[lsOrder[j],lsOrder[i]]}
+  lsState=Array(LS.length).fill(null);leiSecaUI()
+}
+function leiSecaUI(){
+  clearInterval(tick);
+  const respondidas=lsState.filter(v=>v!==null).length,certas=lsState.filter(v=>v===true).length;
+  let h=`<div class="row"><button onclick="home()">← Início</button><span class="sp"></span><span class="tag" id="lei-score">${certas}/${LS.length} corretas · ${respondidas} respondidas</span></div>
+  <h1>Lei Seca Interativa</h1><p class="mut">Complete as lacunas com a expressão literal da LC 129/2013. A ordem muda a cada rodada; acentos e maiúsculas não alteram a correção.</p>`;
+  for(const i of lsOrder){
+    const q=LS[i],state=lsState[i],blank=q.text.replace("___","<span class='tag'>lacuna</span>");
+    const feedback=state===null?"":state?`Correto. ${q.answers[0]}`:`Confira a redação: ${q.answers[0]}`;
+    h+=`<div class="card"><span class="tag">${q.art}</span><p>${blank}</p><div class="row"><input class="law-input" id="lei-${i}" aria-label="Resposta para ${q.art}" autocomplete="off"><button class="p" onclick="checkLeiSeca(${i})">Conferir</button></div><p id="lei-feedback-${i}" class="law-feedback ${state===null?"":state?"law-correct":"law-wrong"}" aria-live="polite">${feedback}</p></div>`;
+  }
+  h+=`<div class="card"><p class="mut">Exercício de estudo com trechos da Lei Complementar nº 129/2013 e do Código de Processo Penal. Consulte os textos oficiais: <a href="https://www.almg.gov.br/legislacao-mineira/texto/LCP/129/2013/atualizado" target="_blank" rel="noopener">LC 129/2013 atualizada na ALMG</a> · <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm" target="_blank" rel="noopener">CPP no Planalto</a>.</p><div class="row"><button onclick="startLeiSeca()">Nova rodada (embaralhar)</button><button onclick="home()">Voltar ao início</button></div></div>`;
+  $("app").innerHTML=h;window.scrollTo(0,0)
+}
+function checkLeiSeca(i){
+  const input=$("lei-"+i);if(!input)return;
+  const norm=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim().replace(/[.,;:!?]/g,"").replace(/\s+/g," ");
+  lsState[i]=LS[i].answers.some(a=>norm(a)===norm(input.value));
+  const feedback=$("lei-feedback-"+i);feedback.textContent=(lsState[i]?"Correto. ":"Confira a redação: ")+LS[i].answers[0];feedback.className="law-feedback "+(lsState[i]?"law-correct":"law-wrong");
+  $("lei-score").textContent=lsState.filter(v=>v===true).length+"/"+LS.length+" corretas · "+lsState.filter(v=>v!==null).length+" respondidas"
+}
+function redo(){const ids=st.ids.filter(n=>st.a[n]>=0&&st.a[n]!==L.indexOf(K[n])&&!AN.includes(n));if(!ids.length)return;st={a:Array(70).fill(-1),m:[],c:ids[0],end:0,done:false,ids,nt:true};save();exam()}
 function home(){
-  clearInterval(tick);const sv=load();
+  clearInterval(tick);clearOtherPdf();const sv=load();
   $("app").innerHTML=`<h1>Simulado PCMG – Investigador de Polícia I</h1>
   <p class="mut">Prova FGV · Edital 4/2024 · Tipo 1 (branca) · 70 questões · 5 alternativas · 4 horas</p>
   <p class="mut">Material de estudo não oficial, baseado na prova da FGV para Investigador de Polícia I (PCMG, 2025). O progresso de cada pessoa fica salvo só no próprio navegador, então quem receber o link faz o simulado sem ver ou alterar o seu.</p>
   <div class="card"><p>Responda como na prova: sem consulta. Você pode navegar entre as questões, marcar dúvidas e alterar respostas até finalizar. A correção (nota total, nota por matéria e revisão dos erros) aparece no final.</p>
   <p class="mut">Gabarito oficial definitivo da FGV (07/03/2025). A questão 59 foi anulada e vale ponto para todos. Cada questão vale 1 ponto, sem desconto por erro.</p>
-  ${guide2()}${selUI()}<div class="row"><button class="p" onclick="start()">Iniciar simulado</button>${sv&&!sv.done?`<button onclick="resume()">Continuar o anterior</button>`:""}${sv&&sv.done?`<button onclick="resume()">Ver último resultado</button>`:""}</div></div>`;
+  ${focusGuide()}${guide2()}<div class="card"><b>Trilha das Matérias Diferenciais</b><p class="mut">Treine Lei Orgânica da PCMG, Medicina Legal e Criminologia: 16 questões no total, em cerca de 55 minutos.</p><button class="p" onclick="startDiferenciais()">Iniciar treino rápido</button></div><div class="card"><b>Lei Seca Interativa</b><p class="mut">Complete lacunas sobre prazos, competências, penalidades e expressões-chave da LC 129/2013 e do CPP.</p><button class="p" onclick="startLeiSeca()">Começar exercício</button></div><div class="card"><b>Cronograma inteligente</b><p class="mut">Monte um plano diário até a prova, com rodízio por peso, revisões, simulados e correções.</p><button onclick="openPlanner()">Abrir cronograma</button></div><div class="card"><b>Gerar treino por matéria</b><p class="mut">Escolha entre questões da prova PCMG, exercícios autorais ou questões reais de outros concursos.</p><div class="row"><button onclick="openExerciseGenerator()">Treinar questões da prova PCMG</button><button onclick="openOriginalPractice()">Treinar exercícios autorais</button><button onclick="openOtherExams()">Questões de outros concursos</button></div></div>${selUI()}<div class="row"><button class="p" onclick="start()">Iniciar simulado</button>${sv&&!sv.done?`<button onclick="resume()">Continuar o anterior</button>`:""}${sv&&sv.done?`<button onclick="resume()">Ver último resultado</button>`:""}</div></div>`;
+  refreshStudyFilters()
 }
 function start(){
-  const ids=[],bx=document.querySelectorAll(".sc");
-  if(bx.length){bx.forEach(c=>{if(c.checked){const s=S[+c.value];for(let n=s[0]-1;n<s[1];n++)ids.push(n)}});if(!ids.length){$("msg").textContent="Marque pelo menos uma matéria.";return}}else for(let n=0;n<70;n++)ids.push(n);
+  const ids=filteredIds();
+  if(!ids.length){$("msg").textContent="Nenhuma questão corresponde aos filtros.";return}
   const nt=!!($("nt")&&$("nt").checked);
   st={a:Array(70).fill(-1),m:[],c:ids[0],end:Date.now()+Math.round(ids.length*DUR/70),done:false,ids,nt};save();exam()}
 function resume(){st=load();if(!st){home();return}if(!st.ids)st.ids=Array.from({length:70},(_,i)=>i);st.done?result():exam()}
@@ -337,10 +864,15 @@ function exam(){
   draw();if(st.nt){$("tm").textContent="⏱ sem cronômetro"}else{tick=setInterval(()=>{const r=st.end-Date.now();if(r<=0){finish()}else upd(r)},1000);upd(st.end-Date.now())}
 }
 function upd(r){const t=$("tm");if(!t)return;t.textContent="⏱ "+fmt(r);t.className="tm"+(r<1800000?" low":"")}
+function questionBadges(i){
+  let h=`<div class="row"><span class="tag">Subtópico: ${topicOf(i)}</span><span class="tag">Estilo: ${styleOf(i)}</span>`;
+  tagsFor(i).forEach(t=>{h+=`<span class="tag">${t}</span>`});
+  return h+`</div>`
+}
 function draw(){
   const i=st.c,q=Q[i],ans=st.ids.filter(n=>st.a[n]>=0).length,p=st.ids.indexOf(i);
   $("cnt").textContent=ans+"/"+st.ids.length+" respondidas";
-  let h=`<div class="card"><div class="row"><span class="tag">Questão ${i+1} (${p+1}/${st.ids.length})</span><span class="tag">${sub(i+1)}</span></div><p>${q[0]}</p>`;
+  let h=`<div class="card"><div class="row"><span class="tag">Questão ${i+1} (${p+1}/${st.ids.length})</span><span class="tag">${sub(i+1)}</span></div>${questionBadges(i)}<p>${q[0]}</p>`;
   for(let k=0;k<5;k++)h+=`<button class="opt ${st.a[i]===k?"sel":""}" onclick="pick(${k})"><b>(${L[k]})</b><span>${q[k+1]}</span></button>`;
   h+=`<div class="row" style="margin-top:8px"><button onclick="go(${st.ids[p-1]})" ${p==0?"disabled":""}>← Anterior</button><button onclick="clearA()">Limpar resposta</button><button onclick="mark()">${st.m.includes(i)?"★ Marcada":"☆ Marcar"}</button><span class="sp"></span><button class="p" onclick="go(${st.ids[p+1]})" ${p==st.ids.length-1?"disabled":""}>Próxima →</button></div></div>
   <div class="card"><div class="mut">Navegação (azul = respondida, borda amarela = marcada)</div><div class="nav">`;
@@ -358,18 +890,86 @@ function askEnd(){
   $("end").scrollIntoView({behavior:"smooth"});
 }
 function finish(){clearInterval(tick);st.done=true;st.fin=Date.now();save();result()}
+function updateDiagnosis(){
+  const field=$("diagGoal"),alerts=$("diagAlerts");
+  const goal=Number(field.value);
+  if(field.value===""||!Number.isFinite(goal)||goal<0||goal>100){alerts.innerHTML=`<p style="color:var(--er)">Informe uma meta entre 0% e 100%.</p>`;return}
+  let correct=0;
+  for(const i of st.ids)if(AN.includes(i)||st.a[i]===L.indexOf(K[i]))correct++;
+  const total=st.ids.length,rate=correct/total,projected=rate*70,met=rate>=.5,fullExam=total===70;
+  const status=fullExam?(met?"Piso atingido":"Abaixo do piso"):(met?"Projeção acima do piso":"Projeção abaixo do piso");
+  $("cutline").innerHTML=`<span class="tag ${met?"ok":"er"}">${status}</span> ${correct}/${total} acertos (${Math.round(rate*100)}%). Referência: 35/70 (50%)${fullExam?".":`; projeção de aproximadamente ${Math.round(projected)}/70 se mantiver o desempenho. Este treino parcial não comprova aprovação; confirme em um simulado completo.`}`;
+  const ranked=[];
+  for(const s of S){
+    const ids=st.ids.filter(i=>i+1>=s[0]&&i+1<=s[1]);if(!ids.length)continue;
+    let hits=0;for(const i of ids)if(AN.includes(i)||st.a[i]===L.indexOf(K[i]))hits++;
+    const accuracy=hits/ids.length,fullCount=s[1]-s[0]+1;
+    ranked.push({name:s[2],hits,count:ids.length,rate:accuracy,weight:fullCount/70,loss:fullCount*(1-accuracy)});
+  }
+  ranked.sort((a,b)=>b.loss-a.loss);
+  const totalLoss=ranked.reduce((sum,s)=>sum+s.loss,0);let cumulative=0,priorityHTML="",alertHTML="";
+  for(const s of ranked){
+    const pareto=s.loss>0&&cumulative<totalLoss*.8;cumulative+=s.loss;
+    const status=s.hits===0?"zerada":s.rate*100<goal?`abaixo da meta de ${goal}%`:`na meta (${goal}%)`;
+    if(s.hits===0||s.rate*100<goal)alertHTML+=`<div class="box"><b>${s.name}</b>: ${status} (${s.hits}/${s.count}, ${Math.round(s.rate*100)}%).</div>`;
+    priorityHTML+=`<div class="box"><b>${s.name}</b> · ${s.hits}/${s.count} (${Math.round(s.rate*100)}%) · peso integral ${Math.round(s.weight*100)}% · impacto estimado ${s.loss.toFixed(1)} ponto(s) perdido(s)`;
+    priorityHTML+=`${pareto?` <span class="tag">prioridade 80/20</span>`:""}</div>`;
+  }
+  alerts.innerHTML=alertHTML||`<p class="mut">Nenhuma disciplina ficou zerada ou abaixo da meta de ${goal}%.</p>`;
+  $("priorityList").innerHTML=priorityHTML||`<p class="mut">Não há disciplinas avaliadas nesta tentativa.</p>`;
+}
+function subtopicAnalysis(){
+  const bySubject={};
+  for(const i of st.ids){
+    const name=sub(i+1),topic=topicOf(i),entry=(bySubject[name]||(bySubject[name]={}));
+    if(!entry[topic])entry[topic]={correct:0,total:0,questions:[]};
+    const row=entry[topic],ok=AN.includes(i)||st.a[i]===L.indexOf(K[i]);
+    row.total++;if(ok)row.correct++;row.questions.push(i)
+  }
+  let h=`<details class="card"><summary><b>Desempenho por subtópico</b></summary><p class="mut">Subtópicos identificados pela pegadinha/foco de cada questão. Abra um item para ver a explicação e a questão associada.</p>`;
+  S.forEach(s=>{
+    const topics=bySubject[s[2]];if(!topics)return;
+    const rows=Object.entries(topics).sort((a,b)=>a[1].correct/a[1].total-b[1].correct/b[1].total);
+    const hits=rows.reduce((n,[,r])=>n+r.correct,0),total=rows.reduce((n,[,r])=>n+r.total,0);
+    h+=`<details class="card"><summary><b>${s[2]}</b> · ${hits}/${total}</summary>`;
+    rows.forEach(([topic,r])=>{
+      const state=r.correct===r.total?"ok":"er";
+      h+=`<details style="margin:8px 0;border-top:1px solid var(--bd);padding-top:6px"><summary><span class="tag ${state}">${r.correct}/${r.total}</span> ${topic}</summary>`;
+      r.questions.forEach(i=>{h+=`<p><b>Questão ${i+1}:</b> ${E[i]}</p><a href="#review-${i}">Ir para a revisão desta questão</a>`});
+      h+=`</details>`;
+    });
+    h+=`</details>`;
+  });
+  return h+`</details>`
+}
+function glossaryUI(){
+  let h=`<details class="card"><summary><b>📘 Glossário rápido: Medicina Legal e Criminologia</b></summary><p class="mut">Consulte e pesquise os conceitos sem sair desta revisão. Algumas classificações podem variar entre autores.</p><label style="display:flex;gap:8px;align-items:center;margin:8px 0">Buscar conceito <input class="law-input" id="glossary-search" type="search" oninput="filterGlossary(this.value)" placeholder="Ex.: enforcamento, vitimização, cifra negra"></label>`;
+  GL.forEach((g,i)=>{h+=`<details class="card glossary-item" data-index="${i}"><summary><span class="tag">${g.area}</span> <b>${g.term}</b></summary><p>${g.definition}</p></details>`});
+  return h+`<p id="glossary-empty" class="mut" hidden>Nenhum conceito encontrado.</p></details>`
+}
+function filterGlossary(value){
+  const query=String(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+  let visible=0;
+  document.querySelectorAll(".glossary-item").forEach(el=>{
+    const g=GL[+el.dataset.index],text=(g.area+" "+g.term+" "+g.definition).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+    el.hidden=!text.includes(query);if(!el.hidden)visible++
+  });
+  const empty=$("glossary-empty");if(empty)empty.hidden=visible!==0
+}
 function result(){
   clearInterval(tick);flt="all";
   let ok=0,bl=0;const by={};
   for(const i of st.ids){const c=L.indexOf(K[i]),m=sub(i+1);by[m]=by[m]||[0,0];by[m][1]++;if(AN.includes(i)){ok++;by[m][0]++}else if(st.a[i]<0)bl++;else if(st.a[i]===c){ok++;by[m][0]++}}
   const T=st.ids.length,er=T-ok-bl,p=Math.round(ok/T*100);
-  let h=`<h1>Resultado</h1><div class="card"><div class="big">${ok}/${T}</div><div>${p}% de acertos · ${er} erro(s) · ${bl} em branco</div><p class="mut">Gabarito oficial definitivo da FGV. A questão 59 foi anulada e conta como acerto para todos.</p></div>
+  let h=`<h1>${st.title||"Resultado"}</h1><div class="card"><div class="big">${ok}/${T}</div><div>${p}% de acertos · ${er} erro(s) · ${bl} em branco</div><p class="mut">Gabarito oficial definitivo da FGV. A questão 59 foi anulada e conta como acerto para todos.</p></div>
   <div class="card"><b>Desempenho por matéria</b><table>`;
   S.forEach(s=>{const v=by[s[2]];if(!v)return;h+=`<tr><td>${s[2]}</td><td>${v[0]}/${v[1]}</td><td>${Math.round(v[0]/v[1]*100)}%</td></tr>`});
-  h+=`</table></div><div class="card"><div class="row"><b>Revisão</b><span class="sp"></span>
-  <button onclick="setF('all')">Todas</button><button onclick="setF('er')">Só erros</button><button onclick="setF('bl')">Só brancas</button></div><div id="rv"></div></div>
+  h+=`</table></div><div class="card"><b>Diagnóstico de aprovação e linha de corte</b><p class="mut">O piso de referência é 35/70 (50%). A meta por disciplina abaixo é configurável; o padrão é 60%.</p><p id="cutline"></p><label>Meta por disciplina (%) <input id="diagGoal" class="law-input" type="number" min="0" max="100" value="60" oninput="updateDiagnosis()"></label><div id="diagAlerts"></div></div>
+  <div class="card"><b>Análise de prioridade (80/20)</b><p class="mut">Impacto estimado = peso da disciplina na prova × taxa de erros. As prioridades são calculadas entre as disciplinas avaliadas nesta tentativa; o peso considera a prova completa de 70 questões.</p><div id="priorityList"></div></div>
+  ${subtopicAnalysis()}<div class="card"><div class="row"><b>Revisão</b><span class="sp"></span>
+  <button onclick="setF('all')">Todas</button><button onclick="setF('er')">Só erros</button><button onclick="setF('bl')">Só brancas</button></div>${glossaryUI()}<div id="rv"></div></div>
   <div class="row"><button class="p" onclick="home()">Novo simulado</button><button onclick="redo()">Refazer só os erros</button><button onclick="home()">Início</button></div>`;
-  $("app").innerHTML=h;rev();window.scrollTo(0,0);
+  $("app").innerHTML=h;updateDiagnosis();rev();window.scrollTo(0,0);
 }
 function setF(f){flt=f;rev()}
 function rev(){
@@ -378,7 +978,7 @@ function rev(){
     const c=L.indexOf(K[i]),a=st.a[i],s=AN.includes(i)?"ok":a<0?"bl":a===c?"ok":"er";
     if(flt==="er"&&s!=="er")continue;if(flt==="bl"&&s!=="bl")continue;
     const q=Q[i];
-    h+=`<details open><summary><b>${i+1}.</b> <span class="tag ${s}">${s==="ok"?"acertou":s==="er"?"errou":"em branco"}</span> <span class="mut">${sub(i+1)} · sua: ${a<0?"—":L[a]} · gabarito: ${K[i]}</span></summary><div class="card"><p>${q[0]}</p>`;
+    h+=`<details open id="review-${i}"><summary><b>${i+1}.</b> <span class="tag ${s}">${s==="ok"?"acertou":s==="er"?"errou":"em branco"}</span> <span class="mut">${sub(i+1)} · sua: ${a<0?"—":L[a]} · gabarito: ${K[i]}</span></summary><div class="card">${questionBadges(i)}<p>${q[0]}</p>`;
     for(let k=0;k<5;k++)h+=`<div class="opt ${k===c?"ok":k===a?"bad":""}"><b>(${L[k]})</b><span>${q[k+1]}</span></div>`;
     const pk=AN.includes(i)?"<b>Questão ANULADA pela FGV no gabarito definitivo:</b> o ponto vale para todos os candidatos. O conteúdo abaixo serve para estudo.":a<0?"Você deixou esta em branco.<br><b>A correta é ("+K[i]+"):</b> "+q[c+1]:s==="ok"?"<b>Você marcou ("+L[a]+"):</b> "+q[a+1]:"<b>Você marcou ("+L[a]+"):</b> "+q[a+1]+"<br><b>A correta é ("+K[i]+"):</b> "+q[c+1];
     h+=`<div class="box ex ${s}"><b>${s==="ok"?"✅ Por que você acertou":s==="er"?"❌ Por que você errou":"⚪ Explicação"}</b><br>${pk}<br><br>${E[i]}<br><br><b>🎯 Pegadinha da FGV:</b> ${P[i]}<br><br><b>📌 Exemplo prático:</b> ${X[i]}</div></div></details>`;
