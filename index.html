@@ -358,12 +358,24 @@ const OTHER_EXAMS=[
   {name:"PCERJ — Investigador Policial · edital 2021, prova 2022 · tipo 1 branca",pdf:"https://conhecimento.fgv.br/sites/default/files/concursos/investigador_policial_de_3a_classeinvest_tipo_1_revisada.pdf",key:"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e2_gabarito_definitivo.pdf"}
 ];
 const OTHER_QUESTIONS=[
-  {exam:0,number:15,page:5,subject:"Informática Básica",topic:"LGPD e cookies"},
-  {exam:0,number:31,page:10,subject:"Direito Penal",topic:"Perseguição e causas de aumento"},
-  {exam:0,number:41,page:12,subject:"Direito Processual Penal",topic:"Prisão temporária"},
-  {exam:0,number:45,page:13,subject:"Direito Processual Penal",topic:"Competência do Juizado Especial Criminal"},
-  {exam:0,number:73,page:19,subject:"Criminologia",topic:"Escolas criminológicas"},
-  {exam:0,number:77,page:20,subject:"Medicina Legal",topic:"Rigidez cadavérica"},
+  {exam:0,number:15,page:5,subject:"Informática Básica",topic:"LGPD e cookies",answer:"B",
+    explanation:"O gabarito definitivo do caderno tipo 2 indica B. Para revisar, diferencie cookies estritamente necessários de cookies usados para análise, personalização ou publicidade. Dados associados a identificadores podem ser dados pessoais quando permitem identificar ou tornar identificável uma pessoa; o tratamento deve respeitar finalidade, transparência e uma base legal adequada.",
+    trap:"Não presuma que todo cookie é dado pessoal nem que todo cookie exige sempre a mesma forma de consentimento. Avalie o que é coletado, a finalidade e a base legal aplicável."},
+  {exam:0,number:31,page:10,subject:"Direito Penal",topic:"Perseguição e causas de aumento",answer:"A",
+    explanation:"O gabarito definitivo do caderno tipo 2 indica A. O crime de perseguição (art. 147-A do Código Penal) exige conduta reiterada que ameace a integridade física ou psicológica, restrinja a capacidade de locomoção ou invada/perturbe a liberdade ou privacidade da vítima. A lei também prevê causas de aumento específicas.",
+    trap:"Atenção à reiteração: um ato isolado, por si só, não preenche esse elemento do tipo. Não confunda os requisitos do crime com as hipóteses legais de aumento de pena."},
+  {exam:0,number:41,page:12,subject:"Direito Processual Penal",topic:"Prisão temporária",answer:"A",
+    explanation:"O gabarito definitivo do caderno tipo 2 indica A. A prisão temporária é medida cautelar prevista na Lei 7.960/1989, vinculada à investigação e submetida aos requisitos legais. Como regra, dura cinco dias, prorrogáveis por igual período em caso de extrema e comprovada necessidade; para crimes hediondos e equiparados, o prazo é de trinta dias, prorrogável por igual período.",
+    trap:"Não misture os prazos da regra geral com os dos crimes hediondos e equiparados, nem trate a prorrogação como automática: a lei exige necessidade devidamente demonstrada."},
+  {exam:0,number:45,page:13,subject:"Direito Processual Penal",topic:"Competência do Juizado Especial Criminal",answer:"C",
+    explanation:"O gabarito definitivo do caderno tipo 2 indica C. Em regra, o Juizado Especial Criminal processa e julga infrações de menor potencial ofensivo: contravenções penais e crimes cuja pena máxima não seja superior a dois anos, cumulada ou não com multa, conforme a Lei 9.099/1995.",
+    trap:"O limite considera a pena máxima cominada e inclui contravenções. Não confunda a competência do Juizado Especial Criminal com a do Juizado Especial Cível."},
+  {exam:0,number:73,page:19,subject:"Criminologia",topic:"Escolas criminológicas",answer:"B",
+    explanation:"O gabarito definitivo do caderno tipo 2 indica B. Ao comparar escolas criminológicas, identifique o método e a concepção de crime e criminoso defendidos por cada corrente. A Escola Clássica enfatiza livre-arbítrio e responsabilidade; a Positiva destaca explicações deterministas e o estudo do autor; correntes sociológicas analisam também fatores sociais e ambientais.",
+    trap:"Evite atribuir à mesma escola conceitos de correntes diferentes. Na questão, procure a ideia central e o método característico, em vez de se guiar apenas por palavras isoladas."},
+  {exam:0,number:77,page:20,subject:"Medicina Legal",topic:"Rigidez cadavérica",answer:"B",
+    explanation:"O gabarito definitivo do caderno tipo 2 indica B. A rigidez cadavérica é um fenômeno abiótico consecutivo do período pós-morte, relacionado a alterações bioquímicas musculares. Sua instalação e resolução seguem padrões médico-legais, mas o momento e a intensidade variam conforme condições individuais e ambientais.",
+    trap:"Desconfie de afirmações absolutas sobre horário exato ou sequência invariável. A rigidez é um dado tanatológico estimativo e deve ser interpretada junto aos demais fenômenos cadavéricos."},
   {exam:1,number:1,page:3,subject:"Língua Portuguesa",topic:"Metáfora"},
   {exam:1,number:21,page:6,subject:"Informática Básica",topic:"Windows e Word"},
   {exam:1,number:54,page:11,subject:"Direito Constitucional",topic:"Segurança pública e trânsito"},
@@ -685,7 +697,7 @@ function showOtherQuestion(){
   let buttons=`<option value="">Não respondida</option>`+Array.from(L,letter=>`<option value="${letter}"${answer===letter?" selected":""}>${letter}</option>`).join("");
   const correction=q.answer?`<button onclick="correctOtherAnswer(${index})">Corrigir resposta</button><div id="otherFeedback" aria-live="polite"></div>`:`<p class="mut">Correção automática e comentário ainda não disponíveis para esta questão: consulte o gabarito oficial.</p>`;
   content.innerHTML=`<div class="card"><b>${exam.name}</b><p>Questão ${q.number} · ${q.subject} · ${q.topic} · página ${q.page} do caderno</p>
-  <div class="row"><a href="${exam.pdf}#page=${q.page}" target="_blank" rel="noopener">Abrir caderno oficial na página ${q.page}</a>${exam.key?`<a href="${exam.key}" target="_blank" rel="noopener">Abrir gabarito definitivo oficial</a>`:`<span class="mut">Gabarito definitivo oficial ainda não disponível nesta área.</span>`}</div>
+  <div class="row"><a href="${exam.pdf}#page=${q.page}" target="_blank" rel="noopener">Abrir caderno oficial na página ${q.page}</a>${exam.key?`<a href="${exam.key}" target="_blank" rel="noopener">Abrir gabarito definitivo oficial</a>`:q.answer?`<span class="mut">Gabarito conferido pela imagem enviada para o caderno tipo 2; PDF oficial do gabarito indisponível nesta área.</span>`:`<span class="mut">Gabarito definitivo oficial ainda não disponível nesta área.</span>`}</div>
   <p class="mut">Confira cargo e tipo do caderno no gabarito. Uma questão pode ter sido anulada ou alterada no resultado definitivo.</p>
   <label>Sua resposta <select id="otherAnswer" onchange="saveOtherAnswer(${index},this.value)">${buttons}</select></label>
   ${correction}
@@ -715,7 +727,9 @@ function correctOtherAnswer(index){
   if(!answer){delete otherRevealed[key];feedback.innerHTML=`<p style="color:var(--er)">Escolha uma resposta antes de corrigir.</p>`;return}
   otherRevealed[key]=true;
   const hit=answer===q.answer;
-  feedback.innerHTML=`<div class="box ex ${hit?"ok":"er"}"><b>${hit?"✅ Você acertou":"❌ Você errou"}</b> · Sua resposta: ${answer} · Gabarito definitivo: ${q.answer}<p><b>${hit?"Por que acertou":"Por que errou"}:</b> ${hit?q.explanation:q.wrong[answer]}</p>${hit?"":`<p><b>Por que a correta é ${q.answer}:</b> ${q.explanation}</p>`}<p><b>Pegadinha:</b> ${q.trap}</p><p class="mut">Gabarito: FGV, PCERJ, Investigador, prova tipo 1. Comentário didático não oficial.</p></div>`
+  const wrongReason=q.wrong?.[answer]||`Esta alternativa não coincide com o gabarito definitivo recebido. Releia a regra central do tema e compare-a com o enunciado antes de rever a resposta correta (${q.answer}).`;
+  const source=q.exam===0?"respostas conferidas com a imagem do gabarito tipo 2 enviada pelo usuário":`FGV, ${OTHER_EXAMS[q.exam].name}`;
+  feedback.innerHTML=`<div class="box ex ${hit?"ok":"er"}"><b>${hit?"✅ Você acertou":"❌ Você errou"}</b> · Sua resposta: ${answer} · Gabarito definitivo: ${q.answer}<p><b>${hit?"Por que acertou":"Por que errou"}:</b> ${hit?q.explanation:wrongReason}</p>${hit?"":`<p><b>Por que a correta é ${q.answer}:</b> ${q.explanation}</p>`}<p><b>Pegadinha:</b> ${q.trap}</p><p class="mut">Fonte do gabarito: ${source}. Comentário didático não oficial.</p></div>`
 }
 function loadPractice(){
   try{
