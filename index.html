@@ -42,6 +42,14 @@ button:disabled{opacity:.4}
 table{width:100%;border-collapse:collapse}td,th{padding:6px 4px;border-bottom:1px solid var(--bd);text-align:left;font-size:.95rem}
 details{margin:6px 0}summary{cursor:pointer}
 .tag{font-size:.75rem;padding:2px 8px;border-radius:99px;border:1px solid var(--bd);color:var(--mut)}
+.glossary-tag-list{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button.glossary-tag{font-size:.88rem;text-align:left;background:color-mix(in srgb,var(--ac) 8%,var(--card));border-color:color-mix(in srgb,var(--ac) 35%,var(--bd));padding:8px 11px}
+button.glossary-tag:hover{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 16%,var(--card))}
+dialog.study-dialog{width:min(920px,calc(100vw - 24px));max-width:920px;max-height:90vh;overflow-y:auto;border:1px solid var(--bd);border-radius:14px;padding:18px;background:var(--card);color:var(--fg)}
+dialog.study-dialog::backdrop{background:rgba(0,0,0,.62)}
+.study-dialog h2{margin:.25em 0}
+.study-dialog .opt{white-space:normal}
+.study-exercise{border:1px solid var(--bd);border-radius:10px;padding:12px;margin:12px 0}
 .tag.ok{color:var(--ok);border-color:var(--ok)}.tag.er{color:var(--er);border-color:var(--er)}
 .ex{border-style:solid;border-width:2px;margin-top:12px}.ex.ok{border-color:var(--ok);background:var(--okb)}.ex.er{border-color:var(--er);background:var(--erb)}.ex.bl{border-color:var(--mk)}
 .law-input{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px;max-width:100%}
@@ -1187,7 +1195,7 @@ function openSubjectLessons(subject=0){
   clearInterval(tick);
   subject=Number.isInteger(subject)&&subject>=0&&subject<S.length?subject:0;
   $("app").innerHTML=`<div class="row"><button onclick="home()">← Voltar ao início</button></div><h1>Faculdade do Concurso — Investigador</h1>
-  <div class="card"><p>Escolha uma matéria e avance pelas aulas na ordem sugerida. A trilha inclui <b>os 339 itens numerados do Anexo I</b>, 36 aulas adicionais com exercícios objetivos comentados e 24 questões autorais no treino por matéria. Cada item do edital abre uma aula de apoio por área temática, além de orientação, recuperação ativa e progresso salvo neste navegador.</p>
+  <div class="card"><p>Escolha uma matéria e avance pelas aulas na ordem sugerida. A trilha inclui <b>os 339 itens numerados do Anexo I</b>, ${PCMG_STUDY_MODULES.length} aulas adicionais com exercícios objetivos comentados e 24 questões autorais no treino por matéria. Cada item do edital abre uma aula de apoio por área temática, além de orientação, recuperação ativa e progresso salvo neste navegador.</p>
   <p class="mut">O currículo usa como base o Edital PCMG nº 04/2024, Anexo I, e os temas observados na prova PCMG/FGV de 2025. Provas de outros estados servem apenas para comparação: leis orgânicas estaduais não são intercambiáveis. Este curso orienta o estudo, mas não substitui o edital integral nem garante repetição de questões.</p>
   <p class="mut">Confira a legislação atualizada. <a href="https://conhecimento.fgv.br/sites/default/files/concursos/investigador-de-policia-edital-retificado-1.pdf" target="_blank" rel="noopener">Abrir edital oficial retificado (FGV)</a></p>
   <div class="row"><label>Matéria <select id="lessonSubject" onchange="renderSubjectLessons()">${S.map((s,i)=>`<option value="${i}" ${i===subject?"selected":""}>${s[2]} (${s[1]-s[0]+1}/70 questões)</option>`).join("")}</select></label><button onclick="openGlossary()">Glossário explicado</button></div></div><div id="subjectLessonContent"></div>`;
@@ -1381,7 +1389,7 @@ function home(){
   <p class="mut">Material de estudo não oficial, baseado na prova da FGV para Investigador de Polícia I (PCMG, 2025). O progresso de cada pessoa fica salvo só no próprio navegador, então quem receber o link faz o simulado sem ver ou alterar o seu.</p>
   <div class="card"><p>Responda como na prova: sem consulta. Você pode navegar entre as questões, marcar dúvidas e alterar respostas até finalizar. A correção (nota total, nota por matéria e revisão dos erros) aparece no final.</p>
   <p class="mut">Gabarito oficial definitivo da FGV (07/03/2025). A questão 59 foi anulada e vale ponto para todos. Cada questão vale 1 ponto, sem desconto por erro.</p>
-  ${focusGuide()}${guide2()}<div class="card"><b>Glossário explicado como aula</b><p class="mut">Pesquise termos, leis e artigos em todas as matérias; veja significado, explicação, exemplo e como aplicar na prova.</p><button class="p" onclick="openGlossary()">Abrir glossário</button></div><div class="card"><b>Faculdade do Concurso</b><p class="mut">339 tópicos do edital com aulas de apoio e atividades, 36 exercícios objetivos comentados dentro das aulas e 24 questões autorais no banco de treino.</p><button class="p" onclick="openSubjectLessons()">Entrar na faculdade</button></div><div class="card"><b>Trilha das Matérias Diferenciais</b><p class="mut">Treine Lei Orgânica da PCMG, Medicina Legal e Criminologia: 16 questões no total, em cerca de 55 minutos. Durante o treino, use “Voltar” para sair e retornar ao início.</p><button class="p" onclick="startDiferenciais()">Iniciar treino rápido</button></div><div class="card"><b>Lei Seca Interativa</b><p class="mut">Complete lacunas sobre prazos, competências, penalidades e expressões-chave da LC 129/2013 e do CPP.</p><button class="p" onclick="startLeiSeca()">Começar exercício</button></div><div class="card"><b>Cronograma inteligente</b><p class="mut">Monte um plano diário por matéria e tópico do edital, com foco na prova anterior, revisões, simulados e correções.</p><button onclick="openPlanner()">Abrir cronograma</button></div><div class="card"><b>Gerar treino por matéria</b><p class="mut">Escolha entre questões da prova PCMG, exercícios autorais ou questões reais de outros concursos.</p><div class="row"><button onclick="openExerciseGenerator()">Treinar questões da prova PCMG</button><button onclick="openOriginalPractice()">Treinar exercícios autorais</button><button onclick="openOtherExams()">Questões de outros concursos</button></div></div>${selUI()}<div class="row"><button class="p" onclick="start()">Iniciar simulado</button>${sv&&!sv.done?`<button onclick="resume()">${sv.quick?"Continuar treino rápido":"Continuar o anterior"}</button>`:""}${sv&&sv.done?`<button onclick="resume()">Ver último resultado</button>`:""}</div></div>`;
+  ${focusGuide()}${guide2()}<div class="card"><b>Glossário em tags</b><p class="mut">Escolha uma disciplina e um tópico do edital para abrir a aula e responder três exercícios corrigidos.</p><button class="p" onclick="openGlossary()">Explorar assuntos</button></div><div class="card"><b>Faculdade do Concurso</b><p class="mut">339 tópicos do edital com aulas de apoio e atividades, ${PCMG_STUDY_MODULES.length} exercícios objetivos comentados dentro das aulas e 24 questões autorais no banco de treino.</p><button class="p" onclick="openSubjectLessons()">Entrar na faculdade</button></div><div class="card"><b>Trilha das Matérias Diferenciais</b><p class="mut">Treine Lei Orgânica da PCMG, Medicina Legal e Criminologia: 16 questões no total, em cerca de 55 minutos. Durante o treino, use “Voltar” para sair e retornar ao início.</p><button class="p" onclick="startDiferenciais()">Iniciar treino rápido</button></div><div class="card"><b>Lei Seca Interativa</b><p class="mut">Complete lacunas sobre prazos, competências, penalidades e expressões-chave da LC 129/2013 e do CPP.</p><button class="p" onclick="startLeiSeca()">Começar exercício</button></div><div class="card"><b>Cronograma inteligente</b><p class="mut">Monte um plano diário por matéria e tópico do edital, com foco na prova anterior, revisões, simulados e correções.</p><button onclick="openPlanner()">Abrir cronograma</button></div><div class="card"><b>Gerar treino por matéria</b><p class="mut">Escolha entre questões da prova PCMG, exercícios autorais ou questões reais de outros concursos.</p><div class="row"><button onclick="openExerciseGenerator()">Treinar questões da prova PCMG</button><button onclick="openOriginalPractice()">Treinar exercícios autorais</button><button onclick="openOtherExams()">Questões de outros concursos</button></div></div>${selUI()}<div class="row"><button class="p" onclick="start()">Iniciar simulado</button>${sv&&!sv.done?`<button onclick="resume()">${sv.quick?"Continuar treino rápido":"Continuar o anterior"}</button>`:""}${sv&&sv.done?`<button onclick="resume()">Ver último resultado</button>`:""}</div></div>`;
   refreshStudyFilters()
 }
 function start(){
@@ -1490,15 +1498,106 @@ function glossaryExplanation(g){
   if(g.sourceUrl)html+=`<p><a href="${g.sourceUrl}" target="_blank" rel="noopener">Consultar a referência indicada</a></p>`;
   return html
 }
+let glossaryDialogQuestions=[];
+let glossaryDialogReturnFocus=null;
+function renderGlossaryTags(){
+  const container=$("glossaryTopicTags"),select=$("glossarySubject");
+  if(!container||!select)return;
+  const selected=select.value===""?null:Number(select.value),entries=glossaryEntries();
+  let html="";
+  PCMG_EDITAL_TOPICS.forEach((group,subject)=>{
+    if(selected!==null&&selected!==subject)return;
+    const topicCount=group.topics.length,terms=entries.map((entry,index)=>({entry,index})).filter(({entry})=>entry.area===S[subject][2]);
+    html+=`<details class="card glossary-area"${selected===subject?" open":""}><summary><b>${escapeAcademyHtml(S[subject][2])}</b> <span class="tag">${topicCount} tópicos do edital · ${terms.length} conceitos</span></summary>
+    <details class="card"${selected===subject?" open":""}><summary>📘 Tópicos do edital (${topicCount})</summary><div class="glossary-tag-list">`;
+    group.topics.forEach(topic=>{
+      html+=`<button type="button" class="glossary-tag" onclick="openSyllabusGlossaryTag(${subject},'${topic.code}')"><span class="tag">${escapeAcademyHtml(topic.code)}</span> ${escapeAcademyHtml(topic.title)}</button>`
+    });
+    html+=`</div></details><details class="card"><summary>🔖 Conceitos explicados (${terms.length})</summary><div class="glossary-tag-list">`;
+    terms.forEach(({entry,index})=>{
+      html+=`<button type="button" class="glossary-tag" onclick="openGlossaryConceptTag(${index})">${escapeAcademyHtml(entry.term)}</button>`
+    });
+    html+=`</div></details></details>`
+  });
+  container.innerHTML=html||`<p class="mut">Escolha uma matéria para ver os assuntos disponíveis.</p>`
+}
+function glossaryTagQuestionPool(subject,topic,lesson){
+  const query=normalizeGlossaryText(`${topic.title} ${lesson?.title||""}`),tokens=query.split(/\s+/).filter(token=>token.length>3&&!["para","como","sobre","entre","pelo","pela","suas","seus","com","sem","uma","uns","das","dos","que","mais","direito","lei"].includes(token));
+  const candidates=[];
+  if(lesson?.exercise)candidates.push({label:`Aula: ${lesson.title}`,question:lesson.exercise.question,options:lesson.exercise.options,answer:lesson.exercise.answer,explanation:lesson.exercise.explanation,source:lesson.reference,score:100});
+  PCMG_STUDY_MODULES.filter(unit=>unit.subject===subject&&unit.id!==lesson?.id&&unit.exercise).forEach(unit=>{
+    const text=normalizeGlossaryText(`${unit.title} ${unit.content}`);
+    const score=tokens.reduce((sum,token)=>sum+(text.includes(token)?2:0),0);
+    candidates.push({label:`Aula: ${unit.title}`,question:unit.exercise.question,options:unit.exercise.options,answer:unit.exercise.answer,explanation:unit.exercise.explanation,source:unit.reference,score})
+  });
+  PRACTICE_BANK.filter(item=>item.subject===subject).forEach(item=>{
+    const text=normalizeGlossaryText(`${item.topic} ${item.question}`);
+    const score=tokens.reduce((sum,token)=>sum+(text.includes(token)?2:0),0);
+    candidates.push({label:`Questão autoral: ${item.topic}`,question:item.question,options:item.options,answer:0,explanation:item.explanation,source:`Treino autoral relacionado a ${item.source}`,score})
+  });
+  const unique=[];
+  candidates.sort((a,b)=>b.score-a.score).forEach(item=>{
+    if(unique.length<3&&!unique.some(other=>other.question===item.question))unique.push(item)
+  });
+  return unique
+}
+function openSyllabusGlossaryTag(subject,code){
+  const topic=PCMG_EDITAL_TOPICS[subject]?.topics.find(item=>item.code===code);
+  if(!topic)return;
+  openGlossaryStudyDialog(subject,topic,topic.title,academyRelatedGlossary(subject,topic))
+}
+function openGlossaryConceptTag(index){
+  const entry=glossaryEntries()[index];
+  if(!entry)return;
+  const subject=S.findIndex(row=>row[2]===entry.area);
+  if(subject<0)return;
+  const terms=normalizeGlossaryText(`${entry.term} ${(entry.aliases||[]).join(" ")}`).split(/\s+/).filter(token=>token.length>2);
+  const topic=PCMG_EDITAL_TOPICS[subject].topics.map(item=>({item,score:terms.reduce((score,token)=>score+(normalizeGlossaryText(item.title).includes(token)?2:0),0)})).sort((a,b)=>b.score-a.score)[0]?.item||{code:"",title:entry.term};
+  openGlossaryStudyDialog(subject,topic,entry.term,entry)
+}
+function openGlossaryStudyDialog(subject,topic,label,glossary){
+  const dialog=$("glossaryStudyDialog"),body=$("glossaryStudyDialogBody");
+  if(!dialog||!body)return;
+  glossaryDialogReturnFocus=document.activeElement;
+  const lesson=academyRelatedLesson(subject,topic)||PCMG_STUDY_MODULES.find(unit=>unit.subject===subject),practice=glossaryTagQuestionPool(subject,topic,lesson);
+  const guide=lesson?.lesson||lesson?.content||lesson?.explanation||"";
+  const explanation=glossary||academyRelatedGlossary(subject,topic);
+  let html=`<div class="row"><span class="tag">${escapeAcademyHtml(S[subject][2])}</span><span class="sp"></span><button type="button" onclick="closeGlossaryStudyDialog()" aria-label="Fechar explicação">Fechar ×</button></div><h2 id="glossaryDialogTitle">${escapeAcademyHtml(label)}</h2>
+  <p class="mut">Tópico do Edital PCMG/FGV nº 04/2024: ${escapeAcademyHtml(topic.code?`${topic.code} · ${topic.title}`:topic.title)}</p>
+  <section class="card"><h3>Aula</h3>${explanation?glossaryExplanation(explanation):""}${guide?`<p><b>Explicação relacionada ao edital:</b> ${escapeAcademyHtml(guide)}</p>`:""}${lesson?.example?`<div class="box"><b>Exemplo trabalhado</b><p>${escapeAcademyHtml(lesson.example)}</p></div>`:""}${lesson?.application?`<p><b>Como aplicar:</b> ${escapeAcademyHtml(lesson.application)}</p>`:""}${lesson?.check?`<details><summary>Pergunta de revisão com resposta</summary><p>${escapeAcademyHtml(lesson.check)}</p><p><b>Resposta comentada:</b> ${escapeAcademyHtml(lesson.answer||"")}</p></details>`:""}<p class="mut">Fonte do tópico: ${academyTopicSource(subject,topic)} ${lesson?.reference?`<br>Base didática: ${escapeAcademyHtml(lesson.reference)}`:""}</p></section>
+  <h3>3 exercícios para fixar</h3><p class="mut">Escolha uma alternativa em cada questão. A correção mostra o gabarito e o motivo, como no simulado. As questões autorais são de estudo e não são gabaritos oficiais da FGV.</p>`;
+  glossaryDialogQuestions=practice;
+  practice.forEach((exercise,index)=>{
+    html+=`<section class="study-exercise" id="glossaryExercise-${index}"><b>Questão ${index+1}/3</b> <span class="tag">${escapeAcademyHtml(exercise.label)}</span><p>${escapeAcademyHtml(exercise.question)}</p>`;
+    exercise.options.forEach((option,optionIndex)=>{html+=`<button type="button" class="opt" onclick="answerGlossaryTagExercise(${index},${optionIndex})"><b>(${L[optionIndex]})</b><span>${escapeAcademyHtml(option)}</span></button>`});
+    html+=`<div id="glossaryExerciseFeedback-${index}" aria-live="polite"></div><p class="mut">Fonte: ${escapeAcademyHtml(exercise.source||"Conteúdo do edital e material didático.")}</p></section>`
+  });
+  body.innerHTML=html;
+  dialog.showModal();
+  window.scrollTo(0,0)
+}
+function answerGlossaryTagExercise(exerciseIndex,selected){
+  const exercise=glossaryDialogQuestions[exerciseIndex],card=$(`glossaryExercise-${exerciseIndex}`),feedback=$(`glossaryExerciseFeedback-${exerciseIndex}`);
+  if(!exercise||!card||!feedback||!Number.isInteger(selected)||selected<0||selected>=exercise.options.length)return;
+  const correct=selected===exercise.answer;
+  card.querySelectorAll("button.opt").forEach((button,index)=>{button.classList.toggle("ok",index===exercise.answer);button.classList.toggle("bad",index===selected&&!correct)});
+  feedback.innerHTML=`<div class="box ex ${correct?"ok":"er"}"><b>${correct?"✅ Você acertou":"❌ Você errou"}</b> · Sua resposta: ${L[selected]} · Gabarito: ${L[exercise.answer]}<p><b>Correção:</b> ${escapeAcademyHtml(exercise.explanation)}</p></div>`
+}
+function closeGlossaryStudyDialog(){
+  const dialog=$("glossaryStudyDialog");
+  if(dialog?.open)dialog.close();
+  if(glossaryDialogReturnFocus?.isConnected)glossaryDialogReturnFocus.focus()
+}
 function openGlossary(){
   clearInterval(tick);
   $("app").innerHTML=`<div class="row"><button onclick="home()">← Voltar ao início</button></div><h1>Glossário explicado como aula</h1>
-  <div class="card"><p>Pesquise um conceito, uma lei ou um artigo. As explicações mostram o significado em linguagem simples, um exemplo e como reconhecer o assunto na prova. A busca considera as 12 matérias.</p>
-  <div class="row"><label style="flex:1;min-width:220px">O que quer entender? <input id="glossarySearchInput" class="law-input" type="search" oninput="searchGlossary()" placeholder="Ex.: crase, LC 129/2013, art. 10 CPP" style="width:100%"></label>
-  <label>Matéria <select id="glossarySubject" onchange="searchGlossary()"><option value="">Todas as matérias</option>${S.map(s=>`<option value="${s[2]}">${s[2]}</option>`).join("")}</select></label></div>
-  <p class="mut">Exemplos de busca: <b>crase</b> · <b>art. 10 CPP</b> · <b>LC 129/2013</b> · <b>art. 157</b> · <b>cifra negra</b>. Para leis, a explicação resume o dispositivo ou tema pesquisado; consulte o texto integral e atualizado na fonte oficial.</p></div>
-  <div id="glossarySearchResults" aria-live="polite"></div>`;
-  searchGlossary()
+  <div class="card"><p>Não precisa saber o nome do assunto nem digitar uma busca. Escolha a matéria e abra as tags do edital ou os conceitos explicados. Cada tag abre uma aula relacionada e três exercícios com gabarito comentado.</p>
+  <label>Matéria <select id="glossarySubject" onchange="renderGlossaryTags()"><option value="">Todas as matérias</option>${S.map((s,index)=>`<option value="${index}">${s[2]}</option>`).join("")}</select></label>
+  <p class="mut">Os tópicos seguem o Anexo I do Edital PCMG/FGV nº 04/2024. As leis são explicações didáticas; confira a redação vigente nas fontes oficiais vinculadas.</p></div>
+  <div id="glossaryTopicTags"></div><dialog class="study-dialog" id="glossaryStudyDialog" aria-labelledby="glossaryDialogTitle"><div id="glossaryStudyDialogBody"></div></dialog>`;
+  const dialog=$("glossaryStudyDialog");
+  dialog.addEventListener("click",event=>{if(event.target===dialog)closeGlossaryStudyDialog()});
+  renderGlossaryTags()
 }
 function searchGlossary(){
   const input=$("glossarySearchInput"),results=$("glossarySearchResults");
