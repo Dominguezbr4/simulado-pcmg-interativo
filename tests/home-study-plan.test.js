@@ -16,6 +16,9 @@ test("home presents an actionable seven-day study sequence with sources and revi
     clearOtherPdf: () => {},
     tick: null,
     load: () => null,
+    studyProfiles: {current: () => ({name: "Pessoa 1"})},
+    escapeAcademyHtml: value => value,
+    document: {querySelectorAll: () => []},
     $: () => app,
     focusGuide: () => "",
     guide2: () => "",
@@ -31,11 +34,12 @@ test("home presents an actionable seven-day study sequence with sources and revi
   assert.match(page, /openStudyHistory\(\)/);
   assert.match(page, /openPlanner\(\)/);
   const priorityStart = page.indexOf("Primeiras prioridades");
-  const priorityEnd = page.indexOf("Em cada tópico", priorityStart);
+  const priorityEnd = page.indexOf("home-plan-actions", priorityStart);
   const priorities = page.slice(priorityStart, priorityEnd);
   const links = [...priorities.matchAll(/openReviewTopic\((\d+),'([^']+)'\)/g)].map(match => `${match[1]}:${match[2]}`);
   assert.deepEqual(links, ["0:1.1", "0:1.1.2", "2:3.7.1", "3:4.2.1", "10:7.1", "11:8.1"]);
-  assert.match(page, /não espere concluir as seis aulas/i);
+  assert.match(page, /Alterne as prioridades com Direito, Raciocínio Lógico e Direitos Humanos/i);
+  assert.match(page, /Ver sequência sugerida para a primeira semana/);
   assert.equal((page.match(/<li><b>Dia \d:/g) || []).length, 7);
   assert.match(page, /Português representou 10 questões, Informática 8/);
   assert.match(page, /não garante a distribuição de uma prova futura/);

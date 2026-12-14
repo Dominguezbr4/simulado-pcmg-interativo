@@ -586,7 +586,7 @@ test("does not turn a generic topic prompt into a fake multiple-choice question"
   assert.match(fallback, /application:/);
 });
 
-test("renders the lesson before official and author-created practice", () => {
+test("renders the lesson before authored practice and official questions last", () => {
   const start = html.indexOf("function openGlossaryStudyDialog(");
   const end = html.indexOf("function answerGlossaryTagExercise(", start);
   const dialog = html.slice(start, end);
@@ -595,8 +595,8 @@ test("renders the lesson before official and author-created practice", () => {
   const practiceStart = html.indexOf("function renderAcademyPracticeDialog(");
   const practiceEnd = html.indexOf("function openAcademyTopicPractice(", practiceStart);
   const practiceDialog = html.slice(practiceStart, practiceEnd);
-  assert.ok(practiceDialog.indexOf("Aula antes de praticar") < practiceDialog.indexOf("html+=officialPractice"));
-  assert.ok(practiceDialog.indexOf("html+=officialPractice") < practiceDialog.indexOf("glossaryDialogQuestions.forEach"));
+  assert.ok(practiceDialog.indexOf("Aula antes de praticar") < practiceDialog.indexOf("glossaryDialogQuestions.forEach"));
+  assert.ok(practiceDialog.indexOf("glossaryDialogQuestions.forEach") < practiceDialog.indexOf("html+=officialPractice"));
   assert.match(html.slice(practiceEnd, html.indexOf("function openAcademyLessonPractice(", practiceEnd)), /topicCode:topic\.code/);
 });
 

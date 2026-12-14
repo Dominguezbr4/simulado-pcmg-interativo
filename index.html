@@ -168,6 +168,76 @@ dialog.study-dialog{border-radius:18px;padding:clamp(18px,3vw,30px);box-shadow:0
   .tm{font-size:.95rem}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s!important;scroll-behavior:auto!important}}
+/* Consistent hierarchy across the home page and study subpages. */
+#app{max-width:1120px;padding-top:24px}
+h1{margin:.25em 0 .45em}
+h2{margin:0 0 .55em}
+h3{margin:1.35em 0 .55em}
+p{margin:.65em 0}
+.card{margin:16px 0}
+.section-heading{margin:32px 0 14px}
+.home-header{margin-bottom:18px}
+.home-profile{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;margin:0 0 16px}
+.home-profile p{margin:3px 0 0}
+.home-hero{margin-bottom:20px}
+.home-hero .home-action{box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.home-plan{padding:clamp(20px,3vw,34px)}
+.home-plan-intro{max-width:850px}
+.priority-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.priority-card{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:16px;border:1px solid var(--bd);border-radius:14px;background:color-mix(in srgb,var(--ac) 3%,var(--card))}
+.priority-card p{flex:1;margin:0;font-size:.92rem}
+.priority-card button{margin-top:4px}
+.home-plan-actions{margin:16px 0 22px}
+.home-collapsible{border:1px solid var(--bd);border-radius:14px;padding:0 16px;background:color-mix(in srgb,var(--bg) 42%,var(--card))}
+.home-collapsible>summary{padding:15px 2px;font-weight:750}
+.home-collapsible[open]>summary{border-bottom:1px solid var(--bd)}
+.home-collapsible ol{padding-left:24px}
+.home-collapsible li{padding:4px 0}
+.feature-card{position:relative;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;cursor:pointer}
+.feature-card:hover,.feature-card:focus-visible{transform:translateY(-2px);border-color:color-mix(in srgb,var(--ac) 48%,var(--bd));box-shadow:0 16px 34px rgba(24,46,74,.11)}
+.feature-card:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.feature-card button,.feature-card a,.feature-card input,.feature-card select{position:relative;z-index:1}
+.feature-card .card-open-hint{margin-top:10px;color:var(--ac);font-size:.84rem;font-weight:700}
+.feature-card .row{margin-top:4px}
+.feature-card .row button{flex:1}
+.academy-lesson{scroll-margin-top:16px}
+.faculty-header{background:linear-gradient(145deg,color-mix(in srgb,var(--ac) 5%,var(--card)),var(--card))}
+.faculty-header .faculty-header-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.faculty-header h2{margin:0}
+.faculty-header progress{display:block;width:100%;height:10px;margin:12px 0 4px;accent-color:var(--ac)}
+.syllabus-directory{padding:18px}
+.syllabus-directory h3{margin:0 0 6px}
+.syllabus-directory>label{display:block;margin:10px 0 14px}
+.syllabus-directory>label input{display:block}
+.syllabus-directory>details>summary{padding:12px 0;font-weight:700}
+.simulation-panel>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 2px;font-weight:750}
+.simulation-panel[open]>summary{padding-bottom:14px;margin-bottom:12px;border-bottom:1px solid var(--bd)}
+.simulation-panel>summary .tag{white-space:nowrap}
+.academy-lesson>summary{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:4px 0}
+.academy-lesson>summary b{flex:1;min-width:220px}
+.academy-lesson[open]>summary{padding-bottom:12px;border-bottom:1px solid var(--bd)}
+#syllabusCoverage>summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 0;font-size:1.02rem}
+#academyTopicSearch{width:min(100%,520px);margin:8px 0}
+.syllabus-topic{border:1px solid var(--bd);border-radius:12px;padding:12px 14px;background:var(--card)}
+.syllabus-topic>summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.syllabus-topic>summary b{flex:1;min-width:180px}
+.syllabus-topic[open]{border-color:color-mix(in srgb,var(--ac) 42%,var(--bd));box-shadow:var(--shadow)}
+.study-dialog h3{margin-top:1.4em}
+.study-dialog .study-exercise{scroll-margin-top:10px}
+#academy-practice-questions{margin-top:1.6em;padding-top:1em;border-top:1px solid var(--bd)}
+.history-table-wrap table{font-variant-numeric:tabular-nums}
+@media(max-width:850px){.priority-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+  #app{padding:16px 14px 40px}
+  .priority-grid{grid-template-columns:1fr}
+  .priority-card{padding:14px}
+  .home-plan{padding:17px}
+  .home-profile{align-items:flex-start}
+  .feature-card:hover{transform:none}
+  .academy-lesson>summary b{min-width:0}
+  .syllabus-topic{padding:11px}
+  .home-plan-actions>*{width:100%}
+}
 </style>
 </head>
 <body>
@@ -15775,6 +15845,7 @@ dialog.study-dialog{border-radius:18px;padding:clamp(18px,3vw,30px);box-shadow:0
 </script>
 <script src="./curriculum-topics.js"></script>
 <script src="./study-modules.js"></script>
+<script src="./profiles.js"></script>
 <script>
 const K="EBBDCCABEBCBAEDBDBDDBBBBCDBDCAABCDAEECDBBACDEAEACEDEEACCCBCACDACEBEECA";
 const S=[[1,10,"Língua Portuguesa"],[11,16,"Raciocínio Lógico-Matemático"],[17,24,"Informática Básica"],[25,30,"Lei Orgânica da PCMG"],[31,36,"Direito Administrativo"],[37,42,"Direito Constitucional"],[43,47,"Direito Penal"],[48,52,"Direito Processual Penal"],[53,56,"Legislação Penal Extravagante"],[57,60,"Direitos Humanos"],[61,65,"Medicina Legal"],[66,70,"Criminologia"]];
@@ -19477,9 +19548,41 @@ let st=null,tick=null,flt="all",quickTraining=false;
 let lsOrder=[],lsState=Array(LS.length).fill(null),lsChoiceOrder=[];
 let planDates=[],practiceState=null,practiceSaveWarning="",originalPracticeOrigin={type:"home"},generatedExerciseSettings=null,otherPdfUrl=null,otherAnswers={},otherSaveWarning="",otherRevealed={},academyProgressWarning="",studyHistoryWarning="",studyHistoryReadFailed=false,glossaryDialogHistorySessionId="",glossaryDialogHistorySubject=-1,glossaryDialogHistoryTopic="",glossaryDialogHistorySource="",leiSecaSessionId="",otherAttemptIds={};
 const $=s=>document.getElementById(s);
-function load(){try{const r=localStorage.getItem(KEY);return r?JSON.parse(r):null}catch(e){return null}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
-function clr(){try{localStorage.removeItem(KEY)}catch(e){}}
+const studyProfiles=PCMGProfiles.create({
+  getItem:key=>localStorage.getItem(key),
+  setItem:(key,value)=>localStorage.setItem(key,value)
+});
+function profileStorageKey(key){return studyProfiles.key(key)}
+function openProfileSelector(){
+  clearInterval(tick);clearOtherPdf();studyProfiles.clearSelection();
+  st=null;practiceState=null;planDates=[];generatedExerciseSettings=null;quickTraining=false;
+  otherAnswers={};otherRevealed={};otherAttemptIds={};lsOrder=[];lsState=Array(LS.length).fill(null);lsChoiceOrder=[];
+  glossaryDialogHistorySessionId="";leiSecaSessionId="";studyHistoryWarning="";studyHistoryReadFailed=false;
+  let profiles,first;
+  try{profiles=studyProfiles.list();first=!studyProfiles.hasProfiles()}
+  catch(e){
+    $("app").innerHTML=`<section class="card"><h1>Perfis de estudo</h1><p role="alert">Não foi possível ler os perfis neste navegador. Os dados existentes foram preservados. Verifique as permissões de armazenamento e tente novamente.</p><button onclick="openProfileSelector()">Tentar novamente</button></section>`;
+    return
+  }
+  $("app").innerHTML=`<section class="card"><h1>Quem vai estudar?</h1>
+    <p>Escolha seu perfil antes de responder. Você pode personalizar o nome sem alterar o histórico.</p>
+    ${first?`<p><b>Importante:</b> o primeiro perfil escolhido neste navegador ficará com todo o histórico e progresso já existentes. Selecione a pessoa que os utilizava; os demais perfis começarão vazios.</p>`:""}
+    <p class="mut">Os perfis ficam somente neste navegador e aparelho, não sincronizam e não têm senha. Outras pessoas que usam este navegador podem acessá-los; limpar os dados do navegador pode apagar o progresso.</p>
+    ${profiles.map((profile,index)=>`<div class="card"><label for="profile-name-${profile.id}">Perfil ${index+1} · nome</label> <input id="profile-name-${profile.id}" maxlength="40" value="${escapeAcademyHtml(profile.name)}"> <button class="p" onclick="selectStudyProfile('${profile.id}')">Estudar com o perfil ${index+1}</button></div>`).join("")}
+    <p id="profile-error" role="alert"></p></section>`;
+  window.scrollTo(0,0)
+}
+function selectStudyProfile(id){
+  const input=$(`profile-name-${id}`),message=$("profile-error");
+  if(!input||!message)return;
+  if(!input.value.trim()||input.value.trim().length>40){message.textContent="Informe um nome com até 40 caracteres.";return}
+  try{studyProfiles.select(id,input.value)}
+  catch(e){message.textContent="Não foi possível salvar o perfil. Confira as permissões e o espaço de armazenamento; seus dados anteriores foram preservados.";return}
+  home()
+}
+function load(){try{const r=localStorage.getItem(profileStorageKey(KEY));return r?JSON.parse(r):null}catch(e){return null}}
+function save(){try{localStorage.setItem(profileStorageKey(KEY),JSON.stringify(st))}catch(e){}}
+function clr(){try{localStorage.removeItem(profileStorageKey(KEY))}catch(e){}}
 function newStudySessionId(){return `study-${Date.now().toString(36)}-${Math.random().toString(36).slice(2,10)}`}
 function recordExamHistory(indices=st?.ids){
   if(!st||!Array.isArray(st.ids))return;
@@ -19492,7 +19595,7 @@ function recordExamHistory(indices=st?.ids){
 }
 function loadStudyHistory(){
   try{
-    const raw=localStorage.getItem(STUDY_HISTORY_KEY);if(!raw)return {version:1,answers:[]};
+    const raw=localStorage.getItem(profileStorageKey(STUDY_HISTORY_KEY));if(!raw)return {version:1,answers:[]};
     const value=JSON.parse(raw);
     if(!value||value.version!==1||!Array.isArray(value.answers))throw new Error("Invalid study history");
     studyHistoryReadFailed=false;
@@ -19515,14 +19618,14 @@ function recordStudyAnswers(entries){
   if(!changed)return;
   const trimmed=history.answers.length>MAX_STUDY_HISTORY;
   if(trimmed){history.answers=history.answers.slice(-MAX_STUDY_HISTORY);studyHistoryWarning=`O histórico atingiu o limite local de ${MAX_STUDY_HISTORY.toLocaleString("pt-BR")} registros; os mais antigos foram removidos.`}
-  try{localStorage.setItem(STUDY_HISTORY_KEY,JSON.stringify(history));if(!trimmed)studyHistoryWarning=""}
+  try{localStorage.setItem(profileStorageKey(STUDY_HISTORY_KEY),JSON.stringify(history));if(!trimmed)studyHistoryWarning=""}
   catch(e){studyHistoryWarning="Não foi possível salvar o histórico neste navegador. Confira o espaço disponível e as permissões de armazenamento."}
 }
 function removeStudyAnswerAttempts(exerciseId,subjectIndex,source){
   const history=loadStudyHistory();if(studyHistoryReadFailed)return false;
   const answers=history.answers.filter(item=>item.exerciseId!==exerciseId||item.subjectIndex!==subjectIndex||item.source!==source);
   if(answers.length===history.answers.length)return true;
-  try{localStorage.setItem(STUDY_HISTORY_KEY,JSON.stringify({version:1,answers}));studyHistoryWarning="";return true}
+  try{localStorage.setItem(profileStorageKey(STUDY_HISTORY_KEY),JSON.stringify({version:1,answers}));studyHistoryWarning="";return true}
   catch(e){studyHistoryWarning="Não foi possível atualizar o histórico neste navegador. Confira o espaço disponível e as permissões de armazenamento.";return false}
 }
 function studyHistoryStats(){
@@ -19622,14 +19725,14 @@ function openStudyHistory(){
     return `<tr><td><b>${escapeAcademyHtml(row.name)}</b>${topics[0]?`<br><span class="mut">Revisar: ${escapeAcademyHtml(topics[0][0])}</span>`:""}</td><td>${row.evaluated?`${row.evaluatedCorrect}/${row.evaluated}`:"—"}</td><td>${rate===null?"—":`${Math.round(rate*100)}%`}</td><td>${stats?.neutral||0}</td><td>${stats?.answered?new Date(stats.lastAt).toLocaleDateString("pt-BR"):"—"}</td></tr>`
   }).join("");
   const recent=history.sessions.slice(0,12).map(session=>`<tr><td>${new Date(session.startedAt).toLocaleString("pt-BR",{dateStyle:"short",timeStyle:"short"})}</td><td>${escapeAcademyHtml(session.source)}</td><td>${session.correct}/${session.answered}${session.blanks?` · ${session.blanks} em branco`:""}</td><td>${escapeAcademyHtml([...session.subjects].join(", "))}</td></tr>`).join("");
-  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button></div><h1>Meu histórico de estudos</h1><p class="mut">Resultados registrados neste navegador e neste aparelho; eles não são enviados nem sincronizados.</p>${studyHistoryWarning?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(studyHistoryWarning)}</p>`:""}
+  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button><button onclick="openProfileSelector()">Trocar perfil</button></div><h1>Meu histórico de estudos</h1><p>Perfil: <b>${escapeAcademyHtml(studyProfiles.current().name)}</b></p><p class="mut">Resultados deste perfil, registrados neste navegador e neste aparelho; eles não são enviados nem sincronizados.</p>${studyHistoryWarning?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(studyHistoryWarning)}</p>`:""}
   <div class="history-summary-grid"><div class="history-stat"><b>${evaluated.length}</b><span>questões avaliadas</span></div><div class="history-stat"><b>${correct}/${evaluated.length}</b><span>acertos acumulados</span></div><div class="history-stat"><b>${evaluated.length?Math.round(correct/evaluated.length*100):0}%</b><span>aproveitamento avaliável</span></div><div class="history-stat"><b>${history.sessions.length}</b><span>treinos registrados</span></div></div>
   <section class="card"><h2>Revisões espaçadas · sua próxima ação</h2><p class="mut">A fila usa treinos completos das tags registrados neste navegador. Depois do primeiro treino, sugere revisão em 1 dia; acertos nas revisões devidas ampliam o intervalo para 3, 7, 14 e 30 dias. Um erro volta a sugerir 1 dia. São intervalos práticos, não uma fórmula comprovadamente ideal para todos.</p>${studyReviewHtml(history.answers)}</section>
   <section class="card"><h2>Como fixar melhor</h2><div class="history-flow"><div class="history-flow-step"><b>1 · Recorde</b><span class="mut">Antes de consultar, explique a regra com suas palavras ou responda à pergunta de revisão.</span></div><div class="history-flow-step"><b>2 · Pratique e corrija</b><span class="mut">Resolva sem consulta e confira o comentário, especialmente o motivo de cada erro.</span></div><div class="history-flow-step"><b>3 · Retorne depois</b><span class="mut">Use a fila para rever em dias diferentes; alterne assuntos já estudados e faça questões novas.</span></div></div><p class="mut">Pesquisas apoiam a prática de recuperação e a distribuição do estudo ao longo do tempo, mas os resultados variam conforme o conteúdo e o contexto. Leia a <a href="https://doi.org/10.1007/s10459-023-10274-3" target="_blank" rel="noopener noreferrer">revisão sistemática sobre recuperação e estudo distribuído</a> e a <a href="https://doi.org/10.1007/s10648-026-10225-5" target="_blank" rel="noopener noreferrer">meta-análise em salas de aula</a>.</p></section>
   <section class="card"><h2>Seu mapa de desempenho</h2><p class="mut">A barra representa acertos entre questões respondidas e avaliáveis. Brancas e questões anuladas não reduzem o percentual; a amostra aparece junto para dar contexto.</p>${studyHistoryDiagramHtml(priorities)}${history.bySubject.size?`<p class="history-disclaimer"><b>Prioridade sugerida:</b> ${escapeAcademyHtml(bestFocus)}. O plano combina seu aproveitamento com o peso da matéria no edital; com poucas respostas, trate como indicação inicial.</p>`:`<div class="history-empty"><b>Seu histórico começa no próximo exercício.</b><p>Responda questões do simulado, da Faculdade, do Glossário ou dos treinos. O app guarda acertos, erros e matéria apenas neste navegador.</p><button class="p" onclick="openSubjectLessons()">Começar uma aula</button></div>`}<details><summary>Ver desempenho detalhado por matéria</summary><div class="history-table-wrap"><table><thead><tr><th>Matéria e tópico a revisar</th><th>Acertos avaliáveis/total</th><th>Aproveitamento</th><th>Anuladas</th><th>Último treino</th></tr></thead><tbody>${table}</tbody></table></div></details></section>
   <section class="card"><h2>Plano visual · próximos 7 dias</h2><p class="mut">${evaluated.length?`Respostas registradas → diagnóstico por matéria → revisões distribuídas na semana. O foco recebe mais blocos; refaça erros antes de avançar.`:"Plano inicial pelo peso das matérias do edital. Ao responder exercícios, o diagnóstico passa a ajustar o foco automaticamente."}</p><div class="history-flow"><div class="history-flow-step"><b>1 · Pratique</b><span class="mut">${evaluated.length} questão(ões) avaliadas no histórico</span></div><div class="history-flow-step"><b>2 · Foque</b><span class="mut">${escapeAcademyHtml(bestFocus)}</span></div><div class="history-flow-step"><b>3 · Siga o roteiro</b><span class="mut">Uma sequência clara de estudo, exercícios e revisão</span></div></div>${studyHistoryPlanHtml()}</section>
   <section class="card"><h2>Treinos recentes</h2>${recent?`<div class="history-table-wrap"><table><thead><tr><th>Quando</th><th>Atividade</th><th>Resultado</th><th>Matérias</th></tr></thead><tbody>${recent}</tbody></table></div>`:`<p class="mut">Ainda não há treinos registrados.</p>`}</section>
-  <p class="history-disclaimer">O histórico fica no armazenamento local do navegador. Quem abrir o link em outro aparelho ou perfil terá um histórico independente; pessoas que compartilham o mesmo perfil do navegador também compartilham estes dados. Limpar os dados do navegador pode apagá-los.</p>
+  <p class="history-disclaimer">Cada perfil tem seu próprio histórico neste navegador. Os perfis não têm senha: outras pessoas neste navegador podem acessá-los. Em outro aparelho ou navegador, o histórico não é sincronizado. Limpar os dados do navegador pode apagá-los.</p>
   <div class="row"><button onclick="openPlanner()">Abrir cronograma inteligente</button><button onclick="home()">Voltar ao início</button></div>`;
   window.scrollTo(0,0)
 }
@@ -19637,7 +19740,7 @@ function academyTopicAnswers(){return Object.fromEntries([...document.querySelec
 function restoreAcademyTopicAnswers(answers){document.querySelectorAll("#subjectLessonContent [data-answer-code]").forEach(input=>{input.value=answers[input.dataset.answerCode]||""})}
 function loadAcademyProgress(){
   try{
-    const raw=localStorage.getItem(ACADEMY_PROGRESS_KEY);if(!raw)return {};
+    const raw=localStorage.getItem(profileStorageKey(ACADEMY_PROGRESS_KEY));if(!raw)return {};
     const value=JSON.parse(raw);
     if(!value||typeof value!=="object"||Array.isArray(value))throw new Error("Invalid academy progress");
     return Object.fromEntries(Object.entries(value).filter(([key,done])=>/^\d+:[a-z0-9-]+$/.test(key)&&done===true))
@@ -19647,7 +19750,7 @@ function saveAcademyLesson(subject,id,done){
   const scrollPosition=window.scrollY,openLessons=[...document.querySelectorAll("#subjectLessonContent .academy-lesson")].map((lesson,index)=>lesson.open?index:-1).filter(index=>index>=0),answers=academyTopicAnswers();
   const progress=loadAcademyProgress(),key=`${subject}:${id}`;
   if(done)progress[key]=true;else delete progress[key];
-  try{localStorage.setItem(ACADEMY_PROGRESS_KEY,JSON.stringify(progress));academyProgressWarning=""}
+  try{localStorage.setItem(profileStorageKey(ACADEMY_PROGRESS_KEY),JSON.stringify(progress));academyProgressWarning=""}
   catch(e){academyProgressWarning="Não foi possível salvar o progresso das aulas neste navegador."}
   renderSubjectLessons(subject);
   document.querySelectorAll("#subjectLessonContent .academy-lesson").forEach((lesson,index)=>lesson.open=openLessons.includes(index));
@@ -19659,7 +19762,7 @@ function saveAcademyTopic(subject,code,done){
   const scrollPosition=window.scrollY,openLessons=[...document.querySelectorAll("#subjectLessonContent .academy-lesson")].map((lesson,index)=>lesson.open?index:-1).filter(index=>index>=0),coverageOpen=$("syllabusCoverage")?.open,openTopics=[...document.querySelectorAll("#subjectLessonContent .syllabus-topic")].map(topic=>topic.open?topic.dataset.code:null).filter(Boolean),answers=academyTopicAnswers();
   const progress=loadAcademyProgress(),key=academyTopicKey(subject,code);
   if(done)progress[key]=true;else delete progress[key];
-  try{localStorage.setItem(ACADEMY_PROGRESS_KEY,JSON.stringify(progress));academyProgressWarning=""}
+  try{localStorage.setItem(profileStorageKey(ACADEMY_PROGRESS_KEY),JSON.stringify(progress));academyProgressWarning=""}
   catch(e){academyProgressWarning="Não foi possível salvar o progresso dos tópicos neste navegador."}
   renderSubjectLessons(subject);
   document.querySelectorAll("#subjectLessonContent .academy-lesson").forEach((lesson,index)=>lesson.open=openLessons.includes(index));
@@ -19921,11 +20024,11 @@ function openPlanner(){
   <div class="row"><label>Data da prova <input id="examDate" class="law-input" type="date" value="${savedDate}"></label><label>Horas médias por dia <input id="studyHours" class="law-input" type="number" min="1" max="12" step="0.5" value="${savedHours}"></label><button class="p" onclick="generateStudyPlan()">Gerar cronograma</button></div>
   <p id="planMessage" class="mut"></p><p id="planProgress" class="mut"></p></div><div id="planResult"></div>`;
 }
-function savedPlanSettings(){try{const value=JSON.parse(localStorage.getItem(PLAN_SETTINGS_KEY)||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
-function savedPlanDays(){try{const value=JSON.parse(localStorage.getItem(PLAN_DONE_KEY)||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
+function savedPlanSettings(){try{const value=JSON.parse(localStorage.getItem(profileStorageKey(PLAN_SETTINGS_KEY))||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
+function savedPlanDays(){try{const value=JSON.parse(localStorage.getItem(profileStorageKey(PLAN_DONE_KEY))||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
 function togglePlanDay(date,checked){
   const done=savedPlanDays();if(checked)done[date]=true;else delete done[date];
-  try{localStorage.setItem(PLAN_DONE_KEY,JSON.stringify(done))}catch(e){const m=$("planMessage");if(m)m.textContent="Não foi possível salvar o progresso neste navegador."}
+  try{localStorage.setItem(profileStorageKey(PLAN_DONE_KEY),JSON.stringify(done))}catch(e){const m=$("planMessage");if(m)m.textContent="Não foi possível salvar o progresso neste navegador."}
   const progress=$("planProgress");if(progress)progress.textContent=Object.keys(done).filter(d=>planDates.includes(d)).length+" de "+planDates.length+" dias concluídos."
 }
 function planSubjectWeights(){
@@ -19963,7 +20066,7 @@ function generateStudyPlan(){
   if(!Number.isFinite(hours)||hours<1||hours>12){message.textContent="Informe de 1 a 12 horas médias por dia.";return}
   const days=Math.ceil((exam-start)/86400000);
   if(days>365){message.textContent="Para manter o plano útil, escolha uma prova dentro dos próximos 365 dias.";return}
-  let settingsSaved=true;try{localStorage.setItem(PLAN_SETTINGS_KEY,JSON.stringify({examDate:examValue,hours}))}catch(e){settingsSaved=false}
+  let settingsSaved=true;try{localStorage.setItem(profileStorageKey(PLAN_SETTINGS_KEY),JSON.stringify({examDate:examValue,hours}))}catch(e){settingsSaved=false}
   const weights=planSubjectWeights(),sumWeight=weights.reduce((n,s)=>n+s.weight,0),seen=Object.fromEntries(weights.map(s=>[s.name,0]));
   let slots=0,previousFull=false;
   function choose(exclude){
@@ -20076,7 +20179,7 @@ function returnFromExam(){
 function clearOtherPdf(){if(otherPdfUrl){URL.revokeObjectURL(otherPdfUrl);otherPdfUrl=null}}
 function openOtherExams(){
   clearInterval(tick);clearOtherPdf();otherSaveWarning="";otherRevealed={};
-  try{const saved=JSON.parse(localStorage.getItem(OTHER_ANSWERS_KEY)||"{}");otherAnswers=saved&&typeof saved==="object"&&!Array.isArray(saved)?saved:{}}
+  try{const saved=JSON.parse(localStorage.getItem(profileStorageKey(OTHER_ANSWERS_KEY))||"{}");otherAnswers=saved&&typeof saved==="object"&&!Array.isArray(saved)?saved:{}}
   catch(e){otherAnswers={};otherSaveWarning="Não foi possível carregar as respostas salvas neste navegador."}
   $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button></div><h1>Questões de outros concursos — Investigador</h1>
   <div class="card"><p>Acesse questões dos cadernos oficiais da FGV da PCPI — Oficial Investigador, PCAM — Investigador e PCERJ — Investigador Policial. Esta seleção inclui somente provas para cargos de Investigador e fica separada da prova PCMG e dos exercícios autorais. A lista é uma seleção inicial: os cadernos completos também podem ser abertos.</p>
@@ -20131,7 +20234,7 @@ function saveOtherAnswer(index,value){
   const q=OTHER_QUESTIONS[index];if(!q||q.exam!==Number($("otherExam").value)||!["","A","B","C","D","E"].includes(value))return;
   const key=`${q.exam}:${q.number}`;if(value)otherAnswers[key]=value;else delete otherAnswers[key];
   let answerSaved=true;
-  try{localStorage.setItem(OTHER_ANSWERS_KEY,JSON.stringify(otherAnswers));otherSaveWarning="Resposta salva neste navegador."}
+  try{localStorage.setItem(profileStorageKey(OTHER_ANSWERS_KEY),JSON.stringify(otherAnswers));otherSaveWarning="Resposta salva neste navegador."}
   catch(e){answerSaved=false;otherSaveWarning="Não foi possível salvar a resposta neste navegador."}
   if(!value){
     delete otherRevealed[key];delete otherAttemptIds[key];
@@ -20159,7 +20262,7 @@ function correctOtherAnswer(index){
 }
 function loadPractice(){
   try{
-    const raw=localStorage.getItem(PRACTICE_KEY);if(!raw)return null;
+    const raw=localStorage.getItem(profileStorageKey(PRACTICE_KEY));if(!raw)return null;
     const state=JSON.parse(raw);
     if(!state||!Array.isArray(state.ids)||!state.ids.length||new Set(state.ids).size!==state.ids.length||!Number.isInteger(state.current)||state.current<0||state.current>=state.ids.length||typeof state.finished!=="boolean"||!state.answers||!state.orders)return null;
     if(!state.lessonSeen||typeof state.lessonSeen!=="object"||Array.isArray(state.lessonSeen))state.lessonSeen={};
@@ -20172,7 +20275,7 @@ function loadPractice(){
   }catch(e){return null}
 }
 function savePractice(){
-  try{localStorage.setItem(PRACTICE_KEY,JSON.stringify(practiceState));practiceSaveWarning=""}
+  try{localStorage.setItem(profileStorageKey(PRACTICE_KEY),JSON.stringify(practiceState));practiceSaveWarning=""}
   catch(e){practiceSaveWarning="Não foi possível salvar este treino neste navegador; ele pode ser perdido ao sair."}
 }
 function practiceShuffle(items){
@@ -20236,7 +20339,7 @@ function openSubjectLessons(subject=0){
   clearInterval(tick);
   subject=Number.isInteger(subject)&&subject>=0&&subject<S.length?subject:0;
   $("app").innerHTML=`<div class="row"><button onclick="home()">← Voltar ao início</button></div><h1>Faculdade do Concurso — Investigador</h1>
-  <div class="card"><p>Escolha uma matéria e avance pelas aulas na ordem sugerida. A trilha inclui <b>os 339 itens numerados do Anexo I</b> e ${PCMG_STUDY_MODULES.length} aulas adicionais. Os exercícios objetivos por tópico são disponibilizados conforme a revisão do banco; os demais tópicos continuam acessíveis para estudo e recuperação ativa.</p>
+  <div class="card"><p>Escolha uma matéria e avance pelas aulas na ordem sugerida. A trilha inclui <b>os 339 itens numerados do Anexo I</b> e ${PCMG_STUDY_MODULES.length} aulas adicionais. Cada tópico do edital tem três exercícios autorais com correção; questões oficiais FGV são apresentadas separadamente quando associadas ao tema.</p>
   <p class="mut">O currículo usa como base o Edital PCMG nº 04/2024, Anexo I, e os temas observados na prova PCMG/FGV de 2025. Provas de outros estados servem apenas para comparação: leis orgânicas estaduais não são intercambiáveis. Este curso orienta o estudo, mas não substitui o edital integral nem garante repetição de questões.</p>
   <p class="mut">Confira a legislação atualizada. <a href="https://conhecimento.fgv.br/sites/default/files/concursos/investigador-de-policia-edital-retificado-1.pdf" target="_blank" rel="noopener">Abrir edital oficial retificado (FGV)</a></p>
   <div class="row"><label>Matéria <select id="lessonSubject" onchange="renderSubjectLessons()">${S.map((s,i)=>`<option value="${i}" ${i===subject?"selected":""}>${s[2]} (${s[1]-s[0]+1}/70 questões)</option>`).join("")}</select></label><button onclick="openGlossary()">Glossário explicado</button></div></div><div id="subjectLessonContent"></div>`;
@@ -20286,7 +20389,7 @@ function renderSubjectLessons(subjectValue){
   const topics=PCMG_EDITAL_TOPICS[subject]?.topics||[];
   const units=academyDisplayUnits(subject);
   const progress=loadAcademyProgress(),complete=units.filter(unit=>progress[`${subject}:${unit.id}`]).length,topicsComplete=topics.filter(topic=>progress[academyTopicKey(subject,topic.code)]).length;
-  let html=`<h2>${S[subject][2]}</h2><p class="mut">Peso: ${S[subject][1]-S[subject][0]+1}/70 questões do simulado-base · ${complete}/${units.length} aulas-base concluídas · ${topicsComplete}/${topics.length} tópicos do edital estudados.</p><progress value="${topicsComplete}" max="${topics.length}" aria-label="Progresso dos tópicos do edital em ${S[subject][2]}"></progress>`;
+  let html=`<section class="card faculty-header"><div class="faculty-header-top"><div><span class="tag">Faculdade do Concurso</span><h2>${S[subject][2]}</h2><p class="mut">${S[subject][1]-S[subject][0]+1}/70 questões no simulado-base · ${complete}/${units.length} aulas de apoio concluídas · ${topicsComplete}/${topics.length} tags estudadas.</p></div><button onclick="openGlossary()">Abrir Glossário</button></div><progress value="${topicsComplete}" max="${topics.length}" aria-label="Progresso dos tópicos do edital em ${S[subject][2]}"></progress></section>`;
   if(academyProgressWarning)html+=`<p class="mut" role="status">${academyProgressWarning}</p>`;
   units.forEach((unit,index)=>{
     const key=`${subject}:${unit.id}`,done=!!progress[key];
@@ -20300,21 +20403,24 @@ function renderSubjectLessons(subjectValue){
     <button type="button" class="p" onclick="openAcademyLessonPractice(${subject},'${unit.id}')">Treinar esta aula</button>
     <p class="mut">Referência: ${unit.reference}</p><label class="row"><input type="checkbox" ${done?"checked":""} onchange="saveAcademyLesson(${subject},'${unit.id}',this.checked)"> Marcar esta aula como concluída</label></details>`
   });
-  html+=`<details class="card" id="syllabusCoverage" open><summary><b>Conteúdo integral do edital</b> <span class="tag">${topicsComplete}/${topics.length} tópicos</span></summary>
+  html+=`<div class="card syllabus-directory"><h3>Conteúdo integral do edital</h3>
+  <p class="mut">Busque uma tag pelo código ou assunto e abra sua aula e exercícios específicos.</p>
+  <label>Buscar tópico <input id="academyTopicSearch" class="law-input" type="search" placeholder="Ex.: cadeia de custódia, crase, cifra..." oninput="filterAcademyTopics()"></label>
+  <details id="syllabusCoverage"><summary><b>Ver os tópicos do edital</b> <span class="tag">${topicsComplete}/${topics.length} estudados · ${topics.length} no total</span></summary>
   <p class="mut">Lista transcrita do Anexo I do Edital PCMG/FGV nº 04/2024, com códigos e títulos originais. Cada item tem roteiro de estudo, pergunta de recuperação ativa, gabarito em forma de critérios e referência oficial. As perguntas abertas são atividades de revisão, não questões oficiais da FGV.</p>
-  <label>Buscar tópico <input id="academyTopicSearch" class="law-input" type="search" placeholder="Ex.: cadeia de custódia, crase, cifra..." oninput="filterAcademyTopics()"></label>`;
+  `;
   topics.forEach(topic=>{
-    const key=academyTopicKey(subject,topic.code),done=!!progress[key],related=academyRelatedLesson(subject,topic),revised=!!topicQuestionBank(subject,topic.code),check=revised?{question:related.check,rubric:related.answer}:academyTopicCheck(subject,topic.title),glossary=academyRelatedGlossary(subject,topic),code=escapeAcademyHtml(topic.code),title=escapeAcademyHtml(topic.title);
+    const key=academyTopicKey(subject,topic.code),done=!!progress[key],related=academyRelatedLesson(subject,topic),bank=topicQuestionBank(subject,topic.code),revised=!!bank,check=revised?{question:related.check,rubric:related.answer}:academyTopicCheck(subject,topic.title),glossary=academyRelatedGlossary(subject,topic),code=escapeAcademyHtml(topic.code),title=escapeAcademyHtml(topic.title);
     html+=`<details class="card syllabus-topic" data-code="${code}" data-search="${escapeAcademyHtml(`${topic.code} ${topic.title}`)}"><summary><span class="tag">${code}</span> <b>${title}</b> ${done?`<span class="tag ok">Estudado</span>`:""}</summary>
     <p><b>Roteiro de aula</b><br>${escapeAcademyHtml(revised?related.application:academyTopicStudyGuide(subject))}</p>
     ${related?`<details class="box"><summary>${revised?"Aula deste tópico":"Aula relacionada"}: ${escapeAcademyHtml(related.title)}</summary><p>${escapeAcademyHtml(related.lesson)}</p>${related.content&&related.content!==related.lesson?`<p><b>Base conceitual:</b> ${escapeAcademyHtml(related.content)}</p>`:""}${related.example?`<p><b>Exemplo:</b> ${escapeAcademyHtml(related.example)}</p>`:""}${related.check?`<p><b>Fixação:</b> ${escapeAcademyHtml(related.check)}</p><details><summary>Conferir resposta comentada</summary><p>${escapeAcademyHtml(related.answer)}</p></details>`:""}<p class="mut">Referência: ${escapeAcademyHtml(related.reference)}</p>${revised?"":`<button onclick="openAcademyUnit(${subject},'${related.id}')">Abrir aula completa e exercício</button>`}</details>`:""}
     ${glossary?`<details class="box"><summary>Explicação relacionada: ${escapeAcademyHtml(glossary.term)}</summary><p><b>Significado:</b> ${escapeAcademyHtml(glossary.definition)}</p><p><b>Aula:</b> ${escapeAcademyHtml(glossary.lesson)}</p><p><b>Exemplo:</b> ${escapeAcademyHtml(glossary.example)}</p>${glossary.application?`<p><b>Aplicação:</b> ${escapeAcademyHtml(glossary.application)}</p>`:""}<p class="mut">Referência: ${escapeAcademyHtml(glossary.reference)}</p></details>`:""}
     <div class="box"><b>Exercício de recuperação ativa</b><p>${escapeAcademyHtml(check.question)}</p><textarea class="law-input" data-answer-code="${code}" rows="3" aria-label="Resposta de estudo para ${code}" placeholder="Escreva sua resposta ou resolva no caderno"></textarea><p class="mut">A caixa serve como rascunho nesta sessão; a resposta escrita não é salva.</p><details><summary>Conferir resposta comentada</summary><p>${escapeAcademyHtml(check.rubric)}</p><p class="mut">Se algum critério faltar, retorne à aula-base e consulte a fonte normativa indicada antes de tentar novamente.</p></details></div>
-    <button type="button" class="p" onclick="openAcademyTopicPractice(${subject},'${code}')">Ver exercícios deste subtópico</button>
+    <button type="button" class="p" onclick="openAcademyTopicPractice(${subject},'${code}')">Ver ${bank?.questions.length||""} exercícios deste subtópico</button>
     <p class="mut">Fonte: ${academyTopicSource(subject,topic)} · código ${code} do edital.</p>
     <label class="row"><input type="checkbox" ${done?"checked":""} onchange="saveAcademyTopic(${subject},'${code}',this.checked)"> Marcar tópico como estudado</label></details>`
   });
-  html+=`<p class="mut">Mostrando ${topics.length} itens transcritos para esta matéria. O filtro só oculta itens na tela; não altera o conteúdo nem o progresso.</p></details>
+  html+=`<p class="mut">Mostrando ${topics.length} itens transcritos para esta matéria. O filtro só oculta itens na tela; não altera o conteúdo nem o progresso.</p></details></div>
   <dialog class="study-dialog" id="academyTopicPracticeDialog" aria-labelledby="academyTopicPracticeTitle"><div id="academyTopicPracticeBody"></div></dialog>`;
   html+=`<p class="mut">Para praticar um assunto específico, abra a aula ou o tópico acima e use o botão de treino correspondente. O banco geral abaixo reúne apenas as questões cadastradas para a matéria.</p><div class="row"><button class="p" onclick="openOriginalPractice(${subject},'faculty')">Abrir banco geral da matéria</button><button onclick="openGlossary()">Pesquisar um conceito ou lei</button><button onclick="home()">Voltar ao início</button></div>`;
   $("subjectLessonContent").innerHTML=html
@@ -20452,30 +20558,31 @@ function answerLeiSeca(i,choice){
 }
 function redo(){const ids=st.ids.filter(n=>st.a[n]>=0&&st.a[n]!==L.indexOf(K[n])&&!AN.includes(n));if(!ids.length)return;st={a:Array(70).fill(-1),m:[],c:ids[0],end:0,done:false,ids,nt:true,historyId:newStudySessionId(),title:"Revisão dos erros do simulado"};save();exam()}
 function home(){
-  clearInterval(tick);clearOtherPdf();const sv=load();
+  if(!studyProfiles.current()){openProfileSelector();return}
+  clearInterval(tick);clearOtherPdf();const sv=load(),profile=studyProfiles.current();
   $("app").innerHTML=`<header class="home-header"><div class="brand"><span class="brand-mark" aria-hidden="true">PC</span><span>Preparação PCMG</span></div><span class="tag">Investigador de Polícia I</span></header>
+  <div class="card home-profile"><div><b>Perfil em uso: ${escapeAcademyHtml(profile.name)}</b><p class="mut">Seu desempenho fica separado por perfil neste navegador.</p></div><button onclick="openProfileSelector()">Trocar perfil</button></div>
   <section class="home-hero" aria-labelledby="home-title"><span class="home-eyebrow">Sua preparação, em um só lugar</span><h1 id="home-title">Estude com estratégia.<br>Avance com confiança.</h1>
   <p>Aulas, exercícios e simulado para sua preparação para Investigador de Polícia I da PCMG.</p>
   <div class="row"><a class="home-action" href="#plano-inicial">Começar meu plano <span aria-hidden="true">&nbsp;→</span></a><a href="#simulado">Preparar simulado</a>${sv?`<button onclick="resume()">${sv.done?"Ver último resultado":sv.quick?"Continuar treino rápido":"Continuar simulado"}</button>`:""}</div>
   <div class="home-meta"><span>FGV · Edital 04/2024</span><span>70 questões</span><span>Até 4 horas</span></div></section>
-  <section class="card" id="plano-inicial" aria-labelledby="plano-inicial-titulo">
+  <section class="card home-plan" id="plano-inicial" aria-labelledby="plano-inicial-titulo">
   <span class="tag">Roteiro inicial · adaptável</span><h2 id="plano-inicial-titulo">Por onde começar</h2>
-  <p>Comece por <b>Português: interpretação e compreensão de textos</b>. Leia a explicação, tente recordá-la sem consultar e responda às questões da tag. Não espere dominar uma matéria inteira para conhecer as outras.</p>
-  <h3>Primeiras prioridades: abra nesta ordem</h3>
-  <p>No edital de 2024, Português teve 10 questões, Informática 8 e Lei Orgânica, Medicina Legal e Criminologia, juntas, 16. Por isso, comece pelos tópicos abaixo e intercale as demais matérias já na primeira semana; a ordem é uma orientação para iniciantes, não uma previsão da próxima prova.</p>
-  <ol>
-    <li><b>Português — interpretação:</b> identifique o que o texto diz e o que pode ser inferido. <button onclick="openReviewTopic(0,'1.1')">Abrir interpretação</button></li>
-    <li><b>Português — coesão e coerência:</b> relacione conectivos, referências e sentido. <button onclick="openReviewTopic(0,'1.1.2')">Abrir coesão</button></li>
-    <li><b>Informática — segurança:</b> diferencie phishing, malware e outros golpes. <button onclick="openReviewTopic(2,'3.7.1')">Abrir segurança digital</button></li>
-    <li><b>Lei Orgânica — disposições gerais:</b> conheça a PCMG e suas competências. <button onclick="openReviewTopic(3,'4.2.1')">Abrir disposições gerais</button></li>
-    <li><b>Medicina Legal — perícias:</b> conheça a função da prova pericial. <button onclick="openReviewTopic(10,'7.1')">Abrir perícias</button></li>
-    <li><b>Criminologia — conceito e objeto:</b> distinga crime, vítima, criminoso e controle social. <button onclick="openReviewTopic(11,'8.1')">Abrir criminologia</button></li>
-  </ol>
-  <p>Em cada tópico, siga <b>aula → recordação sem consulta → exercícios → correção → revisão</b>. Alterne essas prioridades com os demais assuntos do roteiro semanal; não espere concluir as seis aulas para começar Direito, Raciocínio Lógico e Direitos Humanos.</p>
-  <div class="row"><button class="p" onclick="openReviewTopic(0,'1.1')">1 · Abrir primeira aula e exercícios</button><button onclick="openSubjectLessons(0)">2 · Continuar na Faculdade</button><button onclick="openStudyHistory()">3 · Ver revisões e desempenho</button></div>
-  <h3>Depois de cada aula</h3><p>Resolva as questões sem consulta e leia a correção. No dia seguinte, abra <b>Meu desempenho</b> e faça as revisões disponíveis antes de seguir para uma nova tag. O app agenda a revisão quando o treino completo de uma tag elegível é respondido; intercale questões novas para evitar apenas memorizar respostas.</p>
-  <h3>Sequência sugerida para a primeira semana</h3>
-  <ol>
+  <p class="home-plan-intro">Comece por <b>Português: interpretação e compreensão de textos</b>. Leia a aula, tente recordar sem consulta e resolva os exercícios. Em seguida, intercale as outras matérias — não é necessário terminar uma disciplina inteira antes de começar outra.</p>
+  <h3>Primeiras prioridades</h3>
+  <p class="mut">Ordem sugerida pelo peso e pelos temas do edital PCMG/FGV 04/2024; não é previsão da próxima prova.</p>
+  <div class="priority-grid">
+    <article class="priority-card"><span class="tag">01 · Português</span><b>Interpretação</b><p>Separe o que o texto afirma do que pode ser inferido.</p><button onclick="openReviewTopic(0,'1.1')">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">02 · Português</span><b>Coesão e coerência</b><p>Relacione conectivos, referências e sentido.</p><button onclick="openReviewTopic(0,'1.1.2')">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">03 · Informática</span><b>Segurança digital</b><p>Diferencie phishing, malware e outras ameaças.</p><button onclick="openReviewTopic(2,'3.7.1')">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">04 · Lei Orgânica</span><b>Disposições gerais</b><p>Conheça a PCMG e as competências previstas.</p><button onclick="openReviewTopic(3,'4.2.1')">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">05 · Medicina Legal</span><b>Perícias</b><p>Entenda a função da prova pericial.</p><button onclick="openReviewTopic(10,'7.1')">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">06 · Criminologia</span><b>Conceito e objeto</b><p>Distinga crime, vítima, criminoso e controle social.</p><button onclick="openReviewTopic(11,'8.1')">Abrir aula e exercícios</button></article>
+  </div>
+  <p>Em cada tópico, siga <b>aula → recordação sem consulta → exercícios → correção → revisão</b>. Alterne as prioridades com Direito, Raciocínio Lógico e Direitos Humanos desde a primeira semana.</p>
+  <div class="row home-plan-actions"><button class="p" onclick="openReviewTopic(0,'1.1')">Começar pela primeira aula</button><button onclick="openSubjectLessons(0)">Continuar na Faculdade</button><button onclick="openStudyHistory()">Ver revisões e desempenho</button></div>
+  <details class="home-collapsible"><summary>Como estudar e revisar após cada aula</summary><p>Resolva as questões sem consulta e leia os comentários. No dia seguinte, abra <b>Meu desempenho</b> e confira as revisões disponíveis. O app agenda uma revisão quando o treino completo de uma tag elegível é respondido; intercale questões novas para não depender apenas da memorização de respostas.</p></details>
+  <details class="home-collapsible"><summary>Ver sequência sugerida para a primeira semana</summary><ol>
     <li><b>Dia 1:</b> Português — interpretação; depois Informática — segurança e golpes digitais.</li>
     <li><b>Dia 2:</b> Lei Orgânica da PCMG — disposições gerais e competências; depois Direito Administrativo — Administração Pública.</li>
     <li><b>Dia 3:</b> Direito Constitucional — direitos fundamentais; depois Processo Penal — inquérito policial.</li>
@@ -20485,27 +20592,35 @@ function home(){
     <li><b>Dia 7:</b> revise os erros e faça um bloco misto ou simulado; ajuste a semana seguinte pelo desempenho.</li>
   </ol>
   <p>São sugestões de ordem, não metas rígidas de tempo: se não couberem no dia, continue do ponto em que parou. Dê mais blocos a Português e Informática e às matérias em que você mais erra, sem abandonar as demais. No edital PCMG nº 04/2024, Português representou 10 questões, Informática 8 e Lei Orgânica, Medicina Legal e Criminologia somaram 16 das 70; isso não garante a distribuição de uma prova futura.</p>
-  <p>Para planejar datas, use o <b>Cronograma inteligente</b>; para conferir pontos fracos e a fila de revisões, use <b>Meu desempenho</b>. Quando já conhecer os temas, retorne ao início e faça um <b>simulado</b>; o diagnóstico é uma orientação, não uma previsão de aprovação. Confira também as demais etapas e as exigências do edital vigente.</p>
+  </details>
+  <p>Use o cronograma para planejar datas e Meu desempenho para identificar pontos fracos. Quando já conhecer os temas, faça um simulado. O diagnóstico é uma orientação, não uma previsão de aprovação; confira as exigências do edital vigente.</p>
   <div class="row"><button onclick="openPlanner()">Abrir cronograma</button><button onclick="openStudyHistory()">Abrir meu desempenho</button><a href="#simulado">Ir ao simulado</a></div>
   <p class="mut">Base: <a href="https://conhecimento.fgv.br/sites/default/files/concursos/investigador-de-policia-edital-retificado-1_0.pdf" target="_blank" rel="noopener noreferrer">edital PCMG/FGV nº 04/2024</a> e <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11078833/" target="_blank" rel="noopener noreferrer">revisão de pesquisas sobre prática de recuperação e estudo distribuído</a>. Os intervalos da fila são sugestões práticas, não uma regra ideal para todos.</p></section>
   <div class="section-heading"><div><h2>Como você quer estudar?</h2><p class="mut">Escolha uma ferramenta para começar.</p></div></div>
   <div class="feature-grid">
-    <article class="card feature-card"><span class="feature-icon" aria-hidden="true">01</span><h3>Glossário em tags</h3><p class="mut">Explore os tópicos do edital, leia a explicação e pratique com exercícios dos bancos revisados.</p><button class="p" onclick="openGlossary()">Explorar assuntos</button></article>
-    <article class="card feature-card"><span class="feature-icon" aria-hidden="true">02</span><h3>Faculdade do Concurso</h3><p class="mut">Avance pelos 339 tópicos do edital, aulas de apoio e atividades com correção.</p><button onclick="openSubjectLessons()">Entrar na faculdade</button></article>
-    <article class="card feature-card"><span class="feature-icon" aria-hidden="true">03</span><h3>Matérias diferenciais</h3><p class="mut">Treine Lei Orgânica da PCMG, Medicina Legal e Criminologia: 16 questões em cerca de 55 minutos.</p><button onclick="startDiferenciais()">Iniciar treino rápido</button></article>
-    <article class="card feature-card"><span class="feature-icon" aria-hidden="true">04</span><h3>Lei Seca Interativa</h3><p class="mut">Estude exemplos resolvidos e pratique com alternativas sobre a LC 129/2013 e o CPP.</p><button onclick="startLeiSeca()">Começar estudo guiado</button></article>
-    <article class="card feature-card"><span class="feature-icon" aria-hidden="true">05</span><h3>Cronograma inteligente</h3><p class="mut">Monte um plano diário com matérias, revisões, simulados e correções.</p><button onclick="openPlanner()">Abrir cronograma</button></article>
-    <article class="card feature-card"><span class="feature-icon" aria-hidden="true">06</span><h3>Treino por matéria</h3><p class="mut">Escolha questões da prova PCMG, exercícios autorais ou de outros concursos para o cargo de Investigador.</p><div class="row"><button onclick="openExerciseGenerator()">Prova PCMG</button><button onclick="openOriginalPractice(0,'home')">Exercícios autorais</button><button onclick="openOtherExams()">Outros concursos · Investigador</button></div></article>
-    <article class="card feature-card"><span class="feature-icon" aria-hidden="true">07</span><h3>Meu desempenho</h3><p class="mut">Veja seus acertos, as revisões espaçadas das tags e um plano de foco de 7 dias.</p><button class="p" onclick="openStudyHistory()">Ver meu histórico</button></article>
+    <article class="card feature-card" data-card-action="glossary" aria-label="Abrir Glossário em tags"><span class="feature-icon" aria-hidden="true">01</span><h3>Glossário em tags</h3><p class="mut">Explore os tópicos do edital, leia a explicação e pratique com exercícios dos bancos revisados.</p><button class="p" onclick="openGlossary()">Explorar assuntos</button><span class="card-open-hint">Abrir glossário →</span></article>
+    <article class="card feature-card" data-card-action="faculty" aria-label="Entrar na Faculdade do Concurso"><span class="feature-icon" aria-hidden="true">02</span><h3>Faculdade do Concurso</h3><p class="mut">Avance pelos 339 tópicos do edital, aulas de apoio e atividades com correção.</p><button onclick="openSubjectLessons()">Entrar na faculdade</button><span class="card-open-hint">Abrir trilha →</span></article>
+    <article class="card feature-card" data-card-action="differentials" aria-label="Iniciar treino de matérias diferenciais"><span class="feature-icon" aria-hidden="true">03</span><h3>Matérias diferenciais</h3><p class="mut">Treine Lei Orgânica da PCMG, Medicina Legal e Criminologia: 16 questões em cerca de 55 minutos.</p><button onclick="startDiferenciais()">Iniciar treino rápido</button><span class="card-open-hint">Iniciar treino →</span></article>
+    <article class="card feature-card" data-card-action="law" aria-label="Começar a Lei Seca Interativa"><span class="feature-icon" aria-hidden="true">04</span><h3>Lei Seca Interativa</h3><p class="mut">Estude exemplos resolvidos e pratique com alternativas sobre a LC 129/2013 e o CPP.</p><button onclick="startLeiSeca()">Começar estudo guiado</button><span class="card-open-hint">Abrir estudo guiado →</span></article>
+    <article class="card feature-card" data-card-action="planner" aria-label="Abrir cronograma inteligente"><span class="feature-icon" aria-hidden="true">05</span><h3>Cronograma inteligente</h3><p class="mut">Monte um plano diário com matérias, revisões, simulados e correções.</p><button onclick="openPlanner()">Abrir cronograma</button><span class="card-open-hint">Planejar estudos →</span></article>
+    <article class="card feature-card" data-card-action="generator" aria-label="Abrir treino por matéria"><span class="feature-icon" aria-hidden="true">06</span><h3>Treino por matéria</h3><p class="mut">Escolha questões da prova PCMG, exercícios autorais ou de outros concursos para o cargo de Investigador.</p><div class="row"><button onclick="openExerciseGenerator()">Prova PCMG</button><button onclick="openOriginalPractice(0,'home')">Exercícios autorais</button><button onclick="openOtherExams()">Outros concursos · Investigador</button></div><span class="card-open-hint">Abrir treino PCMG →</span></article>
+    <article class="card feature-card" data-card-action="history" aria-label="Ver meu desempenho"><span class="feature-icon" aria-hidden="true">07</span><h3>Meu desempenho</h3><p class="mut">Veja seus acertos, as revisões espaçadas das tags e um plano de foco de 7 dias.</p><button class="p" onclick="openStudyHistory()">Ver meu histórico</button><span class="card-open-hint">Ver resultados →</span></article>
   </div>
   <div class="section-heading"><div><h2>Guias de estudo</h2><p class="mut">Orientações para organizar a revisão e identificar pegadinhas.</p></div></div>
   <div class="home-tools">${focusGuide()}${guide2()}</div>
   <div class="section-heading"><div><h2 id="simulado">Prepare seu simulado</h2><p class="mut">Escolha as matérias e personalize seu treino.</p></div></div>
-  <section class="card simulation-panel" aria-labelledby="simulado">
+  <section class="card simulation-panel" data-card-action="start-simulated" aria-labelledby="simulado">
   <p>Responda como na prova: sem consulta. Navegue entre as questões, marque dúvidas e altere respostas até finalizar. A correção traz nota total, nota por matéria e revisão dos erros.</p>
   <p class="mut">Prova FGV, tipo 1 (branca), com cinco alternativas. Segundo o gabarito definitivo de 07/03/2025, a questão 59 foi anulada e vale ponto para todos. Cada questão vale 1 ponto, sem desconto por erro.</p>
   ${selUI()}<div class="row"><button class="p" onclick="start()">Iniciar simulado</button>${sv&&!sv.done?`<button onclick="resume()">${sv.quick?"Continuar treino rápido":"Continuar o anterior"}</button>`:""}${sv&&sv.done?`<button onclick="resume()">Ver último resultado</button>`:""}</div></section>
   <p class="mut home-note">Material de estudo não oficial, baseado na prova da FGV para Investigador de Polícia I (PCMG, 2025). O progresso fica salvo apenas neste navegador.</p>`;
+  const cardActions={glossary:()=>openGlossary(),faculty:()=>openSubjectLessons(),differentials:()=>startDiferenciais(),law:()=>startLeiSeca(),planner:()=>openPlanner(),generator:()=>openExerciseGenerator(),history:()=>openStudyHistory(),"start-simulated":()=>start()};
+  document.querySelectorAll("[data-card-action]").forEach(card=>{
+    const activate=event=>{if(event.type==="click"&&event.target.closest("button,a,input,select,textarea,label,summary"))return;cardActions[card.dataset.cardAction]?.()};
+    card.addEventListener("click",activate);
+    card.addEventListener("keydown",event=>{if((event.key==="Enter"||event.key===" ")&&event.target===card){event.preventDefault();activate(event)}});
+    card.tabIndex=0
+  });
   refreshStudyFilters()
 }
 function start(){
@@ -21191,9 +21306,9 @@ function renderAcademyPracticeDialog(title,subject,lesson,practice,dialogId,body
   const safeTitle=escapeAcademyHtml(title);
   const hasOpenReview=practice.some(exercise=>exercise.type==="open");
   const officialPractice=lesson?.topicCode?glossaryOfficialQuestionsHtml(subject,{code:lesson.topicCode}):glossaryOfficialQuestionsHtml(subject,{officialQuestionCodes:lesson?.officialQuestionCodes||[],officialQuestionRefs:lesson?.officialQuestionRefs});
-  let html=`<div class="row"><span class="tag">${escapeAcademyHtml(S[subject][2])}</span><span class="sp"></span><button type="button" onclick="closeAcademyPracticeDialog('${dialogId}')" aria-label="Fechar treino">Fechar ×</button></div><h2 id="${dialogId}Title">${safeTitle}</h2><p class="mut">${hasOpenReview?"Atividade de recuperação ativa: responda antes de abrir o comentário. Esta resposta aberta não altera a contagem objetiva de acertos.":practice.length?`Treino focado neste assunto: ${practice.length} questão(ões) com gabarito e correção imediata.`:"Ainda não há banco de questões revisado para este assunto."}</p>`;
+  let html=`<div class="row"><span class="tag">${escapeAcademyHtml(S[subject][2])}</span><span class="sp"></span><button type="button" onclick="closeAcademyPracticeDialog('${dialogId}')" aria-label="Fechar treino">Fechar ×</button></div><h2 id="${dialogId}Title">${safeTitle}</h2><p class="mut">${hasOpenReview?"Atividade de recuperação ativa: responda antes de abrir o comentário. Esta resposta aberta não altera a contagem objetiva de acertos.":practice.length?`Treino focado neste assunto: ${practice.length} questão(ões) autoral(is) com gabarito e correção imediata.`:"Ainda não há banco de questões autorais revisado para este assunto."}</p>${practice.length?`<button type="button" onclick="document.getElementById('academy-practice-questions').scrollIntoView({block:'start'})">Ir para os exercícios</button>`:""}`;
   if(lesson?.content)html+=`<section class="card"><h3>Aula antes de praticar</h3><p><b>Conceito central:</b> ${escapeAcademyHtml(lesson.content)}</p>${lesson.lesson&&lesson.lesson!==lesson.content?`<p><b>Explicação:</b> ${escapeAcademyHtml(lesson.lesson).replace(/\n/g,"<br>")}</p>`:""}${lesson.example?`<div class="box"><b>Exemplo trabalhado</b><p>${escapeAcademyHtml(lesson.example)}</p></div>`:""}${lesson.application?`<p><b>Como resolver:</b> ${escapeAcademyHtml(lesson.application)}</p>`:""}${lesson.check?`<details class="box"><summary>Revisão ativa antes das questões</summary><p>${escapeAcademyHtml(lesson.check)}</p><p><b>Resposta comentada:</b> ${escapeAcademyHtml(lesson.answer||"")}</p></details>`:""}<p class="mut">Fontes para aprofundar: ${lesson.sourceHtml||escapeAcademyHtml(lesson.reference||"Edital PCMG/FGV nº 04/2024.")}</p></section>`;
-  html+=officialPractice;
+  if(practice.length)html+=`<h3 id="academy-practice-questions">${hasOpenReview?"Atividade da aula":"Exercícios autorais"}</h3><p class="mut">Estes exercícios foram elaborados para estudo e não são questões oficiais da FGV. As questões oficiais associadas, quando houver, aparecem ao final.</p>`;
   glossaryDialogQuestions=shufflePracticeQuestions(practice);
   glossaryDialogQuestions.forEach((exercise,index)=>{
     html+=`<section class="study-exercise" id="glossaryExercise-${index}"><b>${exercise.type==="open"?"Recuperação ativa":"Questão "+(index+1)+"/"+practice.length}</b> <span class="tag">${escapeAcademyHtml(exercise.label||title)}</span><p>${escapeAcademyHtml(exercise.question)}</p>`;
@@ -21201,6 +21316,7 @@ function renderAcademyPracticeDialog(title,subject,lesson,practice,dialogId,body
     else exercise.options.forEach((option,optionIndex)=>{html+=`<button type="button" class="opt" onclick="answerGlossaryTagExercise(${index},${optionIndex})"><b>(${L[optionIndex]})</b><span>${escapeAcademyHtml(option)}</span></button>`});
     html+=`<div id="glossaryExerciseFeedback-${index}" aria-live="polite"></div><p class="mut">Fonte: ${escapeAcademyHtml(exercise.source||lesson?.reference||"Conteúdo didático do edital.")}</p></section>`
   });
+  html+=officialPractice;
   html+=`<div id="glossaryHistorySummary" aria-live="polite"></div>`;
   body.innerHTML=html;
   dialog.showModal()
