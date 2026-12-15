@@ -238,6 +238,54 @@ p{margin:.65em 0}
   .syllabus-topic{padding:11px}
   .home-plan-actions>*{width:100%}
 }
+.fgv-statement{margin:10px 0}
+.fgv-statement>p{margin:0 0 10px}
+.oc{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:10px}
+.oc>*{min-width:0}
+.oc-more,.fgv-statement{min-width:0;max-width:100%}
+.oc p{margin:0;line-height:1.6}
+.oc-core{padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--ac) 9%,var(--card));border:1px solid color-mix(in srgb,var(--ac) 30%,var(--bd))}
+.oc-block h4{margin:0 0 6px;font-size:.95rem}
+.oc-options{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.oc-options li{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);line-height:1.55}
+.oc-options li>b{min-width:1.4em;color:var(--ac)}
+.oc-options li.ok{border-color:var(--ok);background:var(--okb)}
+.oc-options li.bad{border-color:var(--er);background:var(--erb)}
+.oc-badge{display:inline-block;margin:0 8px 2px 0;padding:1px 8px;border-radius:99px;border:1px solid currentColor;font-size:.72rem;font-weight:700}
+.oc-options li.ok .oc-badge{color:var(--ok)}
+.oc-options li.bad .oc-badge{color:var(--er)}
+.oc-diagram{margin:0;padding:12px;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
+.oc-diagram figcaption{margin:0 0 10px;font-weight:700;font-size:.92rem}
+.oc-flow{list-style:none;margin:0;padding:0;display:grid;gap:6px;counter-reset:oc}
+.oc-flow li{position:relative;padding:9px 12px;border:1px solid color-mix(in srgb,var(--ac) 35%,var(--bd));border-radius:10px;background:color-mix(in srgb,var(--ac) 7%,var(--card));line-height:1.5}
+.oc-flow li:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-17px;transform:translateX(-50%);color:var(--ac);font-weight:700;line-height:1;background:var(--card);padding:0 4px}
+.oc-flow li:not(:last-child){margin-bottom:10px}
+.oc-scroll{overflow-x:auto}
+.oc-table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.45}
+.oc-table th,.oc-table td{border:1px solid var(--bd);padding:7px 9px;text-align:left;vertical-align:top}
+.oc-table thead th{background:color-mix(in srgb,var(--ac) 10%,var(--card))}
+.oc-table tbody th{font-weight:650}
+.oc-tip{padding:10px 12px;border-left:4px solid var(--mk);background:color-mix(in srgb,var(--mk) 10%,var(--card));border-radius:0 10px 10px 0}
+.oc-law{color:var(--mut);font-size:.88rem}
+.smart-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.smart-item{margin:0}
+.smart-atrasado{border-color:var(--er)}
+.smart-feito{opacity:.8}
+.smart-estado{display:inline-block}
+.smart-check{display:block;margin:6px 0}
+#smartForm fieldset{margin:14px 0;border:1px solid var(--bd);border-radius:12px;padding:10px 14px}
+#smartForm .row label{display:inline-flex;align-items:center;gap:6px}
+.smart-bar{display:inline-block;width:64px;height:8px;border-radius:99px;background:var(--bd);vertical-align:middle;overflow:hidden}
+.backup-arquivo{position:relative;display:inline-flex;align-items:center;padding:10px 16px;border:1px solid var(--bd);border-radius:10px;background:var(--card);cursor:pointer;font-weight:650}
+.backup-arquivo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.backup-arquivo:focus-within{outline:3px solid var(--ac);outline-offset:2px}
+#backupCard{margin-top:14px}
+.smart-bar>span{display:block;height:100%;background:var(--ac)}
+.smart-semanas{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.smart-semanas li{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.smart-semanas li>span:first-child{min-width:9.5em}
+.oc-more{margin-top:12px}
+.oc-more>summary{cursor:pointer;font-weight:700;color:var(--ac)}
 </style>
 </head>
 <body>
@@ -10281,7 +10329,7 @@ p{margin:.65em 0}
       "questions": [
         {
           "label": "HTTP e HTTPS",
-          "question": "Qual protocolo é utilizado na camada de aplicação para transferência de recursos da Web entre navegador e servidor?",
+          "question": "Qual protocolo é utilizado na camada de aplicação para transfer��ncia de recursos da Web entre navegador e servidor?",
           "options": [
             "HTTP, normalmente protegido por TLS quando se utiliza HTTPS.",
             "DHCP, cuja função principal é transferir páginas web.",
@@ -12399,7 +12447,7 @@ p{margin:.65em 0}
         "label": "Atuação da comissão",
         "question": "Uma comissão processante permanente recebe designação para conduzir procedimento disciplinar. Qual aspecto deve ser conferido antes dos atos de instrução?",
         "options": [
-          "Se sua designação, composição e atribuições correspondem às exigências legais aplicáveis ao caso.",
+          "Se sua designação, composição e atribui��ões correspondem às exigências legais aplicáveis ao caso.",
           "Se a comissão pode criar novas penalidades para o caso.",
           "Se todos os integrantes pertencem à unidade do acusado, como requisito universal.",
           "Se a defesa pode ser dispensada por decisão da comissão.",
@@ -12953,7 +13001,7 @@ p{margin:.65em 0}
         "options": [
           "Auxiliar o Chefe da PCMG no exercício de suas atribuições.",
           "Julgar originariamente todas as ações penais estaduais.",
-          "Substituir o Conselho Superior em todas as deliberações.",
+          "Substituir o Conselho Superior em todas as deliberaç��es.",
           "Dirigir exclusivamente a Academia de Polícia Civil.",
           "Exercer controle externo da atividade policial."
         ],
@@ -15846,6 +15894,15 @@ p{margin:.65em 0}
 <script src="./curriculum-topics.js"></script>
 <script src="./study-modules.js"></script>
 <script src="./profiles.js"></script>
+<script src="./part-1.js"></script>
+<script src="./part-2.js"></script>
+<script src="./part-3.js"></script>
+<script src="./part-4.js"></script>
+<script src="./render.js"></script>
+<script src="./smart-schedule.js"></script>
+<script src="./backup.js"></script>
+<script src="./smart-schedule-ui.js"></script>
+<script src="./backup-ui.js"></script>
 <script>
 const K="EBBDCCABEBCBAEDBDBDDBBBBCDBDCAABCDAEECDBBACDEAEACEDEEACCCBCACDACEBEECA";
 const S=[[1,10,"Língua Portuguesa"],[11,16,"Raciocínio Lógico-Matemático"],[17,24,"Informática Básica"],[25,30,"Lei Orgânica da PCMG"],[31,36,"Direito Administrativo"],[37,42,"Direito Constitucional"],[43,47,"Direito Penal"],[48,52,"Direito Processual Penal"],[53,56,"Legislação Penal Extravagante"],[57,60,"Direitos Humanos"],[61,65,"Medicina Legal"],[66,70,"Criminologia"]];
@@ -16258,7 +16315,7 @@ const GLOSSARY_LESSONS=[
   {area:"Criminologia",term:"Prevenção primária, secundária e terciária",aliases:["níveis de prevenção","prevenção criminal","reincidência"],definition:"Classificação didática das estratégias preventivas conforme público, momento e foco da intervenção.",lesson:"Primária atua amplamente sobre condições sociais; secundária concentra medidas em grupos ou contextos de risco; terciária dirige-se a pessoas que já praticaram delitos, buscando reduzir reincidência e apoiar reintegração. É ferramenta analítica, não regra jurídica rígida.",example:"Educação comunitária é ação primária; intervenção focalizada em área de risco, secundária; reinserção de egressos, terciária.",application:"Pergunte «para quem e em que momento a política atua?». Isso evita trocar prevenção geral por ação voltada à reincidência.",reference:"Criminologia — prevenção criminal; prova PCMG/FGV, Q69."},
   {area:"Língua Portuguesa",term:"Regência verbal e nominal",aliases:["regência","verbo exige preposição","preposição exigida"],definition:"Regência é a relação entre uma palavra e os termos que a completam, incluindo a preposição exigida por verbos e nomes.",lesson:"Descubra qual complemento a palavra pede e qual preposição o liga. A regência pode mudar o sentido: «assistir ao filme» (ver) e «assistir o paciente» (prestar assistência) têm construções diferentes. Regência também é uma das etapas para decidir se existe crase.",example:"«A equipe obedeceu à determinação»: obedecer pede a preposição a; «determinação» aceita o artigo a, formando à.",application:"Pergunte «quem obedece, obedece a quê?» e confirme a construção na norma-padrão cobrada. Não escolha preposição apenas pelo som.",reference:"Língua Portuguesa — sintaxe de regência e emprego da crase."},
   {area:"Língua Portuguesa",term:"Coesão, conectivos e referência",aliases:["coesão textual","conectivos","pronome retoma","referência textual"],definition:"Coesão é a ligação entre partes do texto por pronomes, conectivos, repetições controladas e substituições vocabulares.",lesson:"Para interpretar um pronome, procure o antecedente compatível em sentido e número. Para entender um conectivo, identifique a relação lógica: causa, consequência, oposição, condição ou conclusão. Uma troca de conectivo pode mudar o argumento mesmo que as frases isoladas continuem corretas.",example:"«O relatório foi revisado, portanto foi publicado» indica consequência. Trocar «portanto» por «embora» cria relação de concessão e altera a lógica.",application:"Acompanhe a quem cada pronome se refere e o que cada conectivo acrescenta; isso ajuda a resolver questões de compreensão e reescrita.",reference:"Língua Portuguesa — coesão, coerência, conectivos e referenciação."},
-  {area:"Raciocínio Lógico-Matemático",term:"Proposição e conectivos lógicos",aliases:["proposição lógica","negação","conjunção","disjunção","condicional"],definition:"Proposição é uma frase declarativa que pode ser classificada como verdadeira ou falsa. Conectivos combinam proposições e determinam o valor lógico da frase composta.",lesson:"«E» (conjunção) só é verdadeira quando ambas as partes são verdadeiras; «ou» inclusivo é falso apenas quando ambas são falsas; «se P, então Q» só é falso quando P é verdadeiro e Q é falso. Negar uma frase exige negar a estrutura inteira, não trocar uma palavra ao acaso.",example:"A negação de «P e Q» é «não P ou não Q». A negação de «todos foram» é «alguém não foi», e não «ninguém foi».",application:"Identifique o conectivo antes de avaliar alternativas e use tabela-verdade quando a frase tiver mais de uma operação.",reference:"Raciocínio Lógico-Matemático — lógica proposicional."},
+  {area:"Raciocínio Lógico-Matemático",term:"Proposição e conectivos lógicos",aliases:["proposição lógica","negação","conjunção","disjunção","condicional"],definition:"Proposição é uma frase declarativa que pode ser classificada como verdadeira ou falsa. Conectivos combinam proposições e determinam o valor lógico da frase composta.",lesson:"«E» (conjunção) só é verdadeira quando ambas as partes são verdadeiras; ��ou» inclusivo é falso apenas quando ambas são falsas; «se P, então Q» só é falso quando P é verdadeiro e Q é falso. Negar uma frase exige negar a estrutura inteira, não trocar uma palavra ao acaso.",example:"A negação de «P e Q» é «não P ou não Q». A negação de «todos foram» é «alguém não foi», e não «ninguém foi».",application:"Identifique o conectivo antes de avaliar alternativas e use tabela-verdade quando a frase tiver mais de uma operação.",reference:"Raciocínio Lógico-Matemático — lógica proposicional."},
   {area:"Raciocínio Lógico-Matemático",term:"Média, mediana e moda",aliases:["estatística descritiva","valor central","média aritmética"],definition:"São medidas de resumo: média divide a soma pelo número de dados; mediana é o valor central após ordenar; moda é o valor mais frequente.",lesson:"A média é sensível a valores extremos. A mediana depende da posição dos dados ordenados: com quantidade ímpar, é o central; com quantidade par, é a média dos dois centrais. A moda identifica maior frequência e pode não existir uma única moda.",example:"Nos dados 2, 4, 8, 10, a mediana é (4+8)/2=6; a média é 24/4=6. Se entrar um valor 100, a média muda muito mais que a mediana.",application:"Ordene antes de localizar mediana e não confunda soma total com frequência. Na prova PCMG/FGV, a mediana foi cobrada com valor oculto (Q16).",reference:"Raciocínio Lógico-Matemático — estatística; prova PCMG/FGV, Q16."},
   {area:"Informática Básica",term:"Vírus, worm, cavalo de Troia e ransomware",aliases:["malware","worm","trojan","cavalo de troia","vírus de computador"],definition:"Malware é a categoria geral de software malicioso. Vírus costuma se anexar a arquivo/programa; worm pode se replicar e se espalhar; cavalo de Troia se disfarça de software legítimo; ransomware busca bloquear ou cifrar dados para extorsão.",lesson:"Classifique pelo comportamento, não pelo dano genérico. Um arquivo que se replica pela rede sugere worm; um instalador que promete uma função legítima e executa outra é cavalo de Troia. Um mesmo incidente pode envolver mais de uma técnica.",example:"Um «jogo grátis» que a pessoa instala e que abre acesso não autorizado lembra cavalo de Troia; se o código depois se propaga sozinho, há comportamento de worm.",application:"A prova pode trocar as características entre categorias. Leia o mecanismo de propagação e a forma de instalação descritos.",reference:"Informática Básica — segurança da informação e tipos de malware; prova PCMG/FGV, Q21."},
   {area:"Informática Básica",term:"Fórmulas e referências de células",aliases:["excel","calc","referência absoluta","referência relativa","planilha eletrônica"],definition:"Em planilhas, fórmulas calculam valores a partir de células. Referências relativas se ajustam ao copiar; absolutas permanecem fixas com cifrões; mistas fixam linha ou coluna.",lesson:"Uma referência A1 muda conforme a fórmula é copiada. $A$1 fixa coluna e linha; $A1 fixa coluna; A$1 fixa linha. Verifique a direção e a quantidade de células deslocadas antes de recalcular.",example:"Se a fórmula =A1*$B$1 for copiada uma linha abaixo, vira =A2*$B$1: A1 mudou, mas a referência absoluta $B$1 permaneceu.",application:"As questões de planilha costumam testar o resultado após copiar fórmula, filtros ou referências. Acompanhe cada endereço célula por célula.",reference:"Informática Básica — planilhas e referências; questões de informática PCAM/FGV, 2021, e PCERJ/FGV, 2021."},
@@ -16612,7 +16669,7 @@ const PCMG_TOPIC_LESSONS_BY_CODE={
   "2:3.7.1":{id:"topic-informatica-ameacas",title:"Malware, phishing e ameaças digitais",
     content:"Malware é software malicioso; phishing é uma tentativa de enganar a pessoa para obter dados ou induzir uma ação. Eles podem aparecer juntos, mas phishing não exige instalação de malware e nem todo malware depende de uma mensagem falsa.",
     lesson:"1. Vírus associa-se a um arquivo ou programa hospedeiro e pode se propagar quando ele é executado; worm se replica e se propaga por redes explorando meios disponíveis, sem precisar se anexar a um programa hospedeiro. Ambos podem causar danos.\n2. Cavalo de Troia aparenta ter uma função legítima para induzir sua instalação ou execução; não é definido por autorreplicação. Ransomware pode bloquear sistemas ou criptografar dados para exigir pagamento; cópias de segurança testadas e isoladas ajudam na recuperação, mas não garantem que dados não tenham sido expostos.\n3. Spyware coleta informações sem autorização adequada. Spam é envio de mensagens não solicitadas, geralmente em massa; pode conter golpe, mas spam e phishing não são sinônimos.\n4. Phishing: um contato se passa por instituição ou usa outra isca para levar a vítima a fornecer senha, clicar ou instalar algo. Pharming envolve direcionar a vítima a um destino fraudulento, por exemplo por manipulação de resolução de nomes; não depende necessariamente de clicar em uma mensagem.\n5. Procedimento: desconfie de urgência, ameaça e pedidos de senha; não use o link recebido para conferir a mensagem. Abra o endereço ou aplicativo oficial conhecido e confirme por canal independente. HTTPS protege a conexão com o domínio acessado, mas não prova que o site pertence à instituição alegada.",
-    example:"Uma mensagem avisa que a conta será bloqueada e pede a senha em um link. Trate como possível phishing: acesse o serviço por canal conhecido e informe o incidente segundo as orientações da instituição.",
+    example:"Uma mensagem avisa que a conta será bloqueada e pede a senha em um link. Trate como poss��vel phishing: acesse o serviço por canal conhecido e informe o incidente segundo as orientações da instituição.",
     check:"Uma página com cadeado HTTPS prova que o endereço é legítimo? Uma mensagem de phishing precisa instalar vírus para ser phishing?",
     answer:"Não. HTTPS, sozinho, não confirma que o domínio pertence à instituição alegada. Phishing também pode apenas tentar obter dados, sem instalar vírus.",
     application:"Identifique o meio, a ação pretendida e a ameaça: programa malicioso, mensagem não solicitada, engano para obter dados ou desvio para página fraudulenta. Não generalize uma medida como proteção absoluta.",
@@ -16773,7 +16830,7 @@ const PCMG_ORGANIC_LAW_TOPIC_LESSONS={
    application:"Ao responder, identifique primeiro se a tag trata do objeto, da instituição, dos princípios ou da competência. Depois localize o artigo correspondente na LC nº 129/2013 atualizada; não use a Lei nº 5.406/1969 como substituta desta lei orgânica.",
    reference:"LC Estadual nº 129/2013, arts. 1º–14, texto atualizado da ALMG: https://www.almg.gov.br/legislacao-mineira/texto/LCP/129/2013/atualizado",
    practiceQuestions:[
-     {label:"Arts. 1º–2º — objeto e identidade institucional",question:"Qual alternativa combina corretamente o objeto da LC nº 129/2013 e a natureza institucional da PCMG?",options:["A lei organiza a PCMG, define sua competência e o regime jurídico das carreiras; a PCMG é órgão autônomo e essencial à segurança pública e à justiça.","A lei disciplina apenas o processo penal federal; a PCMG é órgão subordinado ao Judiciário.","A lei organiza todas as polícias civis do país; a PCMG é entidade privada.","A lei trata somente de transgressões disciplinares; a PCMG exerce competência militar."],answer:0,explanation:"O art. 1º delimita o objeto à organização e competência da PCMG e ao regime jurídico de suas carreiras. O art. 2º caracteriza a instituição como órgão autônomo e essencial à segurança pública, à realização da justiça e à defesa das instituições democráticas."},
+     {label:"Arts. 1º–2º — objeto e identidade institucional",question:"Qual alternativa combina corretamente o objeto da LC n�� 129/2013 e a natureza institucional da PCMG?",options:["A lei organiza a PCMG, define sua competência e o regime jurídico das carreiras; a PCMG é órgão autônomo e essencial à segurança pública e à justiça.","A lei disciplina apenas o processo penal federal; a PCMG é órgão subordinado ao Judiciário.","A lei organiza todas as polícias civis do país; a PCMG é entidade privada.","A lei trata somente de transgressões disciplinares; a PCMG exerce competência militar."],answer:0,explanation:"O art. 1º delimita o objeto à organização e competência da PCMG e ao regime jurídico de suas carreiras. O art. 2º caracteriza a instituição como órgão autônomo e essencial à segurança pública, à realização da justiça e à defesa das instituições democráticas."},
      {label:"Arts. 3º–4º — princípios institucionais e investigativos",question:"Qual distinção entre os arts. 3º e 4º da LC nº 129/2013 está correta?",options:["O art. 3º traz princípios e diretrizes da atuação institucional; o art. 4º trata de princípios próprios da investigação criminal e da polícia judiciária.","O art. 3º define penas disciplinares; o art. 4º organiza as carreiras.","O art. 3º trata da competência federal; o art. 4º disciplina aposentadoria.","Os dois artigos autorizam a PCMG a afastar garantias constitucionais."],answer:0,explanation:"O art. 3º inclui diretrizes como promoção dos direitos humanos, interação comunitária, mediação, uso proporcional da força, atendimento e controle. O art. 4º orienta especificamente investigação e polícia judiciária, incluindo finalidade pública, proporcionalidade, oficialidade, sigilo e imparcialidade."},
      {label:"Art. 14 — competência",question:"De acordo com o art. 14 da LC nº 129/2013, a atribuição geral da PCMG abrange funções de polícia judiciária e apuração, em Minas Gerais, de infrações penais e atos infracionais, ressalvada a competência da União e exceto:",options:["As infrações penais militares.","As infrações patrimoniais.","As infrações que dependam de perícia.","As infrações praticadas por mais de uma pessoa."],answer:0,explanation:"O art. 14 fixa o âmbito territorial estadual, ressalva a competência da União e exclui expressamente as infrações penais militares da atribuição geral descrita."}
    ]
@@ -17452,7 +17509,7 @@ const PCMG_ADMINISTRATIVE_TOPIC_LESSONS={
    answer:"A entidade possui personalidade jurídica própria; o órgão é unidade de competências dentro de uma pessoa jurídica.",
    reference:"Constituição Federal, arts. 37, XIX e XX; Decreto-Lei nº 200/1967; Edital PCMG/FGV nº 04/2024, item 1.1.1.2.",
    practiceQuestions:[
-     {label:"Órgão e entidade",question:"Qual afirmação distingue órgão de entidade administrativa?",options:["Entidade possui personalidade jurídica própria; órgão é centro de competências sem personalidade própria.","Órgão sempre tem personalidade jurídica e entidade nunca tem.","Ambos são necessariamente pessoas políticas.","A distinção depende apenas do nome."],answer:0,explanation:"Órgãos integram uma pessoa jurídica; entidades da Administração indireta têm personalidade própria."},
+     {label:"Órgão e entidade",question:"Qual afirmação distingue órgão de entidade administrativa?",options:["Entidade possui personalidade jurídica própria; órgão é centro de competências sem personalidade própria.","Órgão sempre tem personalidade jurídica e entidade nunca tem.","Ambos são necessariamente pessoas políticas.","A distinção depende apenas do nome."],answer:0,explanation:"��rgãos integram uma pessoa jurídica; entidades da Administração indireta têm personalidade própria."},
      {label:"Desconcentração",question:"A criação de departamentos dentro de uma secretaria, mantendo a mesma pessoa jurídica, é exemplo de:",options:["Desconcentração.","Descentralização por outorga.","Privatização.","Delegação legislativa."],answer:0,explanation:"Desconcentração distribui competências internamente; descentralização envolve outra pessoa ou entidade."},
      {label:"Administração indireta",question:"Qual é entidade da Administração indireta?",options:["Autarquia.","Secretaria estadual.","Gabinete de prefeito.","Departamento de um ministério."],answer:0,explanation:"Autarquia tem personalidade jurídica própria e compõe a Administração indireta."}
    ]
@@ -18557,7 +18614,7 @@ const PCMG_CRIME_CLASSIFICATION_LESSONS={
     answer:"Não. O art. 155 do CPP veda fundamentar a decisão exclusivamente nos elementos informativos da investigação, exceto provas cautelares, não repetíveis e antecipadas, observadas as garantias processuais."
   },
   "5.5.10":{
-    content:"O art. 5º do CPP prevê formas de instauração do inquérito. Em crime de ação pública incondicionada, pode haver instauração de ofício ou por requisição/requerimento nos termos legais; no flagrante, a apuração se inicia com o auto. Nos crimes de ação pública condicionada, o § 4º exige representação para iniciar o inquérito. Nos crimes de ação privada, o § 5º condiciona a instauração a requerimento de quem tenha legitimidade.",
+    content:"O art. 5º do CPP prevê formas de instauração do inquérito. Em crime de ação pública incondicionada, pode haver instauração de ofício ou por requisição/requerimento nos termos legais; no flagrante, a apuração se inicia com o auto. Nos crimes de ação pública condicionada, o § 4º exige representação para iniciar o inqu��rito. Nos crimes de ação privada, o § 5º condiciona a instauração a requerimento de quem tenha legitimidade.",
     application:"Antes de instaurar, classifique a ação penal e verifique condição de procedibilidade. Distingua requisição, requerimento e representação; a forma de início não altera a titularidade da ação nem autoriza ignorar os requisitos legais.",
     example:"Notícia de crime incondicionado pode levar à instauração de ofício. Se a ação depende de representação, a autoridade deve observar o art. 5º, § 4º, do CPP; em ação privada, aplica-se o § 5º.",
     check:"A autoridade pode instaurar de ofício inquérito de crime cuja ação pública depende de representação?",
@@ -19569,7 +19626,7 @@ function openProfileSelector(){
     ${first?`<p><b>Importante:</b> o primeiro perfil escolhido neste navegador ficará com todo o histórico e progresso já existentes. Selecione a pessoa que os utilizava; os demais perfis começarão vazios.</p>`:""}
     <p class="mut">Os perfis ficam somente neste navegador e aparelho, não sincronizam e não têm senha. Outras pessoas que usam este navegador podem acessá-los; limpar os dados do navegador pode apagar o progresso.</p>
     ${profiles.map((profile,index)=>`<div class="card"><label for="profile-name-${profile.id}">Perfil ${index+1} · nome</label> <input id="profile-name-${profile.id}" maxlength="40" value="${escapeAcademyHtml(profile.name)}"> <button class="p" onclick="selectStudyProfile('${profile.id}')">Estudar com o perfil ${index+1}</button></div>`).join("")}
-    <p id="profile-error" role="alert"></p></section>`;
+    <p id="profile-error" role="alert"></p></section>${typeof backupCardHtml==="function"?backupCardHtml():""}`;
   window.scrollTo(0,0)
 }
 function selectStudyProfile(id){
@@ -19590,7 +19647,7 @@ function recordExamHistory(indices=st?.ids){
   const source=st.title||(st.quick?"Treino rápido — matérias diferenciais":"Simulado PCMG");
   recordStudyAnswers(indices.map(index=>{
     const neutral=AN.includes(index),answered=neutral||st.a[index]>=0;
-    return {sessionId:st.historyId,subjectIndex:S.findIndex(row=>row[2]===sub(index+1)),topic:topicOf(index),exerciseId:`pcmg-${index}`,source,answered,correct:neutral||st.a[index]===L.indexOf(K[index]),neutral}
+    return {sessionId:st.historyId,subjectIndex:S.findIndex(row=>row[2]===sub(index+1)),topic:topicOf(index),exerciseId:`pcmg-${index}`,source,answered,correct:neutral||st.a[index]===L.indexOf(K[index]),neutral,chosen:st.a[index]>=0?L[st.a[index]]:null}
   }))
 }
 function loadStudyHistory(){
@@ -19613,7 +19670,8 @@ function recordStudyAnswers(entries){
     const id=`${sessionId}|${entry.subjectIndex}|${exerciseId}`;
     if(history.answers.some(item=>item.id===id))continue;
     const event={id,sessionId,subjectIndex:entry.subjectIndex,subjectName,topic:String(entry.topic||"").slice(0,240),exerciseId,source:String(entry.source||"Treino").slice(0,120),answered:entry.answered!==false,correct:entry.correct===true,neutral:entry.neutral===true,answeredAt:Number.isFinite(entry.answeredAt)?entry.answeredAt:now};
-    history.answers.push(event);changed=true
+    history.answers.push(event);changed=true;
+    if(typeof smartRecordAttempt==="function")smartRecordAttempt(event,entry)
   }
   if(!changed)return;
   const trimmed=history.answers.length>MAX_STUDY_HISTORY;
@@ -19727,6 +19785,7 @@ function openStudyHistory(){
   const recent=history.sessions.slice(0,12).map(session=>`<tr><td>${new Date(session.startedAt).toLocaleString("pt-BR",{dateStyle:"short",timeStyle:"short"})}</td><td>${escapeAcademyHtml(session.source)}</td><td>${session.correct}/${session.answered}${session.blanks?` · ${session.blanks} em branco`:""}</td><td>${escapeAcademyHtml([...session.subjects].join(", "))}</td></tr>`).join("");
   $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button><button onclick="openProfileSelector()">Trocar perfil</button></div><h1>Meu histórico de estudos</h1><p>Perfil: <b>${escapeAcademyHtml(studyProfiles.current().name)}</b></p><p class="mut">Resultados deste perfil, registrados neste navegador e neste aparelho; eles não são enviados nem sincronizados.</p>${studyHistoryWarning?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(studyHistoryWarning)}</p>`:""}
   <div class="history-summary-grid"><div class="history-stat"><b>${evaluated.length}</b><span>questões avaliadas</span></div><div class="history-stat"><b>${correct}/${evaluated.length}</b><span>acertos acumulados</span></div><div class="history-stat"><b>${evaluated.length?Math.round(correct/evaluated.length*100):0}%</b><span>aproveitamento avaliável</span></div><div class="history-stat"><b>${history.sessions.length}</b><span>treinos registrados</span></div></div>
+  ${typeof smartPerformanceHtml==="function"?smartPerformanceHtml():""}
   <section class="card"><h2>Revisões espaçadas · sua próxima ação</h2><p class="mut">A fila usa treinos completos das tags registrados neste navegador. Depois do primeiro treino, sugere revisão em 1 dia; acertos nas revisões devidas ampliam o intervalo para 3, 7, 14 e 30 dias. Um erro volta a sugerir 1 dia. São intervalos práticos, não uma fórmula comprovadamente ideal para todos.</p>${studyReviewHtml(history.answers)}</section>
   <section class="card"><h2>Como fixar melhor</h2><div class="history-flow"><div class="history-flow-step"><b>1 · Recorde</b><span class="mut">Antes de consultar, explique a regra com suas palavras ou responda à pergunta de revisão.</span></div><div class="history-flow-step"><b>2 · Pratique e corrija</b><span class="mut">Resolva sem consulta e confira o comentário, especialmente o motivo de cada erro.</span></div><div class="history-flow-step"><b>3 · Retorne depois</b><span class="mut">Use a fila para rever em dias diferentes; alterne assuntos já estudados e faça questões novas.</span></div></div><p class="mut">Pesquisas apoiam a prática de recuperação e a distribuição do estudo ao longo do tempo, mas os resultados variam conforme o conteúdo e o contexto. Leia a <a href="https://doi.org/10.1007/s10459-023-10274-3" target="_blank" rel="noopener noreferrer">revisão sistemática sobre recuperação e estudo distribuído</a> e a <a href="https://doi.org/10.1007/s10648-026-10225-5" target="_blank" rel="noopener noreferrer">meta-análise em salas de aula</a>.</p></section>
   <section class="card"><h2>Seu mapa de desempenho</h2><p class="mut">A barra representa acertos entre questões respondidas e avaliáveis. Brancas e questões anuladas não reduzem o percentual; a amostra aparece junto para dar contexto.</p>${studyHistoryDiagramHtml(priorities)}${history.bySubject.size?`<p class="history-disclaimer"><b>Prioridade sugerida:</b> ${escapeAcademyHtml(bestFocus)}. O plano combina seu aproveitamento com o peso da matéria no edital; com poucas respostas, trate como indicação inicial.</p>`:`<div class="history-empty"><b>Seu histórico começa no próximo exercício.</b><p>Responda questões do simulado, da Faculdade, do Glossário ou dos treinos. O app guarda acertos, erros e matéria apenas neste navegador.</p><button class="p" onclick="openSubjectLessons()">Começar uma aula</button></div>`}<details><summary>Ver desempenho detalhado por matéria</summary><div class="history-table-wrap"><table><thead><tr><th>Matéria e tópico a revisar</th><th>Acertos avaliáveis/total</th><th>Aproveitamento</th><th>Anuladas</th><th>Último treino</th></tr></thead><tbody>${table}</tbody></table></div></details></section>
@@ -19764,6 +19823,7 @@ function saveAcademyTopic(subject,code,done){
   if(done)progress[key]=true;else delete progress[key];
   try{localStorage.setItem(profileStorageKey(ACADEMY_PROGRESS_KEY),JSON.stringify(progress));academyProgressWarning=""}
   catch(e){academyProgressWarning="Não foi possível salvar o progresso dos tópicos neste navegador."}
+  if(typeof smartLessonToggled==="function")smartLessonToggled(subject,code,done);
   renderSubjectLessons(subject);
   document.querySelectorAll("#subjectLessonContent .academy-lesson").forEach((lesson,index)=>lesson.open=openLessons.includes(index));
   const coverage=$("syllabusCoverage");if(coverage)coverage.open=coverageOpen;
@@ -20018,7 +20078,8 @@ function startDiferenciais(){
 }
 function dateValue(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
 function dateFromValue(s){const p=s.split("-").map(Number);return new Date(p[0],p[1]-1,p[2])}
-function openPlanner(){
+function openPlanner(classic){
+  if(classic!==true&&typeof openSmartSchedule==="function"){openSmartSchedule();return}
   clearInterval(tick);
   const exam=new Date();exam.setHours(0,0,0,0);exam.setDate(exam.getDate()+90);
   const settings=savedPlanSettings(),savedDate=/^\d{4}-\d{2}-\d{2}$/.test(settings.examDate||"")?settings.examDate:dateValue(exam),savedHours=Number(settings.hours)>=1&&Number(settings.hours)<=12?Number(settings.hours):3;
@@ -20374,7 +20435,7 @@ function answerAcademyExercise(id,answer,sessionId,subjectIndex){
   const unit=academyLessonUnits(subjectIndex).find(item=>item.id===id),exercise=unit?.exercise,feedback=$(`academy-exercise-${id}`);
   if(!exercise||!feedback||feedback.dataset.answered==="true"||!Number.isInteger(answer)||answer<0||answer>=exercise.options.length)return;
   const correct=answer===exercise.answer;
-  recordStudyAnswers([{sessionId,subjectIndex,topic:unit.title,exerciseId:`academy-${id}`,source:"Faculdade do Concurso",answered:true,correct}]);
+  recordStudyAnswers([{sessionId,subjectIndex,topic:unit.title,exerciseId:`academy-${id}`,source:"Faculdade do Concurso",answered:true,correct,chosen:L[answer]}]);
   feedback.dataset.answered="true";
   feedback.parentElement?.querySelectorAll("button.opt").forEach(button=>{button.disabled=true});
   feedback.className=`law-feedback ${correct?"law-correct":"law-wrong"}`;
@@ -20575,12 +20636,12 @@ function home(){
   <h3>Primeiras prioridades</h3>
   <p class="mut">Ordem sugerida pelo peso e pelos temas do edital PCMG/FGV 04/2024; não é previsão da próxima prova.</p>
   <div class="priority-grid">
-    <article class="priority-card"><span class="tag">01 · Português</span><b>Interpretação</b><p>Separe o que o texto afirma do que pode ser inferido.</p><button onclick="openReviewTopic(0,'1.1')">Abrir aula e exercícios</button></article>
-    <article class="priority-card"><span class="tag">02 · Português</span><b>Coesão e coerência</b><p>Relacione conectivos, referências e sentido.</p><button onclick="openReviewTopic(0,'1.1.2')">Abrir aula e exercícios</button></article>
-    <article class="priority-card"><span class="tag">03 · Informática</span><b>Segurança digital</b><p>Diferencie phishing, malware e outras ameaças.</p><button onclick="openReviewTopic(2,'3.7.1')">Abrir aula e exercícios</button></article>
-    <article class="priority-card"><span class="tag">04 · Lei Orgânica</span><b>Disposições gerais</b><p>Conheça a PCMG e as competências previstas.</p><button onclick="openReviewTopic(3,'4.2.1')">Abrir aula e exercícios</button></article>
-    <article class="priority-card"><span class="tag">05 · Medicina Legal</span><b>Perícias</b><p>Entenda a função da prova pericial.</p><button onclick="openReviewTopic(10,'7.1')">Abrir aula e exercícios</button></article>
-    <article class="priority-card"><span class="tag">06 · Criminologia</span><b>Conceito e objeto</b><p>Distinga crime, vítima, criminoso e controle social.</p><button onclick="openReviewTopic(11,'8.1')">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">01 · Português</span><b>Interpretação</b><p>Separe o que o texto afirma do que pode ser inferido.</p><button onclick="openReviewTopic(0,'1.1')" aria-label="Abrir aula e exercícios: Interpretação">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">02 · Português</span><b>Coesão e coerência</b><p>Relacione conectivos, referências e sentido.</p><button onclick="openReviewTopic(0,'1.1.2')" aria-label="Abrir aula e exercícios: Coesão e coerência">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">03 · Informática</span><b>Segurança digital</b><p>Diferencie phishing, malware e outras ameaças.</p><button onclick="openReviewTopic(2,'3.7.1')" aria-label="Abrir aula e exercícios: Segurança digital">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">04 · Lei Orgânica</span><b>Disposições gerais</b><p>Conheça a PCMG e as competências previstas.</p><button onclick="openReviewTopic(3,'4.2.1')" aria-label="Abrir aula e exercícios: Disposições gerais">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">05 · Medicina Legal</span><b>Perícias</b><p>Entenda a função da prova pericial.</p><button onclick="openReviewTopic(10,'7.1')" aria-label="Abrir aula e exercícios: Perícias">Abrir aula e exercícios</button></article>
+    <article class="priority-card"><span class="tag">06 · Criminologia</span><b>Conceito e objeto</b><p>Distinga crime, vítima, criminoso e controle social.</p><button onclick="openReviewTopic(11,'8.1')" aria-label="Abrir aula e exercícios: Conceito e objeto">Abrir aula e exercícios</button></article>
   </div>
   <p>Em cada tópico, siga <b>aula → recordação sem consulta → exercícios → correção → revisão</b>. Alterne as prioridades com Direito, Raciocínio Lógico e Direitos Humanos desde a primeira semana.</p>
   <div class="row home-plan-actions"><button class="p" onclick="openReviewTopic(0,'1.1')">Começar pela primeira aula</button><button onclick="openSubjectLessons(0)">Continuar na Faculdade</button><button onclick="openStudyHistory()">Ver revisões e desempenho</button></div>
@@ -21126,7 +21187,7 @@ const FGV_TAG_QUESTIONS={
   "0:1.1.2":[{exam:"pcmg2025",number:1,answer:"E"}],
   "0:1.1.3":[{exam:"pcmg2025",number:9,answer:"E"}],
   "0:1.2.1":[{exam:"pcmg2025",number:5,answer:"C"},{exam:"pcmg2025",number:10,answer:"B"}],
-  "0:1.2.2":[{exam:"pcmg2025",number:4,answer:"D"}],
+  "0:1.2.2":[{exam:"pcmg2025",number:4,answer:"D"},{exam:"pcmg2025",number:7,answer:"A"}],
   "0:1.2.3":[{exam:"pcmg2025",number:2,answer:"B"},{exam:"pcmg2025",number:8,answer:"B"}],
   "1:2.3":[{exam:"pcmg2025",number:11,answer:"C"}],
   "1:2.4":[{exam:"pcmg2025",number:14,answer:"E"}],
@@ -21175,6 +21236,7 @@ const FGV_TAG_QUESTIONS={
   "9:6.4":[{exam:"pcmg2025",number:60,answer:"A"}],
   "10:7.1":[{exam:"pcmg2025",number:61,answer:"C"}],
   "10:7.2.1":[{exam:"pcmg2025",number:63,answer:"A"}],
+  "10:7.3.2":[{exam:"pcmg2025",number:64,answer:"C"}],
   "10:7.4.1":[{exam:"pcmg2025",number:65,answer:"E"}],
   "11:8.2":[{exam:"pcmg2025",number:67,answer:"E"}],
   "11:8.13":[{exam:"pcmg2025",number:66,answer:"B"}],
@@ -21184,24 +21246,49 @@ const FGV_TAG_QUESTIONS={
 function glossaryOfficialQuestions(subject,code){
   return FGV_TAG_QUESTIONS[`${subject}:${code}`]||[]
 }
+function officialQuestionItem(question){
+  if(question.exam!=="pcmg2025"||typeof Q==="undefined")return null;
+  const item=Q[question.number-1];
+  return Array.isArray(item)&&item.length>=6?item:null
+}
+function officialCommentaryHtml(question,chosen){
+  if(question.exam!=="pcmg2025"||typeof PCMG_OFFICIAL_COMMENTARY_HTML!=="function")return "";
+  return PCMG_OFFICIAL_COMMENTARY_HTML(question.number,question.answer||"",chosen)
+}
+function officialCommentaryDetails(question,chosen){
+  const html=officialCommentaryHtml(question,chosen);
+  return html?`<details class="oc-more"><summary>Ver explicação completa</summary>${html}</details>`:""
+}
 function glossaryOfficialQuestionsHtml(subject,topic){
   const codes=Array.isArray(topic.officialQuestionCodes)?topic.officialQuestionCodes:[topic.code];
   const refs=Array.isArray(topic.officialQuestionRefs)?new Set(topic.officialQuestionRefs.map(ref=>`${ref.exam}:${ref.number}`)):null;
   const questions=codes.flatMap(code=>glossaryOfficialQuestions(subject,code).map((question,index)=>({code,index,question}))).filter(({question})=>!refs||refs.has(`${question.exam}:${question.number}`));
   if(!questions.length)return `<section class="card"><h3>Questões oficiais · FGV</h3><p class="mut">Ainda não há questão oficial conferida para esta tag. Quando disponíveis, exercícios autorais aparecem abaixo.</p></section>`;
   return `<section class="card"><h3>Questões oficiais · FGV</h3><p class="mut">Abra o caderno indicado, localize a questão e marque aqui a alternativa do mesmo tipo de prova. A correção usa o gabarito cadastrado no aplicativo; confira o gabarito definitivo no link. Questões antigas podem refletir a legislação vigente na data da prova.</p>${questions.map(({code,index,question},cardIndex)=>{
-    const exam=FGV_TAG_EXAMS[question.exam],paper=exam.paper+(question.page?`#page=${question.page}`:"");
-    return `<article class="box" id="fgvTagExercise-${cardIndex}"><b>${escapeAcademyHtml(exam.name)} · questão ${question.number}</b><div class="row"><a href="${paper}" target="_blank" rel="noopener noreferrer">Abrir questão no caderno oficial</a><a href="${exam.key}" target="_blank" rel="noopener noreferrer">Consultar gabarito oficial</a></div>${question.neutral?`<p class="mut">Questão anulada: disponível para consulta, sem correção por alternativa nem registro de acerto ou erro.</p>`:`<p class="mut">Após resolver no caderno, escolha sua resposta:</p><div class="row" role="group" aria-label="Resposta da questão FGV ${question.number}">${Array.from(L,(letter,option)=>`<button type="button" onclick="answerGlossaryOfficialQuestion(${subject},'${code}',${index},${option},${cardIndex})">${letter}</button>`).join("")}</div><div id="fgvTagFeedback-${cardIndex}" aria-live="polite"></div>`}</article>`
+    const exam=FGV_TAG_EXAMS[question.exam],paper=exam.paper+(question.page?`#page=${question.page}`:""),item=officialQuestionItem(question);
+    const links=`<div class="row"><a href="${paper}" target="_blank" rel="noopener noreferrer">Abrir questão no caderno oficial</a><a href="${exam.key}" target="_blank" rel="noopener noreferrer">Consultar gabarito oficial</a></div>`;
+    const statement=item?`<div class="fgv-statement"><p>${item[0]}</p></div>`:"";
+    const answerControls=item
+      ?`<div role="group" aria-label="Alternativas da questão FGV ${question.number}">${Array.from(L,(letter,option)=>`<button type="button" class="opt" onclick="answerGlossaryOfficialQuestion(${subject},'${code}',${index},${option},${cardIndex})"><b>(${letter})</b><span>${item[option+1]}</span></button>`).join("")}</div>`
+      :`<p class="mut">Após resolver no caderno, escolha sua resposta:</p><div class="row" role="group" aria-label="Resposta da questão FGV ${question.number}">${Array.from(L,(letter,option)=>`<button type="button" onclick="answerGlossaryOfficialQuestion(${subject},'${code}',${index},${option},${cardIndex})">${letter}</button>`).join("")}</div>`;
+    const neutralBody=question.neutral
+      ?`<p class="mut">Questão anulada pela banca: disponível para estudo, sem correção por alternativa nem registro de acerto ou erro.</p>${item?Array.from(L,(letter,option)=>`<div class="opt"><b>(${letter})</b><span>${item[option+1]}</span></div>`).join(""):""}${officialCommentaryDetails(question,"")}`
+      :"";
+    return `<article class="box" id="fgvTagExercise-${cardIndex}"><b>${escapeAcademyHtml(exam.name)} · questão ${question.number}</b>${links}${statement}${question.neutral?neutralBody:`${answerControls}<div id="fgvTagFeedback-${cardIndex}" aria-live="polite"></div>`}</article>`
   }).join("")}</section>`
 }
 function answerGlossaryOfficialQuestion(subject,code,index,selected,cardIndex=index){
   const question=glossaryOfficialQuestions(subject,code)[index],card=$(`fgvTagExercise-${cardIndex}`),feedback=$(`fgvTagFeedback-${cardIndex}`);
   if(!question||question.neutral||!card||!feedback||card.dataset.answered==="true"||!Number.isInteger(selected)||selected<0||selected>=L.length)return;
   const correct=L[selected]===question.answer,exam=FGV_TAG_EXAMS[question.exam],explanation=question.explanation||(question.exam==="pcmg2025"?E[question.number-1]:"");
-  recordStudyAnswers([{sessionId:`fgv-${glossaryDialogHistorySessionId}`,subjectIndex:subject,topic:glossaryDialogHistoryTopic,exerciseId:`fgv-${question.exam}-${question.number}`,source:exam.name,answered:true,correct}]);
+  recordStudyAnswers([{sessionId:`fgv-${glossaryDialogHistorySessionId}`,subjectIndex:subject,topic:glossaryDialogHistoryTopic,exerciseId:`fgv-${question.exam}-${question.number}`,source:exam.name,answered:true,correct,chosen:L[selected]}]);
   card.dataset.answered="true";
-  card.querySelectorAll("button").forEach(button=>{button.disabled=true});
-  feedback.innerHTML=`<div class="box ex ${correct?"ok":"er"}"><b>${correct?"Você acertou":"Você errou"}</b> · Sua resposta: ${L[selected]} · Gabarito cadastrado: ${question.answer}.${studyHistoryWarning?` ${escapeAcademyHtml(studyHistoryWarning)}`:""}${explanation?`<p><b>Comentário:</b> ${explanation}</p>`:""}</div>`
+  card.querySelectorAll("button").forEach((button,position)=>{
+    button.disabled=true;
+    if(button.classList?.contains("opt")){button.classList.toggle("ok",position===L.indexOf(question.answer));button.classList.toggle("bad",position===selected&&!correct)}
+  });
+  const rich=officialCommentaryHtml(question,L[selected]);
+  feedback.innerHTML=`<div class="box ex ${correct?"ok":"er"}"><b>${correct?"Você acertou":"Você errou"}</b> · Sua resposta: ${L[selected]} · Gabarito cadastrado: ${question.answer}.${studyHistoryWarning?` ${escapeAcademyHtml(studyHistoryWarning)}`:""}${rich||(explanation?`<p><b>Comentário:</b> ${explanation}</p>`:"")}</div>`
 }
 function shufflePracticeQuestions(practice){
   const positionsBySize=new Map();
@@ -21468,7 +21555,7 @@ function rev(){
     h+=`<details open id="review-${i}"><summary><b>${i+1}.</b> <span class="tag ${s}">${s==="ok"?"acertou":s==="er"?"errou":"em branco"}</span> <span class="mut">${sub(i+1)} · sua: ${a<0?"—":L[a]} · gabarito: ${K[i]}</span></summary><div class="card">${questionBadges(i)}<p>${q[0]}</p>`;
     for(let k=0;k<5;k++)h+=`<div class="opt ${k===c?"ok":k===a?"bad":""}"><b>(${L[k]})</b><span>${q[k+1]}</span></div>`;
     const pk=AN.includes(i)?"<b>Questão ANULADA pela FGV no gabarito definitivo:</b> o ponto vale para todos os candidatos. O conteúdo abaixo serve para estudo.":a<0?"Você deixou esta em branco.<br><b>A correta é ("+K[i]+"):</b> "+q[c+1]:s==="ok"?"<b>Você marcou ("+L[a]+"):</b> "+q[a+1]:"<b>Você marcou ("+L[a]+"):</b> "+q[a+1]+"<br><b>A correta é ("+K[i]+"):</b> "+q[c+1];
-    h+=`<div class="box ex ${s}"><b>${s==="ok"?"✅ Por que você acertou":s==="er"?"❌ Por que você errou":"⚪ Explicação"}</b><br>${pk}<br><br>${E[i]}<br><br><b>🎯 Pegadinha da FGV:</b> ${P[i]}<br><br><b>📌 Exemplo prático:</b> ${X[i]}</div></div></details>`;
+    h+=`<div class="box ex ${s}"><b>${s==="ok"?"✅ Por que você acertou":s==="er"?"❌ Por que você errou":"⚪ Explicação"}</b><br>${pk}<br><br>${E[i]}<br><br><b>🎯 Pegadinha da FGV:</b> ${P[i]}<br><br><b>📌 Exemplo prático:</b> ${X[i]}</div>${typeof PCMG_OFFICIAL_COMMENTARY_HTML==="function"&&PCMG_OFFICIAL_COMMENTARY[i+1]?`<details class="oc-more"><summary>Explicação aprofundada com diagramas</summary>${PCMG_OFFICIAL_COMMENTARY_HTML(i+1,K[i],a<0?"":L[a])}</details>`:""}</div></details>`;
   }
   $("rv").innerHTML=h||`<p class="mut">Nada nessa categoria.</p>`;
 }
