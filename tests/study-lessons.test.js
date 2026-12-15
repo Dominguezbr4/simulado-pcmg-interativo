@@ -244,7 +244,8 @@ test("maps the police disciplinary syllabus to focused lessons", () => {
   const review = lessonById.get("pcmg-revisao-disciplinar");
   assert.match(introduction.lesson, /art\. 142.*funções de natureza policial/s);
   assert.match(introduction.lesson, /art\. 143.*subordinação hierárquica e funcional/s);
-  assert.match(introduction.lesson, /não foi conferida diretamente na ALMG/);
+  assert.match(introduction.lesson, /art\. 116 da LC nº 129\/2013 determina que.*arts\. 142 a 205/s);
+  assert.match(introduction.lesson, /PLC nº 64\/2021.*arquivado/s);
   assert.match(transgressions.lesson, /leves, médias e graves/);
   assert.match(transgressions.lesson, /intensidade do dolo ou o grau da culpa/);
   assert.match(transgressions.lesson, /autoridade competente para impor a penalidade/);
