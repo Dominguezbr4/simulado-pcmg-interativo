@@ -239,6 +239,8 @@ test("maps the police disciplinary syllabus to focused lessons", () => {
   const transgressions = lessonById.get("pcmg-transgressions");
   const circumstances = lessonById.get("pcmg-transgressions-circumstances");
   const penalties = lessonById.get("pcmg-penalidades");
+  const competence = lessonById.get("pcmg-competencia-disciplinar");
+  const measures = lessonById.get("pcmg-medidas-disciplinares");
   const review = lessonById.get("pcmg-revisao-disciplinar");
   assert.match(introduction.lesson, /art\. 142.*funções de natureza policial/s);
   assert.match(introduction.lesson, /art\. 143.*subordinação hierárquica e funcional/s);
@@ -246,12 +248,22 @@ test("maps the police disciplinary syllabus to focused lessons", () => {
   assert.match(transgressions.lesson, /leves, médias e graves/);
   assert.match(transgressions.lesson, /intensidade do dolo ou o grau da culpa/);
   assert.match(transgressions.lesson, /autoridade competente para impor a penalidade/);
+  assert.match(transgressions.lesson, /art\. 149/);
+  assert.match(transgressions.lesson, /35 hipóteses/);
+  assert.match(transgressions.lesson, /sempre grave/);
   assert.match(circumstances.lesson, /força maior plenamente comprovado e justificado/);
   assert.match(circumstances.lesson, /confissão espontânea/);
   assert.match(penalties.lesson, /atividade remunerada durante licença para tratamento de saúde/);
   assert.match(penalties.lesson, /mais de 45 dias interpolados durante um ano/);
   assert.match(penalties.lesson, /mais de 30 dias consecutivos/);
   assert.match(penalties.lesson, /não há obrigação de aplicar essas penas na sequência/);
+  assert.match(penalties.lesson, /demissão a bem do serviço público.*art\. 159/s);
+  assert.match(penalties.lesson, /Cassação de aposentadoria ou disponibilidade.*art\. 160/s);
+  assert.match(competence.lesson, /Governador do Estado.*em qualquer caso/s);
+  assert.match(competence.lesson, /Superintendentes.*Diretor da Academia de Polícia/s);
+  assert.match(competence.lesson, /pessoal diretamente subordinado/s);
+  assert.match(measures.lesson, /não poderão exceder 90 dias/s);
+  assert.match(measures.lesson, /Órgão Disciplinar da Polícia Civil e o Corregedor Geral de Polícia/s);
   assert.match(review.lesson, /PCMG\/FGV 2025, Q30/);
   assert.match(review.reference, /gabaritodefinitivo_pcgmpinvestigador\.pdf/);
   assert.equal(transgressions.exercise.answer, 0);
@@ -557,6 +569,31 @@ test("provides subject-specific authoritative teaching references", () => {
   assert.match(sourceContext.academyTopicSource(2, {code:"3.5.7"}), /GnuPG — FAQ/);
   assert.match(sourceContext.academyTopicSource(11, {code:"8.4"}), /OpenStax — teorias sociológicas sobre desvio/);
   assert.match(sourceContext.academyTopicSource(11, {code:"8.13"}), /OpenStax — registros e pesquisa de vitimização/);
+});
+
+test("chemical-energy lesson uses PCMG Resolution 8160 and not the Espírito Santo manual", () => {
+  const lessonStart = html.indexOf("const PCMG_MEDICAL_LEGAL_MORE={");
+  const lessonEnd = html.indexOf("Object.entries(PCMG_MEDICAL_LEGAL_MORE)", lessonStart);
+  assert.ok(lessonStart >= 0 && lessonEnd > lessonStart);
+  const lessonContext = vm.createContext({});
+  vm.runInContext(`${html.slice(lessonStart, lessonEnd)}\nthis.lessons=PCMG_MEDICAL_LEGAL_MORE;`, lessonContext);
+  const lesson = lessonContext.lessons["7.3.3"];
+  assert.match(lesson.lesson, /Resolução PCMG nº 8\.160\/2021/);
+  assert.match(lesson.lesson, /Ficha de Acompanhamento de Vestígio/);
+  assert.match(lesson.lesson, /vapores tóxicos.*vedar totalmente/i);
+  assert.match(lesson.lesson, /inflamáveis.*protegidos do calor/i);
+  assert.match(lesson.reference, /Resolução nº 8\.240\/2022/);
+
+  const sourceStart = html.indexOf("function academyTopicSource(");
+  const sourceEnd = html.indexOf("function filterAcademyTopics(", sourceStart);
+  const sourceContext = vm.createContext({
+    S: Array.from({length: 12}, (_, index) => [0, 0, `Matéria ${index}`])
+  });
+  vm.runInContext(html.slice(sourceStart, sourceEnd), sourceContext);
+  const source = sourceContext.academyTopicSource(10, {code:"7.3.3"});
+  assert.match(source, /Resolução PCMG nº 8\.160/);
+  assert.match(source, /Resolução nº 8\.240\/2022/);
+  assert.doesNotMatch(source, /pci\.es\.gov\.br/);
 });
 
 test("uses a lesson's original exercise when no topic question bank exists", () => {
