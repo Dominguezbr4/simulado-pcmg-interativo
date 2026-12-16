@@ -45,7 +45,14 @@ function explicacaoSimulado(indice){
 
 function explicacaoAutoral(enunciado,opcoes,indiceGabarito,textoExistente){
   const gabarito=EXPLICACAO_LETRAS[indiceGabarito]||"";
-  const basica={aprofundada:textoExistente?explicacaoEscapar(textoExistente):""};
+  const alternativasBasicas={};
+  if(Array.isArray(opcoes)&&gabarito){
+    opcoes.forEach((_,posicao)=>{
+      const letra=EXPLICACAO_LETRAS[posicao];
+      if(letra)alternativasBasicas[letra]=letra===gabarito?"Correta. A justificativa está na explicação desta questão.":"Errada. Não é a alternativa indicada pelo gabarito; a análise individual desta alternativa ainda será incluída.";
+    });
+  }
+  const basica={aprofundada:textoExistente?explicacaoEscapar(textoExistente):"",alternativas:alternativasBasicas};
   const entrada=explicacaoBancoAutoral().get(String(enunciado).trim());
   if(!entrada||!Array.isArray(opcoes))return {exp:basica,gabarito};
   const {materia,codigo,numero,questao}=entrada,ia=explicacaoIaDe(`autoral:${materia}:${codigo}#${numero}`);

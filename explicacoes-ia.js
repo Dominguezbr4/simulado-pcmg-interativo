@@ -9285,5 +9285,1023 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "Efeito de droga reduz a compreensão do agente, sem eliminá-la.",
   "dicaProva": "Total = isenção (art. 45). Parcial = redução (art. 46)."
+},
+
+"autoral:9:6.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente público sustenta que os direit",
+  "gabarito": "A",
+  "ideiaCentral": "Universalidade: os direitos humanos pertencem a todas as pessoas, sem discriminação arbitrária.",
+  "aprofundada": "Os direitos humanos não dependem da nacionalidade. A DUDH, arts. 1º e 2º, e a CF, arts. 1º, III, e 5º, afirmam a dignidade e a igualdade de todos. Por isso o argumento de que estrangeiros ficam sem proteção contraria a universalidade.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Características dos direitos humanos",
+    "colunas": [
+      "Significado"
+    ],
+    "itens": [
+      {
+        "titulo": "Universalidade",
+        "valores": [
+          "Valem para todas as pessoas"
+        ]
+      },
+      {
+        "titulo": "Indivisibilidade",
+        "valores": [
+          "Direitos formam um conjunto"
+        ]
+      },
+      {
+        "titulo": "Historicidade",
+        "valores": [
+          "Evoluem no tempo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a universalidade reconhece direitos a todos, nacionais ou estrangeiros.",
+  "alternativas": {
+    "A": "Correta. Universalidade.",
+    "B": "Errada. «Relatividade absoluta» não permite afastar direitos de estrangeiros.",
+    "C": "Errada. Renunciabilidade não retira proteção de quem não tem nacionalidade.",
+    "D": "Errada. A territorialidade exclusiva não limita direitos fundamentais a nacionais.",
+    "E": "Errada. A individualidade não impede a proteção de grupos vulneráveis."
+  },
+  "exemplo": "Um estrangeiro preso no Brasil tem direito a tratamento digno como qualquer pessoa.",
+  "dicaProva": "Universal = para todos, sem discriminação arbitrária."
+},
+
+"autoral:9:6.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um programa público protege a liberdade ",
+  "gabarito": "A",
+  "ideiaCentral": "Os direitos são interdependentes e indivisíveis: liberdades civis não dispensam direitos sociais.",
+  "aprofundada": "Um programa que protege a liberdade de expressão, mas nega saúde e educação a um grupo, trata os direitos de forma fragmentada. A Declaração e Programa de Ação de Viena (1993) afirma a indivisibilidade e a interdependência dos direitos civis, políticos, econômicos, sociais e culturais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Indivisibilidade",
+    "itens": [
+      "Direitos civis e políticos",
+      "Direitos econômicos, sociais e culturais",
+      "Interdependentes entre si",
+      "Devem ser promovidos em conjunto"
+    ]
+  },
+  "porQueGabarito": "Porque nenhuma categoria de direitos dispensa as demais.",
+  "alternativas": {
+    "A": "Correta. Interdependentes e indivisíveis.",
+    "B": "Errada. Não só os direitos civis e políticos são direitos humanos.",
+    "C": "Errada. Direitos sociais não podem ser eliminados por já existirem liberdades.",
+    "D": "Errada. As categorias são compatíveis e complementares.",
+    "E": "Errada. Proteger um direito não autoriza suprimir os outros."
+  },
+  "exemplo": "Garantir voto, mas negar escola, enfraquece a própria participação política.",
+  "dicaProva": "Indivisíveis e interdependentes."
+},
+
+"autoral:9:6.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na abordagem de direitos humanos, a dign",
+  "gabarito": "A",
+  "ideiaCentral": "A dignidade da pessoa humana é fundamento que reconhece a pessoa como titular de direitos.",
+  "aprofundada": "A dignidade é fundamento da República (CF, art. 1º, III) e base para tratar toda pessoa como titular de direitos. Não depende de nacionalidade, situação processual ou condição social e não elimina a responsabilização legal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Dignidade humana",
+    "itens": [
+      "Fundamento da República (art. 1º, III)",
+      "Toda pessoa é titular de direitos",
+      "Sem discriminação ou tratamento degradante",
+      "Compatível com responsabilização legal"
+    ]
+  },
+  "porQueGabarito": "Porque a dignidade orienta o reconhecimento e a proteção da pessoa, sem discriminação.",
+  "alternativas": {
+    "A": "Correta. Fundamento que orienta o reconhecimento e a proteção da pessoa como titular de direitos.",
+    "B": "Errada. Não é benefício exclusivo de quem não responde a processo.",
+    "C": "Errada. Não é restrita a quem exerce direitos políticos.",
+    "D": "Errada. Não autoriza afastar garantias por condição social.",
+    "E": "Errada. Não impede a responsabilização legal."
+  },
+  "exemplo": "Mesmo um preso mantém sua dignidade e não pode sofrer tratamento degradante.",
+  "dicaProva": "Dignidade: de todos, sem condição."
+},
+
+"autoral:9:6.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após a Segunda Guerra Mundial, a Assembl",
+  "gabarito": "A",
+  "ideiaCentral": "A Declaração Universal dos Direitos Humanos foi adotada pela ONU em 1948.",
+  "aprofundada": "Após a Segunda Guerra Mundial, a Assembleia Geral da ONU adotou, em 10 de dezembro de 1948, a DUDH, proclamando um padrão comum de direitos e liberdades.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Marcos históricos",
+    "itens": [
+      {
+        "rotulo": "1215",
+        "texto": "Magna Carta inglesa"
+      },
+      {
+        "rotulo": "1789",
+        "texto": "Declaração dos Direitos do Homem e do Cidadão"
+      },
+      {
+        "rotulo": "1948",
+        "texto": "Declaração Universal dos Direitos Humanos (ONU)"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a DUDH é de 1948, no pós-guerra.",
+  "alternativas": {
+    "A": "Correta. DUDH, 1948.",
+    "B": "Errada. A Magna Carta é de 1215.",
+    "C": "Errada. A Convenção Americana não é de 1789.",
+    "D": "Errada. A Declaração de Independência dos EUA é de 1776.",
+    "E": "Errada. A OIT não foi criada em 1215."
+  },
+  "exemplo": "10 de dezembro, Dia dos Direitos Humanos, lembra a DUDH.",
+  "dicaProva": "DUDH = 1948."
+},
+
+"autoral:9:6.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma aula compara a Declaração dos Direit",
+  "gabarito": "A",
+  "ideiaCentral": "Declaração francesa: 1789. Declaração Universal da ONU: 1948.",
+  "aprofundada": "A Declaração dos Direitos do Homem e do Cidadão marca a Revolução Francesa, de 1789. A DUDH foi adotada pela ONU em 1948. São documentos distintos e de contextos diferentes.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Duas declarações",
+    "colunas": [
+      "Declaração francesa",
+      "DUDH"
+    ],
+    "itens": [
+      {
+        "titulo": "Ano",
+        "valores": [
+          "1789",
+          "1948"
+        ]
+      },
+      {
+        "titulo": "Contexto",
+        "valores": [
+          "Revolução Francesa",
+          "Pós-guerra, ONU"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a associação cronológica correta é 1789 e 1948.",
+  "alternativas": {
+    "A": "Correta. Francesa: 1789; DUDH: 1948.",
+    "B": "Errada. Inverte as datas.",
+    "C": "Errada. Nenhuma é de 1215.",
+    "D": "Errada. As datas 1945 e 1776 não correspondem.",
+    "E": "Errada. Nenhuma é tratado do século XXI."
+  },
+  "exemplo": "Revolução Francesa: 1789. Pós-Segunda Guerra: 1948.",
+  "dicaProva": "1789 (França) e 1948 (ONU)."
+},
+
+"autoral:9:6.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O reconhecimento de novos direitos ao lo",
+  "gabarito": "A",
+  "ideiaCentral": "Historicidade: os direitos humanos se formam e se ampliam em processos históricos.",
+  "aprofundada": "O reconhecimento de novos direitos em resposta a mudanças sociais e políticas ilustra a historicidade. A DUDH, de 1948, é marco desse desenvolvimento. Isso não significa que direitos existentes desapareçam nem que dependam de concessão discricionária do Estado.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Historicidade",
+    "itens": [
+      "Mudanças sociais e políticas",
+      "Novas demandas",
+      "Novos direitos reconhecidos",
+      "Direitos existentes continuam protegidos"
+    ]
+  },
+  "porQueGabarito": "Porque o reconhecimento progressivo de direitos mostra o caráter histórico deles.",
+  "alternativas": {
+    "A": "Correta. Historicidade.",
+    "B": "Errada. Os direitos não são imutáveis ao ponto de impedir novos.",
+    "C": "Errada. Não há renúncia coletiva que extinga direitos anteriores.",
+    "D": "Errada. A evolução internacional não é impedida por exclusividade nacional.",
+    "E": "Errada. Direitos não são fungíveis por vantagem econômica."
+  },
+  "exemplo": "Direitos digitais e ambientais surgiram depois dos direitos civis clássicos.",
+  "dicaProva": "Historicidade = direitos evoluem com o tempo."
+},
+
+"autoral:9:6.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No sistema global de proteção dos direit",
+  "gabarito": "A",
+  "ideiaCentral": "No sistema global, comitês de tratados da ONU monitoram o cumprimento das obrigações.",
+  "aprofundada": "Os órgãos criados por tratados, como o Comitê de Direitos Humanos do Pacto Internacional sobre Direitos Civis e Políticos (arts. 28 e seguintes), monitoram as obrigações assumidas pelos Estados. A competência depende do tratado e de seus protocolos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Sistema global",
+    "itens": [
+      "Tratado da ONU",
+      "Comitê especializado",
+      "Monitora obrigações dos Estados",
+      "Competência definida em cada instrumento"
+    ]
+  },
+  "porQueGabarito": "Porque os comitês de tratados são os órgãos de monitoramento do sistema global.",
+  "alternativas": {
+    "A": "Correta. Comitês especializados vinculados a tratados.",
+    "B": "Errada. Não são tribunais penais nacionais.",
+    "C": "Errada. OEA e ONU são organizações distintas.",
+    "D": "Errada. Não são comissões policiais sem base em tratados.",
+    "E": "Errada. Não alteram diretamente constituições nacionais."
+  },
+  "exemplo": "O Comitê de Direitos Humanos examina relatórios dos Estados sobre o PIDCP.",
+  "dicaProva": "Sistema global: comitês de tratados da ONU."
+},
+
+"autoral:9:6.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No sistema interamericano, a Comissão In",
+  "gabarito": "A",
+  "ideiaCentral": "A Corte Interamericana exerce competência contenciosa e consultiva, distinta das funções da Comissão.",
+  "aprofundada": "A Convenção Americana diferencia as funções da Comissão (arts. 41 e seguintes) e da Corte (arts. 61 e seguintes). A Corte exerce competência contenciosa e consultiva nas condições convencionais e não é tribunal criminal de indivíduos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Comissão e Corte",
+    "colunas": [
+      "Comissão",
+      "Corte"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Promove direitos e processa petições",
+          "Julga casos e emite opiniões consultivas"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "Arts. 41 e ss.",
+          "Arts. 61 e ss."
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a Corte exerce jurisdição contenciosa nos casos e condições da Convenção.",
+  "alternativas": {
+    "A": "Correta. Competência jurisdicional contenciosa, distinta das funções da Comissão.",
+    "B": "Errada. A Corte não revoga leis nacionais sem processo.",
+    "C": "Errada. Não substitui a Comissão em toda petição.",
+    "D": "Errada. Não condena pessoas físicas por crimes comuns.",
+    "E": "Errada. Não investiga infrações penais internas."
+  },
+  "exemplo": "A Comissão examina a petição e, se for o caso, submete o caso à Corte.",
+  "dicaProva": "Comissão filtra; Corte julga."
+},
+
+"autoral:9:6.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma vítima pretende levar ao sistema int",
+  "gabarito": "A",
+  "ideiaCentral": "A petição individual vai primeiro à Comissão Interamericana, observando a admissibilidade.",
+  "aprofundada": "A Convenção Americana prevê petições dirigidas à Comissão (arts. 44 e seguintes), sujeitas a requisitos de admissibilidade. A pessoa não instaura diretamente processo contencioso perante a Corte.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Caminho da petição",
+    "itens": [
+      "Vítima apresenta petição",
+      "Comissão Interamericana examina a admissibilidade",
+      "Se for o caso, o caso segue à Corte",
+      "Corte julga conforme a Convenção"
+    ]
+  },
+  "porQueGabarito": "Porque o acesso individual começa na Comissão.",
+  "alternativas": {
+    "A": "Correta. Comissão Interamericana, observados os requisitos de admissibilidade.",
+    "B": "Errada. Não se vai diretamente à Corte sem etapa na Comissão.",
+    "C": "Errada. A Assembleia Geral da ONU não é tribunal de primeira instância.",
+    "D": "Errada. A Secretaria-Geral da OEA não profere sentença penal.",
+    "E": "Errada. A CIJ não julga ação individual contra agente público."
+  },
+  "exemplo": "Uma vítima de violação peticiona à CIDH em Washington.",
+  "dicaProva": "Petição individual: primeiro a Comissão."
+},
+
+"autoral:9:6.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Constituição de 1988 enumera direitos ",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 5º, § 2º, da CF abre o catálogo de direitos a outros do regime, dos princípios e dos tratados.",
+  "aprofundada": "O art. 5º, § 2º, estabelece que os direitos e garantias expressos não excluem outros decorrentes do regime, dos princípios constitucionais ou dos tratados internacionais de que o Brasil seja parte.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cláusula de abertura",
+    "itens": [
+      "Direitos expressos na Constituição",
+      "Outros do regime e dos princípios",
+      "Direitos de tratados de que o Brasil faz parte",
+      "Art. 5º, § 2º"
+    ]
+  },
+  "porQueGabarito": "Porque essa abertura está expressa no art. 5º, § 2º.",
+  "alternativas": {
+    "A": "Correta. Art. 5º, § 2º, da CF.",
+    "B": "Errada. O art. 1º do CP trata da legalidade penal.",
+    "C": "Errada. O art. 302 do CPP trata de flagrante.",
+    "D": "Errada. O art. 37, § 6º, trata da responsabilidade civil do Estado.",
+    "E": "Errada. O art. 60, § 4º, trata de cláusulas pétreas."
+  },
+  "exemplo": "Tratados de direitos humanos ampliam o rol de direitos protegidos no Brasil.",
+  "dicaProva": "Art. 5º, § 2º: abertura a tratados."
+},
+
+"autoral:9:6.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um tratado internacional sobre direitos ",
+  "gabarito": "A",
+  "ideiaCentral": "Tratado de direitos humanos aprovado por 3/5, em dois turnos, em cada Casa, equivale a emenda (art. 5º, § 3º).",
+  "aprofundada": "O art. 5º, § 3º, da CF prevê equivalência às emendas constitucionais para tratados e convenções sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos dos respectivos membros.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Rito qualificado",
+    "itens": [
+      "Aprovação na Câmara, em dois turnos, por 3/5",
+      "Aprovação no Senado, em dois turnos, por 3/5",
+      "Tratado de direitos humanos",
+      "Equivalente a emenda constitucional"
+    ]
+  },
+  "porQueGabarito": "Porque o rito descrito é o do art. 5º, § 3º.",
+  "alternativas": {
+    "A": "Correta. Equivalente a emenda constitucional.",
+    "B": "Errada. Não é lei ordinária estadual.",
+    "C": "Errada. Não é inferior a decreto regulamentar.",
+    "D": "Errada. Não depende de referendo municipal.",
+    "E": "Errada. Tratados podem tratar de direitos humanos."
+  },
+  "exemplo": "A Convenção sobre os Direitos das Pessoas com Deficiência foi aprovada nesse rito.",
+  "dicaProva": "3/5, dois turnos, duas Casas = emenda."
+},
+
+"autoral:9:6.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um tratado de direitos humanos é incorpo",
+  "gabarito": "A",
+  "ideiaCentral": "Sem o rito do § 3º, não há equivalência formal a emenda com base apenas nesse dispositivo.",
+  "aprofundada": "A equivalência formal a emenda depende do rito qualificado do art. 5º, § 3º. Isso não significa que o tratado fique sem efeitos internos: sua posição hierárquica é analisada segundo a Constituição e a jurisprudência.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tratado de direitos humanos",
+    "colunas": [
+      "Com o rito do § 3º",
+      "Sem o rito do § 3º"
+    ],
+    "itens": [
+      {
+        "titulo": "Status",
+        "valores": [
+          "Equivalente a emenda",
+          "Sem equivalência formal pelo § 3º"
+        ]
+      },
+      {
+        "titulo": "Efeitos internos",
+        "valores": [
+          "Sim",
+          "Sim, conforme a jurisprudência"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o § 3º exige o rito para a equivalência formal.",
+  "alternativas": {
+    "A": "Correta. Não se atribui equivalência formal a emenda apenas com base no § 3º.",
+    "B": "Errada. Não é automaticamente emenda por tratar de direitos humanos.",
+    "C": "Errada. Não revoga necessariamente dispositivos constitucionais.",
+    "D": "Errada. Pode produzir efeitos jurídicos internos.",
+    "E": "Errada. Não passa a valer como lei municipal."
+  },
+  "exemplo": "Um tratado ratificado sem o quórum de 3/5 não equivale a emenda constitucional pelo § 3º.",
+  "dicaProva": "Equivalência a emenda: só com o rito do § 3º."
+},
+
+"autoral:9:6.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma democracia constitucional, a cida",
+  "gabarito": "A",
+  "ideiaCentral": "A cidadania é fundamento da República (CF, art. 1º, II).",
+  "aprofundada": "A cidadania envolve participação política e fruição de direitos, e não só a nacionalidade formal. A Constituição a destaca como fundamento da República no art. 1º, II. O art. 14 disciplina formas de exercício da soberania popular.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cidadania",
+    "itens": [
+      "Participação política",
+      "Fruição de direitos",
+      "Vida democrática",
+      "Fundamento da República (art. 1º, II)"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 1º, II, lista a cidadania entre os fundamentos.",
+  "alternativas": {
+    "A": "Correta. Fundamento da República, art. 1º, II.",
+    "B": "Errada. Não é pena aplicada a quem participa de eleições.",
+    "C": "Errada. Não é prerrogativa exclusiva de agentes públicos.",
+    "D": "Errada. Não é sinônimo de nacionalidade estrangeira.",
+    "E": "Errada. Não é suspensa para todos os investigados."
+  },
+  "exemplo": "Votar, fiscalizar e participar de conselhos é exercer cidadania.",
+  "dicaProva": "Cidadania: art. 1º, II."
+},
+
+"autoral:9:6.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma maioria aprova medida que elimina a ",
+  "gabarito": "A",
+  "ideiaCentral": "A vontade da maioria deve respeitar direitos fundamentais e a participação das minorias.",
+  "aprofundada": "A democracia constitucional combina a decisão majoritária com respeito à dignidade, à igualdade e aos direitos fundamentais. A DUDH, arts. 21 e 29, relaciona a participação política a uma ordem que respeite os direitos de todos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Democracia constitucional",
+    "colunas": [
+      "Inclui",
+      "Não inclui"
+    ],
+    "itens": [
+      {
+        "titulo": "Decisão majoritária",
+        "valores": [
+          "Com limites nos direitos fundamentais",
+          "Sem qualquer limite"
+        ]
+      },
+      {
+        "titulo": "Minorias",
+        "valores": [
+          "Protegidas",
+          "Silenciadas"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a maioria não pode suprimir os direitos de uma minoria.",
+  "alternativas": {
+    "A": "Correta. A maioria deve respeitar direitos fundamentais e garantias de participação e igualdade.",
+    "B": "Errada. Nem toda decisão majoritária é válida.",
+    "C": "Errada. Os direitos limitam também governos eleitos.",
+    "D": "Errada. A minoria não perde direitos por discordar.",
+    "E": "Errada. A democracia não exclui grupos vulneráveis."
+  },
+  "exemplo": "Mesmo com maioria, o Legislativo não pode abolir a liberdade de expressão de um grupo.",
+  "dicaProva": "Maioria decide, mas dentro dos direitos fundamentais."
+},
+
+"autoral:9:6.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma comunidade participa de audiência pú",
+  "gabarito": "A",
+  "ideiaCentral": "Audiência pública e acompanhamento de políticas são exercício ativo de cidadania.",
+  "aprofundada": "A participação social e política integra a cidadania e pode complementar as instituições representativas, observados os canais legais. A Constituição inclui cidadania e pluralismo entre os fundamentos (art. 1º, II e V).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cidadania ativa",
+    "itens": [
+      "Comunidade participa de audiência pública",
+      "Acompanha políticas",
+      "Reivindica igualdade",
+      "Exercício de cidadania e participação democrática"
+    ]
+  },
+  "porQueGabarito": "Porque as práticas descritas são formas de participação democrática.",
+  "alternativas": {
+    "A": "Correta. Exercício ativo da cidadania e participação democrática.",
+    "B": "Errada. Participar não é renunciar à cidadania.",
+    "C": "Errada. Não substitui as instituições representativas.",
+    "D": "Errada. Não viola automaticamente a separação de poderes.",
+    "E": "Errada. Não é exclusiva de servidores públicos."
+  },
+  "exemplo": "Moradores acompanham o orçamento municipal em audiência pública.",
+  "dicaProva": "Participação = cidadania ativa."
+},
+
+"autoral:9:6.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma decisão administrativa sobre atendim",
+  "gabarito": "A",
+  "ideiaCentral": "Proteção integral e melhor interesse da criança (CF, art. 227; CDC, art. 3º).",
+  "aprofundada": "O art. 227 da CF impõe proteção prioritária à criança e ao adolescente. A Convenção sobre os Direitos da Criança, art. 3º, determina que seu melhor interesse seja consideração primordial em todas as medidas que os afetem.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Melhor interesse da criança",
+    "itens": [
+      "Decisão que envolve criança",
+      "Proteção, desenvolvimento e segurança",
+      "Melhor interesse como consideração primordial",
+      "CF, art. 227; Convenção, art. 3º"
+    ]
+  },
+  "porQueGabarito": "Porque a proteção integral e o melhor interesse orientam a decisão.",
+  "alternativas": {
+    "A": "Correta. Proteção integral e consideração primordial do melhor interesse.",
+    "B": "Errada. A criança tem direitos antes dos 18 anos.",
+    "C": "Errada. A conveniência administrativa não afasta garantias.",
+    "D": "Errada. Interesses patrimoniais dos responsáveis não são prioridade exclusiva.",
+    "E": "Errada. A criança pode participar das decisões que lhe dizem respeito."
+  },
+  "exemplo": "Ao decidir sobre acolhimento, prevalece o interesse da criança.",
+  "dicaProva": "Criança: prioridade absoluta e melhor interesse."
+},
+
+"autoral:9:6.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um serviço público recusa atendimento a ",
+  "gabarito": "A",
+  "ideiaCentral": "A Lei Brasileira de Inclusão assegura igualdade de oportunidades e proíbe a discriminação (Lei nº 13.146/2015).",
+  "aprofundada": "A Lei nº 13.146/2015, arts. 4º e 8º, assegura a igualdade de oportunidades, proíbe a discriminação e atribui ao Estado, à sociedade e à família o dever de efetivar os direitos da pessoa com deficiência. A acessibilidade não é facultativa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Deveres do Estado",
+    "colunas": [
+      "Previsto",
+      "Não permitido"
+    ],
+    "itens": [
+      {
+        "titulo": "Igualdade de oportunidades",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Discriminação",
+        "valores": [
+          "—",
+          "Proibida"
+        ]
+      },
+      {
+        "titulo": "Acessibilidade",
+        "valores": [
+          "Dever",
+          "Não é facultativa"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei assegura igualdade e condições de inclusão.",
+  "alternativas": {
+    "A": "Correta. Igualdade de oportunidades, sem discriminação, e dever do Estado de assegurar inclusão.",
+    "B": "Errada. A deficiência não autoriza negar direitos civis sem avaliação individual.",
+    "C": "Errada. A acessibilidade não é facultativa em serviço público.",
+    "D": "Errada. A proteção não se limita à deficiência adquirida depois da maioridade.",
+    "E": "Errada. Pedir apoio não retira a autonomia."
+  },
+  "exemplo": "Serviço público sem rampa ou intérprete de Libras viola o direito de acesso.",
+  "dicaProva": "LBI: igualdade, não discriminação, acessibilidade."
+},
+
+"autoral:9:6.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa reconhecida como refugiada co",
+  "gabarito": "A",
+  "ideiaCentral": "Não devolução (non-refoulement): o refugiado não é devolvido onde sua vida ou liberdade estejam ameaçadas (Convenção de 1951, art. 33).",
+  "aprofundada": "O art. 33 da Convenção de 1951 consagra o princípio da não devolução a territórios em que a vida ou a liberdade do refugiado sejam ameaçadas, observadas as exceções estritas previstas no próprio instrumento.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Non-refoulement",
+    "itens": [
+      "Pessoa reconhecida como refugiada",
+      "Risco de perseguição no território de origem",
+      "Proibição de devolução (art. 33)",
+      "Exceções estritas previstas na Convenção"
+    ]
+  },
+  "porQueGabarito": "Porque a devolução a local de risco é vedada.",
+  "alternativas": {
+    "A": "Correta. Não deve ser expulso ou devolvido a fronteiras onde sua vida ou liberdade estejam ameaçadas.",
+    "B": "Errada. Não se devolve sem análise de risco individual.",
+    "C": "Errada. A proteção independe de cidadania brasileira.",
+    "D": "Errada. O refugiado deve respeitar as leis internas, mas a não devolução continua.",
+    "E": "Errada. A regra não se aplica só a quem foi condenado."
+  },
+  "exemplo": "Refugiado perseguido não pode ser enviado de volta ao país onde corre risco.",
+  "dicaProva": "Art. 33: não devolução."
+},
+
+"autoral:9:6.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um órgão público organiza ações de promo",
+  "gabarito": "A",
+  "ideiaCentral": "O PNDH-3 foi aprovado pelo Decreto nº 7.037/2009, atualizado pelo Decreto nº 7.177/2010.",
+  "aprofundada": "O Programa Nacional de Direitos Humanos (PNDH-3) foi aprovado pelo Decreto nº 7.037/2009 e atualizado pelo Decreto nº 7.177/2010. O programa orienta ações e políticas públicas, sem substituir a Constituição nem criar tipos penais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "PNDH-3",
+    "colunas": [
+      "Norma"
+    ],
+    "itens": [
+      {
+        "titulo": "Aprovação",
+        "valores": [
+          "Decreto nº 7.037/2009"
+        ]
+      },
+      {
+        "titulo": "Atualização",
+        "valores": [
+          "Decreto nº 7.177/2010"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque esses são os marcos federais do PNDH-3.",
+  "alternativas": {
+    "A": "Correta. Decreto nº 7.037/2009, atualizado pelo Decreto nº 7.177/2010.",
+    "B": "Errada. Decreto não instituiu a Constituição de 1988.",
+    "C": "Errada. Não é lei de 2020 nem criou a Convenção Americana.",
+    "D": "Errada. Não adotou a DUDH, de 1948.",
+    "E": "Errada. Não é resolução do Congresso que substitua tratados."
+  },
+  "exemplo": "O PNDH-3 organiza diretrizes de promoção de direitos humanos em eixos orientadores.",
+  "dicaProva": "PNDH-3: Decreto 7.037/2009 (e 7.177/2010)."
+},
+
+"autoral:9:6.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma equipe avalia se diretrizes de direi",
+  "gabarito": "A",
+  "ideiaCentral": "Para aferir a implementação, verificam-se ações, responsáveis, recursos, indicadores e resultados.",
+  "aprofundada": "O PNDH-3 estrutura diretrizes e ações. Sua implementação deve ser analisada por medidas realizadas e mecanismos de acompanhamento, e não apenas pela existência formal do programa ou do decreto.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Avaliar a implementação",
+    "itens": [
+      "Ações executadas",
+      "Órgãos responsáveis e recursos",
+      "Indicadores",
+      "Resultados alcançados"
+    ]
+  },
+  "porQueGabarito": "Porque implementação exige evidência de execução, e não apenas texto formal.",
+  "alternativas": {
+    "A": "Correta. Ações, responsáveis, recursos, indicadores e resultados.",
+    "B": "Errada. A publicação do decreto não basta.",
+    "C": "Errada. A intenção declarada não basta.",
+    "D": "Errada. Campanha publicitária não prova execução.",
+    "E": "Errada. Número de reuniões não substitui a avaliação."
+  },
+  "exemplo": "Um programa só avança se há orçamento, equipe e metas acompanhadas.",
+  "dicaProva": "Política escrita ≠ política executada."
+},
+
+"autoral:9:6.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um estudante afirma que a simples public",
+  "gabarito": "A",
+  "ideiaCentral": "O PNDH-3 orienta políticas, mas crimes e penas dependem de lei penal anterior.",
+  "aprofundada": "O PNDH-3 (Decreto nº 7.037/2009) orienta políticas e ações de direitos humanos e não substitui a reserva legal penal, conforme o art. 5º, XXXIX, da CF e o art. 1º do CP.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Programa e lei penal",
+    "colunas": [
+      "PNDH-3",
+      "Lei penal"
+    ],
+    "itens": [
+      {
+        "titulo": "Função",
+        "valores": [
+          "Orienta políticas",
+          "Define crimes e penas"
+        ]
+      },
+      {
+        "titulo": "Cria tipo penal?",
+        "valores": [
+          "Não",
+          "Sim, se anterior"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque tipo penal exige lei anterior, e um programa não o cria.",
+  "alternativas": {
+    "A": "Correta. Incorreta: o programa orienta políticas; crimes dependem de lei penal anterior.",
+    "B": "Errada. Decreto não pode criar crimes e penas.",
+    "C": "Errada. A gravidade social não cria tipo penal.",
+    "D": "Errada. Crimes não são criados por decisão administrativa.",
+    "E": "Errada. Tratados e programas não dispensam legalidade penal."
+  },
+  "exemplo": "Um decreto não pode criar um crime novo, ainda que trate de direitos humanos.",
+  "dicaProva": "Crime só por lei anterior."
+},
+
+"autoral:9:6.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma escola inclui estudo de direitos, re",
+  "gabarito": "A",
+  "ideiaCentral": "Educação em direitos humanos articula conhecimentos, valores, atitudes e práticas.",
+  "aprofundada": "A Resolução CNE/CP nº 1/2012 estabelece as Diretrizes Nacionais para a Educação em Direitos Humanos, entendida como processo formativo que articula conhecimentos, valores, atitudes e práticas, e não só a memorização de normas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Educação em direitos humanos",
+    "itens": [
+      "Conhecimentos",
+      "Valores e atitudes",
+      "Práticas cotidianas",
+      "Promoção e proteção de direitos"
+    ]
+  },
+  "porQueGabarito": "Porque a abordagem descrita integra conhecimento e prática.",
+  "alternativas": {
+    "A": "Correta. Articula conhecimentos, valores, atitudes e práticas.",
+    "B": "Errada. Não se reduz à memorização de artigos.",
+    "C": "Errada. Não exclui a participação dos estudantes.",
+    "D": "Errada. Violações não são tema incompatível com a formação cidadã.",
+    "E": "Errada. Não se aplica só a operadores do Direito."
+  },
+  "exemplo": "Debate, estudo de casos e práticas de respeito na escola.",
+  "dicaProva": "EDH = saber + valor + prática."
+},
+
+"autoral:9:6.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma instituição pretende abordar direito",
+  "gabarito": "A",
+  "ideiaCentral": "A educação em direitos humanos deve ser integrada ao projeto pedagógico e à cultura institucional.",
+  "aprofundada": "A Resolução CNE/CP nº 1/2012 prevê a inserção da educação em direitos humanos nos processos educativos, de forma articulada e integrada ao projeto pedagógico. Uma atividade isolada não demonstra por si só essa implementação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Integração e isolamento",
+    "colunas": [
+      "Adequado",
+      "Insuficiente"
+    ],
+    "itens": [
+      {
+        "titulo": "Formato",
+        "valores": [
+          "Integrado ao projeto pedagógico",
+          "Palestra anual isolada"
+        ]
+      },
+      {
+        "titulo": "Resultado",
+        "valores": [
+          "Cultura de direitos",
+          "Ação pontual"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a formação deve integrar conteúdos e práticas, e não ser uma ação isolada.",
+  "alternativas": {
+    "A": "Correta. Integrar conteúdos e práticas, considerando o projeto pedagógico e a cultura institucional.",
+    "B": "Errada. Uma palestra isolada nem sempre satisfaz.",
+    "C": "Errada. O tema não deve ser excluído das relações cotidianas.",
+    "D": "Errada. Não exige disciplina jurídica exclusiva em todos os cursos.",
+    "E": "Errada. Não se limita ao ambiente fora da escola."
+  },
+  "exemplo": "Direitos humanos presentes em currículo, regras e relações da escola.",
+  "dicaProva": "Integração, não evento isolado."
+},
+
+"autoral:9:6.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma formação de servidores combina norma",
+  "gabarito": "A",
+  "ideiaCentral": "Formação com normas, casos, escuta e protocolos conecta conhecimento a práticas institucionais.",
+  "aprofundada": "As Diretrizes da Resolução CNE/CP nº 1/2012 integram conhecimento e prática educativa para promover uma cultura de direitos humanos, respeito à diversidade e prevenção de violações. A iniciativa descrita combina norma, análise de casos, escuta e protocolos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Formação completa",
+    "itens": [
+      "Normas",
+      "Análise de casos",
+      "Escuta de grupos afetados",
+      "Protocolos de prevenção"
+    ]
+  },
+  "porQueGabarito": "Porque a formação liga o conhecimento a práticas de promoção e proteção.",
+  "alternativas": {
+    "A": "Correta. Conecta conhecimento normativo a atitudes e práticas institucionais.",
+    "B": "Errada. Não substitui garantias legais por orientação informal.",
+    "C": "Errada. Não impede avaliação crítica.",
+    "D": "Errada. Formação não é julgamento penal dos servidores.",
+    "E": "Errada. Não dispensa participação e respeito à diversidade."
+  },
+  "exemplo": "Servidores estudam a norma, discutem casos reais e aplicam protocolos de atendimento.",
+  "dicaProva": "EDH institucional: norma + caso + prática."
+},
+
+"autoral:9:6.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma política busca reduzir violência, am",
+  "gabarito": "A",
+  "ideiaCentral": "O ODS 16 trata de paz, justiça e instituições eficazes.",
+  "aprofundada": "A Agenda 2030 (Resolução A/RES/70/1, ONU, 2015) inclui o ODS 16: promover sociedades pacíficas e inclusivas, acesso à justiça e instituições eficazes, responsáveis e inclusivas. Uma política que reduz violência e amplia acesso à justiça relaciona-se a ele.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "ODS citados",
+    "colunas": [
+      "Tema"
+    ],
+    "itens": [
+      {
+        "titulo": "ODS 16",
+        "valores": [
+          "Paz, justiça e instituições eficazes"
+        ]
+      },
+      {
+        "titulo": "ODS 2",
+        "valores": [
+          "Fome zero e agricultura sustentável"
+        ]
+      },
+      {
+        "titulo": "ODS 7",
+        "valores": [
+          "Energia limpa e acessível"
+        ]
+      },
+      {
+        "titulo": "ODS 14",
+        "valores": [
+          "Vida na água"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o ODS 16 trata de paz, justiça e instituições.",
+  "alternativas": {
+    "A": "Correta. ODS 16.",
+    "B": "Errada. O ODS 2 trata de fome zero e agricultura sustentável, e não é exclusivamente de agricultura familiar.",
+    "C": "Errada. O ODS 7 trata de energia.",
+    "D": "Errada. O ODS 14 trata da vida marinha.",
+    "E": "Errada. O ODS 17 trata de parcerias e meios de implementação, e não de patrimônio cultural."
+  },
+  "exemplo": "Redução da violência e acesso à justiça: ODS 16.",
+  "dicaProva": "ODS 16 = paz, justiça e instituições."
+},
+
+"autoral:9:6.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao apresentar a Agenda 2030, um professo",
+  "gabarito": "A",
+  "ideiaCentral": "A Agenda 2030 reúne 17 ODS e metas interdependentes e universais.",
+  "aprofundada": "A Resolução A/RES/70/1 (2015) adotou a Agenda 2030 com 17 ODS e metas integradas, de caráter universal. É uma agenda de desenvolvimento e cooperação, e não um código penal supranacional.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Agenda 2030",
+    "itens": [
+      "Adotada pela ONU em 2015",
+      "17 ODS",
+      "Metas integradas e universais",
+      "Agenda de desenvolvimento, não código penal"
+    ]
+  },
+  "porQueGabarito": "Porque a Agenda reúne 17 objetivos universais e interdependentes.",
+  "alternativas": {
+    "A": "Correta. 17 ODS e metas associadas, interdependentes e universais.",
+    "B": "Errada. Não são tratados penais que criam crimes.",
+    "C": "Errada. Não são 10 objetivos exclusivamente econômicos.",
+    "D": "Errada. Não é código que substitui constituições.",
+    "E": "Errada. As metas valem para todos os países, e não só os em desenvolvimento."
+  },
+  "exemplo": "A Agenda 2030 vai de erradicação da pobreza a clima, justiça e parcerias.",
+  "dicaProva": "17 ODS, universais."
+},
+
+"autoral:9:6.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um gestor afirma que a menção a um ODS, ",
+  "gabarito": "A",
+  "ideiaCentral": "Citar um ODS indica alinhamento temático, mas não prova execução nem resultados.",
+  "aprofundada": "A Agenda 2030 estabelece objetivos e metas. Aferir a implementação exige acompanhar ações e indicadores. A mera referência a um ODS não comprova resultado alcançado, nem substitui planejamento, orçamento ou prestação de contas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Referência e resultado",
+    "colunas": [
+      "Referência a um ODS",
+      "Evidência de resultado"
+    ],
+    "itens": [
+      {
+        "titulo": "O que mostra",
+        "valores": [
+          "Alinhamento temático",
+          "Execução e impacto"
+        ]
+      },
+      {
+        "titulo": "Precisa de",
+        "valores": [
+          "—",
+          "Indicadores e dados"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque execução e resultados exigem evidências próprias.",
+  "alternativas": {
+    "A": "Correta. A referência indica alinhamento, e a execução e os resultados exigem indicadores próprios.",
+    "B": "Errada. A referência não comprova o cumprimento de metas.",
+    "C": "Errada. Os ODS não dispensam planejamento, orçamento e monitoramento.",
+    "D": "Errada. A Agenda 2030 não impede indicadores nacionais.",
+    "E": "Errada. O ODS não substitui a prestação de contas."
+  },
+  "exemplo": "Dizer «alinhado ao ODS 16» não prova que a violência caiu.",
+  "dicaProva": "ODS citado ≠ resultado entregue."
+},
+
+"autoral:9:6.10#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma operação policial busca proteger a p",
+  "gabarito": "A",
+  "ideiaCentral": "Segurança pública e direitos humanos caminham juntos: legalidade, dignidade e direitos fundamentais.",
+  "aprofundada": "A segurança pública é dever do Estado (CF, art. 144) e deve ser exercida com respeito à igualdade e à dignidade (arts. 5º, caput, e 1º, III). O Código de Conduta da ONU para agentes da lei, art. 2º, exige respeito e proteção da dignidade humana.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Atuação policial legítima",
+    "itens": [
+      "Proteger a população",
+      "Investigar crimes",
+      "Respeitar a legalidade",
+      "Respeitar a dignidade e os direitos fundamentais"
+    ]
+  },
+  "porQueGabarito": "Porque a segurança deve ser promovida com respeito aos direitos fundamentais.",
+  "alternativas": {
+    "A": "Correta. Proteger a segurança e, ao mesmo tempo, respeitar a legalidade, a dignidade e os direitos.",
+    "B": "Errada. A invocação de segurança não suspende todos os direitos.",
+    "C": "Errada. Os direitos se aplicam durante a operação.",
+    "D": "Errada. A proteção de direitos não impede ação policial legal.",
+    "E": "Errada. O interesse público não autoriza tratamento degradante."
+  },
+  "exemplo": "Prender legalmente sem tortura nem humilhação.",
+  "dicaProva": "Segurança com direitos, não contra eles."
+},
+
+"autoral:9:6.10#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma intervenção, a pessoa já está con",
+  "gabarito": "A",
+  "ideiaCentral": "Uso da força: meios não violentos sempre que possível, força só se estritamente necessária e proporcional.",
+  "aprofundada": "Os Princípios Básicos da ONU sobre o Uso da Força e de Armas de Fogo (1990), princípios 4 e 5, orientam priorizar meios não violentos e limitar a força ao estritamente necessário, com proporcionalidade e prestação de contas. Contida a pessoa e sem ameaça, a força continuada não se justifica.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Princípios do uso da força",
+    "itens": [
+      "Priorizar meios não violentos",
+      "Força só se estritamente necessária",
+      "Proporcionalidade",
+      "Registro e prestação de contas"
+    ]
+  },
+  "porQueGabarito": "Porque a força deve cessar quando não há resistência nem ameaça.",
+  "alternativas": {
+    "A": "Correta. Meios não violentos quando possível; força só se estritamente necessária e na medida exigida.",
+    "B": "Errada. A força não se mantém para obter confissão.",
+    "C": "Errada. Força máxima em toda abordagem não é permitida.",
+    "D": "Errada. O registro e a prestação de contas não são dispensados.",
+    "E": "Errada. Tratamento degradante não é sanção informal."
+  },
+  "exemplo": "Pessoa algemada e imobilizada não pode ser agredida.",
+  "dicaProva": "Necessidade e proporcionalidade."
+},
+
+"autoral:9:6.10#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente público toma conhecimento de p",
+  "gabarito": "A",
+  "ideiaCentral": "Agentes da lei devem respeitar e proteger a dignidade humana e defender os direitos de todos (Código de Conduta da ONU, art. 2º).",
+  "aprofundada": "O art. 2º do Código de Conduta da ONU para Funcionários Responsáveis pela Aplicação da Lei (Resolução 34/169, 1979) exige que os agentes respeitem e protejam a dignidade humana e defendam os direitos fundamentais de todas as pessoas, inclusive as sob custódia.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Dever do agente",
+    "itens": [
+      "Pessoa sob custódia em risco",
+      "Dever de proteger a dignidade",
+      "Providência protetiva",
+      "Omissão contraria o Código"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 2º impõe proteger a dignidade e os direitos de todas as pessoas.",
+  "alternativas": {
+    "A": "Correta. Respeitar e proteger a dignidade humana e defender os direitos fundamentais de todas as pessoas.",
+    "B": "Errada. Não se protege só quem já foi absolvido.",
+    "C": "Errada. Não se aguarda pedido escrito para agir.",
+    "D": "Errada. A violência não é consequência automática da custódia.",
+    "E": "Errada. Não depende de autorização de tribunal internacional."
+  },
+  "exemplo": "O agente que sabe do risco de violência a um preso deve agir para protegê-lo.",
+  "dicaProva": "Custódia: dever de proteção reforçado."
 }
 };
