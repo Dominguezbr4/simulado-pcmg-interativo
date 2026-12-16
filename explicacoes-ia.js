@@ -5415,5 +5415,3875 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "O servidor pede dinheiro a um particular para agilizar um processo: corrupção passiva.",
   "dicaProva": "Pediu, recebeu ou aceitou promessa: corrupção passiva. Exigiu: concussão."
+},
+
+"autoral:10:7.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em local de crime que deixou vestígios, ",
+  "gabarito": "A",
+  "ideiaCentral": "Quando a infração deixa vestígios, o exame de corpo de delito é indispensável e a confissão não o supre (CPP, art. 158).",
+  "aprofundada": "O art. 158 do CPP exige o exame de corpo de delito, direto ou indireto, quando a infração deixa vestígios. A confissão do investigado não pode suprir a falta do exame, e a autoridade não pode dispensá-lo por conveniência.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 158 do CPP",
+    "itens": [
+      "A infração deixa vestígios",
+      "Exame de corpo de delito, direto ou indireto, é indispensável",
+      "Confissão não substitui o exame",
+      "Perícia é feita antes da sentença"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 158 do CPP torna indispensável o exame de corpo de delito e veda que a confissão o substitua.",
+  "alternativas": {
+    "A": "Correta. O exame é indispensável e a confissão não o supre (art. 158).",
+    "B": "Errada. A confissão não substitui o exame pericial.",
+    "C": "Errada. A perícia não se limita ao momento posterior à sentença.",
+    "D": "Errada. A testemunha presencial não torna o exame facultativo.",
+    "E": "Errada. A autoridade não pode dispensar o exame por conveniência."
+  },
+  "exemplo": "Em um homicídio, o laudo cadavérico é feito mesmo que o autor confesse.",
+  "dicaProva": "Vestígio + infração = exame de corpo de delito obrigatório, confissão não vale."
+},
+
+"autoral:10:7.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade requisita exame pericial em",
+  "gabarito": "A",
+  "ideiaCentral": "A perícia é feita por perito oficial com curso superior; na falta, por duas pessoas idôneas com diploma e habilitação técnica (CPP, art. 159).",
+  "aprofundada": "O art. 159, caput e § 1º, do CPP prevê perícia por perito oficial, portador de diploma de curso superior. Na falta dele, o exame será realizado por duas pessoas idôneas com diploma de curso superior e habilitação técnica relacionada à natureza do exame.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Quem faz a perícia",
+    "itens": [
+      "Regra: perito oficial com diploma superior",
+      "Se não houver perito oficial",
+      "Duas pessoas idôneas com diploma superior",
+      "Habilitação técnica ligada ao exame"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 159 estabelece essa ordem de preferência e esses requisitos.",
+  "alternativas": {
+    "A": "Correta. Perito oficial com curso superior ou, na falta, duas pessoas idôneas com diploma e habilitação técnica.",
+    "B": "Errada. A vítima não escolhe livremente o médico.",
+    "C": "Errada. Testemunha sem conhecimento técnico não faz perícia.",
+    "D": "Errada. Três policiais sem formação superior não atendem à lei.",
+    "E": "Errada. O investigado não indica o perito."
+  },
+  "exemplo": "Na comarca sem perito oficial, o juiz nomeia dois profissionais idôneos com curso superior na área do exame.",
+  "dicaProva": "Oficial primeiro; na falta, dois idôneos com diploma superior."
+},
+
+"autoral:10:7.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Concluído o exame médico-legal, o perito",
+  "gabarito": "A",
+  "ideiaCentral": "O laudo pericial descreve minuciosamente o exame e responde aos quesitos (CPP, art. 160).",
+  "aprofundada": "O art. 160 do CPP determina que os peritos elaborem laudo pericial minucioso, descrevendo o que examinaram e respondendo aos quesitos formulados. Boletim de ocorrência, mandado de prisão, depoimento e termo de audiência não cumprem essa função.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Laudo (art. 160)",
+    "itens": [
+      {
+        "rotulo": "1",
+        "texto": "Descrever minuciosamente o que foi examinado"
+      },
+      {
+        "rotulo": "2",
+        "texto": "Responder aos quesitos"
+      },
+      {
+        "rotulo": "3",
+        "texto": "Documentar a conclusão técnica"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a descrição minuciosa e a resposta aos quesitos são o conteúdo do laudo pericial.",
+  "alternativas": {
+    "A": "Correta. Laudo pericial, art. 160 do CPP.",
+    "B": "Errada. O boletim de ocorrência não substitui a análise técnica.",
+    "C": "Errada. Mandado de prisão não registra conclusão científica.",
+    "D": "Errada. O depoimento do investigado não vincula o perito.",
+    "E": "Errada. O termo de audiência não dispensa a documentação da perícia."
+  },
+  "exemplo": "O perito descreve a lesão, o método usado e responde se o instrumento era perfurocortante: isso é o laudo.",
+  "dicaProva": "Descrever e responder quesitos: laudo."
+},
+
+"autoral:10:7.1.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após exame de lesão corporal, o perito o",
+  "gabarito": "A",
+  "ideiaCentral": "Laudo pericial é o documento técnico próprio da perícia criminal.",
+  "aprofundada": "Após o exame, o perito registra método, achados, conclusão e respostas aos quesitos no laudo pericial, na forma do art. 160 do CPP. Atestado, receita médica, boletim de ocorrência e parecer administrativo têm finalidades diferentes.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Documentos e funções",
+    "colunas": [
+      "Documento",
+      "Função"
+    ],
+    "itens": [
+      {
+        "titulo": "Laudo pericial",
+        "valores": [
+          "Exame técnico e conclusões",
+          "Prova técnica em procedimento criminal"
+        ]
+      },
+      {
+        "titulo": "Atestado",
+        "valores": [
+          "Certifica informação delimitada",
+          "Não substitui o laudo"
+        ]
+      },
+      {
+        "titulo": "Receita",
+        "valores": [
+          "Prescrição médica",
+          "Não tipifica crime"
+        ]
+      },
+      {
+        "titulo": "Boletim de ocorrência",
+        "valores": [
+          "Registro do fato",
+          "Não tem conclusão técnica obrigatória"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o laudo descreve o exame e suas conclusões de forma técnica.",
+  "alternativas": {
+    "A": "Correta. Laudo pericial, na forma do art. 160.",
+    "B": "Errada. O atestado de comparecimento não substitui a análise pericial.",
+    "C": "Errada. A receita não determina a tipificação penal.",
+    "D": "Errada. O BO não contém conclusão técnica obrigatória.",
+    "E": "Errada. Parecer administrativo não dispensa o exame do vestígio."
+  },
+  "exemplo": "Lesão corporal: o perito descreve as lesões e responde aos quesitos no laudo.",
+  "dicaProva": "Laudo = exame + conclusão + quesitos."
+},
+
+"autoral:10:7.1.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um documento certifica que determinada p",
+  "gabarito": "A",
+  "ideiaCentral": "Atestado ou declaração de comparecimento certifica uma informação delimitada e não equivale ao laudo de corpo de delito.",
+  "aprofundada": "Um documento que apenas certifica comparecimento a atendimento, sem exame técnico de vestígio nem nexo causal, tem finalidade limitada. Não substitui o laudo de corpo de delito, que exige exame e descrição técnica (CPP, arts. 158 e 160).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Atestado e laudo",
+    "colunas": [
+      "Atestado ou declaração",
+      "Laudo de corpo de delito"
+    ],
+    "itens": [
+      {
+        "titulo": "Conteúdo",
+        "valores": [
+          "Informação delimitada (por exemplo, comparecimento)",
+          "Exame e descrição técnica"
+        ]
+      },
+      {
+        "titulo": "Nexo causal",
+        "valores": [
+          "Não analisa",
+          "Pode analisar"
+        ]
+      },
+      {
+        "titulo": "Prova pericial?",
+        "valores": [
+          "Não, por si só",
+          "Sim"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o documento só certifica comparecimento e não traz análise técnica de vestígio.",
+  "alternativas": {
+    "A": "Correta. Atestado ou declaração de comparecimento, sem equivaler a laudo.",
+    "B": "Errada. Sem exame e descrição técnica, não é laudo de corpo de delito.",
+    "C": "Errada. Não é parecer judicial vinculante.",
+    "D": "Errada. Não é auto de prisão em flagrante.",
+    "E": "Errada. Não é sentença condenatória."
+  },
+  "exemplo": "A clínica declara que o paciente esteve lá das 10h às 11h: isso não é laudo.",
+  "dicaProva": "Atestado certifica; laudo examina e conclui."
+},
+
+"autoral:10:7.1.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma parte solicita a profissional habili",
+  "gabarito": "A",
+  "ideiaCentral": "Parecer técnico é uma opinião fundamentada sobre questão técnica e não substitui a perícia oficial.",
+  "aprofundada": "Quando uma parte pede a um profissional habilitado que analise criticamente um laudo, o resultado é um parecer técnico. É uma manifestação opinativa e fundamentada, que não se confunde com o laudo do exame oficial (CPP, arts. 159 e 160) nem o substitui automaticamente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Laudo e parecer",
+    "colunas": [
+      "Laudo pericial",
+      "Parecer técnico"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Resultado de exame oficial",
+          "Opinião fundamentada"
+        ]
+      },
+      {
+        "titulo": "Quem produz",
+        "valores": [
+          "Perito oficial ou idôneos",
+          "Profissional habilitado"
+        ]
+      },
+      {
+        "titulo": "Substitui o outro?",
+        "valores": [
+          "—",
+          "Não, automaticamente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o documento é uma opinião técnica fundamentada, e não o exame oficial.",
+  "alternativas": {
+    "A": "Correta. Parecer técnico, distinto do laudo oficial.",
+    "B": "Errada. Atestado de óbito é outro documento.",
+    "C": "Errada. Auto de corpo de delito não é lavrado por particular.",
+    "D": "Errada. Certidão de antecedentes não analisa método pericial.",
+    "E": "Errada. Denúncia é peça acusatória do MP."
+  },
+  "exemplo": "A defesa contrata um perito para criticar o laudo oficial: o resultado é um parecer técnico.",
+  "dicaProva": "Opina e critica: parecer. Examina o vestígio: laudo."
+},
+
+"autoral:10:7.1.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante exame pericial, a autoridade e a",
+  "gabarito": "A",
+  "ideiaCentral": "A autoridade e as partes podem formular quesitos até o ato da diligência (CPP, art. 176).",
+  "aprofundada": "O art. 176 do CPP permite que a autoridade e as partes formulem quesitos até o ato da diligência. O art. 160 determina que os peritos respondam aos quesitos formulados.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Quesitos",
+    "itens": [
+      "Perícia determinada",
+      "Autoridade e partes formulam quesitos até o ato da diligência",
+      "Perito responde no laudo",
+      "Conclusão jurídica fica com o juízo"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 176 prevê expressamente o momento e quem pode apresentar quesitos.",
+  "alternativas": {
+    "A": "Correta. Autoridade e partes formulam quesitos até o ato da diligência.",
+    "B": "Errada. O quesito não é formulado só pelo perito depois de concluir.",
+    "C": "Errada. As partes não esperam o trânsito em julgado.",
+    "D": "Errada. O investigado não é impedido, em qualquer hipótese, de apresentar quesitos.",
+    "E": "Errada. Os quesitos devem ter relação com o objeto pericial."
+  },
+  "exemplo": "A defesa pergunta ao perito se a trajetória do projétil é compatível com a versão do réu.",
+  "dicaProva": "Quesito: até o ato da diligência (art. 176)."
+},
+
+"autoral:10:7.1.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A defesa indica profissional habilitado ",
+  "gabarito": "A",
+  "ideiaCentral": "As partes podem indicar assistente técnico e formular quesitos, sem substituir o perito oficial (CPP, art. 159, § 3º).",
+  "aprofundada": "O art. 159, § 3º, permite às partes formular quesitos e indicar assistente técnico. O assistente acompanha o exame, mas não substitui o perito oficial nem pode impor a conclusão do laudo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Perito oficial e assistente técnico",
+    "colunas": [
+      "Perito oficial",
+      "Assistente técnico"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem indica",
+        "valores": [
+          "O Estado",
+          "A parte"
+        ]
+      },
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Realiza o exame e o laudo",
+          "Acompanha e pode oferecer parecer"
+        ]
+      },
+      {
+        "titulo": "Impõe conclusão?",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 159, § 3º, autoriza assistente técnico e quesitos, sem transferir o papel do perito.",
+  "alternativas": {
+    "A": "Correta. Podem indicar assistente técnico e formular quesitos, sem substituir o perito oficial.",
+    "B": "Errada. Não há substituição unilateral do perito oficial.",
+    "C": "Errada. A parte não determina a conclusão do laudo.",
+    "D": "Errada. O assistente não impede o exame obrigatório.",
+    "E": "Errada. Não se dispensa a documentação dos procedimentos técnicos."
+  },
+  "exemplo": "A defesa indica um médico para acompanhar a necropsia e oferecer parecer depois.",
+  "dicaProva": "Assistente técnico acompanha; quem faz o exame é o perito oficial."
+},
+
+"autoral:10:7.1.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A defesa apresenta quesito sobre a traje",
+  "gabarito": "A",
+  "ideiaCentral": "O quesito deve ser pertinente ao objeto da perícia e passível de análise técnica.",
+  "aprofundada": "Um quesito sobre a trajetória de um projétil em exame balístico é técnico e pertinente. Os arts. 160 e 176 do CPP permitem formular quesitos para orientar e esclarecer o exame, mas a conclusão jurídica sobre culpa cabe ao juízo, não ao perito.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Quesito adequado",
+    "itens": [
+      "Pertinente ao objeto do exame",
+      "Passível de resposta técnica",
+      "Sem impor a conclusão",
+      "Conclusão jurídica fica com o juiz"
+    ]
+  },
+  "porQueGabarito": "Porque o quesito precisa ter pertinência com o objeto e permitir resposta técnica.",
+  "alternativas": {
+    "A": "Correta. Pertinência com o objeto da perícia e passível de análise técnica.",
+    "B": "Errada. O perito não declara a culpa jurídica do acusado.",
+    "C": "Errada. O quesito não determina a conclusão a ser adotada.",
+    "D": "Errada. Quesito sem relação com os vestígios não é pertinente.",
+    "E": "Errada. O quesito não substitui a decisão judicial."
+  },
+  "exemplo": "«A trajetória é compatível com disparo à curta distância?» é um quesito técnico pertinente.",
+  "dicaProva": "Pergunta técnica: sim. Pergunta jurídica sobre culpa: não."
+},
+
+"autoral:10:7.1.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A vítima apresenta lesão recente e os ve",
+  "gabarito": "A",
+  "ideiaCentral": "Exame direto é o que recai sobre os próprios vestígios ainda disponíveis (CPP, art. 158).",
+  "aprofundada": "Se a lesão é recente e os vestígios podem ser examinados pelo perito, trata-se de exame de corpo de delito direto. O art. 158 exige o exame de corpo de delito, direto ou indireto, quando a infração deixa vestígios.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Direto e indireto",
+    "colunas": [
+      "Direto",
+      "Indireto"
+    ],
+    "itens": [
+      {
+        "titulo": "Objeto",
+        "valores": [
+          "Os próprios vestígios",
+          "Dados e documentos, quando o direto é impossível"
+        ]
+      },
+      {
+        "titulo": "Quando",
+        "valores": [
+          "Vestígios disponíveis",
+          "Vestígios indisponíveis"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o perito examina diretamente a lesão ainda existente.",
+  "alternativas": {
+    "A": "Correta. Exame direto, realizado sobre os próprios vestígios.",
+    "B": "Errada. O indireto não se baseia necessariamente apenas em testemunhas.",
+    "C": "Errada. O exame documental não dispensa o físico quando os vestígios existem.",
+    "D": "Errada. Não existe exame «presumido» sem vestígios.",
+    "E": "Errada. Não é complementar antes do primeiro exame."
+  },
+  "exemplo": "Exame médico de uma lesão recente, feito pelo perito na própria vítima, é direto.",
+  "dicaProva": "Direto = no próprio vestígio."
+},
+
+"autoral:10:7.1.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Os vestígios materiais desapareceram ant",
+  "gabarito": "A",
+  "ideiaCentral": "Se os vestígios desaparecem, a prova testemunhal pode suprir a falta do exame (CPP, art. 167).",
+  "aprofundada": "O art. 167 do CPP admite que a prova testemunhal supra a falta do exame de corpo de delito quando os vestígios tiverem desaparecido. A regra não torna a confissão nem a prisão substitutas automáticas da perícia.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 167",
+    "itens": [
+      "Vestígios desapareceram",
+      "Exame direto impossível",
+      "Prova testemunhal pode suprir",
+      "Confissão e prisão não substituem a perícia automaticamente"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 167 permite a prova testemunhal quando os vestígios desapareceram.",
+  "alternativas": {
+    "A": "Correta. A prova testemunhal pode suprir a falta do exame.",
+    "B": "Errada. A confissão não é suficiente em qualquer caso.",
+    "C": "Errada. O desaparecimento não torna o fato inexistente.",
+    "D": "Errada. A materialidade continua a ser apurada.",
+    "E": "Errada. A prisão cautelar não substitui o exame."
+  },
+  "exemplo": "Passados anos, a lesão cicatrizou: testemunhas podem comprovar a materialidade.",
+  "dicaProva": "Vestígios sumiram? Testemunhas suprem, e a confissão sozinha não."
+},
+
+"autoral:10:7.1.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O juiz analisa laudo pericial produzido ",
+  "gabarito": "A",
+  "ideiaCentral": "O juiz não fica adstrito ao laudo: aceita ou rejeita, no todo ou em parte, de forma fundamentada (CPP, art. 182).",
+  "aprofundada": "O art. 182 estabelece que o juiz não fica adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte. A decisão deve ser fundamentada e considerar o conjunto probatório.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Valoração do laudo",
+    "itens": [
+      "Laudo regular é produzido",
+      "Juiz avalia com as demais provas",
+      "Aceita ou rejeita, no todo ou em parte",
+      "Fundamenta a decisão"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 182 afasta a vinculação do juiz ao laudo.",
+  "alternativas": {
+    "A": "Correta. Não fica adstrito e pode aceitar ou rejeitar, fundamentando.",
+    "B": "Errada. Não é sempre obrigado a seguir o laudo.",
+    "C": "Errada. Não deve rejeitar todo laudo de perito oficial.",
+    "D": "Errada. Não pode substituir o laudo por opinião sem razões.",
+    "E": "Errada. Pode considerar a prova técnica."
+  },
+  "exemplo": "O juiz acolhe parte do laudo e afasta uma conclusão que contraria outras provas, explicando os motivos.",
+  "dicaProva": "Laudo não vincula o juiz, mas ele precisa fundamentar."
+},
+
+"autoral:10:7.1.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um perito recebe pressão para alterar co",
+  "gabarito": "A",
+  "ideiaCentral": "O perito mantém independência técnica e não falseia documento por pressão externa.",
+  "aprofundada": "A perícia deve ser técnica e fundamentada. O CPP, art. 160, exige laudo minucioso, e o Código de Ética Médica (Resolução CFM nº 2.217/2018) veda o documento médico falso ou tendencioso (art. 80). A pressão para alterar a conclusão não justifica a conduta.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Diante da pressão",
+    "itens": [
+      "Pressão para alterar a conclusão",
+      "Manter método e achados",
+      "Registrar o que foi constatado",
+      "Sem falsear nem omitir"
+    ]
+  },
+  "porQueGabarito": "Porque o laudo deve refletir método e achados, e não o interesse de quem pressiona.",
+  "alternativas": {
+    "A": "Correta. Manter independência e registrar a conclusão baseada em método e achados.",
+    "B": "Errada. Não se altera o laudo por determinação da autoridade.",
+    "C": "Errada. Não se omitem achados desfavoráveis.",
+    "D": "Errada. Opinião pessoal não fundamentada não substitui evidência técnica.",
+    "E": "Errada. Não se promete resultado antes de examinar."
+  },
+  "exemplo": "O perito resiste à pressão e documenta o que de fato encontrou.",
+  "dicaProva": "Independência técnica: laudo conforme o achado, nunca conforme o interesse."
+},
+
+"autoral:10:7.1.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um profissional pretende divulgar em red",
+  "gabarito": "A",
+  "ideiaCentral": "O sigilo profissional proíbe revelar fato conhecido em razão da profissão, salvo justa causa, dever legal ou consentimento (CEM, art. 73).",
+  "aprofundada": "O art. 73 do Código de Ética Médica (Resolução CFM nº 2.217/2018) veda revelar fato conhecido em razão do exercício profissional, salvo motivo justo, dever legal ou consentimento escrito do paciente. A requisição por autoridade não elimina o dever, e a divulgação em redes sociais não se justifica.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Sigilo",
+    "colunas": [
+      "Permitido",
+      "Vedado"
+    ],
+    "itens": [
+      {
+        "titulo": "Revelar",
+        "valores": [
+          "Com motivo justo, dever legal ou consentimento",
+          "Por curiosidade ou nas redes sociais"
+        ]
+      },
+      {
+        "titulo": "Dados identificáveis",
+        "valores": [
+          "Com autorização ou base legal",
+          "Sem anonimização e sem justa causa"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a revelação de fato obtido na profissão é vedada, salvo as hipóteses éticas e legais.",
+  "alternativas": {
+    "A": "Correta. É vedada, ressalvadas as hipóteses éticas e legais (art. 73).",
+    "B": "Errada. A informação obtida em perícia não é pública.",
+    "C": "Errada. O dever de sigilo não desaparece com a requisição.",
+    "D": "Errada. A divulgação em redes não é obrigatória.",
+    "E": "Errada. Curiosidade acadêmica não autoriza revelar dados identificáveis."
+  },
+  "exemplo": "Postar fotos do exame com dados do periciado quebra o sigilo.",
+  "dicaProva": "Sigilo: regra. Exceção só com justa causa, dever legal ou consentimento."
+},
+
+"autoral:10:7.1.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao responder quesitos, o perito descreve",
+  "gabarito": "A",
+  "ideiaCentral": "O perito analisa a matéria técnica; a responsabilidade penal é decisão judicial.",
+  "aprofundada": "Ao responder quesitos, o perito descreve lesões e compatibilidade médico-legal. A conclusão jurídica sobre autoria, culpabilidade e sanção pertence ao juízo, que aprecia o conjunto probatório (CPP, arts. 159 e 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Divisão de papéis",
+    "itens": [
+      "Perito: análise técnico-científica",
+      "Acusação e defesa: argumentos",
+      "Juiz: aprecia as provas",
+      "Culpa e pena: decisão judicial"
+    ]
+  },
+  "porQueGabarito": "Porque o perito se limita à sua área técnica, e a responsabilidade penal é matéria jurisdicional.",
+  "alternativas": {
+    "A": "Correta. O perito limita-se à análise técnica.",
+    "B": "Errada. O perito não declara culpa.",
+    "C": "Errada. O laudo não substitui a sentença nem vincula o juiz.",
+    "D": "Errada. O perito não decide a pena.",
+    "E": "Errada. A conclusão jurídica não é da autoridade policial."
+  },
+  "exemplo": "O perito diz que a lesão é compatível com golpe de faca; quem decide se houve crime é o juiz.",
+  "dicaProva": "Perito responde técnica; juiz decide culpa."
+},
+
+"autoral:10:7.1.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma infração deixa vestígios materiais e",
+  "gabarito": "A",
+  "ideiaCentral": "A confissão não supre o exame de corpo de delito quando há vestígios (CPP, art. 158).",
+  "aprofundada": "Mesmo que o suspeito tenha confessado, se a infração deixou vestígios o exame de corpo de delito, direto ou indireto, é indispensável. O art. 158 do CPP impede que a confissão supra a falta do exame.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Confissão e exame",
+    "itens": [
+      "Infração deixa vestígios",
+      "Suspeito confessa",
+      "Exame ainda é indispensável",
+      "Confissão não supre o exame"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 158 impõe o exame e proíbe a substituição pela confissão.",
+  "alternativas": {
+    "A": "Correta. O exame é indispensável e a confissão não o supre.",
+    "B": "Errada. A confissão por escrito não substitui o exame.",
+    "C": "Errada. O exame não depende da denúncia.",
+    "D": "Errada. A autoridade não dispensa vestígios sem motivação.",
+    "E": "Errada. A perícia não é facultativa só porque há suspeito."
+  },
+  "exemplo": "Mesmo com confissão em delegacia, o laudo de lesão corporal continua necessário.",
+  "dicaProva": "Confissão nunca supre corpo de delito."
+},
+
+"autoral:10:7.1.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na comarca não há perito oficial disponí",
+  "gabarito": "A",
+  "ideiaCentral": "Na falta de perito oficial, o exame é feito por duas pessoas idôneas com diploma superior e habilitação técnica (CPP, art. 159, § 1º).",
+  "aprofundada": "Quando não há perito oficial disponível, o art. 159, § 1º, prevê o exame por duas pessoas idôneas, portadoras de diploma de curso superior e com habilitação técnica relacionada à natureza do exame.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Perito não oficial",
+    "itens": [
+      {
+        "rotulo": "Quantidade",
+        "texto": "Duas pessoas"
+      },
+      {
+        "rotulo": "Idoneidade",
+        "texto": "Pessoas idôneas"
+      },
+      {
+        "rotulo": "Formação",
+        "texto": "Diploma de curso superior"
+      },
+      {
+        "rotulo": "Habilitação",
+        "texto": "Relacionada à natureza do exame"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 159, § 1º, exige duas pessoas idôneas com diploma e habilitação técnica.",
+  "alternativas": {
+    "A": "Correta. Duas pessoas idôneas, com diploma superior e habilitação técnica.",
+    "B": "Errada. Testemunha sem requisito de formação não pode peritar.",
+    "C": "Errada. Agente público sem conhecimento técnico não serve.",
+    "D": "Errada. O delegado não emite laudo médico.",
+    "E": "Errada. Perito particular sem habilitação não atende à lei."
+  },
+  "exemplo": "Na cidade sem perito oficial, o juiz nomeia dois engenheiros idôneos para um exame de engenharia.",
+  "dicaProva": "Duas pessoas, idôneas, com diploma superior e habilitação técnica."
+},
+
+"autoral:10:7.1.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um vestígio biológico é recolhido e tran",
+  "gabarito": "A",
+  "ideiaCentral": "Cadeia de custódia documenta a trajetória do vestígio (CPP, arts. 158-A a 158-F).",
+  "aprofundada": "A cadeia de custódia documenta a história cronológica do vestígio e permite rastrear posse e manuseio. Isso preserva a confiança na origem e na integridade do material. Ela não substitui o exame pericial, e o registro das transferências não é facultativo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Por que rastrear",
+    "itens": [
+      "Vestígio é recolhido",
+      "Transferido entre unidades",
+      "Cada manuseio é registrado",
+      "Permite avaliar origem e integridade"
+    ]
+  },
+  "porQueGabarito": "Porque os arts. 158-A a 158-F exigem documentação para preservar e rastrear a trajetória do vestígio.",
+  "alternativas": {
+    "A": "Correta. Documenta a história cronológica e permite rastrear posse e manuseio.",
+    "B": "Errada. Ser recolhido por agente público não valida a prova por si.",
+    "C": "Errada. O registro da transferência não é facultativo.",
+    "D": "Errada. A cadeia de custódia não substitui o exame pericial.",
+    "E": "Errada. A rastreabilidade não serve apenas para o prazo do inquérito."
+  },
+  "exemplo": "Um frasco com sangue é lacrado, etiquetado e registrado a cada passagem entre unidades.",
+  "dicaProva": "Cadeia de custódia = rastreabilidade do vestígio."
+},
+
+"autoral:10:7.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em perícia antropológica, a equipe compa",
+  "gabarito": "A",
+  "ideiaCentral": "Identidade é o conjunto de características que individualiza a pessoa; identificação é o processo técnico de estabelecê-la.",
+  "aprofundada": "Em perícia antropológica, a equipe compara características dos remanescentes com dados de uma pessoa desaparecida. A identidade é o conjunto de características individualizadoras, e a identificação é o processo técnico para reconhecê-la. A Lei nº 12.037/2009 disciplina a identificação criminal, e o CPP, art. 6º, VIII, prevê providência de identificação do indiciado.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Identidade e identificação",
+    "colunas": [
+      "Identidade",
+      "Identificação"
+    ],
+    "itens": [
+      {
+        "titulo": "O que é",
+        "valores": [
+          "Conjunto de características que individualiza",
+          "Processo técnico de reconhecer a identidade"
+        ]
+      },
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Qualidade da pessoa",
+          "Procedimento pericial"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque identidade é o conjunto individualizador, e identificação é o processo técnico de estabelecê-lo.",
+  "alternativas": {
+    "A": "Correta. Identidade individualiza; identificação é o processo técnico.",
+    "B": "Errada. Inverte os conceitos.",
+    "C": "Errada. Há distinção entre os termos.",
+    "D": "Errada. A identidade não depende só de documento civil.",
+    "E": "Errada. Identificação não atribui culpabilidade."
+  },
+  "exemplo": "Comparar a arcada dentária de um esqueleto com a ficha odontológica de um desaparecido é identificar.",
+  "dicaProva": "Identidade = o que a pessoa é. Identificação = processo para reconhecê-la."
+},
+
+"autoral:10:7.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O exame de restos mortais produz estimat",
+  "gabarito": "A",
+  "ideiaCentral": "Estimativas de sexo, idade e estatura ajudam, mas podem não bastar para identificação individual positiva.",
+  "aprofundada": "Esses dados formam o perfil biológico e restringem o universo de busca, mas não equivalem necessariamente a identificação individual. A conclusão deve ser compatível com a força discriminatória dos métodos e dos dados comparativos disponíveis.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Do perfil à identificação",
+    "itens": [
+      "Estimativa de sexo, idade e estatura",
+      "Perfil biológico restringe a busca",
+      "Comparação com dados individuais",
+      "Só então, identificação individual positiva"
+    ]
+  },
+  "porQueGabarito": "Porque o perfil biológico não é, por si só, individualizador.",
+  "alternativas": {
+    "A": "Correta. Auxiliam, mas isoladamente podem não bastar.",
+    "B": "Errada. A estimativa de sexo não comprova identidade individual.",
+    "C": "Errada. A estatura não substitui os demais métodos.",
+    "D": "Errada. A falta de documento não torna impossível a identificação científica.",
+    "E": "Errada. O perfil biológico não determina autoria de crime."
+  },
+  "exemplo": "Saber que os restos são de um homem adulto de 1,75 m não diz quem ele era.",
+  "dicaProva": "Perfil biológico restringe; só dados individualizadores identificam."
+},
+
+"autoral:10:7.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade avalia método de identifi",
+  "gabarito": "A",
+  "ideiaCentral": "A identificação criminal tem lei própria e pode ser datiloscópica e fotográfica (Lei nº 12.037/2009).",
+  "aprofundada": "A Lei nº 12.037/2009 disciplina a identificação criminal e prevê os processos datiloscópico e fotográfico, nas hipóteses e com as garantias legais. Esses procedimentos não substituem a apuração do fato nem se aplicam a qualquer pessoa sem previsão legal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Identificação criminal",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Processos",
+        "valores": [
+          "Datiloscópico e fotográfico",
+          "Método invasivo sem previsão legal"
+        ]
+      },
+      {
+        "titulo": "Quando",
+        "valores": [
+          "Nas hipóteses legais",
+          "Para toda pessoa com documento civil"
+        ]
+      },
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Individualizar",
+          "Substituir a investigação"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei própria prevê esses processos dentro das hipóteses e garantias legais.",
+  "alternativas": {
+    "A": "Correta. Disciplinada em lei própria, com processos datiloscópico e fotográfico.",
+    "B": "Errada. Não é obrigatória para todo portador de documento civil.",
+    "C": "Errada. Não pode ser feita por método invasivo sem previsão.",
+    "D": "Errada. Não substitui a investigação de autoria e materialidade.",
+    "E": "Errada. Não consiste só em colher declarações."
+  },
+  "exemplo": "Colheita de impressões digitais e fotografia do investigado nas hipóteses legais.",
+  "dicaProva": "Identificação criminal: lei própria, hipóteses taxativas, garantias."
+},
+
+"autoral:10:7.2.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa apresenta documento civil vál",
+  "gabarito": "A",
+  "ideiaCentral": "Quem é civilmente identificado, em regra, não se submete à identificação criminal (Lei nº 12.037/2009, art. 1º).",
+  "aprofundada": "O art. 1º da Lei nº 12.037/2009 prevê que o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses legais do art. 3º. Identificação não se confunde com indiciamento.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Regra e exceção",
+    "itens": [
+      "Documento civil válido apresentado",
+      "Regra: sem identificação criminal",
+      "Exceções: art. 3º",
+      "Identificação não é indiciamento"
+    ]
+  },
+  "porQueGabarito": "Porque a regra do art. 1º protege quem tem identificação civil, ressalvadas as exceções do art. 3º.",
+  "alternativas": {
+    "A": "Correta. Não será submetida, ressalvadas as hipóteses do art. 3º.",
+    "B": "Errada. Nem todo investigado deve ser fotografado e datiloscopado.",
+    "C": "Errada. A identificação civil, em regra, afasta a criminal.",
+    "D": "Errada. A autoridade não ignora documento válido sem fundamento.",
+    "E": "Errada. Identificação criminal não é sinônimo de indiciamento."
+  },
+  "exemplo": "Quem apresenta RG válido, em regra, não precisa fazer identificação criminal.",
+  "dicaProva": "Civilmente identificado: regra é não identificar criminalmente."
+},
+
+"autoral:10:7.2.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Embora o investigado apresente documento",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 3º lista as hipóteses em que cabe identificação criminal mesmo com documento civil.",
+  "aprofundada": "Fundada suspeita de falsificação ou de uso de documentos distintos por diferentes pessoas é hipótese que o art. 3º da Lei nº 12.037/2009 admite para identificação criminal, mesmo com documento civil. Cada hipótese deve observar seus requisitos legais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Exceção do art. 3º",
+    "itens": [
+      "Documento civil apresentado",
+      "Há fundada suspeita de falsificação ou de documentos distintos",
+      "Hipótese legal do art. 3º",
+      "Identificação criminal com observância dos requisitos"
+    ]
+  },
+  "porQueGabarito": "Porque a exceção só é válida dentro das hipóteses e requisitos do art. 3º.",
+  "alternativas": {
+    "A": "Correta. Nas hipóteses do art. 3º, observados os requisitos.",
+    "B": "Errada. Não ocorre automaticamente em qualquer abordagem.",
+    "C": "Errada. Não depende de condenação definitiva.",
+    "D": "Errada. Diante de hipótese legal, não depende só do consentimento.",
+    "E": "Errada. Não é consequência necessária de toda notícia-crime."
+  },
+  "exemplo": "Dois documentos com o mesmo nome e fotos diferentes justificam a identificação criminal.",
+  "dicaProva": "Exceção do art. 3º: só nas hipóteses legais."
+},
+
+"autoral:10:7.2.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No procedimento de identificação crimina",
+  "gabarito": "A",
+  "ideiaCentral": "Os processos de identificação criminal são o datiloscópico e o fotográfico (Lei nº 12.037/2009, art. 5º).",
+  "aprofundada": "O art. 5º da Lei nº 12.037/2009 prevê os processos datiloscópico e fotográfico, observadas as normas e hipóteses legais. Não determina coleta indiscriminada de dados biométricos nem DNA obrigatório de todos os investigados.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Meios de identificação criminal",
+    "colunas": [
+      "Previstos no art. 5º",
+      "Não previstos como regra"
+    ],
+    "itens": [
+      {
+        "titulo": "Processos",
+        "valores": [
+          "Datiloscópico e fotográfico",
+          "DNA obrigatório de todos"
+        ]
+      },
+      {
+        "titulo": "Coleta",
+        "valores": [
+          "Com hipótese e finalidade legal",
+          "Irrestrita"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 5º prevê esses dois processos.",
+  "alternativas": {
+    "A": "Correta. Identificação datiloscópica e fotográfica (art. 5º).",
+    "B": "Errada. Confissão e reconhecimento informal não são os únicos métodos.",
+    "C": "Errada. O DNA não é obrigatório para todos os investigados.",
+    "D": "Errada. Declaração de antecedentes sem conferência não identifica.",
+    "E": "Errada. Não se coletam dados biométricos sem hipótese e finalidade."
+  },
+  "exemplo": "Impressões digitais e fotografia do investigado nas hipóteses do art. 3º.",
+  "dicaProva": "Art. 5º: datiloscopia e fotografia."
+},
+
+"autoral:10:7.2.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A identificação judiciária busca individ",
+  "gabarito": "A",
+  "ideiaCentral": "A identificação criminal de quem já tem documento civil é exceção e só cabe nas hipóteses do art. 3º.",
+  "aprofundada": "A Lei nº 12.037/2009 protege a pessoa civilmente identificada contra a identificação criminal indiscriminada (art. 1º) e admite exceções taxativas no art. 3º. A medida serve para identificar e não comprova culpabilidade.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Identificação judiciária",
+    "itens": [
+      "Pessoa civilmente identificada",
+      "Regra: sem identificação criminal",
+      "Exceção: hipóteses do art. 3º",
+      "Identificar não é provar culpa"
+    ]
+  },
+  "porQueGabarito": "Porque a identificação criminal do civilmente identificado é excepcional e limitada às hipóteses do art. 3º.",
+  "alternativas": {
+    "A": "Correta. É excepcional e deve se enquadrar nas hipóteses do art. 3º.",
+    "B": "Errada. Não é obrigatória para todos os cidadãos em qualquer procedimento.",
+    "C": "Errada. O documento civil válido é relevante e, em regra, evita a identificação criminal.",
+    "D": "Errada. A identificação não equivale a prova de culpa.",
+    "E": "Errada. A coleta deve ter finalidade identificadora."
+  },
+  "exemplo": "Quem tem RG válido normalmente não é fotografado e datiloscopado no procedimento, salvo hipótese legal.",
+  "dicaProva": "Identificação criminal ≠ prova de culpa; é exceção."
+},
+
+"autoral:10:7.2.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade considera a identificação c",
+  "gabarito": "A",
+  "ideiaCentral": "A identificação criminal por ser essencial às investigações depende de despacho da autoridade judiciária (art. 3º, IV).",
+  "aprofundada": "O art. 3º, IV, da Lei nº 12.037/2009 admite a identificação quando for essencial às investigações policiais, mediante despacho da autoridade judiciária competente, que pode decidir de ofício ou mediante representação nos termos legais. Não é automática nem decidida só pela equipe pericial.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 3º, IV",
+    "itens": [
+      "Identificação é essencial às investigações",
+      "Representação da autoridade policial, do MP ou da defesa, ou ofício",
+      "Despacho do juiz competente",
+      "Identificação criminal autorizada"
+    ]
+  },
+  "porQueGabarito": "Porque a exceção do inciso IV exige despacho da autoridade judiciária competente.",
+  "alternativas": {
+    "A": "Correta. Depende de despacho da autoridade judiciária competente.",
+    "B": "Errada. Não é obrigatória para todo investigado sem hipótese legal.",
+    "C": "Errada. Não depende exclusivamente da vontade da equipe pericial.",
+    "D": "Errada. Não pode ser usada como punição antecipada.",
+    "E": "Errada. Não substitui a demonstração dos fatos investigados."
+  },
+  "exemplo": "A polícia considera a identificação criminal necessária e a representa ao juiz, que decide.",
+  "dicaProva": "Inciso IV: essencial às investigações + despacho judicial."
+},
+
+"autoral:10:7.2.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após arquivamento definitivo do inquérit",
+  "gabarito": "A",
+  "ideiaCentral": "Após arquivamento ou trânsito em julgado, o indiciado ou réu pode pedir a retirada da identificação fotográfica (art. 7º).",
+  "aprofundada": "O art. 7º da Lei nº 12.037/2009 faculta ao indiciado ou réu, nos casos legais e após o arquivamento definitivo ou o trânsito em julgado, requerer a retirada da identificação fotográfica dos autos, apresentando prova de sua identificação civil.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Retirada da foto",
+    "itens": [
+      "Inquérito arquivado definitivamente",
+      "Pessoa civilmente identificada",
+      "Requerimento com prova da identificação civil",
+      "Retirada da identificação fotográfica dos autos"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 7º garante esse direito após o arquivamento ou a decisão final.",
+  "alternativas": {
+    "A": "Correta. Pode requerer a retirada da identificação fotográfica, com prova de identificação civil.",
+    "B": "Errada. A identificação não torna pública a vida privada.",
+    "C": "Errada. Os registros não podem ser divulgados para constranger.",
+    "D": "Errada. A coleta não elimina a presunção de inocência.",
+    "E": "Errada. A lei limita a manutenção dos dados."
+  },
+  "exemplo": "Arquivado o inquérito, o investigado pede que sua foto saia dos autos.",
+  "dicaProva": "Art. 7º: retirada da foto após arquivamento ou trânsito em julgado."
+},
+
+"autoral:10:7.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A traumatologia médico-legal examina les",
+  "gabarito": "A",
+  "ideiaCentral": "A lesão corporal (CP, art. 129) ofende a integridade corporal ou a saúde de outrem.",
+  "aprofundada": "A traumatologia médico-legal estuda lesões produzidas por agentes externos e suas repercussões jurídicas. Quando há ofensa à integridade corporal ou à saúde, o tipo de referência é a lesão corporal, e a classificação depende dos elementos e das consequências demonstrados.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Traumatologia e tipo penal",
+    "colunas": [
+      "Perícia",
+      "Tipo penal"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Documenta lesão e consequências",
+          "Define a ofensa à integridade ou à saúde"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "CPP, arts. 158 a 160",
+          "CP, art. 129"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 129 tipifica a ofensa à integridade corporal ou à saúde.",
+  "alternativas": {
+    "A": "Correta. Lesão corporal, art. 129 do CP.",
+    "B": "Errada. Furto é crime contra o patrimônio.",
+    "C": "Errada. Falsidade documental exige documento.",
+    "D": "Errada. Perigo comum não é a regra para lesão individual.",
+    "E": "Errada. Homicídio consumado exige morte."
+  },
+  "exemplo": "Um corte no braço é ofensa à integridade corporal e pode ser classificado como lesão corporal.",
+  "dicaProva": "Ofensa ao corpo ou à saúde: art. 129."
+},
+
+"autoral:10:7.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma perícia médico-legal descreve incapa",
+  "gabarito": "A",
+  "ideiaCentral": "Incapacidade para as ocupações habituais por mais de 30 dias é lesão grave (CP, art. 129, § 1º, I).",
+  "aprofundada": "O art. 129, § 1º, I, qualifica como lesão corporal grave a incapacidade para as ocupações habituais por mais de trinta dias. A conclusão médico-legal deve ser documentada e compatibilizada com os elementos legais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Lesão grave e gravíssima",
+    "colunas": [
+      "Grave (§ 1º)",
+      "Gravíssima (§ 2º)"
+    ],
+    "itens": [
+      {
+        "titulo": "Incapacidade para ocupações habituais",
+        "valores": [
+          "Por mais de 30 dias",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Perda ou inutilização de membro, sentido ou função",
+        "valores": [
+          "—",
+          "Sim (inciso III)"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a incapacidade por mais de trinta dias está prevista no art. 129, § 1º, I.",
+  "alternativas": {
+    "A": "Correta. Incapacidade para as ocupações habituais por mais de trinta dias.",
+    "B": "Errada. Dor passageira, sem repercussão funcional, não é lesão grave.",
+    "C": "Errada. Não exige morte instantânea.",
+    "D": "Errada. Não exige incapacidade permanente para todo trabalho.",
+    "E": "Errada. Não é dano material ao patrimônio."
+  },
+  "exemplo": "Vítima que fica 35 dias sem conseguir trabalhar tem lesão grave.",
+  "dicaProva": "§ 1º, I: mais de trinta dias de incapacidade."
+},
+
+"autoral:10:7.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A perícia constata lesão, mas a investig",
+  "gabarito": "A",
+  "ideiaCentral": "Constatar a lesão não prova automaticamente quem a causou.",
+  "aprofundada": "O laudo documenta achados e aspectos técnicos (CPP, art. 160). A análise deve descrever os achados, o mecanismo compatível e as limitações, sem confundir a constatação da lesão com prova de autoria. Autoria e nexo jurídico são apreciados no conjunto probatório, e a condenação cabe ao juiz.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Do achado à autoria",
+    "itens": [
+      "Perícia constata a lesão",
+      "Descreve mecanismo compatível e limitações",
+      "Conjunto probatório avalia autoria e nexo",
+      "Juiz decide"
+    ]
+  },
+  "porQueGabarito": "Porque o laudo indica o que foi constatado, mas não identifica o autor.",
+  "alternativas": {
+    "A": "Correta. Descrever achados, mecanismo e limitações, sem presumir autoria.",
+    "B": "Errada. Não se presume autoria de quem estava próximo.",
+    "C": "Errada. O tipo de lesão não prova a culpabilidade.",
+    "D": "Errada. O nexo causal não é dispensado.",
+    "E": "Errada. O perito não decide a condenação."
+  },
+  "exemplo": "A lesão é compatível com golpe de barra de ferro, mas isso não diz quem a empunhava.",
+  "dicaProva": "Lesão ≠ autoria."
+},
+
+"autoral:10:7.3.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após agressão, a vítima fica incapaz de ",
+  "gabarito": "A",
+  "ideiaCentral": "Incapacidade para ocupações habituais por 35 dias é lesão grave (art. 129, § 1º, I).",
+  "aprofundada": "O art. 129, § 1º, I, do CP prevê como grave a lesão que gera incapacidade para as ocupações habituais por mais de trinta dias. Trinta e cinco dias superam esse limite. A duração e o nexo devem ser demonstrados tecnicamente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Contando dias",
+    "itens": [
+      "Agressão",
+      "Incapacidade por 35 dias",
+      "Mais de 30: lesão grave",
+      "Art. 129, § 1º, I"
+    ]
+  },
+  "porQueGabarito": "Porque 35 dias superam o limite de trinta fixado pelo inciso I do § 1º.",
+  "alternativas": {
+    "A": "Correta. Art. 129, § 1º, I.",
+    "B": "Errada. O § 2º trata de lesões gravíssimas, como deformidade permanente.",
+    "C": "Errada. O art. 121 é homicídio, que exige morte.",
+    "D": "Errada. O § 3º trata de lesão seguida de morte.",
+    "E": "Errada. O art. 155 é furto."
+  },
+  "exemplo": "Vítima agredida não consegue exercer sua profissão por 35 dias.",
+  "dicaProva": "Mais de 30 dias = grave. Até 30, em regra, lesão leve."
+},
+
+"autoral:10:7.3.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A agressão causa perda permanente da fun",
+  "gabarito": "A",
+  "ideiaCentral": "Perda ou inutilização de membro, sentido ou função é lesão gravíssima (CP, art. 129, § 2º, III).",
+  "aprofundada": "A perda permanente da função de um membro, sem morte da vítima, enquadra-se na lesão gravíssima do art. 129, § 2º, III. A perícia documenta a consequência, e o enquadramento jurídico considera a prova e o dispositivo legal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Graus de lesão",
+    "colunas": [
+      "Grave (§ 1º)",
+      "Gravíssima (§ 2º)"
+    ],
+    "itens": [
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Incapacidade por mais de 30 dias; perigo de vida",
+          "Perda ou inutilização de membro, sentido ou função"
+        ]
+      },
+      {
+        "titulo": "Gravidade",
+        "valores": [
+          "Média",
+          "Maior"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a perda ou inutilização de membro, sentido ou função é hipótese do § 2º, III.",
+  "alternativas": {
+    "A": "Correta. Perda ou inutilização de membro, sentido ou função.",
+    "B": "Errada. Incapacidade temporária por poucos dias não é gravíssima.",
+    "C": "Errada. Dor sem alteração funcional não se enquadra.",
+    "D": "Errada. A incapacidade por mais de trinta dias é lesão grave, e não a única hipótese de gravíssima.",
+    "E": "Errada. A morte sem dolo homicida é lesão seguida de morte."
+  },
+  "exemplo": "Um acidente doloso deixa a vítima sem o movimento de um braço de forma permanente.",
+  "dicaProva": "Perda de membro, sentido ou função: gravíssima."
+},
+
+"autoral:10:7.3.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O laudo médico-legal descreve situação c",
+  "gabarito": "A",
+  "ideiaCentral": "Perigo de vida é lesão grave (CP, art. 129, § 1º, II).",
+  "aprofundada": "O art. 129, § 1º, II, prevê como grave a lesão que resulta em perigo de vida. A conclusão depende de achados clínicos e periciais concretos, descritos no laudo conforme o art. 160 do CPP, ainda que a vítima se recupere.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Perigo de vida",
+    "itens": [
+      "Lesão com risco concreto de morte",
+      "Achados clínicos e periciais descrevem o perigo",
+      "Vítima pode se recuperar",
+      "Art. 129, § 1º, II: lesão grave"
+    ]
+  },
+  "porQueGabarito": "Porque o perigo concreto de vida é hipótese expressa do § 1º, II.",
+  "alternativas": {
+    "A": "Correta. Art. 129, § 1º, II.",
+    "B": "Errada. O § 2º, IV, trata de deformidade permanente.",
+    "C": "Errada. O § 3º trata de lesão seguida de morte.",
+    "D": "Errada. O art. 121 não é aplicável automaticamente a toda lesão grave.",
+    "E": "Errada. O art. 155 é furto."
+  },
+  "exemplo": "A lesão no tórax coloca a vítima em risco real de morte, mas ela sobrevive.",
+  "dicaProva": "Perigo de vida = § 1º, II (grave)."
+},
+
+"autoral:10:7.3.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lesão apresenta equimose e edema apó",
+  "gabarito": "A",
+  "ideiaCentral": "Instrumento contundente age por impacto ou compressão e produz contusão e equimose.",
+  "aprofundada": "A equimose e o edema após impacto por superfície romba indicam ação contundente. O instrumento contundente atua por impacto ou compressão e pode produzir contusão, equimose e outras lesões sem gume cortante. O perito descreve a morfologia e os achados (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Energias mecânicas",
+    "colunas": [
+      "Contundente",
+      "Cortante",
+      "Perfurante"
+    ],
+    "itens": [
+      {
+        "titulo": "Atuação",
+        "valores": [
+          "Impacto ou compressão",
+          "Deslizamento do gume",
+          "Ponta"
+        ]
+      },
+      {
+        "titulo": "Lesão típica",
+        "valores": [
+          "Contusão, equimose",
+          "Ferida de bordas regulares",
+          "Orifício com trajeto profundo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque equimose e edema após impacto por superfície romba são típicos da ação contundente.",
+  "alternativas": {
+    "A": "Correta. Contundente.",
+    "B": "Errada. O cortante produz ferida de gume e bordas regulares.",
+    "C": "Errada. O perfurante atua por ponta estreita.",
+    "D": "Errada. O cáustico decorre de contato corrosivo.",
+    "E": "Errada. Radiante seria energia eletromagnética."
+  },
+  "exemplo": "Um soco ou uma pedrada deixam equimose sem corte.",
+  "dicaProva": "Superfície romba = contundente."
+},
+
+"autoral:10:7.3.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O exame observa ferida linear, com borda",
+  "gabarito": "A",
+  "ideiaCentral": "Ferida linear com bordas nítidas indica ação cortante.",
+  "aprofundada": "A ação cortante decorre do gume que desliza sobre os tecidos e tende a produzir ferida linear de bordas regulares. A classificação médico-legal deve se fundamentar na descrição objetiva do exame (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ação cortante",
+    "itens": [
+      "Instrumento com gume",
+      "Deslizamento sobre os tecidos",
+      "Ferida linear, bordas nítidas",
+      "Classificação: ação cortante"
+    ]
+  },
+  "porQueGabarito": "Porque a ferida linear de bordas nítidas é a assinatura do gume.",
+  "alternativas": {
+    "A": "Correta. Cortante, pelo deslizamento do gume sobre os tecidos.",
+    "B": "Errada. A contundente não é «sem solução de continuidade» necessariamente, e aqui há gume.",
+    "C": "Errada. Perfurante atua por ponta, sem gume predominante.",
+    "D": "Errada. Asfixiante é impedimento da ventilação.",
+    "E": "Errada. Térmica é calor."
+  },
+  "exemplo": "Um corte de bisturi ou de faca de lâmina afiada.",
+  "dicaProva": "Gume + bordas nítidas = cortante."
+},
+
+"autoral:10:7.3.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma ferida apresenta pequeno orifício de",
+  "gabarito": "A",
+  "ideiaCentral": "Pequeno orifício com trajeto profundo indica ação perfurante.",
+  "aprofundada": "O instrumento perfurante atua principalmente por ponta e pode produzir orifício pequeno com trajeto profundo. A perícia descreve o padrão e suas limitações, sem atribuir autoria apenas pelo formato da lesão (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ação perfurante",
+    "itens": [
+      "Instrumento de ponta estreita",
+      "Orifício de entrada pequeno",
+      "Trajeto profundo",
+      "Classificação: ação perfurante"
+    ]
+  },
+  "porQueGabarito": "Porque orifício pequeno e trajeto profundo são típicos de objeto de ponta.",
+  "alternativas": {
+    "A": "Correta. Perfuração por instrumento perfurante, avaliada pelo trajeto.",
+    "B": "Errada. Nem toda lesão com orifício tem gume.",
+    "C": "Errada. Contusão simples não tem solução de continuidade.",
+    "D": "Errada. A profundidade do trajeto não indica queimadura elétrica.",
+    "E": "Errada. Nada indica substância química."
+  },
+  "exemplo": "Uma punhalada com objeto de ponta fina, sem gume.",
+  "dicaProva": "Ponta = perfurante; gume = cortante; impacto = contundente."
+},
+
+"autoral:10:7.3.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após contato com substância corrosiva, a",
+  "gabarito": "A",
+  "ideiaCentral": "Destruição tecidual após contato com substância corrosiva sugere agente químico cáustico.",
+  "aprofundada": "Os agentes cáusticos causam lesões químicas por contato corrosivo ou irritante. O exame deve documentar a substância, a via de contato, a extensão e a evolução. A classificação jurídica pode considerar o art. 129 do CP.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Lesão cáustica",
+    "itens": [
+      "Contato com substância corrosiva",
+      "Destruição tecidual localizada",
+      "Documentar substância, via, extensão e evolução",
+      "Classificação jurídica no art. 129"
+    ]
+  },
+  "porQueGabarito": "Porque a destruição por substância corrosiva deve ser investigada como ação química cáustica.",
+  "alternativas": {
+    "A": "Correta. Agente químico cáustico, com documentação de substância, via, extensão e evolução.",
+    "B": "Errada. Instrumento cortante não se aplica a lesão corrosiva.",
+    "C": "Errada. Energia contundente exigiria impacto.",
+    "D": "Errada. Asfixia por constrição cervical não é o caso.",
+    "E": "Errada. Nem toda necrose decorre de corrente elétrica."
+  },
+  "exemplo": "Ácido derramado na pele provoca destruição do tecido.",
+  "dicaProva": "Corrosão = cáustico (energia química)."
+},
+
+"autoral:10:7.3.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Há suspeita de exposição a substância tó",
+  "gabarito": "A",
+  "ideiaCentral": "Sintomas isolados não identificam agente nem dose: integre história, exame clínico e laboratório.",
+  "aprofundada": "Em suspeita de exposição a substância tóxica, a avaliação toxicológica correlaciona exposição, achados clínicos e exames analíticos. Sinais isolados não identificam necessariamente agente ou dose. A rastreabilidade do material segue o art. 160 e os arts. 158-A a 158-F do CPP.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Avaliação toxicológica",
+    "itens": [
+      "História de exposição",
+      "Exame clínico",
+      "Exames laboratoriais",
+      "Limites de interpretação e cadeia de custódia"
+    ]
+  },
+  "porQueGabarito": "Porque a conclusão exige integrar exposição, clínica e laboratório, com custódia das amostras.",
+  "alternativas": {
+    "A": "Correta. Integrar história, exame clínico e laboratório, registrando limites e a cadeia de custódia.",
+    "B": "Errada. Náusea isolada não define o envenenamento específico.",
+    "C": "Errada. A análise laboratorial não é descartada.",
+    "D": "Errada. O quadro clínico isolado não atribui autoria.",
+    "E": "Errada. Cada substância tem efeitos e evolução próprios."
+  },
+  "exemplo": "Coletar sangue e urina, descrever o quadro clínico e relacionar com a história de exposição.",
+  "dicaProva": "Toxicologia = clínica + laboratório + contexto."
+},
+
+"autoral:10:7.3.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A perícia constata lesão produzida por s",
+  "gabarito": "A",
+  "ideiaCentral": "Perito descreve a lesão química e suas consequências; o enquadramento é decisão judicial.",
+  "aprofundada": "O art. 129 do CP exige avaliar a ofensa e suas consequências para a classificação legal. O perito documenta achados e mecanismo com método técnico (CPP, art. 160). A autoria e o enquadramento final cabem à autoridade julgadora.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quem faz o quê",
+    "colunas": [
+      "Perito",
+      "Autoridade julgadora"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Descreve lesão, mecanismo e consequências",
+          "Enquadra e decide"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "CPP, art. 160",
+          "CP, art. 129"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o laudo subsidia a classificação do art. 129 sem substituir a decisão judicial.",
+  "alternativas": {
+    "A": "Correta. Descrever lesão, mecanismo e consequências, para confronto com o art. 129.",
+    "B": "Errada. Nem todo contato químico é lesão gravíssima.",
+    "C": "Errada. As consequências funcionais são relevantes.",
+    "D": "Errada. A presença da substância não prova culpa penal.",
+    "E": "Errada. O laudo não é dispensado por ser corrosiva."
+  },
+  "exemplo": "O perito descreve queimadura química e suas sequelas; o juiz decide a classificação penal.",
+  "dicaProva": "Perito descreve; juiz classifica."
+},
+
+"autoral:10:7.3.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma vítima apresenta lesões compatíveis ",
+  "gabarito": "A",
+  "ideiaCentral": "Lesões por calor intenso são de energia térmica.",
+  "aprofundada": "O calor é energia física capaz de produzir queimaduras. A perícia descreve a extensão, a profundidade, a distribuição e as repercussões, para relacioná-las ao art. 129 do CP quando pertinente, documentando o exame conforme o art. 160 do CPP.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Queimadura térmica",
+    "itens": [
+      "Exposição a calor intenso",
+      "Descrever extensão e profundidade",
+      "Descrever distribuição e repercussões",
+      "Relacionar ao art. 129 se pertinente"
+    ]
+  },
+  "porQueGabarito": "Porque o calor é energia térmica, e a investigação deve descrever a queimadura.",
+  "alternativas": {
+    "A": "Correta. Térmica, descrevendo extensão, profundidade e repercussões.",
+    "B": "Errada. Energia mecânica perfurante não explica queimadura por calor.",
+    "C": "Errada. Nem toda queimadura é química cáustica.",
+    "D": "Errada. Barométrica exigiria variação de pressão.",
+    "E": "Errada. Energia sonora não é a única capaz de causar lesão."
+  },
+  "exemplo": "Queimadura por vapor ou chama é térmica.",
+  "dicaProva": "Calor = energia térmica."
+},
+
+"autoral:10:7.3.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após contato com corrente elétrica, a pe",
+  "gabarito": "A",
+  "ideiaCentral": "Marca cutânea discreta não exclui efeitos elétricos sistêmicos graves.",
+  "aprofundada": "A eletricidade pode produzir efeitos sistêmicos além das marcas externas, como alteração cardíaca. A avaliação deve correlacionar história, exame clínico e dados técnicos. O laudo descreve o método e os achados, sem inferir intenção automaticamente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Eletricidade e aparência",
+    "colunas": [
+      "Pele",
+      "Corpo"
+    ],
+    "itens": [
+      {
+        "titulo": "Marca externa",
+        "valores": [
+          "Pode ser discreta",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Efeitos internos",
+        "valores": [
+          "—",
+          "Podem ser graves (por exemplo, cardíacos)"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a gravidade não depende só da aparência da pele.",
+  "alternativas": {
+    "A": "Correta. A gravidade pode envolver efeitos sistêmicos e não depende só da aparência externa.",
+    "B": "Errada. Marca discreta não exclui efeito relevante.",
+    "C": "Errada. A eletricidade pode lesar sem queimadura extensa visível.",
+    "D": "Errada. O exame da vítima continua necessário.",
+    "E": "Errada. A corrente, por si só, não prova intenção."
+  },
+  "exemplo": "Descarga que deixa pouca marca na pele, mas provoca arritmia grave.",
+  "dicaProva": "Eletricidade: marca pequena pode esconder dano grande."
+},
+
+"autoral:10:7.3.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um trabalhador apresenta barotrauma após",
+  "gabarito": "A",
+  "ideiaCentral": "Barotrauma é lesão por energia física de variação de pressão.",
+  "aprofundada": "Variações de pressão ambiental, como em mergulho, podem produzir barotrauma. A perícia avalia a exposição e os achados clínicos e os registra tecnicamente (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Barotrauma",
+    "itens": [
+      "Mudança rápida de pressão (mergulho)",
+      "Energia física: variação de pressão",
+      "Achados clínicos (por exemplo, ouvido)",
+      "Registro técnico no laudo"
+    ]
+  },
+  "porQueGabarito": "Porque a lesão decorre da variação de pressão atmosférica ou ambiental.",
+  "alternativas": {
+    "A": "Correta. Energia física por variação de pressão.",
+    "B": "Errada. Nem toda dor de ouvido é cortante.",
+    "C": "Errada. Não houve exposição química.",
+    "D": "Errada. Energia sonora não é necessariamente a causa.",
+    "E": "Errada. Não há constrição cervical."
+  },
+  "exemplo": "O mergulhador sobe rápido e sente dor e lesão no ouvido.",
+  "dicaProva": "Pressão = barotrauma."
+},
+
+"autoral:10:7.3.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em exame necroscópico, há sulco cervical",
+  "gabarito": "A",
+  "ideiaCentral": "Enforcamento: o laço é tracionado pelo peso do corpo. Estrangulamento: força externa diversa do peso.",
+  "aprofundada": "A distinção médico-legal central é o mecanismo da constrição. No enforcamento, o laço é tracionado pelo peso do corpo. No estrangulamento, a constrição decorre de força externa. O diagnóstico exige análise conjunta de achados e circunstâncias, documentada no laudo (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Enforcamento e estrangulamento",
+    "colunas": [
+      "Enforcamento",
+      "Estrangulamento"
+    ],
+    "itens": [
+      {
+        "titulo": "Força",
+        "valores": [
+          "Peso do corpo",
+          "Força externa"
+        ]
+      },
+      {
+        "titulo": "Laço",
+        "valores": [
+          "Tracionado pelo peso",
+          "Apertado por outra pessoa ou meio"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o mecanismo de constrição é o critério central.",
+  "alternativas": {
+    "A": "Correta. O mecanismo da força: peso do corpo ou força externa.",
+    "B": "Errada. A cor da roupa não define a modalidade.",
+    "C": "Errada. A presença de qualquer sulco não prova enforcamento.",
+    "D": "Errada. A ausência de testemunhas não caracteriza estrangulamento.",
+    "E": "Errada. A posição do cadáver, sozinha, não basta."
+  },
+  "exemplo": "Sulco ascendente e interrompido sugere enforcamento; sulco horizontal e contínuo sugere estrangulamento, avaliados com os demais achados.",
+  "dicaProva": "Peso do corpo = enforcamento; força externa = estrangulamento."
+},
+
+"autoral:10:7.3.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um corpo é encontrado em meio líquido e ",
+  "gabarito": "A",
+  "ideiaCentral": "Achar o corpo na água não prova, por si só, que a morte foi afogamento.",
+  "aprofundada": "A presença do cadáver em meio líquido não demonstra que o afogamento causou a morte. A conclusão exige correlacionar achados necroscópicos e circunstanciais, documentados em exame pericial (CPP, arts. 158 e 160). Pode ter havido morte anterior à submersão.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Afogamento: como concluir",
+    "itens": [
+      "Corpo encontrado na água",
+      "Necropsia e achados",
+      "Circunstâncias do local",
+      "Só então, causa da morte"
+    ]
+  },
+  "porQueGabarito": "Porque o achado na água, isoladamente, não estabelece a causa da morte.",
+  "alternativas": {
+    "A": "Correta. Não basta; é preciso correlacionar necropsia, circunstâncias e outros elementos.",
+    "B": "Errada. Não prova necessariamente afogamento.",
+    "C": "Errada. Não exclui morte anterior à submersão.",
+    "D": "Errada. Não dispensa necropsia nem investigação do local.",
+    "E": "Errada. Não permite determinar autoria sozinho."
+  },
+  "exemplo": "Alguém morto por outra causa pode ser jogado na água depois.",
+  "dicaProva": "Corpo na água ≠ afogamento. Veja a necropsia."
+},
+
+"autoral:10:7.3.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em ambiente fechado, há suspeita de into",
+  "gabarito": "A",
+  "ideiaCentral": "O monóxido de carbono se liga à hemoglobina e compromete o transporte de oxigênio.",
+  "aprofundada": "O monóxido de carbono forma carboxiemoglobina e compromete o transporte de oxigênio, podendo causar hipóxia. A conclusão depende de exames e do contexto, documentados conforme o art. 160 do CPP. O mecanismo isolado não determina a modalidade jurídica da morte.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Intoxicação por CO",
+    "itens": [
+      "CO inalado em ambiente fechado",
+      "Liga-se à hemoglobina",
+      "Formação de carboxiemoglobina",
+      "Hipóxia: transporte de oxigênio comprometido"
+    ]
+  },
+  "porQueGabarito": "Porque o CO compromete o transporte de oxigênio ao se ligar à hemoglobina.",
+  "alternativas": {
+    "A": "Correta. Pode comprometer o transporte de oxigênio e deve ser correlacionado com exames e circunstâncias.",
+    "B": "Errada. Não é cáustico e não causa queimaduras cutâneas necessariamente.",
+    "C": "Errada. Não atua por obstrução mecânica da traqueia.",
+    "D": "Errada. Pode causar hipóxia em ambiente fechado.",
+    "E": "Errada. Não permite confirmar suicídio ou homicídio sozinho."
+  },
+  "exemplo": "Vazamento de gás em um quarto fechado leva à intoxicação pelo CO.",
+  "dicaProva": "CO + hemoglobina = menos oxigênio no sangue."
+},
+
+"autoral:10:7.3.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lesão inicial desencadeia complicaçõ",
+  "gabarito": "A",
+  "ideiaCentral": "A análise dos efeitos do trauma considera a resposta orgânica e as complicações, ligadas ao trauma e às causas concorrentes.",
+  "aprofundada": "Quando uma lesão inicial desencadeia complicações sistêmicas, a perícia deve considerar a resposta orgânica e as complicações fisiopatológicas, correlacionando-as ao trauma e a possíveis causas concorrentes. O laudo descreve método, evolução e limites causais (CPP, art. 160), sem concluir autoria só pela complicação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Do trauma à complicação",
+    "itens": [
+      "Lesão inicial",
+      "Resposta orgânica e complicações",
+      "Correlação com o trauma",
+      "Consideração de causas concorrentes e limites causais"
+    ]
+  },
+  "porQueGabarito": "Porque a perícia deve ligar as complicações ao trauma sem ignorar causas concorrentes.",
+  "alternativas": {
+    "A": "Correta. Considerar resposta orgânica e complicações, correlacionando-as ao trauma e às causas concorrentes.",
+    "B": "Errada. Não se limita à aparência externa.",
+    "C": "Errada. A complicação posterior não rompe automaticamente o nexo.",
+    "D": "Errada. Quem primeiro atendeu a vítima não responde automaticamente.",
+    "E": "Errada. O histórico clínico e a evolução não são ignorados."
+  },
+  "exemplo": "Uma lesão abdominal leva a infecção generalizada: a perícia liga a infecção ao trauma.",
+  "dicaProva": "Complicação posterior não rompe automaticamente o nexo."
+},
+
+"autoral:10:7.3.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma explosão produz, no mesmo evento, le",
+  "gabarito": "A",
+  "ideiaCentral": "Energias mistas atuam quando mais de uma modalidade de energia contribui para as lesões.",
+  "aprofundada": "Numa explosão, o impacto mecânico e o calor atuam no mesmo evento. A análise pode reconhecer energias mistas e o laudo deve individualizar achados e mecanismos compatíveis (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Explosão",
+    "colunas": [
+      "Impacto",
+      "Calor"
+    ],
+    "itens": [
+      {
+        "titulo": "Energia",
+        "valores": [
+          "Mecânica",
+          "Térmica"
+        ]
+      },
+      {
+        "titulo": "Lesão",
+        "valores": [
+          "Fraturas, contusões",
+          "Queimaduras"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque duas modalidades de energia (impacto e calor) contribuíram para as lesões.",
+  "alternativas": {
+    "A": "Correta. Energias mistas.",
+    "B": "Errada. A explosão não produz só ação cortante.",
+    "C": "Errada. Não é exclusivamente química.",
+    "D": "Errada. A falta de lesão dominante não significa ausência de energia traumática.",
+    "E": "Errada. Não é natural: há energia traumática."
+  },
+  "exemplo": "Em explosão, a vítima tem fraturas por impacto e queimaduras por calor.",
+  "dicaProva": "Mais de uma energia no mesmo evento: energias mistas."
+},
+
+"autoral:10:7.3.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após trauma, a vítima tinha doença preex",
+  "gabarito": "A",
+  "ideiaCentral": "Com doença preexistente, a perícia analisa a contribuição do trauma e da doença, explicando o nexo e as incertezas.",
+  "aprofundada": "A perícia deve avaliar causas concorrentes e a relação entre trauma, condição preexistente e resultado, expondo fundamentos e limites no laudo (CPP, art. 160). A doença não autoriza presunção automática em qualquer sentido.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Doença preexistente",
+    "itens": [
+      "Trauma ocorre",
+      "Doença preexistente pode influenciar",
+      "Analisar a contribuição de cada fator",
+      "Explicar nexo e incertezas"
+    ]
+  },
+  "porQueGabarito": "Porque a conclusão deve ponderar trauma e doença, e não excluir nenhum dos dois por presunção.",
+  "alternativas": {
+    "A": "Correta. Analisar a contribuição do trauma e da condição preexistente e explicar nexo e incertezas.",
+    "B": "Errada. Não se atribui tudo ao trauma sem examinar a doença.",
+    "C": "Errada. Não se atribui tudo à doença sem considerar o evento.",
+    "D": "Errada. Não se presume culpa do agente.",
+    "E": "Errada. A existência de mais de um fator não impede conclusão fundamentada."
+  },
+  "exemplo": "Vítima cardiopata sofre agressão e morre: o laudo pondera o papel do trauma e da doença.",
+  "dicaProva": "Causas concorrentes: ponderar, não presumir."
+},
+
+"autoral:10:7.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma perícia examina o cadáver, fenômenos",
+  "gabarito": "A",
+  "ideiaCentral": "Tanatologia médico-legal estuda a morte e os fenômenos cadavéricos com relevância pericial.",
+  "aprofundada": "O exame do cadáver, dos fenômenos pós-morte e das circunstâncias relevantes para esclarecer a morte é objeto da tanatologia médico-legal. O exame de corpo de delito e a documentação seguem o CPP, arts. 158 e 160 a 164.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ramos da medicina legal",
+    "colunas": [
+      "Ramo",
+      "Objeto"
+    ],
+    "itens": [
+      {
+        "titulo": "Tanatologia",
+        "valores": [
+          "Morte e cadáver"
+        ]
+      },
+      {
+        "titulo": "Traumatologia",
+        "valores": [
+          "Lesões por agentes externos"
+        ]
+      },
+      {
+        "titulo": "Sexologia",
+        "valores": [
+          "Aspectos sexuais e reprodutivos"
+        ]
+      },
+      {
+        "titulo": "Psicopatologia forense",
+        "valores": [
+          "Saúde mental e capacidade"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o objeto descrito (cadáver, fenômenos pós-morte) é o da tanatologia.",
+  "alternativas": {
+    "A": "Correta. Tanatologia médico-legal.",
+    "B": "Errada. A antropologia cultural não é o campo descrito.",
+    "C": "Errada. A sexologia examina outros temas.",
+    "D": "Errada. A psicopatologia avalia saúde mental.",
+    "E": "Errada. A toxicologia industrial não exclui o exame de cadáveres, mas não é o campo geral descrito."
+  },
+  "exemplo": "Estudar rigidez, livores e causa da morte de um corpo encontrado.",
+  "dicaProva": "Morte e cadáver: tanatologia."
+},
+
+"autoral:10:7.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em contexto de possível doação de órgãos",
+  "gabarito": "A",
+  "ideiaCentral": "Retirada de órgãos exige morte encefálica constatada por médicos fora das equipes de transplante (Lei nº 9.434/1997, art. 3º).",
+  "aprofundada": "O art. 3º da Lei nº 9.434/1997 exige que o diagnóstico de morte encefálica seja constatado e registrado por dois médicos não participantes das equipes de remoção e transplante, mediante critérios clínicos e tecnológicos definidos em regulamento do Conselho Federal de Medicina.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Morte encefálica e doação",
+    "itens": [
+      "Suspeita de morte encefálica",
+      "Dois médicos fora das equipes de transplante constatam e registram",
+      "Critérios clínicos e tecnológicos regulamentados",
+      "Só então, retirada post mortem"
+    ]
+  },
+  "porQueGabarito": "Porque a lei exige constatação e registro por médicos que não integrem as equipes de remoção e transplante.",
+  "alternativas": {
+    "A": "Correta. Diagnóstico constatado e registrado por médicos não participantes das equipes, conforme critérios técnicos.",
+    "B": "Errada. Familiar não declara a morte encefálica.",
+    "C": "Errada. A equipe do transplante não faz o diagnóstico sozinha, sem registro.",
+    "D": "Errada. Os critérios clínicos e regulamentares não são dispensados.",
+    "E": "Errada. A retirada não começa antes da confirmação legal da morte."
+  },
+  "exemplo": "Dois médicos independentes confirmam a morte encefálica antes de qualquer retirada de órgãos.",
+  "dicaProva": "Quem diagnostica morte encefálica não pode integrar a equipe de transplante."
+},
+
+"autoral:10:7.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A necropsia descreve lesões e alterações",
+  "gabarito": "A",
+  "ideiaCentral": "A causa da morte se funda na necropsia, em exames e nas circunstâncias; causa e autoria são questões distintas.",
+  "aprofundada": "A conclusão tanatológica adequada integra achados necroscópicos, exames complementares e circunstâncias, expondo limites e hipóteses alternativas. O laudo documenta o exame (CPP, art. 160). A causa médica não identifica automaticamente o autor.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Da necropsia à causa",
+    "itens": [
+      "Achados necroscópicos",
+      "Exames complementares",
+      "Circunstâncias do local e histórico",
+      "Conclusão com limites e hipóteses alternativas"
+    ]
+  },
+  "porQueGabarito": "Porque a conclusão deve integrar achados, exames e circunstâncias, sem presumir modalidade ou autoria.",
+  "alternativas": {
+    "A": "Correta. Integrar achados, exames e circunstâncias, expondo limites e hipóteses alternativas.",
+    "B": "Errada. A posição do corpo, sozinha, não determina a modalidade da morte.",
+    "C": "Errada. Lesão externa não implica homicídio sempre.",
+    "D": "Errada. A documentação não é dispensada.",
+    "E": "Errada. A causa médica não identifica o autor."
+  },
+  "exemplo": "O corpo de uma pessoa com ferida é examinado em conjunto com o local para avaliar se a morte foi acidental, suicida ou homicida.",
+  "dicaProva": "Causa médica ≠ autoria."
+},
+
+"autoral:10:7.4.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O exame busca estabelecer se ocorreu mor",
+  "gabarito": "A",
+  "ideiaCentral": "Tanatognose é o diagnóstico da morte.",
+  "aprofundada": "Tanatognose é o diagnóstico médico-legal da morte. Busca estabelecer se ocorreu a morte e distinguir seus sinais de condições que podem simular a ausência de vida. A conclusão se baseia em sinais e exame técnico, documentados no laudo (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tanatognose e cronotanatognose",
+    "colunas": [
+      "Tanatognose",
+      "Cronotanatognose"
+    ],
+    "itens": [
+      {
+        "titulo": "Pergunta",
+        "valores": [
+          "Houve morte?",
+          "Há quanto tempo?"
+        ]
+      },
+      {
+        "titulo": "Objeto",
+        "valores": [
+          "Diagnóstico da morte",
+          "Estimativa do intervalo pós-morte"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a investigação sobre a existência da morte é a tanatognose.",
+  "alternativas": {
+    "A": "Correta. Tanatognose, o diagnóstico da morte.",
+    "B": "Errada. A cronotanatognose estima o tempo desde a morte.",
+    "C": "Errada. Antropometria mede corpos de pessoas vivas.",
+    "D": "Errada. A traumatologia estuda lesões.",
+    "E": "Errada. A sexologia não determina a causa de toda morte violenta."
+  },
+  "exemplo": "O médico confirma a morte por sinais e exame, descartando condições que simulam ausência de vida.",
+  "dicaProva": "Tanato (morte) + gnose (diagnóstico) = diagnóstico da morte."
+},
+
+"autoral:10:7.4.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma investigação, o perito avalia fen",
+  "gabarito": "A",
+  "ideiaCentral": "Cronotanatognose estima o tempo desde a morte, sempre com margem de incerteza.",
+  "aprofundada": "Ao avaliar fenômenos cadavéricos, temperatura, ambiente e outras variáveis para estimar o intervalo pós-morte, o perito pratica a cronotanatognose. Ela não fornece necessariamente o horário exato: o perito explicita variáveis e limites no laudo (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cronotanatognose",
+    "itens": [
+      "Observar fenômenos cadavéricos",
+      "Considerar temperatura e ambiente",
+      "Estimar o intervalo desde a morte",
+      "Declarar a margem de incerteza"
+    ]
+  },
+  "porQueGabarito": "Porque a estimativa do intervalo pós-morte é o objeto da cronotanatognose.",
+  "alternativas": {
+    "A": "Correta. Cronotanatognose, com margem de incerteza.",
+    "B": "Errada. A tanatognose diagnostica a morte, e não identifica civilmente.",
+    "C": "Errada. A traumatologia estuda lesões e não estabelece a hora exata.",
+    "D": "Errada. A identificação judiciária não calcula a hora da morte.",
+    "E": "Errada. A antropologia cultural não determina causa jurídica."
+  },
+  "exemplo": "O perito estima que a morte ocorreu entre 12 e 24 horas antes do exame.",
+  "dicaProva": "Cronotanatognose = tempo da morte, estimado."
+},
+
+"autoral:10:7.4.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Dois cadáveres apresentam fenômenos pós-",
+  "gabarito": "A",
+  "ideiaCentral": "A estimativa do intervalo pós-morte deve considerar variáveis ambientais e ser apresentada como estimativa técnica.",
+  "aprofundada": "Os fenômenos usados na cronotanatognose sofrem influência ambiental e individual. A estimativa deve considerar essas variáveis e seus limites, com método descrito no laudo (CPP, art. 160). Corpos em ambientes diferentes não recebem o mesmo horário preciso.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Fatores de variação",
+    "colunas": [
+      "Ambiente",
+      "Corpo"
+    ],
+    "itens": [
+      {
+        "titulo": "Exemplos",
+        "valores": [
+          "Temperatura, umidade",
+          "Condições individuais"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Acelera ou retarda os fenômenos",
+          "Altera a evolução"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o resultado é uma estimativa condicionada ao ambiente, e não um horário exato infalível.",
+  "alternativas": {
+    "A": "Correta. Considerar as variáveis ambientais e apresentar como estimativa técnica.",
+    "B": "Errada. Não se ignora o ambiente.",
+    "C": "Errada. Idade presumida não é critério único.",
+    "D": "Errada. A autoridade policial não define sem exame.",
+    "E": "Errada. O método e a incerteza devem ser expostos."
+  },
+  "exemplo": "Um corpo no frio se conserva diferente de um corpo no calor.",
+  "dicaProva": "Estimativa, nunca hora exata infalível."
+},
+
+"autoral:10:7.4.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após a morte, surgem áreas de coloração ",
+  "gabarito": "A",
+  "ideiaCentral": "Livores cadavéricos são a hipóstase: sedimentação do sangue pela gravidade nas regiões declivosas.",
+  "aprofundada": "Os livores, ou hipóstase cadavérica, são áreas violáceas nas regiões declivosas, decorrentes da sedimentação sanguínea após a morte. Sua distribuição e fixação podem auxiliar a análise da posição do corpo e do intervalo pós-morte, mas devem ser interpretadas com outros dados.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Livores",
+    "itens": [
+      "Parada da circulação",
+      "Sangue sedimenta pela gravidade",
+      "Manchas violáceas nas regiões declivosas",
+      "Auxiliam estimar posição e tempo"
+    ]
+  },
+  "porQueGabarito": "Porque a coloração violácea declive por sedimentação é o livor mortis.",
+  "alternativas": {
+    "A": "Correta. Livor mortis ou hipóstase cadavérica.",
+    "B": "Errada. A rigidez é contração muscular, e não coloração.",
+    "C": "Errada. A putrefação é decomposição tardia.",
+    "D": "Errada. A saponificação não ocorre em todo cadáver.",
+    "E": "Errada. A mumificação não é causada exclusivamente por água."
+  },
+  "exemplo": "Manchas arroxeadas nas costas de quem foi encontrado deitado de costas.",
+  "dicaProva": "Livor = sangue que desce pela gravidade."
+},
+
+"autoral:10:7.4.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A rigidez cadavérica aparece após a mort",
+  "gabarito": "A",
+  "ideiaCentral": "A rigidez cadavérica auxilia a estimativa temporal, mas varia com o ambiente e o indivíduo.",
+  "aprofundada": "A rigidez cadavérica é um fenômeno pós-morte que aparece, evolui e depois desaparece com a decomposição. Auxilia a estimar o tempo, mas sua evolução varia com condições ambientais e individuais. Não determina isoladamente horário exato nem causa jurídica.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Evolução da rigidez",
+    "itens": [
+      "Aparece após a morte",
+      "Evolui",
+      "Desaparece com a decomposição",
+      "Variável conforme o ambiente e o indivíduo"
+    ]
+  },
+  "porQueGabarito": "Porque o fenômeno é útil, mas variável, e não dá hora exata.",
+  "alternativas": {
+    "A": "Correta. Auxilia a estimativa, mas varia conforme condições ambientais e individuais.",
+    "B": "Errada. Não indica hora exata sem margem de erro.",
+    "C": "Errada. Não é prova isolada de homicídio.",
+    "D": "Errada. Surge antes da putrefação avançada.",
+    "E": "Errada. Sofre influência de temperatura e condição física."
+  },
+  "exemplo": "A rigidez de um corpo no calor evolui mais rápido que a de um corpo no frio.",
+  "dicaProva": "Rigidez: evolutiva e variável."
+},
+
+"autoral:10:7.4.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O cadáver apresenta alterações decorrent",
+  "gabarito": "A",
+  "ideiaCentral": "Putrefação é a decomposição cadavérica, de velocidade variável.",
+  "aprofundada": "A putrefação é o processo de decomposição cadavérica, cuja velocidade varia com a temperatura, a umidade, o ambiente e as condições do corpo. Não fixa horário exato nem causa jurídica sem correlação pericial (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Putrefação",
+    "itens": [
+      "Fase final dos fenômenos cadavéricos",
+      "Decomposição progressiva dos tecidos",
+      "Velocidade depende do ambiente e do corpo",
+      "Não define sozinha hora ou causa da morte"
+    ]
+  },
+  "porQueGabarito": "Porque a putrefação é um fenômeno destrutivo pós-morte de evolução variável.",
+  "alternativas": {
+    "A": "Correta. Fenômeno destrutivo pós-morte, de evolução variável.",
+    "B": "Errada. Não permite determinar o minuto exato da morte.",
+    "C": "Errada. Não é causada só por trauma mecânico.",
+    "D": "Errada. Não prova morte violenta.",
+    "E": "Errada. Não precede os sinais cadavéricos iniciais em todos os casos."
+  },
+  "exemplo": "Em clima quente e úmido a putrefação avança mais depressa.",
+  "dicaProva": "Putrefação: tardia, variável, sem hora exata."
+},
+
+"autoral:10:7.4.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em morte violenta com vestígios, a necro",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 162 do CPP regula a necropsia: exame interno e externo e regra de seis horas.",
+  "aprofundada": "O art. 162 do CPP estabelece que a autópsia será feita pelo menos seis horas depois do óbito, salvo se os peritos, pela evidência dos sinais de morte, julgarem que possa ser feita antes, declarando-o no auto. Prevê também os exames interno e externo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 162",
+    "itens": [
+      "Morte violenta com vestígios",
+      "Necropsia, com exame interno e externo",
+      "Regra: pelo menos seis horas após o óbito",
+      "Antecipação se os sinais de morte forem evidentes, declarada no auto"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 162 disciplina a necropsia e o prazo de seis horas.",
+  "alternativas": {
+    "A": "Correta. Art. 162, que prevê exame interno e externo e regra temporal.",
+    "B": "Errada. O art. 302 trata de flagrante.",
+    "C": "Errada. O art. 41 trata da denúncia.",
+    "D": "Errada. O art. 129 do CP é lesão corporal.",
+    "E": "Errada. O art. 5º da Lei nº 12.037/2009 trata da identificação criminal."
+  },
+  "exemplo": "Autópsia feita seis horas depois do óbito, regra geral.",
+  "dicaProva": "Autópsia: art. 162, seis horas, salvo sinais evidentes."
+},
+
+"autoral:10:7.4.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Os peritos avaliam autópsia antes de tra",
+  "gabarito": "A",
+  "ideiaCentral": "A autópsia pode ser antecipada se os peritos, vendo sinais evidentes de morte, julgarem possível e declararem no auto.",
+  "aprofundada": "A regra do art. 162 é a autópsia pelo menos seis horas depois do óbito. A exceção depende de três coisas: evidência dos sinais de morte, avaliação dos peritos e declaração dessa circunstância no auto.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Autópsia antecipada",
+    "itens": [
+      {
+        "rotulo": "1",
+        "texto": "Sinais de morte evidentes"
+      },
+      {
+        "rotulo": "2",
+        "texto": "Peritos julgam possível antecipar"
+      },
+      {
+        "rotulo": "3",
+        "texto": "Circunstância declarada no auto"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 162 exige a avaliação dos peritos e a declaração no auto.",
+  "alternativas": {
+    "A": "Correta. Peritos, diante da evidência dos sinais de morte, julgam possível e declaram no auto.",
+    "B": "Errada. A dispensa da família não altera a regra.",
+    "C": "Errada. A autoridade policial não determina sem avaliação dos peritos.",
+    "D": "Errada. A confissão não permite antecipar.",
+    "E": "Errada. O local público não basta, independentemente dos sinais."
+  },
+  "exemplo": "Corpo com decapitação: a morte é evidente e os peritos podem antecipar a autópsia, declarando no auto.",
+  "dicaProva": "Antecipação: sinais evidentes + peritos + declaração no auto."
+},
+
+"autoral:10:7.4.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em morte violenta, as lesões externas pe",
+  "gabarito": "A",
+  "ideiaCentral": "O exame externo pode bastar, nas hipóteses legais, quando não há necessidade de exame interno (CPP, art. 162, parágrafo único).",
+  "aprofundada": "O art. 162, parágrafo único, admite que, em morte violenta, baste o simples exame externo quando não houver infração penal a apurar ou quando as lesões externas permitirem precisar a causa da morte e não for necessário o exame interno para verificar circunstância relevante.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Exame externo e interno",
+    "colunas": [
+      "Externo suficiente",
+      "Interno necessário"
+    ],
+    "itens": [
+      {
+        "titulo": "Quando",
+        "valores": [
+          "Lesões externas precisam a causa e nada exige exame interno",
+          "Há circunstância relevante a verificar"
+        ]
+      },
+      {
+        "titulo": "Laudo",
+        "valores": [
+          "Necessário",
+          "Necessário"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o parágrafo único prevê o exame externo suficiente nessas hipóteses.",
+  "alternativas": {
+    "A": "Correta. Admite exame externo suficiente nas hipóteses legais.",
+    "B": "Errada. Não é proibida em morte violenta.",
+    "C": "Errada. Não substitui obrigatoriamente todo exame interno.",
+    "D": "Errada. Não depende de sepultamento.",
+    "E": "Errada. Não dispensa o laudo."
+  },
+  "exemplo": "Lesão por arma de fogo evidente, sem dúvida sobre a causa e sem necessidade de exame interno.",
+  "dicaProva": "Exame externo só basta se não houver circunstância relevante a verificar internamente."
+},
+
+"autoral:10:7.4.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após sepultamento, surge necessidade de ",
+  "gabarito": "A",
+  "ideiaCentral": "A exumação tem dia e hora previamente marcados e é registrada em auto circunstanciado (CPP, art. 163).",
+  "aprofundada": "O art. 163 do CPP prevê que a exumação para exame cadavérico seja feita em dia e hora previamente marcados e que se lavre auto circunstanciado da diligência.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Exumação",
+    "itens": [
+      "Necessidade de exame cadavérico complementar",
+      "Dia e hora previamente marcados",
+      "Diligência realizada",
+      "Auto circunstanciado lavrado"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 163 exige agendamento prévio e auto circunstanciado.",
+  "alternativas": {
+    "A": "Correta. Dia e hora previamente marcados e diligência registrada em auto circunstanciado.",
+    "B": "Errada. Não ocorre sem comunicação ou registro.",
+    "C": "Errada. Não dispensa a identificação da sepultura.",
+    "D": "Errada. Não é feita só por familiares.",
+    "E": "Errada. Não substitui os exames já feitos."
+  },
+  "exemplo": "A autoridade marca a exumação, notifica e documenta tudo em auto.",
+  "dicaProva": "Exumação: data marcada + auto circunstanciado."
+},
+
+"autoral:10:7.4.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade não consegue localizar com ",
+  "gabarito": "A",
+  "ideiaCentral": "Se o túmulo não é localizado, a autoridade providencia a indicação do local antes da diligência (CPP, art. 163, parágrafo único).",
+  "aprofundada": "O art. 163, parágrafo único, determina que, havendo dúvida sobre o local da sepultura, a autoridade proceda à indicação prevista na lei, por exemplo por responsável pelo cemitério ou meio idôneo, antes da diligência, documentando a exumação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Localizar a sepultura",
+    "itens": [
+      "Dúvida sobre o local",
+      "Autoridade providencia a indicação",
+      "Responsável pelo cemitério ou meio idôneo",
+      "Diligência com auto"
+    ]
+  },
+  "porQueGabarito": "Porque a lei manda indicar o local por meio idôneo antes de exumar.",
+  "alternativas": {
+    "A": "Correta. A autoridade providencia a indicação do local.",
+    "B": "Errada. Não se abrem túmulos aleatoriamente.",
+    "C": "Errada. A exumação não é cancelada sem nova diligência.",
+    "D": "Errada. O local não é escolhido sem registro.",
+    "E": "Errada. A busca não cabe só à família."
+  },
+  "exemplo": "O administrador do cemitério indica a quadra e a sepultura antes da exumação.",
+  "dicaProva": "Dúvida sobre a sepultura: indicação idônea antes da diligência."
+},
+
+"autoral:10:7.4.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante exumação, a equipe deve registra",
+  "gabarito": "A",
+  "ideiaCentral": "O auto circunstanciado documenta a exumação e permite rastrear o que foi feito, mas não substitui o laudo.",
+  "aprofundada": "O auto exigido pelo art. 163 registra as condições do local, a identificação do cadáver e os procedimentos executados. Ele permite compreender a diligência e os achados, mas não substitui o laudo necroscópico nem a análise pericial.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Auto e laudo",
+    "colunas": [
+      "Auto circunstanciado",
+      "Laudo"
+    ],
+    "itens": [
+      {
+        "titulo": "Função",
+        "valores": [
+          "Documenta a diligência",
+          "Documenta a análise técnica e a conclusão"
+        ]
+      },
+      {
+        "titulo": "Substitui o outro?",
+        "valores": [
+          "Não",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o auto garante rastreabilidade da diligência, e não substitui a perícia.",
+  "alternativas": {
+    "A": "Correta. Permite rastrear e compreender a diligência e os achados.",
+    "B": "Errada. Não substitui o laudo necroscópico.",
+    "C": "Errada. Não dispensa a identificação do cadáver.",
+    "D": "Errada. Não serve só para honorários funerários.",
+    "E": "Errada. Não impede o contraditório."
+  },
+  "exemplo": "O auto descreve a abertura da sepultura, o estado do caixão e os procedimentos adotados.",
+  "dicaProva": "Auto ≠ laudo: um documenta a diligência, o outro a perícia."
+},
+
+"autoral:10:7.4.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No laudo, a equipe precisa distinguir a ",
+  "gabarito": "A",
+  "ideiaCentral": "O laudo distingue causa básica, causas intermediárias e mecanismo fisiológico final.",
+  "aprofundada": "O laudo médico-legal descreve achados e fundamenta a causa da morte, distinguindo a lesão ou doença causal do mecanismo fisiológico terminal. Autoria e modalidade jurídica são questões distintas (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cadeia causal",
+    "itens": [
+      "Causa básica (lesão ou doença inicial)",
+      "Causas intermediárias",
+      "Mecanismo fisiológico terminal",
+      "Descrição da cadeia no laudo"
+    ]
+  },
+  "porQueGabarito": "Porque a causa deve ser explicada em cadeia, e não reduzida ao mecanismo final.",
+  "alternativas": {
+    "A": "Correta. Diferenciar causa básica, intermediárias e mecanismo fisiológico.",
+    "B": "Errada. Registrar só a parada cardiorrespiratória não explica a causa.",
+    "C": "Errada. Mecanismo terminal não é autoria.",
+    "D": "Errada. Nem toda necropsia indica causa criminosa.",
+    "E": "Errada. Causas concorrentes identificadas não se omitem."
+  },
+  "exemplo": "Facada causa hemorragia e a hemorragia causa parada cardíaca: a causa básica é a facada.",
+  "dicaProva": "Causa básica ≠ mecanismo terminal."
+},
+
+"autoral:10:7.4.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma necropsia identifica hemorragia agud",
+  "gabarito": "A",
+  "ideiaCentral": "A causa médico-legal relaciona o mecanismo terminal à lesão causal.",
+  "aprofundada": "A hemorragia aguda pode ser o mecanismo fisiológico terminal, e a lesão traumática, a causa que a provocou. O perito explica a cadeia entre lesão e mecanismo com base nos achados. A causa médica não determina, sozinha, homicídio ou autoria.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Da lesão à hemorragia",
+    "itens": [
+      "Lesão traumática",
+      "Hemorragia aguda",
+      "Mecanismo terminal da morte",
+      "Causa médico-legal explicada em cadeia"
+    ]
+  },
+  "porQueGabarito": "Porque a hemorragia, isolada, não é explicação completa.",
+  "alternativas": {
+    "A": "Correta. Relacionar o mecanismo terminal à lesão causal e aos achados.",
+    "B": "Errada. Hemorragia não prova homicídio em qualquer circunstância.",
+    "C": "Errada. A lesão não é ignorada por ser anterior ao mecanismo.",
+    "D": "Errada. A causa não é atribuída automaticamente a doença natural.",
+    "E": "Errada. Opinião de testemunha não substitui análise técnica."
+  },
+  "exemplo": "O laudo descreve a lesão no vaso sanguíneo e a hemorragia que levou à morte.",
+  "dicaProva": "Hemorragia é mecanismo; a lesão é a causa."
+},
+
+"autoral:10:7.4.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Os exames não permitem definir uma causa",
+  "gabarito": "A",
+  "ideiaCentral": "Sem certeza, o laudo indica o grau de certeza e expõe limitações e hipóteses alternativas.",
+  "aprofundada": "O art. 160 do CPP exige laudo minucioso. A conclusão deve corresponder aos achados e explicitar limites. A incerteza técnica não autoriza afirmar causa ou autoria sem suporte.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Laudo honesto",
+    "itens": [
+      "Dados descritos",
+      "Grau de certeza informado",
+      "Limitações e hipóteses alternativas expostas",
+      "Sem afirmar o que não tem suporte"
+    ]
+  },
+  "porQueGabarito": "Porque o laudo não pode afirmar certeza sem suporte nos achados.",
+  "alternativas": {
+    "A": "Correta. Descrever os dados, indicar o grau de certeza e expor limitações ou hipóteses alternativas.",
+    "B": "Errada. Não se escolhe causa por conveniência investigativa.",
+    "C": "Errada. Não se omitem resultados incompatíveis.",
+    "D": "Errada. Não se atribui a causa ao suspeito mais próximo.",
+    "E": "Errada. Incerteza não vira presunção de homicídio."
+  },
+  "exemplo": "O perito escreve: «a causa mais provável é X, não sendo possível excluir Y».",
+  "dicaProva": "Laudo bom: honesto sobre os limites."
+},
+
+"autoral:10:7.4.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A necropsia demonstra que a morte decorr",
+  "gabarito": "A",
+  "ideiaCentral": "Morte natural decorre de doença ou processo patológico interno, sem causa externa.",
+  "aprofundada": "Quando a necropsia mostra que a morte resultou de processo patológico interno, sem evidência de trauma externo, a classificação compatível é morte natural. A classificação resulta da análise dos achados e das circunstâncias, e não impede a investigação adicional se surgirem elementos de outra causa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Morte natural e violenta",
+    "colunas": [
+      "Natural",
+      "Violenta"
+    ],
+    "itens": [
+      {
+        "titulo": "Origem",
+        "valores": [
+          "Doença ou processo interno",
+          "Causa externa"
+        ]
+      },
+      {
+        "titulo": "Exemplos",
+        "valores": [
+          "Infarto, doenças",
+          "Acidente, suicídio, ação de terceiro"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os achados mostram processo patológico interno, sem causa externa.",
+  "alternativas": {
+    "A": "Correta. Morte natural, sem prejuízo de investigação adicional.",
+    "B": "Errada. Nem toda morte examinada em necropsia é violenta.",
+    "C": "Errada. Falta de testemunhas não presume homicídio.",
+    "D": "Errada. Não é, necessariamente, acidental.",
+    "E": "Errada. A causa natural está demonstrada, logo não é indeterminada."
+  },
+  "exemplo": "Infarto do miocárdio, comprovado na necropsia, sem sinais de trauma.",
+  "dicaProva": "Doença interna = natural. Causa externa = violenta."
+},
+
+"autoral:10:7.4.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma morte decorre de fator externo, como",
+  "gabarito": "A",
+  "ideiaCentral": "Morte violenta tem causa externa, mas sua modalidade não se presume só pelo trauma.",
+  "aprofundada": "A morte violenta decorre de causa externa e pode ser acidente, suicídio ou ação de terceiro. A necropsia e a investigação esclarecem causa e circunstâncias (CPP, arts. 158, 160 e 162), sem presumir modalidade criminosa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Morte violenta",
+    "itens": [
+      "Causa externa (trauma, intoxicação, asfixia)",
+      "Modalidade possível: acidente, suicídio ou terceiro",
+      "Necropsia e circunstâncias",
+      "Modalidade investigada, não presumida"
+    ]
+  },
+  "porQueGabarito": "Porque a causa externa caracteriza a morte violenta, mas a modalidade exige investigação.",
+  "alternativas": {
+    "A": "Correta. Morte violenta, com modalidade e causa a investigar.",
+    "B": "Errada. Não é morte natural.",
+    "C": "Errada. Não é necessariamente homicida.",
+    "D": "Errada. Está sujeita a exame pericial.",
+    "E": "Errada. Não é acidental em qualquer hipótese."
+  },
+  "exemplo": "Queda de altura pode ser acidente, suicídio ou empurrão: o trauma sozinho não diz qual.",
+  "dicaProva": "Violenta ≠ homicida."
+},
+
+"autoral:10:7.4.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Os achados confirmam causa externa da mo",
+  "gabarito": "A",
+  "ideiaCentral": "Se os achados não distinguem acidente de ação intencional, o laudo registra a modalidade como indeterminada.",
+  "aprofundada": "Causa médica e modalidade jurídico-circunstancial são planos diferentes. Se os elementos não distinguem acidente, suicídio ou ação de terceiro, o laudo deve explicitar a incerteza e fundamentar o que foi possível estabelecer (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Causa externa, modalidade incerta",
+    "itens": [
+      "Causa externa comprovada",
+      "Dados não distinguem acidente de ação intencional",
+      "Laudo indica a causa",
+      "Modalidade registrada como indeterminada"
+    ]
+  },
+  "porQueGabarito": "Porque o perito não deve inventar uma modalidade sem suporte nos dados.",
+  "alternativas": {
+    "A": "Correta. Indicar a causa e registrar a modalidade como indeterminada.",
+    "B": "Errada. Não se classifica como homicídio por falta de esclarecimento.",
+    "C": "Errada. Não se conclui suicídio por exclusão automática.",
+    "D": "Errada. A causa demonstrada não se omite.",
+    "E": "Errada. Não se declara morte natural diante de causa externa comprovada."
+  },
+  "exemplo": "Afogamento sem testemunhas e sem vestígios que indiquem como a pessoa caiu na água.",
+  "dicaProva": "Sem dados suficientes: modalidade indeterminada."
+},
+
+"autoral:10:7.4.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa declara, em vida, que deseja ",
+  "gabarito": "A",
+  "ideiaCentral": "O Código Civil permite dispor gratuitamente do próprio corpo para depois da morte, com fins científicos ou altruísticos, e o ato é revogável (art. 14).",
+  "aprofundada": "O art. 14 do Código Civil permite a disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte, com objetivo científico ou altruístico. O ato pode ser livremente revogado a qualquer tempo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 14 do Código Civil",
+    "itens": [
+      "Pessoa declara em vida",
+      "Disposição gratuita do corpo para depois da morte",
+      "Fim científico ou altruístico",
+      "Pode ser revogada a qualquer tempo"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 14 admite essa disposição e prevê a revogabilidade.",
+  "alternativas": {
+    "A": "Correta. Válida para fins científicos ou altruísticos e livremente revogável.",
+    "B": "Errada. Não é proibida em qualquer circunstância.",
+    "C": "Errada. Não depende de pagamento aos herdeiros.",
+    "D": "Errada. Não transfere propriedade comercial irrestrita.",
+    "E": "Errada. Dignidade e legislação sanitária continuam a ser observadas."
+  },
+  "exemplo": "Uma pessoa registra a doação do corpo para uma faculdade de medicina, podendo mudar de ideia.",
+  "dicaProva": "Art. 14 CC: gratuita, científica ou altruística, revogável."
+},
+
+"autoral:10:7.4.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após diagnóstico de morte encefálica con",
+  "gabarito": "A",
+  "ideiaCentral": "A retirada de órgãos exige diagnóstico de morte encefálica (art. 3º) e autorização familiar (art. 4º) da Lei nº 9.434/1997.",
+  "aprofundada": "Além do diagnóstico de morte encefálica conforme o art. 3º, a Lei nº 9.434/1997, no art. 4º, prevê a autorização do cônjuge ou familiar adulto, observada a ordem legal e a documentação exigida, para a retirada post mortem.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Doação post mortem",
+    "itens": [
+      "Morte encefálica diagnosticada (art. 3º)",
+      "Consentimento familiar (art. 4º)",
+      "Documentação exigida",
+      "Retirada de órgãos para transplante"
+    ]
+  },
+  "porQueGabarito": "Porque a lei exige o diagnóstico e a autorização familiar nos termos dos arts. 3º e 4º.",
+  "alternativas": {
+    "A": "Correta. Consentimento familiar do art. 4º, além do diagnóstico e dos requisitos do art. 3º.",
+    "B": "Errada. Autorização verbal de qualquer presente não basta.",
+    "C": "Errada. A retirada não é automática.",
+    "D": "Errada. Não basta autorização da equipe transplantadora.",
+    "E": "Errada. Não há pagamento aos herdeiros como condição geral."
+  },
+  "exemplo": "A equipe pede e registra a autorização do cônjuge antes de retirar os órgãos.",
+  "dicaProva": "Morte encefálica + autorização familiar."
+},
+
+"autoral:10:7.4.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma unidade pretende realizar exame cada",
+  "gabarito": "A",
+  "ideiaCentral": "O cadáver mantém proteção da dignidade, e exame e destinação seguem regras legais.",
+  "aprofundada": "A dignidade humana (CF, art. 1º, III) e as regras de exame e destinação continuam relevantes após a morte. O CPP disciplina o exame cadavérico, e o art. 14 do Código Civil só admite a disposição gratuita para fins científicos ou altruísticos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cuidados com o corpo",
+    "itens": [
+      "Exame cadavérico com finalidade pericial",
+      "Guarda e destinação conforme a lei",
+      "Sem divulgação irrestrita de imagens",
+      "Sem uso comercial sem base legal"
+    ]
+  },
+  "porQueGabarito": "Porque a dignidade e as regras legais persistem após a morte.",
+  "alternativas": {
+    "A": "Correta. Respeitar dignidade, finalidade pericial e regras legais de exame, guarda e destinação.",
+    "B": "Errada. O cadáver não é objeto sem proteção jurídica.",
+    "C": "Errada. A divulgação irrestrita de imagens não tem base legal.",
+    "D": "Errada. A documentação não é dispensada.",
+    "E": "Errada. O uso comercial sem base legal é vedado."
+  },
+  "exemplo": "Não se divulgam fotos identificáveis de um cadáver sem finalidade legal.",
+  "dicaProva": "Dignidade vale também depois da morte."
+},
+
+"autoral:10:7.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma perícia analisa aspectos médicos rel",
+  "gabarito": "A",
+  "ideiaCentral": "Sexologia médico-legal aplica conhecimento médico a questões sexuais e reprodutivas de relevância jurídica.",
+  "aprofundada": "A perícia que analisa aspectos médicos relacionados à sexualidade e à reprodução, com respeito à pessoa examinada, é a sexologia médico-legal. A coleta e documentação de vestígios seguem as regras periciais do CPP, arts. 158 a 160, e a dignidade (CF, arts. 1º, III, e 5º).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ramos",
+    "colunas": [
+      "Sexologia",
+      "Outros"
+    ],
+    "itens": [
+      {
+        "titulo": "Objeto",
+        "valores": [
+          "Sexualidade e reprodução com relevância jurídica",
+          "Cadáver (tanatologia), lesões (traumatologia)"
+        ]
+      },
+      {
+        "titulo": "Cuidado",
+        "valores": [
+          "Dignidade e intimidade",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o campo descrito é o da sexologia médico-legal.",
+  "alternativas": {
+    "A": "Correta. Sexologia médico-legal.",
+    "B": "Errada. A tanatologia estuda cadáveres.",
+    "C": "Errada. Antropologia não se limita a documentos civis.",
+    "D": "Errada. A traumatologia estuda lesões.",
+    "E": "Errada. A criminologia não substitui o exame médico."
+  },
+  "exemplo": "Exame de vítima de violência sexual, respeitando a intimidade.",
+  "dicaProva": "Sexo e reprodução com relevância jurídica: sexologia."
+},
+
+"autoral:10:7.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em exame médico-legal de pessoa viva, a ",
+  "gabarito": "A",
+  "ideiaCentral": "O exame de pessoa viva respeita dignidade, intimidade e integridade, e se limita ao que é pertinente.",
+  "aprofundada": "A equipe deve explicar o procedimento, preservar a intimidade e evitar intervenções sem pertinência. A dignidade e os direitos fundamentais permanecem protegidos (CF, arts. 1º, III, e 5º), e a perícia documenta seus procedimentos (CPP, arts. 159 e 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Exame respeitoso",
+    "itens": [
+      "Explicar o procedimento",
+      "Preservar a intimidade",
+      "Limitar-se ao objeto pertinente",
+      "Documentar o que foi feito"
+    ]
+  },
+  "porQueGabarito": "Porque a pessoa examinada conserva seus direitos durante a perícia.",
+  "alternativas": {
+    "A": "Correta. Dignidade, integridade e garantias, com exame pertinente e documentado.",
+    "B": "Errada. O exame não é irrestrito.",
+    "C": "Errada. A pessoa não perde direitos durante a perícia.",
+    "D": "Errada. Não se divulgam imagens sem finalidade probatória.",
+    "E": "Errada. A requisição de autoridade não dispensa cuidados."
+  },
+  "exemplo": "O perito explica cada etapa e só examina o necessário.",
+  "dicaProva": "Perícia em pessoa viva: dignidade e pertinência."
+},
+
+"autoral:10:7.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um exame médico-legal não encontra lesão",
+  "gabarito": "A",
+  "ideiaCentral": "Achado negativo tem alcance limitado: ausência de lesão visível não exclui o fato.",
+  "aprofundada": "A ausência de lesão genital visível não prova consentimento nem exclui automaticamente a ocorrência de violência sexual. O laudo descreve método e achados (CPP, art. 160) e é avaliado em conjunto com as demais provas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Interpretação do achado negativo",
+    "colunas": [
+      "Permitido",
+      "Indevido"
+    ],
+    "itens": [
+      {
+        "titulo": "Concluir",
+        "valores": [
+          "Que o laudo deve ser lido com as demais provas",
+          "Que o fato não ocorreu"
+        ]
+      },
+      {
+        "titulo": "Ausência de lesão",
+        "valores": [
+          "Não exclui",
+          "Não prova consentimento"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o achado negativo não permite concluir automaticamente que o fato não ocorreu.",
+  "alternativas": {
+    "A": "Correta. Não: a ausência de lesão visível não exclui o fato.",
+    "B": "Errada. Nem toda violência sexual produz lesão visível.",
+    "C": "Errada. O resultado negativo não prova consentimento.",
+    "D": "Errada. A ausência de lesão também não prova a ocorrência.",
+    "E": "Errada. O exame não substitui depoimentos e demais provas."
+  },
+  "exemplo": "Violência por grave ameaça pode não deixar marca física.",
+  "dicaProva": "Sem lesão visível ≠ sem violência."
+},
+
+"autoral:10:7.5.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa relata constrangimento para p",
+  "gabarito": "A",
+  "ideiaCentral": "No estupro, a lesão corporal visível não é requisito do tipo (CP, art. 213).",
+  "aprofundada": "O art. 213 exige constrangimento mediante violência ou grave ameaça para conjunção carnal ou outro ato libidinoso, e não exige lesão visível. O laudo segue os arts. 158 a 160 do CPP e é avaliado junto às demais provas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Estupro e prova pericial",
+    "itens": [
+      "Relato de constrangimento mediante grave ameaça",
+      "Exame sem lesão visível",
+      "Laudo documenta achados",
+      "Avaliação com os demais elementos"
+    ]
+  },
+  "porQueGabarito": "Porque lesão visível não é elemento do tipo, e a ausência dela não exclui o crime.",
+  "alternativas": {
+    "A": "Correta. Não exclui automaticamente o crime do art. 213.",
+    "B": "Errada. Não prova consentimento.",
+    "C": "Errada. Não torna o relato impossível.",
+    "D": "Errada. A perícia não substitui a investigação por conclusão de inocência.",
+    "E": "Errada. Não converte o fato em crime patrimonial."
+  },
+  "exemplo": "Ameaça com arma pode não deixar nenhuma lesão corporal.",
+  "dicaProva": "Estupro não exige lesão corporal."
+},
+
+"autoral:10:7.5.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A vítima tem 13 anos e houve ato libidin",
+  "gabarito": "A",
+  "ideiaCentral": "Menor de 14 anos: consentimento, experiência sexual anterior e relacionamento não afastam o art. 217-A (§ 5º).",
+  "aprofundada": "O art. 217-A, caput, abrange ato libidinoso com menor de 14 anos. O § 5º estabelece que as penas se aplicam independentemente do consentimento da vítima, da sua experiência sexual anterior ou de ela ter mantido relacionamento com o agente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Vulnerável",
+    "itens": [
+      "Vítima com 13 anos",
+      "Ato libidinoso",
+      "Consentimento é irrelevante (§ 5º)",
+      "Incide o art. 217-A"
+    ]
+  },
+  "porQueGabarito": "Porque o § 5º torna irrelevantes consentimento, experiência anterior e relacionamento.",
+  "alternativas": {
+    "A": "Correta. O consentimento e as demais circunstâncias não afastam o tipo.",
+    "B": "Errada. O consentimento não afasta o crime por falta de lesão.",
+    "C": "Errada. Não depende de grave ameaça nem de lesão.",
+    "D": "Errada. A idade não é irrelevante.",
+    "E": "Errada. A perícia não substitui a verificação da idade."
+  },
+  "exemplo": "Mesmo com namoro e concordância, ato libidinoso com menor de 14 anos é crime.",
+  "dicaProva": "Menor de 14: consentimento não afasta."
+},
+
+"autoral:10:7.5.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em exame pericial relacionado a possível",
+  "gabarito": "A",
+  "ideiaCentral": "Vestígios biológicos exigem coleta, acondicionamento e transferência documentados (CPP, arts. 158-A a 158-F).",
+  "aprofundada": "Os arts. 158-A a 158-F exigem a documentação da trajetória e do manuseio do vestígio. A coleta deve preservar a integridade e a rastreabilidade, e o resultado precisa ser interpretado: não prova, isoladamente, autoria ou consentimento.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cadeia de custódia na violência sexual",
+    "itens": [
+      "Coleta do vestígio biológico",
+      "Acondicionamento identificado",
+      "Transferências registradas",
+      "Análise e interpretação do resultado"
+    ]
+  },
+  "porQueGabarito": "Porque o vestígio só é confiável se sua trajetória estiver documentada.",
+  "alternativas": {
+    "A": "Correta. Documentar coleta, acondicionamento e transferências.",
+    "B": "Errada. A identificação das amostras não é dispensada.",
+    "C": "Errada. Não se misturam amostras.",
+    "D": "Errada. Não se permite manuseio sem registro.",
+    "E": "Errada. A coleta não prova autoria independentemente da análise."
+  },
+  "exemplo": "Amostra lacrada, etiquetada e com registro de quem a recebeu.",
+  "dicaProva": "Vestígio biológico: cadeia de custódia completa."
+},
+
+"autoral:10:7.5.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A mãe, sob influência do estado puerpera",
+  "gabarito": "A",
+  "ideiaCentral": "Infanticídio: matar o próprio filho, sob influência do estado puerperal, durante o parto ou logo após (CP, art. 123).",
+  "aprofundada": "O art. 123 tipifica matar, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após. A prova da condição e do nexo exige avaliação médico-legal e demais elementos do caso.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Elementos do infanticídio",
+    "itens": [
+      "Autora: a mãe",
+      "Vítima: o próprio filho",
+      "Estado puerperal",
+      "Durante o parto ou logo após: art. 123"
+    ]
+  },
+  "porQueGabarito": "Porque os elementos descritos correspondem ao art. 123 do CP.",
+  "alternativas": {
+    "A": "Correta. Infanticídio, art. 123.",
+    "B": "Errada. Aborto consentido não é o caso.",
+    "C": "Errada. Homicídio culposo não se aplica se há intenção de matar.",
+    "D": "Errada. Abandono de incapaz é outro crime.",
+    "E": "Errada. Não é lesão corporal leve."
+  },
+  "exemplo": "Mãe, sob estado puerperal, mata o recém-nascido logo após o parto.",
+  "dicaProva": "Estado puerperal + filho + parto ou logo após = infanticídio."
+},
+
+"autoral:10:7.5.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Código Penal prevê hipóteses em que o ",
+  "gabarito": "A",
+  "ideiaCentral": "O aborto não é punido quando necessário para salvar a vida da gestante ou quando a gravidez resulta de estupro (CP, art. 128).",
+  "aprofundada": "O art. 128, I, trata do aborto necessário para salvar a vida da gestante, quando não há outro meio. O inciso II trata da gravidez resultante de estupro, com consentimento da gestante ou, se incapaz, de seu representante legal. O aborto é praticado por médico.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Art. 128 do CP",
+    "colunas": [
+      "Inciso I",
+      "Inciso II"
+    ],
+    "itens": [
+      {
+        "titulo": "Hipótese",
+        "valores": [
+          "Salvar a vida da gestante (sem outro meio)",
+          "Gravidez resultante de estupro"
+        ]
+      },
+      {
+        "titulo": "Consentimento",
+        "valores": [
+          "—",
+          "Da gestante ou do representante legal"
+        ]
+      },
+      {
+        "titulo": "Quem pratica",
+        "valores": [
+          "Médico",
+          "Médico"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque essas são as duas hipóteses do art. 128.",
+  "alternativas": {
+    "A": "Correta. Salvar a vida da gestante ou gravidez resultante de estupro, com o consentimento exigido.",
+    "B": "Errada. Gestação indesejada, por si só, não é hipótese legal.",
+    "C": "Errada. Autorização informal de terceiro não basta.",
+    "D": "Errada. A menoridade, sozinha, não autoriza o aborto.",
+    "E": "Errada. O prazo de descoberta não é critério legal."
+  },
+  "exemplo": "Médico realiza aborto porque a gestação coloca a vida da mulher em risco e não há outro meio.",
+  "dicaProva": "Art. 128: necessário (vida) e sentimental (estupro)."
+},
+
+"autoral:10:7.5.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na apuração de evento relacionado a part",
+  "gabarito": "A",
+  "ideiaCentral": "O laudo é minucioso e responde aos quesitos (CPP, art. 160), sem extrapolar os achados.",
+  "aprofundada": "Em evento relacionado a parto ou puerpério, o perito documenta sinais clínicos e responde aos quesitos, conforme o art. 160 do CPP. A perícia esclarece os fatos médicos, e a tipificação e a responsabilidade são decididas pelo juízo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Perícia puerperal",
+    "itens": [
+      "Descrever sinais clínicos",
+      "Responder aos quesitos",
+      "Não extrapolar os achados",
+      "Tipificação fica com o juízo"
+    ]
+  },
+  "porQueGabarito": "Porque o dever de laudo minucioso decorre do art. 160 do CPP.",
+  "alternativas": {
+    "A": "Correta. Dever de elaborar laudo minucioso e responder aos quesitos, art. 160.",
+    "B": "Errada. O perito não decide a tipificação e a pena.",
+    "C": "Errada. O art. 302 trata de flagrante.",
+    "D": "Errada. O art. 155 do CP trata de furto.",
+    "E": "Errada. O laudo precisa ser fundamentado."
+  },
+  "exemplo": "O perito descreve sinais de parto recente e responde se são compatíveis com a data informada.",
+  "dicaProva": "Perito descreve e responde. Juiz tipifica."
+},
+
+"autoral:10:7.5.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Código Civil estabelece presunção de f",
+  "gabarito": "A",
+  "ideiaCentral": "A fecundação artificial homóloga, mesmo após a morte do marido, gera presunção de filiação (CC, art. 1.597, III).",
+  "aprofundada": "O art. 1.597, III, do Código Civil presume concebidos na constância do casamento os filhos havidos por fecundação artificial homóloga, mesmo que falecido o marido.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Art. 1.597 do Código Civil",
+    "colunas": [
+      "Inciso",
+      "Hipótese"
+    ],
+    "itens": [
+      {
+        "titulo": "III",
+        "valores": [
+          "Fecundação artificial homóloga, mesmo após a morte do marido"
+        ]
+      },
+      {
+        "titulo": "IV",
+        "valores": [
+          "Embriões excedentários da concepção artificial homóloga"
+        ]
+      },
+      {
+        "titulo": "V",
+        "valores": [
+          "Inseminação artificial heteróloga, com autorização prévia do marido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o inciso III prevê expressamente essa presunção.",
+  "alternativas": {
+    "A": "Correta. Art. 1.597, III, do Código Civil.",
+    "B": "Errada. O inciso I trata de nascimento após 180 dias do casamento e não de concepção heteróloga.",
+    "C": "Errada. O art. 123 do CP é infanticídio.",
+    "D": "Errada. O art. 162 do CPP trata de necropsia.",
+    "E": "Errada. O art. 5º da Lei nº 12.037/2009 trata de identificação."
+  },
+  "exemplo": "Sêmen do marido, congelado, usado após sua morte: filho presume-se do casamento.",
+  "dicaProva": "Homóloga = material do próprio casal: inciso III."
+},
+
+"autoral:10:7.5.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em reprodução assistida homóloga, são ut",
+  "gabarito": "A",
+  "ideiaCentral": "Os embriões excedentários da concepção artificial homóloga geram presunção de filiação (CC, art. 1.597, IV).",
+  "aprofundada": "O art. 1.597, IV, prevê a presunção de filiação para os filhos havidos, a qualquer tempo, quando se tratar de embriões excedentários decorrentes de concepção artificial homóloga.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Embriões excedentários",
+    "itens": [
+      "Concepção artificial homóloga",
+      "Embriões não utilizados são conservados",
+      "Nascimento a qualquer tempo",
+      "Presunção de filiação (art. 1.597, IV)"
+    ]
+  },
+  "porQueGabarito": "Porque o inciso IV trata de embriões excedentários da concepção homóloga.",
+  "alternativas": {
+    "A": "Correta. Art. 1.597, IV.",
+    "B": "Errada. O inciso V trata da inseminação heteróloga, com autorização do marido.",
+    "C": "Errada. O inciso II trata de nascimento durante 300 dias após a dissolução do casamento.",
+    "D": "Errada. O inciso I não trata de morte encefálica.",
+    "E": "Errada. O inciso III trata da fecundação homóloga, e não só de embriões heterólogos."
+  },
+  "exemplo": "Embriões congelados do casal usados anos depois.",
+  "dicaProva": "Inciso IV = embriões excedentários homólogos."
+},
+
+"autoral:10:7.5.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para fins da presunção de filiação previ",
+  "gabarito": "A",
+  "ideiaCentral": "A inseminação heteróloga exige prévia autorização do marido (CC, art. 1.597, V).",
+  "aprofundada": "O art. 1.597, V, prevê a presunção de filiação para os filhos havidos por inseminação artificial heteróloga, desde que tenha havido prévia autorização do marido.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Heteróloga",
+    "itens": [
+      "Material genético de terceiro (doador)",
+      "Prévia autorização do marido",
+      "Presunção de filiação",
+      "Art. 1.597, V"
+    ]
+  },
+  "porQueGabarito": "Porque o inciso V condiciona a presunção à prévia autorização do marido.",
+  "alternativas": {
+    "A": "Correta. Prévia autorização do marido, art. 1.597, V.",
+    "B": "Errada. O inciso III trata da homóloga, sem autorização do doador.",
+    "C": "Errada. A autoridade policial não decide filiação.",
+    "D": "Errada. A necropsia não tem relação com a presunção.",
+    "E": "Errada. O consentimento de terceiro sem relação com o casal não basta."
+  },
+  "exemplo": "O casal decide usar sêmen de doador e o marido assina a autorização antes.",
+  "dicaProva": "Heteróloga = doador + autorização prévia do marido."
+},
+
+"autoral:10:7.5.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma avaliação médico-legal considera ori",
+  "gabarito": "A",
+  "ideiaCentral": "Orientação sexual ou identidade de gênero, por si só, não demonstram transtorno mental nem incapacidade.",
+  "aprofundada": "A dignidade e a igualdade são garantidas pela CF, arts. 1º, III, e 5º, caput. Orientação sexual e identidade de gênero, isoladamente, não demonstram doença mental ou incapacidade. A avaliação deve ser individual, técnica e fundamentada (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Avaliação médico-legal",
+    "colunas": [
+      "Adequada",
+      "Inadequada"
+    ],
+    "itens": [
+      {
+        "titulo": "Base",
+        "valores": [
+          "Critérios clínicos e avaliação individual",
+          "Identidade de gênero ou orientação como prova de doença"
+        ]
+      },
+      {
+        "titulo": "Diagnóstico",
+        "valores": [
+          "Fundamentado",
+          "Presumido pela aparência"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque identidade ou orientação não são, por si só, prova de transtorno mental.",
+  "alternativas": {
+    "A": "Correta. Não demonstram transtorno nem incapacidade; a avaliação é individual e clínica.",
+    "B": "Errada. Nenhuma identidade de gênero é doença mental nos termos do art. 26 do CP.",
+    "C": "Errada. Orientação sexual não determina inimputabilidade.",
+    "D": "Errada. O diagnóstico não se presume pela aparência.",
+    "E": "Errada. A avaliação clínica não é dispensada."
+  },
+  "exemplo": "Dizer que uma pessoa tem transtorno só porque é homossexual é conclusão inadequada.",
+  "dicaProva": "Identidade ou orientação ≠ doença mental."
+},
+
+"autoral:10:7.5.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa apresenta sofrimento psíquico",
+  "gabarito": "A",
+  "ideiaCentral": "A conclusão médico-legal parte de avaliação individual: história, sintomas, funcionamento e critérios clínicos.",
+  "aprofundada": "A conclusão deve ser técnica e fundamentada (CPP, art. 160), baseada em avaliação individual. A dignidade e a igualdade decorrem da CF, arts. 1º, III, e 5º, caput. Um diagnóstico não implica automaticamente incapacidade ou inimputabilidade.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Avaliação individual",
+    "itens": [
+      "História do paciente",
+      "Sintomas e funcionamento",
+      "Critérios clínicos",
+      "Conclusão fundamentada"
+    ]
+  },
+  "porQueGabarito": "Porque o diagnóstico exige avaliação clínica completa, sem estereótipos.",
+  "alternativas": {
+    "A": "Correta. Avaliar história, sintomas, funcionamento e critérios clínicos.",
+    "B": "Errada. Orientação sexual não basta para concluir por transtorno.",
+    "C": "Errada. Diagnóstico não presume incapacidade civil.",
+    "D": "Errada. A imputabilidade exige avaliar o momento do fato.",
+    "E": "Errada. Opinião moral não substitui entrevista e registros clínicos."
+  },
+  "exemplo": "O profissional entrevista, revisa registros e aplica critérios antes de concluir.",
+  "dicaProva": "Diagnóstico não é automático nem estereotipado."
+},
+
+"autoral:10:7.5.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma perícia identifica condição clínica,",
+  "gabarito": "A",
+  "ideiaCentral": "A inimputabilidade exige relação entre a condição mental e a capacidade ao tempo do fato (CP, art. 26).",
+  "aprofundada": "O art. 26 exige avaliar, ao tempo da ação ou omissão, se doença mental ou desenvolvimento mental incompleto ou retardado tornou o agente inteiramente incapaz de entender a ilicitude ou de determinar-se conforme esse entendimento. Diagnóstico isolado não basta.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 26 do CP",
+    "itens": [
+      "Condição mental identificada",
+      "Ao tempo do fato",
+      "Era incapaz de entender a ilicitude ou de determinar-se?",
+      "Se sim, inimputável"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 26 liga a condição mental à capacidade no momento da conduta.",
+  "alternativas": {
+    "A": "Correta. Critérios do art. 26 e relação entre condição mental e capacidade ao tempo do fato.",
+    "B": "Errada. Diagnóstico sem relação com o fato não basta.",
+    "C": "Errada. A identidade de gênero não é critério.",
+    "D": "Errada. A conclusão do perito não é absolvição automática.",
+    "E": "Errada. A gravidade do crime não define inimputabilidade."
+  },
+  "exemplo": "Um diagnóstico de esquizofrenia só importa se, no momento do crime, impedia a compreensão da ilicitude.",
+  "dicaProva": "Inimputabilidade: condição mental + capacidade ao tempo do fato."
+},
+
+"autoral:10:7.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma avaliação psiquiátrico-forense exami",
+  "gabarito": "A",
+  "ideiaCentral": "A psicopatologia médico-legal relaciona dados clínicos a questões jurídicas, sem confundir diagnóstico com conclusão sobre culpa ou capacidade.",
+  "aprofundada": "Uma avaliação psiquiátrico-forense examina sintomas, funcionamento mental e repercussões jurídicas. O laudo deve ser fundamentado (CPP, art. 160), e a conclusão jurídica depende dos critérios legais e das demais provas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Psicopatologia forense",
+    "itens": [
+      "Dados clínicos (sintomas, funcionamento)",
+      "Repercussões jurídicas relevantes",
+      "Laudo fundamentado",
+      "Conclusão jurídica: critérios legais e demais provas"
+    ]
+  },
+  "porQueGabarito": "Porque a psicopatologia forense não decide sozinha sobre culpa ou capacidade.",
+  "alternativas": {
+    "A": "Correta. Relaciona dados clínicos a questões jurídicas, sem conclusão automática.",
+    "B": "Errada. Não substitui o juiz na decisão de autoria e pena.",
+    "C": "Errada. Comportamento incomum não é prova de doença mental.",
+    "D": "Errada. Não dispensa a avaliação do momento e do contexto do fato.",
+    "E": "Errada. Não aplica a mesma conclusão a todos com o mesmo rótulo."
+  },
+  "exemplo": "O psiquiatra descreve os sintomas e o juiz decide a imputabilidade.",
+  "dicaProva": "Diagnóstico não é conclusão jurídica."
+},
+
+"autoral:10:7.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um diagnóstico psiquiátrico é apresentad",
+  "gabarito": "A",
+  "ideiaCentral": "Diagnóstico isolado não basta para inimputabilidade: é preciso avaliar a incapacidade ao tempo do fato (CP, art. 26).",
+  "aprofundada": "O art. 26 adota critério biopsicológico: é necessário relacionar a condição mental à incapacidade de entender a ilicitude ou de determinar-se conforme esse entendimento no momento do fato. O diagnóstico, por si só, não decide a imputabilidade.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Critério biopsicológico",
+    "itens": [
+      "Condição mental (doença ou desenvolvimento incompleto)",
+      "Incapacidade de entender ou de determinar-se",
+      "Ao tempo da ação ou omissão",
+      "Resultado: inimputável ou não"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 26 exige a avaliação da capacidade no momento do fato.",
+  "alternativas": {
+    "A": "Correta. O diagnóstico isolado não basta; é preciso avaliar a incapacidade ao tempo da ação ou omissão.",
+    "B": "Errada. Nem todo diagnóstico exclui a culpabilidade.",
+    "C": "Errada. A inimputabilidade não depende da gravidade do delito.",
+    "D": "Errada. A condição atual não prova incapacidade passada.",
+    "E": "Errada. O juiz não aceita o rótulo sem fundamentação."
+  },
+  "exemplo": "Um paciente com esquizofrenia pode ter praticado o crime em momento de lucidez; a avaliação é do momento do fato.",
+  "dicaProva": "Inimputabilidade exige análise do momento do fato."
+},
+
+"autoral:10:7.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante o processo, há dúvida sobre a in",
+  "gabarito": "A",
+  "ideiaCentral": "O incidente de insanidade mental está no art. 149 do CPP.",
+  "aprofundada": "Havendo dúvida sobre a integridade mental do acusado, o art. 149 do CPP determina que o juiz ordene exame médico-legal, de ofício ou a requerimento de legitimado, com as consequências processuais previstas, como a suspensão do processo nos termos legais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Incidente de insanidade mental",
+    "itens": [
+      "Dúvida sobre a integridade mental do acusado",
+      "Juiz ordena exame médico-legal",
+      "Perícia e laudo fundamentado",
+      "Consequências processuais do art. 149"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 149 do CPP disciplina o incidente.",
+  "alternativas": {
+    "A": "Correta. Art. 149, com exame por perito e consequências legais.",
+    "B": "Errada. O art. 302 trata de flagrante.",
+    "C": "Errada. O art. 162 trata de necropsia.",
+    "D": "Errada. O art. 41 trata dos requisitos da denúncia.",
+    "E": "Errada. O art. 171 do CP trata de estelionato."
+  },
+  "exemplo": "O juiz determina exame psiquiátrico porque a defesa levantou dúvida sobre a sanidade do acusado.",
+  "dicaProva": "Art. 149 CPP = incidente de insanidade mental."
+},
+
+"autoral:10:7.6.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No momento da conduta, doença mental tor",
+  "gabarito": "A",
+  "ideiaCentral": "Inimputabilidade exige doença mental e incapacidade de entender o ilícito ao tempo da ação ou omissão (art. 26, caput).",
+  "aprofundada": "O art. 26, caput, isenta de pena quem, por doença mental ou desenvolvimento mental incompleto ou retardado, era inteiramente incapaz, ao tempo da ação ou omissão, de entender a ilicitude ou de determinar-se conforme esse entendimento. O diagnóstico isolado não satisfaz o critério.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Inimputabilidade",
+    "itens": [
+      "Doença ou desenvolvimento mental incompleto ou retardado",
+      "Inteiramente incapaz de entender ou de determinar-se",
+      "Ao tempo da ação ou omissão",
+      "Isento de pena"
+    ]
+  },
+  "porQueGabarito": "Porque os requisitos do art. 26, caput, devem estar comprovados.",
+  "alternativas": {
+    "A": "Correta. Inimputabilidade, desde que comprovados os requisitos legais.",
+    "B": "Errada. Nem todo diagnóstico torna o agente inimputável.",
+    "C": "Errada. Há repercussão penal.",
+    "D": "Errada. O estado mental é avaliado ao tempo do fato, não só na sentença.",
+    "E": "Errada. Pode excluir a culpabilidade, e não é só atenuante."
+  },
+  "exemplo": "Surto psicótico que impedia o agente de entender a ilicitude no momento do fato.",
+  "dicaProva": "Inimputável: incapaz de entender ou determinar-se, ao tempo do fato."
+},
+
+"autoral:10:7.6.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A perícia conclui que, ao tempo do fato,",
+  "gabarito": "A",
+  "ideiaCentral": "Semi-imputabilidade: redução de pena de um a dois terços (art. 26, parágrafo único).",
+  "aprofundada": "Quando, ao tempo do fato, o agente não era inteiramente incapaz, mas tinha capacidade reduzida de entender a ilicitude ou de determinar-se, o parágrafo único do art. 26 prevê redução de um a dois terços da pena.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Art. 26",
+    "colunas": [
+      "Caput",
+      "Parágrafo único"
+    ],
+    "itens": [
+      {
+        "titulo": "Capacidade",
+        "valores": [
+          "Inteiramente incapaz",
+          "Não inteiramente capaz"
+        ]
+      },
+      {
+        "titulo": "Consequência",
+        "valores": [
+          "Isenção de pena",
+          "Redução de pena de 1/3 a 2/3"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a capacidade reduzida leva à redução de um a dois terços.",
+  "alternativas": {
+    "A": "Correta. Redução da pena de um a dois terços.",
+    "B": "Errada. Não há absolvição automática com medida de segurança em qualquer caso.",
+    "C": "Errada. Não há aumento de pena.",
+    "D": "Errada. Não exclui automaticamente a tipicidade.",
+    "E": "Errada. A condição mental pode ser considerada na sentença."
+  },
+  "exemplo": "Transtorno que reduz a compreensão, sem eliminá-la, leva à redução da pena.",
+  "dicaProva": "Semi-imputável: pena reduzida de 1/3 a 2/3."
+},
+
+"autoral:10:7.6.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa adulta com deficiência intele",
+  "gabarito": "A",
+  "ideiaCentral": "A deficiência não afeta, por si só, a plena capacidade civil; a curatela é extraordinária (Lei nº 13.146/2015, arts. 6º e 84).",
+  "aprofundada": "A Lei nº 13.146/2015, arts. 6º e 84, estabelece que a deficiência não afeta a plena capacidade civil e que a curatela, quando necessária, é extraordinária, proporcional e pelo menor tempo possível. O diagnóstico não produz incapacidade automática.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Deficiência e capacidade",
+    "colunas": [
+      "Regra",
+      "Exceção"
+    ],
+    "itens": [
+      {
+        "titulo": "Capacidade civil",
+        "valores": [
+          "Plena",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Curatela",
+        "valores": [
+          "—",
+          "Extraordinária e proporcional"
+        ]
+      },
+      {
+        "titulo": "Diagnóstico",
+        "valores": [
+          "Não gera incapacidade automática",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei afirma a capacidade plena e restringe a curatela.",
+  "alternativas": {
+    "A": "Correta. A conclusão é incorreta; a curatela é extraordinária e proporcional.",
+    "B": "Errada. Nem toda deficiência gera incapacidade absoluta.",
+    "C": "Errada. Não há essa exceção para atos familiares.",
+    "D": "Errada. Adultos podem estar sujeitos à curatela, em caráter excepcional.",
+    "E": "Errada. O diagnóstico não dispensa decisão judicial."
+  },
+  "exemplo": "Pessoa adulta com deficiência intelectual contrata, casa e vota, com apoio se necessário.",
+  "dicaProva": "Deficiência ≠ incapacidade."
+},
+
+"autoral:10:7.6.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa, por vontade própria, consome",
+  "gabarito": "A",
+  "ideiaCentral": "A embriaguez voluntária ou culposa não exclui a imputabilidade (CP, art. 28, II).",
+  "aprofundada": "O art. 28, II, determina que a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos, não exclui a imputabilidade penal. A regra não impede o exame das circunstâncias específicas previstas no próprio artigo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Embriaguez",
+    "itens": [
+      "Consumo voluntário do álcool",
+      "Crime praticado embriagado",
+      "Art. 28, II",
+      "Imputabilidade mantida"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 28, II, mantém a imputabilidade nesse caso.",
+  "alternativas": {
+    "A": "Correta. Não exclui a imputabilidade penal.",
+    "B": "Errada. Não exclui sempre a culpabilidade.",
+    "C": "Errada. Não transforma o crime doloso em culposo.",
+    "D": "Errada. Não gera redução obrigatória de pena.",
+    "E": "Errada. Não impede a investigação sobre o estado mental."
+  },
+  "exemplo": "Quem bebe por vontade própria e comete crime responde normalmente.",
+  "dicaProva": "Embriaguez voluntária não isenta."
+},
+
+"autoral:10:7.6.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa adulta, por causa transitória",
+  "gabarito": "A",
+  "ideiaCentral": "Quem, por causa transitória ou permanente, não consegue exprimir sua vontade é relativamente incapaz (CC, art. 4º, III).",
+  "aprofundada": "O art. 4º, III, do Código Civil inclui entre os relativamente incapazes aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade. Após a Lei nº 13.146/2015, a incapacidade absoluta por idade restringe-se aos menores de 16 anos (art. 3º).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Capacidade civil",
+    "colunas": [
+      "Absolutamente incapaz (art. 3º)",
+      "Relativamente incapaz (art. 4º)"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem",
+        "valores": [
+          "Menores de 16 anos",
+          "Entre outros, quem não pode exprimir a vontade"
+        ]
+      },
+      {
+        "titulo": "Consequência",
+        "valores": [
+          "Representação",
+          "Assistência"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 4º, III, trata da pessoa que não pode exprimir sua vontade.",
+  "alternativas": {
+    "A": "Correta. Incapacidade relativa, conforme art. 4º, III.",
+    "B": "Errada. Não é absoluta em qualquer circunstância.",
+    "C": "Errada. Tem relevância para a capacidade civil.",
+    "D": "Errada. Não equivale automaticamente à inimputabilidade penal.",
+    "E": "Errada. Não elimina todos os direitos civis."
+  },
+  "exemplo": "Pessoa em coma induzido temporariamente, que não consegue manifestar vontade.",
+  "dicaProva": "Art. 3º = menores de 16 anos. Art. 4º, III = não exprimir vontade."
+},
+
+"autoral:10:7.6.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade presume incapacidade civi",
+  "gabarito": "A",
+  "ideiaCentral": "Presumir incapacidade civil só pela deficiência contraria o art. 6º da Lei nº 13.146/2015.",
+  "aprofundada": "O art. 6º da Lei nº 13.146/2015 afirma que a deficiência não afeta a plena capacidade civil, inclusive para direitos existenciais. Medidas de apoio ou curatela dependem de necessidade concreta e dos requisitos legais, e não decorrem automaticamente do diagnóstico.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Presunção indevida",
+    "itens": [
+      "Autoridade encontra uma pessoa com deficiência",
+      "Presume incapacidade civil",
+      "Contraria o art. 6º do Estatuto",
+      "Capacidade é plena, salvo decisão em contrário"
+    ]
+  },
+  "porQueGabarito": "Porque a deficiência, por si só, não afeta a plena capacidade civil.",
+  "alternativas": {
+    "A": "Correta. A deficiência não afeta, por si só, a plena capacidade civil.",
+    "B": "Errada. Toda deficiência não implica incapacidade absoluta.",
+    "C": "Errada. A capacidade não depende exclusivamente de laudo médico.",
+    "D": "Errada. A curatela não é obrigatória para todo ato patrimonial.",
+    "E": "Errada. A pessoa com deficiência exerce direitos reprodutivos."
+  },
+  "exemplo": "Negar a uma pessoa com deficiência o direito de casar só por causa do diagnóstico é indevido.",
+  "dicaProva": "Deficiência ≠ incapacidade presumida."
+},
+
+"autoral:10:7.6.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A perícia identifica transtorno mental, ",
+  "gabarito": "A",
+  "ideiaCentral": "Para aplicar o art. 26, é preciso analisar a repercussão funcional da condição mental ao tempo do fato.",
+  "aprofundada": "O art. 26 exige relação entre a condição mental e a incapacidade de entender a ilicitude ou de determinar-se conforme esse entendimento ao tempo do fato. O nome do diagnóstico, isoladamente, não responde a essa questão.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Do diagnóstico ao art. 26",
+    "itens": [
+      "Diagnóstico de transtorno mental",
+      "Efeito funcional no momento do fato",
+      "Incapacidade de entender ou de determinar-se?",
+      "Aplicação do art. 26"
+    ]
+  },
+  "porQueGabarito": "Porque o diagnóstico sozinho não prova incapacidade ao tempo do fato.",
+  "alternativas": {
+    "A": "Correta. É necessário analisar a repercussão funcional ao tempo da ação ou omissão.",
+    "B": "Errada. O diagnóstico, sozinho, não determina inimputabilidade.",
+    "C": "Errada. A condição atual não prova incapacidade passada.",
+    "D": "Errada. A gravidade do transtorno não substitui o critério legal.",
+    "E": "Errada. A conclusão pericial não dispensa a análise judicial das provas."
+  },
+  "exemplo": "O laudo precisa explicar como o transtorno afetou a compreensão do acusado naquele dia.",
+  "dicaProva": "Repercussão funcional no momento do fato."
+},
+
+"autoral:10:7.6.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa adulta apresenta diagnóstico ",
+  "gabarito": "A",
+  "ideiaCentral": "O diagnóstico psiquiátrico, por si só, não torna a pessoa absolutamente incapaz.",
+  "aprofundada": "O Código Civil limita a incapacidade absoluta, por idade, aos menores de 16 anos (art. 3º), e as hipóteses de incapacidade relativa constam do art. 4º. A Lei nº 13.146/2015, arts. 6º e 84, afasta a presunção de incapacidade decorrente somente da deficiência e prevê a curatela excepcional.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Diagnóstico e capacidade",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Efeito automático",
+        "valores": [
+          "—",
+          "Incapacidade absoluta"
+        ]
+      },
+      {
+        "titulo": "Análise",
+        "valores": [
+          "Capacidade concreta, arts. 3º e 4º do CC",
+          "Substituir a avaliação"
+        ]
+      },
+      {
+        "titulo": "Curatela",
+        "valores": [
+          "Excepcional",
+          "Integral e permanente por padrão"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a capacidade se avalia no caso concreto, e não pelo diagnóstico.",
+  "alternativas": {
+    "A": "Correta. Não a torna absolutamente incapaz; a análise segue os arts. 3º e 4º do CC e a Lei nº 13.146/2015.",
+    "B": "Errada. Não a torna absolutamente incapaz em todos os atos.",
+    "C": "Errada. Não impõe curatela integral e permanente.",
+    "D": "Errada. Não retira automaticamente a capacidade para casar.",
+    "E": "Errada. Não substitui a avaliação da capacidade concreta."
+  },
+  "exemplo": "Alguém com depressão que conduz normalmente suas finanças e sua vida civil.",
+  "dicaProva": "Capacidade civil: avaliação concreta, não rótulo."
+},
+
+"autoral:10:7.6.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Há dúvida fundada sobre a integridade me",
+  "gabarito": "A",
+  "ideiaCentral": "Dúvida fundada sobre a integridade mental do acusado leva ao incidente de insanidade mental (CPP, art. 149).",
+  "aprofundada": "O art. 149 do CPP prevê exame médico-legal quando houver dúvida sobre a integridade mental do acusado. A perícia fornece elementos técnicos, e o laudo deve ser fundamentado e responder aos quesitos (art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Incidente do art. 149",
+    "itens": [
+      "Dúvida fundada sobre a integridade mental",
+      "Instauração do incidente",
+      "Exame pericial",
+      "Laudo fundamentado com respostas aos quesitos"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 149 do CPP prevê a perícia nesses casos.",
+  "alternativas": {
+    "A": "Correta. Instaurar incidente de insanidade mental, art. 149 do CPP.",
+    "B": "Errada. Não se considera inimputável sem exame.",
+    "C": "Errada. A ação penal não se encerra sem decisão judicial.",
+    "D": "Errada. Testemunhas não substituem a perícia.",
+    "E": "Errada. Não se presume capacidade plena nem se impede o exame."
+  },
+  "exemplo": "A defesa levanta dúvida sobre a sanidade e o juiz determina o exame.",
+  "dicaProva": "Dúvida sobre a mente do réu: art. 149 CPP."
+},
+
+"autoral:10:7.6.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante avaliação pericial, uma pessoa a",
+  "gabarito": "A",
+  "ideiaCentral": "Simulação é a produção ou alegação intencional de sintomas inexistentes.",
+  "aprofundada": "Quando a pessoa afirma ter sintomas que não correspondem aos achados e que não existem, para parecer doente, trata-se de simulação. A conclusão exige avaliação técnica, dados observáveis e análise de hipóteses alternativas, e não se presume apenas por inconsistências.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Simulação, dissimulação e supersimulação",
+    "colunas": [
+      "Simulação",
+      "Dissimulação",
+      "Supersimulação"
+    ],
+    "itens": [
+      {
+        "titulo": "O que é",
+        "valores": [
+          "Alegar sintomas inexistentes",
+          "Ocultar sintomas reais",
+          "Exagerar sintomas existentes"
+        ]
+      },
+      {
+        "titulo": "Sintomas reais?",
+        "valores": [
+          "Não",
+          "Sim",
+          "Sim"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a pessoa alega sintomas que não existem, com o objetivo de aparentar doença.",
+  "alternativas": {
+    "A": "Correta. Simulação.",
+    "B": "Errada. Dissimulação é ocultar sintomas reais.",
+    "C": "Errada. Supersimulação é exagerar sintomas existentes.",
+    "D": "Errada. A contradição do relato não confirma sozinha o diagnóstico.",
+    "E": "Errada. Não há incapacidade penal automática."
+  },
+  "exemplo": "Alguém finge ter paralisia sem que haja qualquer achado clínico.",
+  "dicaProva": "Simula = inventa. Dissimula = esconde. Supersimula = exagera."
+},
+
+"autoral:10:7.6.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa com sintomas reais procura oc",
+  "gabarito": "A",
+  "ideiaCentral": "Dissimulação é ocultar ou minimizar sintomas existentes.",
+  "aprofundada": "A pessoa com sintomas reais que procura ocultá-los ou minimizá-los durante o exame pratica dissimulação. Distingue-se da simulação, que apresenta sintomas inexistentes. A classificação deve ser sustentada pelos dados periciais e descrita com cautela.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Dissimulação",
+    "itens": [
+      "Sintomas reais existem",
+      "Pessoa tenta ocultá-los ou minimizá-los",
+      "Exame pericial confronta os dados",
+      "Classificação: dissimulação"
+    ]
+  },
+  "porQueGabarito": "Porque ocultar sintomas reais é o conceito de dissimulação.",
+  "alternativas": {
+    "A": "Correta. Dissimulação.",
+    "B": "Errada. Simulação é alegar sintomas inexistentes.",
+    "C": "Errada. Supersimulação é exagerar sintomas existentes.",
+    "D": "Errada. Inimputabilidade é conceito penal, não comportamento do examinado.",
+    "E": "Errada. Embriaguez culposa não se relaciona."
+  },
+  "exemplo": "Quem tem alucinações, mas nega qualquer sintoma para evitar um diagnóstico.",
+  "dicaProva": "Dissimula = esconde o que existe."
+},
+
+"autoral:10:7.6.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um examinado apresenta condição clínica ",
+  "gabarito": "A",
+  "ideiaCentral": "Supersimulação é o exagero intencional de sintomas ou limitações existentes.",
+  "aprofundada": "Quando o examinado tem uma condição real, mas a descreve de modo intencionalmente exagerado, trata-se de supersimulação. A perícia não deve concluir pela intenção por um único sinal e deve explicar método, dados e limitações no laudo (CPP, art. 160).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Supersimulação",
+    "itens": [
+      "Condição clínica real",
+      "Descrição intencionalmente exagerada",
+      "Perícia confronta com os achados",
+      "Classificação: supersimulação"
+    ]
+  },
+  "porQueGabarito": "Porque há condição real exagerada de propósito.",
+  "alternativas": {
+    "A": "Correta. Supersimulação.",
+    "B": "Errada. Nem todo exagero é ocultação.",
+    "C": "Errada. Simulação pura exige que não haja condição real.",
+    "D": "Errada. Não há presunção de inimputabilidade.",
+    "E": "Errada. Não há incapacidade civil absoluta automática."
+  },
+  "exemplo": "Quem tem uma dor leve e a relata como insuportável para ter mais benefício.",
+  "dicaProva": "Supersimula = exagera o que existe."
+},
+
+"autoral:10:7.6.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após ingerir voluntariamente bebida alco",
+  "gabarito": "A",
+  "ideiaCentral": "A embriaguez voluntária não exclui a imputabilidade (CP, art. 28, II).",
+  "aprofundada": "O art. 28, II, estabelece que a embriaguez voluntária ou culposa pelo álcool ou substância de efeitos análogos não exclui a imputabilidade. A amnésia posterior, isoladamente, também não altera a regra.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Embriaguez voluntária",
+    "itens": [
+      "Consumo voluntário de álcool",
+      "Prática de infração penal",
+      "Regra do art. 28, II",
+      "Imputabilidade mantida"
+    ]
+  },
+  "porQueGabarito": "Porque a lei mantém a imputabilidade na embriaguez voluntária.",
+  "alternativas": {
+    "A": "Correta. Não exclui a imputabilidade, conforme o art. 28, II.",
+    "B": "Errada. A intoxicação intensa voluntária não exclui a imputabilidade.",
+    "C": "Errada. A falta de memória não gera inimputabilidade.",
+    "D": "Errada. Não converte o dolo em culpa.",
+    "E": "Errada. Não há redução obrigatória de um a dois terços."
+  },
+  "exemplo": "Quem bebe por vontade própria e depois comete crime responde pelo fato.",
+  "dicaProva": "Voluntária ou culposa: imputável."
+},
+
+"autoral:10:7.6.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Por força maior, uma pessoa ingere álcoo",
+  "gabarito": "A",
+  "ideiaCentral": "A embriaguez completa por caso fortuito ou força maior pode isentar de pena (CP, art. 28, § 1º).",
+  "aprofundada": "O art. 28, § 1º, prevê a isenção de pena quando, por embriaguez completa proveniente de caso fortuito ou força maior, o agente era inteiramente incapaz de entender a ilicitude ou de determinar-se conforme esse entendimento.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Embriaguez e consequência",
+    "colunas": [
+      "Voluntária ou culposa",
+      "Acidental completa"
+    ],
+    "itens": [
+      {
+        "titulo": "Imputabilidade",
+        "valores": [
+          "Mantida",
+          "Pode ser afastada"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "Art. 28, II",
+          "Art. 28, § 1º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a embriaguez completa acidental, se retira a capacidade, isenta de pena.",
+  "alternativas": {
+    "A": "Correta. Pode isentar de pena, se presentes os requisitos legais.",
+    "B": "Errada. A embriaguez acidental e completa não é irrelevante.",
+    "C": "Errada. A pena não é aumentada por esse estado.",
+    "D": "Errada. Não há medida de segurança automática.",
+    "E": "Errada. Não equivale à embriaguez voluntária."
+  },
+  "exemplo": "Alguém é forçado a beber e fica inteiramente incapaz de entender o que faz.",
+  "dicaProva": "Acidental e completa: isenção (§ 1º)."
+},
+
+"autoral:10:7.6.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A embriaguez decorre de caso fortuito, m",
+  "gabarito": "A",
+  "ideiaCentral": "A embriaguez acidental incompleta pode reduzir a pena de um a dois terços (CP, art. 28, § 2º).",
+  "aprofundada": "Pelo art. 28, § 2º, a embriaguez decorrente de caso fortuito ou força maior que não retire inteiramente a capacidade pode reduzir a pena de um a dois terços. A redução depende da avaliação das condições previstas no dispositivo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Embriaguez acidental",
+    "colunas": [
+      "Completa (§ 1º)",
+      "Incompleta (§ 2º)"
+    ],
+    "itens": [
+      {
+        "titulo": "Capacidade",
+        "valores": [
+          "Inteiramente incapaz",
+          "Reduzida, sem ser inteira"
+        ]
+      },
+      {
+        "titulo": "Consequência",
+        "valores": [
+          "Isenção de pena",
+          "Redução de 1/3 a 2/3"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o § 2º prevê redução da pena quando a incapacidade não é total.",
+  "alternativas": {
+    "A": "Correta. Redução de pena de um a dois terços.",
+    "B": "Errada. Não há isenção automática sem incapacidade total.",
+    "C": "Errada. Não há aumento de pena.",
+    "D": "Errada. Não há absolvição por inexistência do fato.",
+    "E": "Errada. Não se aplica o art. 26 sem considerar a causa da embriaguez."
+  },
+  "exemplo": "Embriaguez provocada por caso fortuito que reduz, mas não elimina, a compreensão.",
+  "dicaProva": "Incompleta + acidental = redução (§ 2º)."
+},
+
+"autoral:10:7.6.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa apresenta quadro crônico de d",
+  "gabarito": "A",
+  "ideiaCentral": "A dependência alcoólica, por si só, não gera inimputabilidade; examina-se a capacidade ao tempo do fato.",
+  "aprofundada": "A dependência alcoólica não determina automaticamente a inimputabilidade. O art. 26 do CP exige avaliar a capacidade de entendimento ou autodeterminação ao tempo da ação ou omissão. Havendo dúvida fundada, pode ser instaurado o incidente do art. 149 do CPP.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Dependência e imputabilidade",
+    "itens": [
+      "Quadro de dependência alcoólica",
+      "Avaliar a capacidade ao tempo da conduta",
+      "Requisitos do art. 26",
+      "Se houver dúvida: incidente do art. 149 CPP"
+    ]
+  },
+  "porQueGabarito": "Porque o diagnóstico não substitui a análise da capacidade no momento do fato.",
+  "alternativas": {
+    "A": "Correta. Não determina automaticamente inimputabilidade; examina-se o art. 26 e a capacidade ao tempo do fato.",
+    "B": "Errada. Não torna imputável ou inimputável em qualquer infração.",
+    "C": "Errada. Não equivale sempre à embriaguez completa por força maior.",
+    "D": "Errada. Não elimina a necessidade de perícia ou prova.",
+    "E": "Errada. Não impõe absolvição sem análise."
+  },
+  "exemplo": "Um dependente de álcool que, no dia do fato, entendia o que fazia continua imputável.",
+  "dicaProva": "Dependência ≠ inimputabilidade automática."
+},
+
+"autoral:10:7.6.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um dependente de álcool consome voluntar",
+  "gabarito": "A",
+  "ideiaCentral": "Intoxicação aguda voluntária do dependente segue o art. 28, II: não exclui a imputabilidade.",
+  "aprofundada": "O art. 28, II, estabelece que a embriaguez voluntária ou culposa não exclui a imputabilidade. Dependência e intoxicação aguda são questões distintas, e a aplicação de outra regra exige prova dos respectivos requisitos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Dependência e intoxicação",
+    "colunas": [
+      "Dependência",
+      "Intoxicação aguda voluntária"
+    ],
+    "itens": [
+      {
+        "titulo": "Regra",
+        "valores": [
+          "Art. 26 se houver incapacidade ao tempo do fato",
+          "Art. 28, II: imputável"
+        ]
+      },
+      {
+        "titulo": "Prova",
+        "valores": [
+          "Avaliação clínica e temporal",
+          "Consumo voluntário"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o consumo voluntário, ainda que por dependente, segue a regra do art. 28, II.",
+  "alternativas": {
+    "A": "Correta. Art. 28, II: a embriaguez voluntária ou culposa não exclui a imputabilidade.",
+    "B": "Errada. O § 1º não isenta sempre qualquer dependente.",
+    "C": "Errada. O art. 26 não exclui a imputabilidade por qualquer consumo.",
+    "D": "Errada. O art. 149 do CPP não determina absolvição imediata.",
+    "E": "Errada. Nem todo dependente pratica o fato sem dolo."
+  },
+  "exemplo": "Dependente que decide beber e comete crime durante a intoxicação responde pelo fato.",
+  "dicaProva": "Embriaguez voluntária: mesmo para dependente, em regra, não exclui a imputabilidade."
+},
+
+"autoral:10:7.6.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na avaliação de possível dependência alc",
+  "gabarito": "A",
+  "ideiaCentral": "A perícia de dependência analisa histórico, clínica e repercussão funcional no período relevante.",
+  "aprofundada": "A perícia deve ser fundamentada e responder aos quesitos descrevendo os dados examinados (CPP, art. 160). A relação entre dependência e capacidade penal depende de avaliação clínica e temporal, e a decisão jurídica cabe ao juízo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Avaliação de dependência",
+    "itens": [
+      "Histórico de consumo",
+      "Sinais clínicos e registros",
+      "Repercussão funcional no período relevante",
+      "Conclusão fundamentada, com limites"
+    ]
+  },
+  "porQueGabarito": "Porque a conclusão exige avaliação clínica e temporal, e não só o relato de consumo.",
+  "alternativas": {
+    "A": "Correta. Analisar histórico, sinais clínicos, registros e repercussão funcional, fundamentando os limites.",
+    "B": "Errada. O relato de consumo, sozinho, não basta para inimputabilidade.",
+    "C": "Errada. Um exame isolado não prova a capacidade no momento do fato.",
+    "D": "Errada. Dependência crônica não se confunde com embriaguez voluntária em toda situação.",
+    "E": "Errada. O perito não define autoria e culpabilidade."
+  },
+  "exemplo": "O perito analisa o histórico clínico e os registros antes de opinar.",
+  "dicaProva": "Perícia: clínica + tempo + fundamentação."
+},
+
+"autoral:10:7.6.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em processo penal, o laudo psiquiátrico ",
+  "gabarito": "A",
+  "ideiaCentral": "O perito fornece subsídio técnico, e a decisão jurídica compete ao juiz (CPP, arts. 160 e 182).",
+  "aprofundada": "O perito descreve tecnicamente os achados e responde aos quesitos (CPP, art. 160). O juiz aprecia a prova e pode aceitar ou rejeitar o laudo, no todo ou em parte (art. 182). A imputabilidade segue os critérios do art. 26 do CP.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Perito e juiz",
+    "colunas": [
+      "Perito",
+      "Juiz"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Subsídio técnico",
+          "Decisão jurídica"
+        ]
+      },
+      {
+        "titulo": "Vinculação",
+        "valores": [
+          "—",
+          "Não fica adstrito ao laudo (art. 182)"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a decisão sobre culpa e imputabilidade pertence ao juízo.",
+  "alternativas": {
+    "A": "Correta. O perito dá subsídio técnico e o juiz decide.",
+    "B": "Errada. O perito não tem competência exclusiva para condenar ou absolver.",
+    "C": "Errada. O diagnóstico não substitui os elementos do crime.",
+    "D": "Errada. A conclusão pericial não vincula sempre o juiz.",
+    "E": "Errada. O médico assistente não decide a responsabilidade penal."
+  },
+  "exemplo": "O laudo diz que o acusado tinha transtorno; o juiz decide se ele era inimputável.",
+  "dicaProva": "Perito descreve; juiz decide."
+},
+
+"autoral:10:7.6.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Surge dúvida sobre a integridade mental ",
+  "gabarito": "A",
+  "ideiaCentral": "Dúvida sobre a integridade mental do acusado: o juiz ordena exame médico-legal (CPP, art. 149).",
+  "aprofundada": "O art. 149 do CPP prevê a instauração de exame médico-legal quando houver dúvida sobre a integridade mental do acusado. A perícia esclarece questão técnica, mas não substitui a decisão judicial sobre os efeitos jurídicos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 149",
+    "itens": [
+      "Dúvida sobre a integridade mental",
+      "Juiz ordena exame médico-legal",
+      "De ofício ou a requerimento de legitimado",
+      "Decisão judicial sobre os efeitos"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 149 impõe o exame diante da dúvida.",
+  "alternativas": {
+    "A": "Correta. Ordenar exame médico-legal, de ofício ou a requerimento legitimado.",
+    "B": "Errada. Não se presume inimputabilidade sem avaliação.",
+    "C": "Errada. O processo não se encerra sem exame ou decisão.",
+    "D": "Errada. O perito não decide a pena.",
+    "E": "Errada. A perícia não é impedida após a denúncia."
+  },
+  "exemplo": "Defesa requer o incidente, o juiz o determina e a perícia é realizada.",
+  "dicaProva": "Dúvida sobre sanidade: exame (art. 149)."
+},
+
+"autoral:10:7.6.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao avaliar repercussões civis de condiçã",
+  "gabarito": "A",
+  "ideiaCentral": "A curatela é medida extraordinária, proporcional e limitada aos atos patrimoniais e negociais (Lei nº 13.146/2015, art. 84).",
+  "aprofundada": "O art. 84 da Lei nº 13.146/2015 reconhece a capacidade legal em igualdade de condições e prevê a curatela como medida protetiva extraordinária, proporcional e pelo menor tempo possível, limitada aos atos patrimoniais e negociais nos termos legais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Curatela",
+    "colunas": [
+      "É",
+      "Não é"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Extraordinária e proporcional",
+          "Consequência automática de diagnóstico"
+        ]
+      },
+      {
+        "titulo": "Alcance",
+        "valores": [
+          "Atos patrimoniais e negociais",
+          "Eliminação de direitos pessoais"
+        ]
+      },
+      {
+        "titulo": "Quem decide",
+        "valores": [
+          "O juiz",
+          "O perito"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei trata a curatela como medida excepcional e restrita.",
+  "alternativas": {
+    "A": "Correta. Medida extraordinária, proporcional e limitada aos atos patrimoniais e negociais.",
+    "B": "Errada. Não é consequência automática de diagnóstico.",
+    "C": "Errada. Não elimina todos os direitos pessoais.",
+    "D": "Errada. O perito não a impõe sem apreciação judicial.",
+    "E": "Errada. Não é obrigatória para toda pessoa adulta com deficiência."
+  },
+  "exemplo": "Pessoa com deficiência que precisa de apoio para atos patrimoniais mantém autonomia nas decisões pessoais.",
+  "dicaProva": "Curatela: excepcional, proporcional, patrimonial e negocial."
+},
+
+"autoral:10:7.6.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A pessoa acusada apresenta dependência d",
+  "gabarito": "A",
+  "ideiaCentral": "Na Lei de Drogas, a dependência não basta: o art. 45 exige incapacidade total ao tempo do fato.",
+  "aprofundada": "O art. 45 da Lei nº 11.343/2006 exige que, em razão da dependência ou sob efeito de droga proveniente de caso fortuito ou força maior, o agente fosse inteiramente incapaz de entender a ilicitude ou de determinar-se conforme esse entendimento ao tempo do fato.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 45 da Lei de Drogas",
+    "itens": [
+      "Dependência ou efeito de droga por caso fortuito ou força maior",
+      "Inteiramente incapaz de entender ou de determinar-se",
+      "Ao tempo da ação ou omissão",
+      "Isenção de pena"
+    ]
+  },
+  "porQueGabarito": "Porque a lei exige incapacidade total no momento do fato.",
+  "alternativas": {
+    "A": "Correta. A dependência não basta; exige-se incapacidade total ao tempo da ação ou omissão.",
+    "B": "Errada. Qualquer uso de droga não isenta automaticamente.",
+    "C": "Errada. A dependência não equivale sempre à embriaguez voluntária do art. 28 do CP.",
+    "D": "Errada. A capacidade no momento do fato continua relevante.",
+    "E": "Errada. A perícia não é proibida."
+  },
+  "exemplo": "Dependente que, no momento do fato, estava inteiramente incapaz de entender o que fazia.",
+  "dicaProva": "Art. 45: dependência + incapacidade total ao tempo do fato."
+},
+
+"autoral:10:7.6.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Por efeito de droga proveniente de caso ",
+  "gabarito": "A",
+  "ideiaCentral": "Incapacidade total por droga proveniente de caso fortuito pode se enquadrar no art. 45 da Lei nº 11.343/2006.",
+  "aprofundada": "O art. 45 prevê a isenção de pena na hipótese de incapacidade inteiramente impeditiva causada por dependência ou por efeito de droga decorrente de caso fortuito ou força maior, desde que presente o nexo e o requisito temporal previstos no dispositivo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Arts. 45 e 46",
+    "colunas": [
+      "Art. 45",
+      "Art. 46"
+    ],
+    "itens": [
+      {
+        "titulo": "Capacidade",
+        "valores": [
+          "Inteiramente incapaz",
+          "Não plenamente capaz"
+        ]
+      },
+      {
+        "titulo": "Consequência",
+        "valores": [
+          "Isenção de pena",
+          "Redução de 1/3 a 2/3"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 45 trata da incapacidade total por efeito de droga acidental.",
+  "alternativas": {
+    "A": "Correta. Art. 45, se comprovados os demais requisitos.",
+    "B": "Errada. O art. 46 trata de capacidade reduzida e prevê redução, não aumento.",
+    "C": "Errada. Não se trata de embriaguez voluntária por álcool.",
+    "D": "Errada. Não há isenção automática para qualquer usuário.",
+    "E": "Errada. Não é causa de exclusão da tipicidade."
+  },
+  "exemplo": "Droga ministrada sem conhecimento do agente que o deixou totalmente incapaz.",
+  "dicaProva": "Art. 45 = isenção (incapacidade total)."
+},
+
+"autoral:10:7.6.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em razão de circunstância prevista no ar",
+  "gabarito": "A",
+  "ideiaCentral": "Capacidade reduzida pelo art. 45 permite reduzir as penas de um terço a dois terços (Lei nº 11.343/2006, art. 46).",
+  "aprofundada": "O art. 46 autoriza reduzir as penas de um terço a dois terços quando, por circunstâncias previstas no art. 45, o agente não possuía plena capacidade de entender a ilicitude ou de determinar-se conforme esse entendimento ao tempo da ação ou omissão.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Art. 45 e art. 46",
+    "colunas": [
+      "Art. 45",
+      "Art. 46"
+    ],
+    "itens": [
+      {
+        "titulo": "Incapacidade",
+        "valores": [
+          "Total",
+          "Parcial"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Isenção",
+          "Redução de 1/3 a 2/3"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a capacidade parcial leva à redução prevista no art. 46.",
+  "alternativas": {
+    "A": "Correta. Redução das penas de um terço a dois terços.",
+    "B": "Errada. Não há isenção obrigatória sem incapacidade demonstrada.",
+    "C": "Errada. Não há aumento das penas.",
+    "D": "Errada. Não há absolvição por inexistência do fato.",
+    "E": "Errada. Não há curatela civil automática."
+  },
+  "exemplo": "Efeito de droga reduz a compreensão do agente, sem eliminá-la.",
+  "dicaProva": "Total = isenção (art. 45). Parcial = redução (art. 46)."
 }
 };
