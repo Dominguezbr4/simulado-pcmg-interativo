@@ -14472,5 +14472,2619 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "Um ato presumido legítimo pode ser anulado pelo Judiciário se for ilegal.",
   "dicaProva": "Presunção relativa."
+},
+
+"autoral:8:5.1.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante uma investigação, a autoridade i",
+  "gabarito": "C",
+  "ideiaCentral": "Não há crime sem lei anterior que o defina (CF, art. 5º, XXXIX; CP, art. 1º).",
+  "aprofundada": "A anterioridade da lei penal impede punir fato que, ao tempo da conduta, não era definido como crime. Reprovação social e analogia em prejuízo do acusado não substituem a lei, e a lei nova que criminaliza a conduta não retroage.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Anterioridade",
+    "itens": [
+      "Conduta praticada",
+      "Sem lei anterior que a defina",
+      "Lei posterior a criminaliza",
+      "Fato anterior não pode ser punido"
+    ]
+  },
+  "porQueGabarito": "Porque sem lei anterior não há crime, nem pena sem prévia cominação legal.",
+  "alternativas": {
+    "A": "Errada. Reprovação social não substitui a lei.",
+    "B": "Errada. Analogia não cria crime em prejuízo do acusado.",
+    "C": "Correta. Não havia lei anterior definindo o crime.",
+    "D": "Errada. O início da investigação não altera a anterioridade.",
+    "E": "Errada. A exigência vale também para a multa."
+  },
+  "exemplo": "Uma nova lei que crie crime não alcança o fato de ontem.",
+  "dicaProva": "Nullum crimen, nulla poena sine lege."
+},
+
+"autoral:8:5.1.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na data de um crime, a lei previa pena d",
+  "gabarito": "B",
+  "ideiaCentral": "A lei penal mais gravosa não retroage (CF, art. 5º, XL).",
+  "aprofundada": "A existência anterior do crime não autoriza agravar retroativamente a pena. O início do processo, a gravidade do caso e a concordância da vítima não afastam a irretroatividade da lei mais severa (CP, arts. 1º e 2º).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Sucessão de leis penais",
+    "colunas": [
+      "Lei mais gravosa",
+      "Lei mais benéfica"
+    ],
+    "itens": [
+      {
+        "titulo": "Retroage?",
+        "valores": [
+          "Não",
+          "Sim"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "CF, art. 5º, XL",
+          "CF, art. 5º, XL; CP, art. 2º, p. único"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a pena mais severa não retroage ao fato anterior.",
+  "alternativas": {
+    "A": "Errada. A tipificação anterior não autoriza agravar.",
+    "B": "Correta. A lei mais gravosa não retroage.",
+    "C": "Errada. O início do processo não altera a regra.",
+    "D": "Errada. A avaliação judicial não afasta a garantia.",
+    "E": "Errada. A concordância da vítima é irrelevante."
+  },
+  "exemplo": "Crime com detenção que passa a ter reclusão: o fato antigo segue com detenção.",
+  "dicaProva": "Lei mais grave: só para frente."
+},
+
+"autoral:8:5.1.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após a morte de uma pessoa condenada, di",
+  "gabarito": "C",
+  "ideiaCentral": "A pena não passa da pessoa do condenado, mas a reparação pode alcançar sucessores até o limite da herança (CF, art. 5º, XLV).",
+  "aprofundada": "A pena é pessoal. A obrigação de reparar o dano e o perdimento de bens podem ser estendidos aos sucessores, até o limite do patrimônio transferido.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Efeitos da morte do condenado",
+    "colunas": [
+      "Pena",
+      "Reparação do dano"
+    ],
+    "itens": [
+      {
+        "titulo": "Passa aos sucessores?",
+        "valores": [
+          "Não",
+          "Sim, até o limite do patrimônio transferido"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "Art. 5º, XLV",
+          "Art. 5º, XLV"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição distingue a pena, intransmissível, da reparação, transmissível nos limites da herança.",
+  "alternativas": {
+    "A": "Errada. A pena privativa de liberdade não se transfere.",
+    "B": "Errada. A prisão e a multa não passam integralmente aos herdeiros.",
+    "C": "Correta. Reparação até o limite do patrimônio; a pena não passa.",
+    "D": "Errada. Efeitos patrimoniais podem atingir sucessores nos limites da herança.",
+    "E": "Errada. O pedido da vítima não transfere a pena."
+  },
+  "exemplo": "O herdeiro responde pela indenização só até o valor da herança recebida.",
+  "dicaProva": "Pena: pessoal. Reparação: até o limite da herança."
+},
+
+"autoral:8:5.1.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após condenação definitiva, entra em vig",
+  "gabarito": "B",
+  "ideiaCentral": "A lei que deixa de considerar o fato criminoso cessa a execução e os efeitos penais (abolitio criminis).",
+  "aprofundada": "A lei posterior que deixa de considerar o fato como criminoso faz cessar a execução e os efeitos penais da sentença condenatória (CP, art. 2º, caput). O trânsito em julgado não impede esse efeito.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Abolitio criminis",
+    "itens": [
+      "Condenação definitiva",
+      "Lei nova deixa de considerar o fato crime",
+      "Cessam execução e efeitos penais",
+      "Trânsito em julgado não impede"
+    ]
+  },
+  "porQueGabarito": "Porque a abolitio criminis alcança a condenação anterior.",
+  "alternativas": {
+    "A": "Errada. O trânsito em julgado não impede a cessação.",
+    "B": "Correta. Cessam a execução e os efeitos penais.",
+    "C": "Errada. Não há restrição a quem ainda não foi denunciado.",
+    "D": "Errada. Não há substituição automática por multa.",
+    "E": "Errada. A condenação não se mantém até o fim da pena."
+  },
+  "exemplo": "Se uma conduta deixa de ser crime, o preso por ela é libertado.",
+  "dicaProva": "Abolitio criminis: cessa execução e efeitos penais."
+},
+
+"autoral:8:5.1.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa foi definitivamente condenada",
+  "gabarito": "A",
+  "ideiaCentral": "A lei posterior que reduz a pena alcança o condenado, mesmo após o trânsito em julgado (CP, art. 2º, p. único).",
+  "aprofundada": "A lei posterior que de qualquer modo favoreça o agente aplica-se aos fatos anteriores, ainda que decididos por sentença transitada em julgado. Não depende da vítima nem se limita à fase anterior à execução.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Lei posterior mais benéfica",
+    "colunas": [
+      "Aplica-se",
+      "Não é exigido"
+    ],
+    "itens": [
+      {
+        "titulo": "Fatos anteriores",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Trânsito em julgado",
+        "valores": [
+          "Não impede",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Concordância da vítima",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei mais benéfica retroage, mesmo após o trânsito em julgado.",
+  "alternativas": {
+    "A": "Correta. Alcança o condenado por ser mais benéfica.",
+    "B": "Errada. Não alcança apenas fatos futuros.",
+    "C": "Errada. Não depende de autorização da vítima.",
+    "D": "Errada. Não se limita a quem não iniciou o cumprimento.",
+    "E": "Errada. Pode alterar a situação do condenado."
+  },
+  "exemplo": "Pena reduzida por lei nova: o condenado pede a revisão da pena.",
+  "dicaProva": "Lei benéfica retroage sempre."
+},
+
+"autoral:8:5.1.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante a vigência de lei penal temporár",
+  "gabarito": "B",
+  "ideiaCentral": "A lei temporária aplica-se ao fato praticado durante sua vigência (CP, art. 3º).",
+  "aprofundada": "A lei temporária ou excepcional aplica-se ao fato praticado durante sua vigência, mesmo depois de decorrido o período ou cessadas as circunstâncias. É a ultratividade, para evitar que a expiração anunciada estimule a prática do crime.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Lei temporária",
+    "itens": [
+      "Fato praticado na vigência",
+      "Lei expira",
+      "Fato continua punível",
+      "Ultratividade (CP, art. 3º)"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 3º garante a aplicação ao fato praticado durante a vigência.",
+  "alternativas": {
+    "A": "Errada. A expiração não impede a aplicação.",
+    "B": "Correta. A lei aplica-se ao fato, embora decorrido seu período.",
+    "C": "Errada. Não exige condenação antes da expiração.",
+    "D": "Errada. Não depende da vítima.",
+    "E": "Errada. Não vira contravenção."
+  },
+  "exemplo": "Lei de emergência com prazo: quem a viola responde mesmo depois do prazo.",
+  "dicaProva": "Temporária e excepcional: ultrativas."
+},
+
+"autoral:8:5.1.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei penal nova, mais benéfica, entra",
+  "gabarito": "B",
+  "ideiaCentral": "A lei posterior mais benéfica retroage, inclusive em processos em curso.",
+  "aprofundada": "A lei posterior mais favorável retroage (CF, art. 5º, XL; CP, art. 2º, p. único). A lei do fato não prevalece quando for menos favorável.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Escolha da lei",
+    "colunas": [
+      "Lei anterior",
+      "Lei posterior"
+    ],
+    "itens": [
+      {
+        "titulo": "Mais severa",
+        "valores": [
+          "Prevalece se for a única do fato",
+          "Não retroage"
+        ]
+      },
+      {
+        "titulo": "Mais benéfica",
+        "valores": [
+          "Cede",
+          "Retroage"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei nova mais favorável alcança o fato anterior.",
+  "alternativas": {
+    "A": "Errada. A lei do fato não prevalece se for mais severa.",
+    "B": "Correta. A lei posterior mais benéfica alcança o fato anterior.",
+    "C": "Errada. Não depende da vítima.",
+    "D": "Errada. Lei nova pode atingir processo em curso.",
+    "E": "Errada. A autoridade não escolhe livremente."
+  },
+  "exemplo": "Quem está sendo processado se beneficia da lei nova mais branda.",
+  "dicaProva": "Mais benéfica: retroage."
+},
+
+"autoral:8:5.1.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei penal excepcional, editada para ",
+  "gabarito": "B",
+  "ideiaCentral": "A lei excepcional aplica-se ao fato praticado durante sua vigência, mesmo cessada a emergência (CP, art. 3º).",
+  "aprofundada": "O art. 3º do CP estabelece a aplicação da lei excepcional ao fato praticado durante sua vigência, mesmo cessadas as circunstâncias que a determinaram.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Lei excepcional",
+    "itens": [
+      "Lei vigente na emergência",
+      "Fato praticado",
+      "Emergência cessa",
+      "Lei ainda se aplica ao fato"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 3º prevê a ultratividade.",
+  "alternativas": {
+    "A": "Errada. A cessação não impede a aplicação ao fato anterior.",
+    "B": "Correta. Continua aplicável ao fato praticado na vigência.",
+    "C": "Errada. Não exige julgamento durante a emergência.",
+    "D": "Errada. Não converte em ilícito civil.",
+    "E": "Errada. Não depende de nova lei."
+  },
+  "exemplo": "Lei de calamidade: quem a violou durante a calamidade responde depois.",
+  "dicaProva": "Excepcional/temporária = ultrativa."
+},
+
+"autoral:8:5.1.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma aeronave privada estrangeira encontr",
+  "gabarito": "A",
+  "ideiaCentral": "A lei brasileira aplica-se a crime em aeronave estrangeira privada pousada no Brasil (CP, art. 5º, § 2º).",
+  "aprofundada": "Considera-se extensão do território nacional, para fins penais, a aeronave de propriedade privada, em território nacional. Por isso, a lei brasileira se aplica ao crime praticado a bordo de aeronave estrangeira privada pousada no país, observadas as ressalvas legais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Aeronaves e embarcações",
+    "colunas": [
+      "Públicas ou a serviço do governo",
+      "Privadas"
+    ],
+    "itens": [
+      {
+        "titulo": "Brasileiras",
+        "valores": [
+          "Território nacional por extensão, onde estiverem",
+          "Território nacional por extensão, em espaço aéreo ou mar brasileiro ou alto-mar"
+        ]
+      },
+      {
+        "titulo": "Estrangeiras privadas",
+        "valores": [
+          "—",
+          "Lei brasileira se pousadas ou em mar territorial brasileiro"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a aeronave privada pousada no território nacional se submete à lei brasileira.",
+  "alternativas": {
+    "A": "Correta. A lei brasileira é aplicável.",
+    "B": "Errada. A lei do país de matrícula não é a única aplicável.",
+    "C": "Errada. Não exige aeronave pública brasileira.",
+    "D": "Errada. A lei brasileira se aplica em hipótese específica.",
+    "E": "Errada. Não é tratado como ocorrido em alto-mar."
+  },
+  "exemplo": "Voo de aeronave privada estrangeira parado em aeroporto brasileiro.",
+  "dicaProva": "Pousada no Brasil: lei brasileira."
+},
+
+"autoral:8:5.1.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma investigação, apurou-se que a açã",
+  "gabarito": "A",
+  "ideiaCentral": "O tempo do crime é o da ação ou omissão (teoria da atividade, CP, art. 4º).",
+  "aprofundada": "O CP adota a teoria da atividade para o tempo do crime: importa o momento da ação ou omissão, ainda que outro seja o do resultado.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tempo e lugar do crime",
+    "colunas": [
+      "Tempo (art. 4º)",
+      "Lugar (art. 6º)"
+    ],
+    "itens": [
+      {
+        "titulo": "Teoria",
+        "valores": [
+          "Atividade",
+          "Ubiquidade"
+        ]
+      },
+      {
+        "titulo": "Critério",
+        "valores": [
+          "Momento da ação ou omissão",
+          "Onde houve ação ou resultado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o tempo se define pela ação, e não pelo resultado.",
+  "alternativas": {
+    "A": "Correta. O dia 10, momento da ação.",
+    "B": "Errada. O resultado não define o tempo do crime.",
+    "C": "Errada. A autoridade não escolhe a data.",
+    "D": "Errada. A ciência da vítima é irrelevante.",
+    "E": "Errada. A instauração do inquérito não define o tempo."
+  },
+  "exemplo": "Menor de idade na ação que causa a morte depois dos 18 anos continua inimputável.",
+  "dicaProva": "Tempo: atividade. Lugar: ubiquidade."
+},
+
+"autoral:8:5.1.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente, no país X, envia uma substânc",
+  "gabarito": "C",
+  "ideiaCentral": "O lugar do crime abrange o da ação e o do resultado (teoria da ubiquidade, CP, art. 6º).",
+  "aprofundada": "Pelo art. 6º, considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ubiquidade",
+    "itens": [
+      "Ação no país X",
+      "Resultado no Brasil",
+      "Ambos são lugar do crime",
+      "Lei brasileira pode incidir"
+    ]
+  },
+  "porQueGabarito": "Porque a ubiquidade considera ambos os lugares.",
+  "alternativas": {
+    "A": "Errada. Não se limita ao país X.",
+    "B": "Errada. Não se limita ao Brasil.",
+    "C": "Correta. Tanto no lugar da ação quanto no do resultado.",
+    "D": "Errada. A nacionalidade do agente não define o lugar.",
+    "E": "Errada. O local da prisão não define o lugar."
+  },
+  "exemplo": "Veneno enviado do exterior que mata a vítima no Brasil.",
+  "dicaProva": "Ubiquidade: ação e resultado."
+},
+
+"autoral:8:5.1.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma conduta é executada no país X, com r",
+  "gabarito": "A",
+  "ideiaCentral": "O lugar do crime inclui onde o resultado deveria produzir-se, ainda que não ocorra (CP, art. 6º).",
+  "aprofundada": "O art. 6º inclui o lugar onde o resultado deveria produzir-se, além do lugar da ação ou omissão. O resultado não precisa ter ocorrido para esse fim.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Resultado pretendido",
+    "itens": [
+      "Ação no país X",
+      "Resultado visado no Brasil",
+      "Resultado não ocorre",
+      "Brasil também é lugar do crime"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 6º abrange o lugar em que o resultado deveria produzir-se.",
+  "alternativas": {
+    "A": "Correta. O Brasil, onde o resultado deveria produzir-se.",
+    "B": "Errada. Não é só onde o resultado efetivamente ocorreu.",
+    "C": "Errada. O resultado não produzido tem relevância.",
+    "D": "Errada. O domicílio da vítima não é critério autônomo.",
+    "E": "Errada. O lugar do julgamento não substitui os critérios legais."
+  },
+  "exemplo": "Tentativa de homicídio no Brasil feita de outro país.",
+  "dicaProva": "Resultado deveria produzir-se: também é lugar."
+},
+
+"autoral:8:5.1.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um crime comum é cometido integralmente ",
+  "gabarito": "A",
+  "ideiaCentral": "A lei brasileira aplica-se ao crime cometido no território nacional, sem prejuízo de tratados (CP, art. 5º, caput).",
+  "aprofundada": "A territorialidade é a regra: o CP aplica a lei brasileira ao crime cometido no território nacional, sem prejuízo de convenções, tratados e regras de direito internacional.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Territorialidade",
+    "itens": [
+      "Crime cometido no território nacional",
+      "Aplica-se a lei brasileira",
+      "Ressalva de tratados e regras internacionais",
+      "Não depende da nacionalidade"
+    ]
+  },
+  "porQueGabarito": "Porque o princípio da territorialidade é a regra do art. 5º.",
+  "alternativas": {
+    "A": "Correta. Aplica-se, sem prejuízo de convenções, tratados e regras internacionais.",
+    "B": "Errada. Não exige autor brasileiro nato.",
+    "C": "Errada. A nacionalidade da vítima não exclui.",
+    "D": "Errada. Não depende de dupla punibilidade na vítima.",
+    "E": "Errada. A conexão com outro país não afasta a lei brasileira."
+  },
+  "exemplo": "Estrangeiro que furta turista estrangeiro no Brasil responde pela lei brasileira.",
+  "dicaProva": "Território: lei brasileira, salvo tratados."
+},
+
+"autoral:8:5.1.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um crime contra a vida do Presidente da ",
+  "gabarito": "A",
+  "ideiaCentral": "Crime contra a vida do Presidente no exterior: extraterritorialidade incondicionada (CP, art. 7º, I, a).",
+  "aprofundada": "O art. 7º, I, a, do CP aplica a lei brasileira ao crime contra a vida ou a liberdade do Presidente da República. No inciso I, o § 1º prevê a punição segundo a lei brasileira mesmo após absolvição ou condenação no estrangeiro. As condições do § 2º são próprias do inciso II.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Extraterritorialidade",
+    "colunas": [
+      "Incondicionada (art. 7º, I)",
+      "Condicionada (art. 7º, II)"
+    ],
+    "itens": [
+      {
+        "titulo": "Condições do § 2º",
+        "valores": [
+          "Não exige",
+          "Exige"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Crime contra a vida do Presidente",
+          "Crime que o Brasil se obrigou a reprimir por tratado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o caso está no inciso I, alínea a, que independe das condições do § 2º.",
+  "alternativas": {
+    "A": "Correta. Aplica-se independentemente do § 2º.",
+    "B": "Errada. Entrada no território e dupla punibilidade são do inciso II.",
+    "C": "Errada. Aplica-se a crime inteiramente no estrangeiro.",
+    "D": "Errada. Não depende sempre de requisição do Ministro da Justiça.",
+    "E": "Errada. Não depende da residência da vítima."
+  },
+  "exemplo": "Atentado no exterior contra o Presidente brasileiro.",
+  "dicaProva": "Art. 7º, I: incondicionada. Inciso II: condicionada."
+},
+
+"autoral:8:5.1.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um brasileiro pratica integralmente no e",
+  "gabarito": "A",
+  "ideiaCentral": "No art. 7º, II, b, a aplicação exige entrada no território nacional e dupla punibilidade (§ 2º).",
+  "aprofundada": "No art. 7º, II, b, a aplicação exige as condições cumulativas do § 2º, incluindo a entrada do agente no território nacional e o fato ser punível também no país em que foi praticado, além das condições das alíneas c, d e e.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Condições do § 2º",
+    "itens": [
+      "Entrada do agente no território nacional",
+      "Fato punível também no país da prática",
+      "Crime que admite extradição",
+      "Não ter sido absolvido ou cumprido pena no estrangeiro",
+      "Não ter sido perdoado ou extinta a punibilidade"
+    ]
+  },
+  "porQueGabarito": "Porque o § 2º exige entrada no Brasil e dupla punibilidade, entre outras condições.",
+  "alternativas": {
+    "A": "Correta. Entrada no território e punibilidade também no país da prática.",
+    "B": "Errada. Nacionalidade brasileira, por si só, não basta.",
+    "C": "Errada. Condenação anterior não é condição.",
+    "D": "Errada. A nacionalidade da vítima, por si só, não basta.",
+    "E": "Errada. A residência no exterior, por si só, não basta."
+  },
+  "exemplo": "Brasileiro que comete crime no exterior e volta ao Brasil.",
+  "dicaProva": "Extraterritorialidade condicionada: § 2º, cumulativas."
+},
+
+"autoral:8:5.2.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma investigação sobre um delito que ",
+  "gabarito": "A",
+  "ideiaCentral": "Crime material exige o resultado naturalístico para a consumação.",
+  "aprofundada": "No crime material, a consumação exige a produção do resultado descrito no tipo. Se a vítima sobrevive, falta o resultado consumativo. No crime formal, a consumação ocorre sem o resultado; no de mera conduta, não há resultado naturalístico.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes quanto ao resultado",
+    "colunas": [
+      "Material",
+      "Formal",
+      "Mera conduta"
+    ],
+    "itens": [
+      {
+        "titulo": "Consuma-se com",
+        "valores": [
+          "Resultado",
+          "Conduta, sem exigir o resultado",
+          "Conduta"
+        ]
+      },
+      {
+        "titulo": "Resultado naturalístico",
+        "valores": [
+          "Exigido",
+          "Possível, mas dispensável",
+          "Não existe"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o delito exige a morte para se consumar.",
+  "alternativas": {
+    "A": "Correta. Material.",
+    "B": "Errada. Formal se consuma sem o resultado.",
+    "C": "Errada. Mera conduta não exige resultado naturalístico.",
+    "D": "Errada. A duração da investigação não torna permanente.",
+    "E": "Errada. Habitual depende de reiteração."
+  },
+  "exemplo": "Homicídio: consuma-se com a morte.",
+  "dicaProva": "Material: resultado consuma."
+},
+
+"autoral:8:5.2.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A lei descreve uma infração que somente ",
+  "gabarito": "A",
+  "ideiaCentral": "Crime próprio exige qualidade especial do sujeito ativo.",
+  "aprofundada": "O crime próprio exige qualidade ou condição especial do sujeito ativo prevista no tipo. O crime comum pode ser praticado por qualquer pessoa. Crime de mão própria é categoria mais restrita.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes quanto ao sujeito ativo",
+    "colunas": [
+      "Comum",
+      "Próprio",
+      "De mão própria"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem pratica",
+        "valores": [
+          "Qualquer pessoa",
+          "Pessoa com qualidade especial",
+          "Só o próprio agente, pessoalmente"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Homicídio",
+          "Peculato",
+          "Falso testemunho"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei exige a qualidade de funcionário público.",
+  "alternativas": {
+    "A": "Correta. Próprio.",
+    "B": "Errada. Comum não exige qualidade especial.",
+    "C": "Errada. Não é necessariamente de mão própria.",
+    "D": "Errada. Sujeito passivo vago se refere à vítima.",
+    "E": "Errada. A qualidade do autor não define o resultado."
+  },
+  "exemplo": "Peculato só pode ser praticado por funcionário público.",
+  "dicaProva": "Próprio: autor qualificado."
+},
+
+"autoral:8:5.2.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após subtrair um veículo, o agente manté",
+  "gabarito": "A",
+  "ideiaCentral": "No crime permanente, a consumação se prolonga enquanto persiste a situação ilícita.",
+  "aprofundada": "No crime permanente, a consumação se protrai no tempo por vontade do agente enquanto persiste a situação ilícita, como na extorsão mediante sequestro. No instantâneo, a consumação ocorre em momento determinado; no habitual, é preciso reiteração.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quanto à duração",
+    "colunas": [
+      "Instantâneo",
+      "Permanente",
+      "Habitual"
+    ],
+    "itens": [
+      {
+        "titulo": "Consumação",
+        "valores": [
+          "Momento determinado",
+          "Se prolonga no tempo",
+          "Reiteração de atos"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Homicídio",
+          "Sequestro",
+          "Curandeirismo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a privação de liberdade se prolonga enquanto durar a situação.",
+  "alternativas": {
+    "A": "Correta. Permanente.",
+    "B": "Errada. Não é instantâneo.",
+    "C": "Errada. Não precisa repetir-se em dias distintos.",
+    "D": "Errada. A continuidade depende do art. 71.",
+    "E": "Errada. Formal é outra classificação."
+  },
+  "exemplo": "Cárcere privado enquanto durar: flagrante permanente.",
+  "dicaProva": "Permanente: flagrante a qualquer tempo."
+},
+
+"autoral:8:5.2.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma vítima sofre ferimento não letal em ",
+  "gabarito": "A",
+  "ideiaCentral": "A causa superveniente relativamente independente exclui a imputação se, por si só, produzir o resultado (CP, art. 13, § 1º).",
+  "aprofundada": "Pelo art. 13, § 1º, do CP, a causa superveniente relativamente independente exclui a imputação do resultado quando, por si só, o produziu; os fatos anteriores continuam imputáveis a quem os praticou. É preciso demonstrar autonomia e suficiência causal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Causa superveniente",
+    "itens": [
+      "Agressão não letal",
+      "Evento posterior, independente e suficiente",
+      "Evento produz a morte por si só",
+      "Resultado não imputado; responde pelo fato anterior"
+    ]
+  },
+  "porQueGabarito": "Porque a causa superveniente que produz sozinha o resultado rompe a imputação.",
+  "alternativas": {
+    "A": "Correta. A morte só é imputada se a causa superveniente não produziu o resultado por si só.",
+    "B": "Errada. O primeiro agente nem sempre responde pela morte.",
+    "C": "Errada. A causa superveniente pode interferir.",
+    "D": "Errada. Nem toda morte posterior gera homicídio consumado.",
+    "E": "Errada. O atendimento médico não interrompe automaticamente o nexo."
+  },
+  "exemplo": "Ferido que morre em incêndio no hospital: o agressor responde pela lesão.",
+  "dicaProva": "Superveniente independente que produz sozinha o resultado: exclui."
+},
+
+"autoral:8:5.2.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa responsável por vigiar uma cr",
+  "gabarito": "A",
+  "ideiaCentral": "A omissão imprópria exige dever jurídico de agir e possibilidade concreta de evitar o resultado (CP, art. 13, § 2º).",
+  "aprofundada": "O art. 13, § 2º, atribui relevância penal à omissão quando o omitente devia e podia agir; o dever decorre de obrigação legal, de assunção da responsabilidade de impedir o resultado ou de criação anterior do risco.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Omissão imprópria",
+    "itens": [
+      "Dever jurídico de agir (garantidor)",
+      "Possibilidade concreta de agir",
+      "Omissão",
+      "Responde pelo resultado"
+    ]
+  },
+  "porQueGabarito": "Porque o garantidor devia e podia agir.",
+  "alternativas": {
+    "A": "Correta. Dever jurídico de agir e possibilidade concreta de evitar o resultado.",
+    "B": "Errada. Nem qualquer presente é garantidor.",
+    "C": "Errada. Sem dever jurídico não há equiparação.",
+    "D": "Errada. Sem possibilidade de agir não se satisfaz o requisito.",
+    "E": "Errada. O pedido formal da vítima não é requisito."
+  },
+  "exemplo": "Babá que assume o cuidado da criança é garantidora.",
+  "dicaProva": "Garantidor: dever + poder de agir."
+},
+
+"autoral:8:5.2.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante uma operação, um agente prevê qu",
+  "gabarito": "A",
+  "ideiaCentral": "Culpa consciente: o agente prevê o resultado, mas confia que ele não ocorrerá.",
+  "aprofundada": "Na culpa consciente, o agente prevê o resultado, mas acredita que ele não ocorrerá; a punição culposa depende de previsão expressa (CP, art. 18, II e parágrafo único). No dolo eventual, assume o risco (art. 18, I).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Dolo eventual e culpa consciente",
+    "colunas": [
+      "Dolo eventual",
+      "Culpa consciente"
+    ],
+    "itens": [
+      {
+        "titulo": "Previsão do resultado",
+        "valores": [
+          "Sim",
+          "Sim"
+        ]
+      },
+      {
+        "titulo": "Atitude",
+        "valores": [
+          "Assume o risco",
+          "Confia que não ocorrerá"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente prevê, mas confia sinceramente em evitar.",
+  "alternativas": {
+    "A": "Correta. Culpa consciente.",
+    "B": "Errada. Previsão não significa aceitação do risco.",
+    "C": "Errada. Não há vontade do resultado.",
+    "D": "Errada. Culpa inconsciente não envolve previsão.",
+    "E": "Errada. Não há responsabilidade objetiva."
+  },
+  "exemplo": "Motorista que prevê atropelar, mas crê que conseguirá frear.",
+  "dicaProva": "Prevê e confia = culpa consciente. Prevê e aceita = dolo eventual."
+},
+
+"autoral:8:5.2.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação de furto, as imagens mos",
+  "gabarito": "A",
+  "ideiaCentral": "O furto se consuma com a inversão da posse, ainda que breve e seguida de perseguição imediata.",
+  "aprofundada": "Segundo a orientação consolidada do STF e do STJ, o furto consuma-se quando o agente retira o bem da esfera de vigilância da vítima e passa a exercer poder de fato sobre ele, mesmo que por pouco tempo. O art. 14, I, do CP define o crime consumado como aquele em que se reúnem todos os elementos de sua definição legal. Não se exige posse mansa e pacífica, e a perseguição posterior não transforma o crime já consumado em tentativa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Consumação do furto",
+    "itens": [
+      "Agente retira o bem da esfera de vigilância",
+      "Passa a ter poder de fato sobre ele (inversão da posse)",
+      "Furto consumado",
+      "Perseguição e prisão posteriores não desfazem a consumação"
+    ]
+  },
+  "porQueGabarito": "Porque a inversão da posse já reúne os elementos do tipo, e a detenção posterior não desfaz o crime consumado.",
+  "alternativas": {
+    "A": "Correta. Há consumação com a inversão da posse, ainda que breve e seguida de perseguição.",
+    "B": "Errada. A orientação consolidada não exige posse tranquila por tempo prolongado.",
+    "C": "Errada. A venda do bem é mero exaurimento e não condiciona a consumação.",
+    "D": "Errada. A perseguição posterior, isoladamente, não converte crime consumado em tentativa.",
+    "E": "Errada. A saída do município não é elemento do tipo."
+  },
+  "exemplo": "O ladrão que sai da loja com o celular e é preso a poucos metros, depois de breve fuga, responde por furto consumado.",
+  "dicaProva": "Furto: inversão da posse consuma, sem exigir posse mansa e pacífica."
+},
+
+"autoral:8:5.2.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente planeja invadir um depósito, c",
+  "gabarito": "A",
+  "ideiaCentral": "Atos preparatórios, em regra, não configuram tentativa, porque falta o início da execução.",
+  "aprofundada": "O art. 14, II, do CP exige o início da execução e a não consumação por circunstâncias alheias à vontade do agente. Planejar, comprar ferramentas e deslocar-se até o local são atos preparatórios e, em regra, não são puníveis, salvo quando a lei os tipifica como crime autônomo. A intenção, mesmo conhecida pela polícia, não substitui o requisito objetivo de começar a executar.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Iter criminis",
+    "itens": [
+      "Cogitação (impunível)",
+      "Atos preparatórios (em regra impunes)",
+      "Início da execução (tentativa possível)",
+      "Consumação"
+    ]
+  },
+  "porQueGabarito": "Porque o agente foi abordado antes de iniciar qualquer ato diretamente voltado à subtração.",
+  "alternativas": {
+    "A": "Correta. A preparação, por si só, não configura tentativa, pois a execução não começou.",
+    "B": "Errada. A intenção, sozinha, não gera tentativa.",
+    "C": "Errada. Comprar ferramentas não consuma crime algum.",
+    "D": "Errada. Nem todo ato anterior é executório; a preparação o antecede.",
+    "E": "Errada. O conhecimento da polícia não cria ato executório."
+  },
+  "exemplo": "Quem compra um pé de cabra e vai até a porta do depósito, mas é detido antes de forçar a entrada, ainda está na preparação.",
+  "dicaProva": "Preparação não se pune; execução iniciada e interrompida, sim."
+},
+
+"autoral:8:5.2.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O agente inicia a execução de crime cuja",
+  "gabarito": "A",
+  "ideiaCentral": "A tentativa é punida com a pena do crime consumado, diminuída de um a dois terços.",
+  "aprofundada": "Há tentativa quando, iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente (CP, art. 14, II). O parágrafo único determina que, salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado diminuída de um a dois terços. A fração varia conforme o caminho do crime percorrido: quanto mais próximo da consumação, menor a redução.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tentativa",
+    "colunas": [
+      "Requisitos",
+      "Pena"
+    ],
+    "itens": [
+      {
+        "titulo": "Início da execução",
+        "valores": [
+          "Exigido",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Não consumação por causa alheia",
+        "valores": [
+          "Exigida",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Redução",
+        "valores": [
+          "—",
+          "1/3 a 2/3, conforme o iter percorrido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o terceiro impediu a consumação, o que caracteriza tentativa com redução de um a dois terços.",
+  "alternativas": {
+    "A": "Correta. Responde pela tentativa, com redução de um a dois terços.",
+    "B": "Errada. Não é crime consumado, pois os elementos do tipo não se completaram.",
+    "C": "Errada. A execução já começou, e não se trata de mero ato preparatório.",
+    "D": "Errada. A fração não é fixa em dois terços.",
+    "E": "Errada. A consumação possível, impedida por terceiro, não é crime impossível."
+  },
+  "exemplo": "O ladrão que é impedido por um vigilante antes de levar o bem responde por furto tentado.",
+  "dicaProva": "Tentativa: pena do consumado menos 1/3 a 2/3."
+},
+
+"autoral:8:5.2.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante uma tentativa de subtração, o ag",
+  "gabarito": "A",
+  "ideiaCentral": "Na desistência voluntária, o agente responde apenas pelos atos já praticados.",
+  "aprofundada": "Desiste voluntariamente o agente que, podendo prosseguir na execução, a interrompe por vontade própria. Pelo art. 15 do CP, ele responde apenas pelos atos já praticados, e não pela tentativa do crime que pretendia. Se esses atos já constituírem outro crime, por exemplo lesão corporal, responde por ele.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Desistência voluntária",
+    "itens": [
+      "Início da execução",
+      "Agente poderia prosseguir",
+      "Interrompe por vontade própria",
+      "Responde só pelos atos já praticados"
+    ]
+  },
+  "porQueGabarito": "Porque a interrupção foi voluntária, e a lei afasta a tentativa.",
+  "alternativas": {
+    "A": "Correta. Responde apenas pelos atos já praticados, se constituírem infração.",
+    "B": "Errada. Não responde necessariamente pela tentativa, pois a interrupção foi voluntária.",
+    "C": "Errada. Não fica isento de responder por infrações autônomas já consumadas.",
+    "D": "Errada. Não responde por crime que não consumou.",
+    "E": "Errada. Não precisa devolver bem algum, pois o bem nem chegou a ser subtraído."
+  },
+  "exemplo": "O assaltante que, podendo, desiste de levar o bem e vai embora responde só pelo que já fez, como a ameaça.",
+  "dicaProva": "Desistência: 'posso continuar, mas não quero'."
+},
+
+"autoral:8:5.2.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após esgotar os atos executórios para en",
+  "gabarito": "A",
+  "ideiaCentral": "No arrependimento eficaz, o agente esgota a execução, mas atua para impedir o resultado.",
+  "aprofundada": "No arrependimento eficaz, o agente já praticou todos os atos de execução, mas depois age eficazmente para evitar o resultado, como aplicar o antídoto. Assim como na desistência, responde apenas pelos atos já praticados (CP, art. 15). Se o resultado ocorre, o instituto não se aplica. A diferença para a desistência é que, aqui, a execução já foi esgotada.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Desistência e arrependimento eficaz",
+    "colunas": [
+      "Desistência voluntária",
+      "Arrependimento eficaz"
+    ],
+    "itens": [
+      {
+        "titulo": "Execução",
+        "valores": [
+          "Interrompida antes de esgotar",
+          "Já esgotada"
+        ]
+      },
+      {
+        "titulo": "Conduta do agente",
+        "valores": [
+          "Para de agir",
+          "Age para impedir o resultado"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Só responde pelos atos praticados",
+          "Só responde pelos atos praticados"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente impediu eficazmente a morte após esgotar a execução.",
+  "alternativas": {
+    "A": "Correta. Responde pelos atos já praticados, porque impediu eficazmente o resultado.",
+    "B": "Errada. Não responde por tentativa de homicídio se o resultado foi impedido nos termos do art. 15.",
+    "C": "Errada. Responde por eventual delito autônomo, como a lesão.",
+    "D": "Errada. O dolo inicial não gera homicídio consumado sem a morte.",
+    "E": "Errada. O pedido da vítima não é requisito."
+  },
+  "exemplo": "O envenenador que, arrependido, leva a vítima ao hospital e dá o antídoto a tempo evita a morte.",
+  "dicaProva": "Eficaz: esgotou, mas impediu o resultado."
+},
+
+"autoral:8:5.2.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Depois de consumado um furto, o autor de",
+  "gabarito": "A",
+  "ideiaCentral": "O arrependimento posterior ocorre após a consumação, com reparação do dano ou restituição da coisa.",
+  "aprofundada": "O art. 16 do CP prevê redução da pena de um a dois terços quando, nos crimes sem violência ou grave ameaça à pessoa, o agente repara o dano ou restitui a coisa, voluntariamente, até o recebimento da denúncia ou da queixa. Diferentemente dos arts. 14 e 15, o crime já está consumado, por isso o efeito é apenas a redução da pena.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Evolução do crime",
+    "itens": [
+      {
+        "rotulo": "Antes da consumação",
+        "texto": "Desistência voluntária ou arrependimento eficaz (art. 15)"
+      },
+      {
+        "rotulo": "Depois da consumação",
+        "texto": "Arrependimento posterior (art. 16)"
+      },
+      {
+        "rotulo": "Requisitos",
+        "texto": "Sem violência ou grave ameaça; reparação voluntária; até o recebimento da denúncia"
+      },
+      {
+        "rotulo": "Efeito",
+        "texto": "Redução de 1/3 a 2/3"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a devolução ocorreu após a consumação, sem violência, antes do recebimento da denúncia.",
+  "alternativas": {
+    "A": "Correta. Arrependimento posterior, com redução da pena (art. 16).",
+    "B": "Errada. Desistência voluntária ocorre antes da consumação.",
+    "C": "Errada. O arrependimento eficaz impede a consumação, e aqui o crime já se consumou.",
+    "D": "Errada. A devolução não transforma o crime consumado em tentativa.",
+    "E": "Errada. O crime já se consumou, e a devolução não o torna impossível."
+  },
+  "exemplo": "Quem furta, devolve o bem espontaneamente antes de ser denunciado e tem a pena reduzida.",
+  "dicaProva": "Art. 16: reparou até a denúncia, sem violência: pena cai de 1/3 a 2/3."
+},
+
+"autoral:8:5.2.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Com intenção de matar, uma pessoa dispar",
+  "gabarito": "A",
+  "ideiaCentral": "A absoluta ineficácia do meio configura crime impossível (CP, art. 17).",
+  "aprofundada": "O art. 17 do CP afasta a punição quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar o crime. Se a arma é comprovadamente incapaz de disparar, nenhum resultado poderia ocorrer, e a intenção do agente não basta para punir a tentativa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Crime impossível",
+    "itens": [
+      "Agente tem a intenção de matar",
+      "Usa meio absolutamente ineficaz (arma incapaz de disparar)",
+      "Consumação impossível",
+      "Fato não é punível (art. 17)"
+    ]
+  },
+  "porQueGabarito": "Porque a perícia confirmou a absoluta ineficácia do meio.",
+  "alternativas": {
+    "A": "Correta. Crime impossível, por absoluta ineficácia do meio.",
+    "B": "Errada. Iniciar atos não basta quando o meio é absolutamente incapaz.",
+    "C": "Errada. A intenção não substitui o resultado.",
+    "D": "Errada. Não houve interrupção voluntária.",
+    "E": "Errada. Não houve ação para impedir o resultado."
+  },
+  "exemplo": "Atirar com uma arma sem mecanismo de disparo, comprovado em perícia.",
+  "dicaProva": "Meio absolutamente ineficaz: crime impossível."
+},
+
+"autoral:8:5.2.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa, acreditando que a vítima est",
+  "gabarito": "A",
+  "ideiaCentral": "A absoluta impropriedade do objeto material também configura crime impossível.",
+  "aprofundada": "Não se pode matar quem já está morto: falta o objeto material do homicídio, a pessoa viva. A absoluta impropriedade do objeto afasta a punição da tentativa (CP, art. 17), ainda que o agente acreditasse que a vítima estava viva. A crença subjetiva não torna idôneo o objeto.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crime impossível",
+    "colunas": [
+      "Meio",
+      "Objeto"
+    ],
+    "itens": [
+      {
+        "titulo": "Hipótese",
+        "valores": [
+          "Absoluta ineficácia do meio",
+          "Absoluta impropriedade do objeto"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Arma que não dispara",
+          "Disparos em quem já estava morto"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Fato não punível",
+          "Fato não punível"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o corpo já estava morto antes da conduta.",
+  "alternativas": {
+    "A": "Correta. Crime impossível, por absoluta impropriedade do objeto material.",
+    "B": "Errada. Não há tentativa punível, apesar do desconhecimento do agente.",
+    "C": "Errada. Não há homicídio consumado sem vida a retirar.",
+    "D": "Errada. Não se trata de desistência voluntária.",
+    "E": "Errada. Não se trata de homicídio culposo."
+  },
+  "exemplo": "Atirar em um cadáver, pensando que a pessoa dormia.",
+  "dicaProva": "Objeto material inexistente: crime impossível."
+},
+
+"autoral:8:5.2.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente dispara contra a vítima com ar",
+  "gabarito": "A",
+  "ideiaCentral": "A ineficácia apenas relativa não configura crime impossível; pode haver tentativa.",
+  "aprofundada": "O art. 17 exige impossibilidade absoluta. Se a arma é apta a disparar e o agente erra o alvo, o meio é relativamente ineficaz, e o resultado não ocorreu por circunstância alheia à vontade do agente. Cabe tentativa (CP, art. 14, II), mesmo sem lesão à vítima.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ineficácia",
+    "colunas": [
+      "Absoluta",
+      "Relativa"
+    ],
+    "itens": [
+      {
+        "titulo": "Consumação",
+        "valores": [
+          "Impossível",
+          "Possível"
+        ]
+      },
+      {
+        "titulo": "Efeito penal",
+        "valores": [
+          "Crime impossível: não se pune",
+          "Tentativa punível"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Arma que não dispara",
+          "Arma funcional, mas erro de pontaria"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a arma era funcional, e o erro de pontaria é falha de execução.",
+  "alternativas": {
+    "A": "Correta. Pode haver tentativa punível, pois a ineficácia foi relativa.",
+    "B": "Errada. Erro de pontaria não torna o meio absolutamente ineficaz.",
+    "C": "Errada. Ausência de lesão não exclui a tentativa.",
+    "D": "Errada. Não há desistência quando o agente é impedido por circunstância externa.",
+    "E": "Errada. Não há arrependimento eficaz sem ação voluntária do agente."
+  },
+  "exemplo": "Dispara e erra o alvo, com arma apta: tentativa de homicídio.",
+  "dicaProva": "Absoluta: impossível. Relativa: tentativa."
+},
+
+"autoral:8:5.2.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em perseguição, o condutor prevê concret",
+  "gabarito": "A",
+  "ideiaCentral": "O dolo eventual existe quando o agente prevê o resultado e assume o risco de produzi-lo.",
+  "aprofundada": "O art. 18, I, do CP considera doloso o crime quando o agente quis o resultado (dolo direto) ou assumiu o risco de produzi-lo (dolo eventual). Quem prevê concretamente o atropelamento e, indiferente ao risco, prossegue assume o risco. Já a culpa consciente envolve previsão com confiança de que o resultado será evitado.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Subjetivo do agente",
+    "colunas": [
+      "Dolo direto",
+      "Dolo eventual",
+      "Culpa consciente",
+      "Culpa inconsciente"
+    ],
+    "itens": [
+      {
+        "titulo": "Prevê o resultado?",
+        "valores": [
+          "Sim",
+          "Sim",
+          "Sim",
+          "Não, embora fosse previsível"
+        ]
+      },
+      {
+        "titulo": "Atitude",
+        "valores": [
+          "Quer",
+          "Assume o risco",
+          "Confia que não ocorrerá",
+          "Sem previsão"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o condutor previu e prosseguiu indiferente ao risco.",
+  "alternativas": {
+    "A": "Correta. Dolo eventual: previu e assumiu o risco.",
+    "B": "Errada. Previsão com confiança em evitar é culpa consciente, e aqui o agente foi indiferente.",
+    "C": "Errada. A culpa inconsciente não envolve previsão.",
+    "D": "Errada. O dolo direto exige querer o resultado.",
+    "E": "Errada. O direito penal não admite responsabilidade objetiva."
+  },
+  "exemplo": "Racha em avenida movimentada: o motorista assume o risco de matar.",
+  "dicaProva": "Prevê e não se importa: dolo eventual."
+},
+
+"autoral:8:5.2.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em manobra operacional, a investigada pr",
+  "gabarito": "A",
+  "ideiaCentral": "Na culpa consciente, o agente prevê o resultado, mas confia que poderá evitá-lo.",
+  "aprofundada": "A culpa consciente exige violação do dever de cuidado, previsão do resultado e confiança de que ele não ocorrerá. A modalidade culposa só é punível se prevista em lei (CP, art. 18, II e parágrafo único). Previsão não equivale a assumir o risco, o que distingue o dolo eventual (art. 18, I).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Culpa consciente",
+    "itens": [
+      "Violação do dever de cuidado",
+      "Previsão do resultado",
+      "Confiança de que será evitado",
+      "Resultado ocorre: crime culposo, se o tipo permitir"
+    ]
+  },
+  "porQueGabarito": "Porque a condutora previu o risco, mas confiou que frearia a tempo.",
+  "alternativas": {
+    "A": "Correta. Culpa consciente.",
+    "B": "Errada. Previsão e assunção do risco não se equivalem.",
+    "C": "Errada. O fato de o resultado não ser desejado não torna a culpa inconsciente.",
+    "D": "Errada. Dolo direto exige querer o resultado.",
+    "E": "Errada. O serviço não afasta o dever de cuidado nem torna o fato caso fortuito."
+  },
+  "exemplo": "Motorista que prevê atingir o pedestre, mas confia que frearia.",
+  "dicaProva": "Prevê e acredita que evitará: culpa consciente."
+},
+
+"autoral:8:5.2.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O agente agride a vítima com dolo de les",
+  "gabarito": "A",
+  "ideiaCentral": "O resultado agravador exige, ao menos, culpa do agente (CP, art. 19).",
+  "aprofundada": "O art. 19 do CP veda a responsabilidade objetiva: o agente só responde pelo resultado que agrava especialmente a pena se o houver causado ao menos culposamente. No crime preterdoloso, há dolo na conduta antecedente (lesão) e culpa quanto ao resultado agravador (morte). Não basta o mero nexo causal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Crime preterdoloso",
+    "itens": [
+      "Dolo na conduta inicial (lesão)",
+      "Resultado mais grave (morte)",
+      "Culpa quanto ao resultado agravador",
+      "Imputação do resultado (art. 19)"
+    ]
+  },
+  "porQueGabarito": "Porque o resultado agravador só é imputado se causado ao menos culposamente.",
+  "alternativas": {
+    "A": "Correta. Ao menos culpa quanto ao resultado agravador.",
+    "B": "Errada. O nexo causal objetivo não basta.",
+    "C": "Errada. Não se exige dolo de matar no preterdolo.",
+    "D": "Errada. A culpa tem de se referir ao resultado agravador, e não à lesão inicial.",
+    "E": "Errada. A aceitação do risco de morte configuraria dolo eventual, não preterdolo."
+  },
+  "exemplo": "Lesão corporal seguida de morte: dolo na lesão, culpa na morte.",
+  "dicaProva": "Art. 19: nada de responsabilidade objetiva."
+},
+
+"autoral:8:5.2.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em cumprimento de mandado para apreender",
+  "gabarito": "A",
+  "ideiaCentral": "O erro de tipo exclui o dolo, e a culpa depende de ser o erro evitável e haver tipo culposo.",
+  "aprofundada": "O art. 20, caput, do CP prevê que o erro sobre elemento constitutivo do tipo exclui o dolo, mas permite a punição por culpa, se prevista em lei. Se o erro for inevitável, exclui-se também a culpa. O erro de proibição, por sua vez, recai sobre a ilicitude (art. 21).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Erro de tipo",
+    "colunas": [
+      "Inevitável",
+      "Evitável"
+    ],
+    "itens": [
+      {
+        "titulo": "Dolo",
+        "valores": [
+          "Excluído",
+          "Excluído"
+        ]
+      },
+      {
+        "titulo": "Culpa",
+        "valores": [
+          "Excluída",
+          "Pode haver, se houver tipo culposo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o investigador se enganou, de modo inevitável, sobre um dado de fato do tipo.",
+  "alternativas": {
+    "A": "Correta. O erro de tipo exclui o dolo; se inevitável, afasta também a culpa.",
+    "B": "Errada. Se evitável e houver tipo culposo, pode haver punição culposa.",
+    "C": "Errada. Dúvida sobre a propriedade do bem é erro sobre elemento do tipo, e não erro de proibição.",
+    "D": "Errada. A intenção geral não basta para o dolo.",
+    "E": "Errada. Não há crime impossível automático."
+  },
+  "exemplo": "Pegar a mala errada, achando que era a sua: erro sobre elemento do tipo.",
+  "dicaProva": "Erro de tipo: exclui dolo; culpa se evitável e prevista."
+},
+
+"autoral:8:5.2.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa, apesar de diligência razoáve",
+  "gabarito": "A",
+  "ideiaCentral": "O erro inevitável sobre a ilicitude isenta de pena; se evitável, a pena diminui de um sexto a um terço (art. 21).",
+  "aprofundada": "O art. 21 do CP trata do erro de proibição: o desconhecimento da lei é inescusável, mas o erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, a pena pode ser diminuída de um sexto a um terço. Não se confunde com o erro de tipo, que recai sobre elementos fáticos do tipo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Erro de proibição",
+    "colunas": [
+      "Inevitável",
+      "Evitável"
+    ],
+    "itens": [
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Isenta de pena",
+          "Diminui a pena de 1/6 a 1/3"
+        ]
+      },
+      {
+        "titulo": "Incide sobre",
+        "valores": [
+          "A ilicitude",
+          "A ilicitude"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o erro recai sobre a ilicitude, e foi inevitável.",
+  "alternativas": {
+    "A": "Correta. Inevitável isenta; evitável reduz de um sexto a um terço.",
+    "B": "Errada. O erro de proibição não exclui o dolo do tipo.",
+    "C": "Errada. O erro pode afastar a pena.",
+    "D": "Errada. A alternativa inverte os efeitos.",
+    "E": "Errada. Não converte o crime em culposo."
+  },
+  "exemplo": "Estrangeiro que pratica um ato proibido no Brasil, mas lícito em seu país, sem ter como saber.",
+  "dicaProva": "Inevitável: isenta. Evitável: reduz."
+},
+
+"autoral:8:5.2.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao ver um movimento que interpreta, por ",
+  "gabarito": "A",
+  "ideiaCentral": "A descriminante putativa por erro plenamente justificado isenta de pena (CP, art. 20, § 1º).",
+  "aprofundada": "Quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima, fica isento de pena (CP, art. 20, § 1º). Se o erro derivar de culpa e o fato for punível como crime culposo, responde por culpa. Não há legítima defesa real, pois a agressão não existia.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Descriminante putativa",
+    "itens": [
+      "Agente imagina agressão iminente",
+      "Erro plenamente justificado pelas circunstâncias",
+      "Isenção de pena",
+      "Culpa, se o erro for culposo e houver tipo culposo"
+    ]
+  },
+  "porQueGabarito": "Porque o erro foi plenamente justificado.",
+  "alternativas": {
+    "A": "Correta. Isento de pena, sem prejuízo de culpa se o fato admitir modalidade culposa.",
+    "B": "Errada. Não responde necessariamente por tentativa dolosa.",
+    "C": "Errada. A legítima defesa real não fica reconhecida automaticamente.",
+    "D": "Errada. A culpa depende de previsão legal.",
+    "E": "Errada. O erro produz efeito penal."
+  },
+  "exemplo": "Reagir a quem tira um objeto do bolso, achando que é uma arma, em circunstâncias que justificavam o engano.",
+  "dicaProva": "Descriminante putativa por erro justificado: isenta."
+},
+
+"autoral:8:5.2.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante uma enchente súbita, para escapa",
+  "gabarito": "A",
+  "ideiaCentral": "Estado de necessidade: perigo atual, não provocado voluntariamente, inevitável de outro modo (CP, art. 24).",
+  "aprofundada": "O art. 24 do CP considera em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se. A legítima defesa, ao contrário, pressupõe agressão injusta.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Estado de necessidade",
+    "itens": [
+      "Perigo atual",
+      "Não provocado voluntariamente",
+      "Inevitável de outro modo",
+      "Sacrifício de bem de menor valor"
+    ]
+  },
+  "porQueGabarito": "Porque os requisitos do art. 24 estão presentes.",
+  "alternativas": {
+    "A": "Correta. Pode haver estado de necessidade, se não fosse razoável exigir o sacrifício do direito protegido.",
+    "B": "Errada. Perigo atual não é agressão injusta.",
+    "C": "Errada. A causação dolosa por terceiro não é requisito.",
+    "D": "Errada. Dano a bem alheio pode ser justificado pelo estado de necessidade.",
+    "E": "Errada. Não é exercício regular de direito."
+  },
+  "exemplo": "Quebrar a porta de uma casa vazia para escapar de uma enchente.",
+  "dicaProva": "Estado de necessidade: perigo atual, e não agressão."
+},
+
+"autoral:8:5.2.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma investigadora é atacada injustamente",
+  "gabarito": "A",
+  "ideiaCentral": "A legítima defesa exige agressão injusta, atual ou iminente, e uso moderado dos meios necessários (CP, art. 25).",
+  "aprofundada": "Segundo o art. 25 do CP, entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem. A reação deve cessar quando termina a agressão. A condição de policial, por si só, não transforma a reação em estrito cumprimento do dever legal, e a continuidade após o fim do ataque pode configurar excesso (art. 23, p. único).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Legítima defesa",
+    "itens": [
+      "Agressão injusta, atual ou iminente",
+      "Meios necessários",
+      "Uso moderado",
+      "Reação cessa com a agressão"
+    ]
+  },
+  "porQueGabarito": "Porque a investigadora repeliu agressão atual com moderação e cessou ao desarmar o agressor.",
+  "alternativas": {
+    "A": "Correta. Pode haver legítima defesa: agressão injusta e atual, com uso moderado dos meios necessários.",
+    "B": "Errada. A legítima defesa não se limita à vítima sem perigo; o estado de necessidade exige perigo, e não agressão injusta.",
+    "C": "Errada. A legítima defesa admite causar dano ao agressor, desde que necessário e moderado.",
+    "D": "Errada. A reação que prossegue após cessar a agressão configura excesso.",
+    "E": "Errada. A condição de policial não gera automaticamente estrito cumprimento do dever legal."
+  },
+  "exemplo": "Quem repele a facada com o único meio disponível e para quando o agressor é desarmado.",
+  "dicaProva": "Legítima defesa: injusta + atual/iminente + necessária + moderada."
+},
+
+"autoral:8:5.2.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No cumprimento de ordem judicial válida,",
+  "gabarito": "A",
+  "ideiaCentral": "O estrito cumprimento do dever legal exclui a ilicitude de quem age nos limites da obrigação jurídica (CP, art. 23, III).",
+  "aprofundada": "O art. 23, III, do CP exclui a ilicitude quando o fato é praticado em estrito cumprimento de dever legal ou em exercício regular de direito. O dever deve decorrer de lei, e o agente precisa permanecer nos limites da obrigação. Atos que ultrapassem o necessário não ficam automaticamente justificados.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Excludentes do art. 23",
+    "colunas": [
+      "Estado de necessidade",
+      "Legítima defesa",
+      "Estrito cumprimento do dever legal",
+      "Exercício regular de direito"
+    ],
+    "itens": [
+      {
+        "titulo": "Base",
+        "valores": [
+          "Perigo atual",
+          "Agressão injusta",
+          "Dever imposto por lei",
+          "Direito reconhecido"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Salvar-se de enchente",
+          "Repelir facada",
+          "Cumprir mandado judicial",
+          "Prisão em flagrante por qualquer um"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a agente cumpre ordem judicial válida, nos limites do dever legal.",
+  "alternativas": {
+    "A": "Correta. Estrito cumprimento do dever legal, nos limites da obrigação.",
+    "B": "Errada. O ato de agente público no cumprimento de dever não é mero direito facultativo.",
+    "C": "Errada. A ordem judicial não presume agressão atual.",
+    "D": "Errada. Nem toda atividade estatal envolve perigo atual.",
+    "E": "Errada. Não há consentimento de ninguém."
+  },
+  "exemplo": "O oficial de justiça que cumpre mandado de busca e apreensão e entra na residência nos limites da ordem.",
+  "dicaProva": "Dever legal: ordem de lei, nos limites do dever."
+},
+
+"autoral:8:5.2.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após repelir agressão injusta e desarmar",
+  "gabarito": "A",
+  "ideiaCentral": "O excesso doloso após o fim da agressão é punível (CP, art. 23, p. único).",
+  "aprofundada": "A legítima defesa limita-se à reação necessária e moderada contra agressão atual ou iminente. Cessado o perigo, os golpes desnecessários não estão cobertos pela justificante. O parágrafo único do art. 23 determina que o agente responde pelo excesso doloso ou culposo, e a primeira parte da conduta, que estava justificada, continua lícita.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Excesso doloso",
+    "itens": [
+      "Agressão injusta repelida",
+      "Agressor desarmado",
+      "Agente continua golpeando conscientemente",
+      "Responde pelo excesso doloso"
+    ]
+  },
+  "porQueGabarito": "Porque a continuação desnecessária da reação não é coberta pela justificante.",
+  "alternativas": {
+    "A": "Correta. Pode responder pelo excesso doloso.",
+    "B": "Errada. A legítima defesa não cobre a continuação desnecessária.",
+    "C": "Errada. O estado de necessidade não se aplica a perigo apenas abstrato.",
+    "D": "Errada. O excesso doloso também é punível.",
+    "E": "Errada. A justificante não exclui todos os atos, sem análise de limites."
+  },
+  "exemplo": "Continuar chutando o agressor já rendido no chão.",
+  "dicaProva": "Cessou o ataque: cessou a defesa."
+},
+
+"autoral:8:5.2.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em situação inicialmente amparada por le",
+  "gabarito": "A",
+  "ideiaCentral": "O excesso culposo é punível se o fato admitir modalidade culposa.",
+  "aprofundada": "O art. 23, parágrafo único, prevê responsabilidade pelo excesso doloso ou culposo. No excesso culposo, o agente excede por imprudência, imperícia ou negligência, e a punição depende de haver previsão legal da forma culposa do crime (art. 18, p. único). A legítima defesa inicial não elimina a análise da parcela excedente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Excesso",
+    "colunas": [
+      "Doloso",
+      "Culposo"
+    ],
+    "itens": [
+      {
+        "titulo": "Elemento subjetivo",
+        "valores": [
+          "Querer ou aceitar o excesso",
+          "Imprudência, negligência ou imperícia"
+        ]
+      },
+      {
+        "titulo": "Punição",
+        "valores": [
+          "Pelo crime doloso",
+          "Só se houver tipo culposo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o excesso foi por imprudência, e o tipo admite forma culposa.",
+  "alternativas": {
+    "A": "Correta. Pode responder pelo excesso culposo, se o tipo admitir culpa.",
+    "B": "Errada. O excesso pode ser punido mesmo com agressão inicial injusta.",
+    "C": "Errada. Nem todo excesso é doloso.",
+    "D": "Errada. Não há conversão automática em estado de necessidade.",
+    "E": "Errada. A culpa só é punível se a lei prevê a forma culposa."
+  },
+  "exemplo": "Matar, por excesso imprudente, quem estava apenas desarmado.",
+  "dicaProva": "Excesso culposo: precisa de tipo culposo."
+},
+
+"autoral:8:5.2.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma agente, ao repelir agressão atual, u",
+  "gabarito": "A",
+  "ideiaCentral": "A lesão ao agressor, por si só, não prova excesso; avaliam-se necessidade e moderação.",
+  "aprofundada": "A legítima defesa exige meios necessários usados moderadamente, avaliados nas circunstâncias concretas. Causar lesão ao agressor não demonstra excesso, assim como a agressão inicial não autoriza resposta ilimitada. A responsabilidade depende da análise do excesso e de seu elemento subjetivo (art. 23, p. único).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Análise do excesso",
+    "itens": [
+      "Verificar necessidade do meio",
+      "Verificar moderação da reação",
+      "Considerar as circunstâncias concretas",
+      "Só então concluir sobre excesso"
+    ]
+  },
+  "porQueGabarito": "Porque o fato de haver lesão não basta para caracterizar excesso.",
+  "alternativas": {
+    "A": "Correta. A lesão isolada não prova excesso; examinam-se necessidade e moderação.",
+    "B": "Errada. A lesão não configura excesso se a reação foi necessária e moderada.",
+    "C": "Errada. A proporcionalidade não é irrelevante.",
+    "D": "Errada. O excesso não exige resultado morte.",
+    "E": "Errada. Não há responsabilidade objetiva por atuar em serviço."
+  },
+  "exemplo": "Quem desarma o agressor e causa um ferimento leve no processo não necessariamente excedeu.",
+  "dicaProva": "Lesão ≠ excesso."
+},
+
+"autoral:8:5.2.10#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao tempo da ação, em razão de doença men",
+  "gabarito": "A",
+  "ideiaCentral": "A inimputabilidade por doença mental exige incapacidade total ao tempo da ação (CP, art. 26).",
+  "aprofundada": "O art. 26, caput, isenta de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento. O diagnóstico, por si só, não basta. O parágrafo único trata da capacidade reduzida e prevê diminuição de pena, de um a dois terços.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Doença mental",
+    "colunas": [
+      "Art. 26, caput",
+      "Art. 26, parágrafo único"
+    ],
+    "itens": [
+      {
+        "titulo": "Capacidade",
+        "valores": [
+          "Inteiramente incapaz",
+          "Não inteiramente capaz"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Isenção de pena",
+          "Redução de 1/3 a 2/3"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a isenção depende da demonstração dos requisitos legais ao tempo do fato.",
+  "alternativas": {
+    "A": "Correta. É isento de pena, desde que demonstrados os requisitos no momento do fato.",
+    "B": "Errada. A redução é para a incapacidade parcial, e não total.",
+    "C": "Errada. A doença mental pode afetar a imputabilidade.",
+    "D": "Errada. O diagnóstico, sem incapacidade ao tempo do fato, não isenta.",
+    "E": "Errada. Não há substituição por crime culposo."
+  },
+  "exemplo": "Esquizofrênico em surto, sem entender a ilicitude no momento do fato.",
+  "dicaProva": "Inimputável: incapaz de entender ou de se determinar, ao tempo do fato."
+},
+
+"autoral:8:5.2.10#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa pratica fato típico porque so",
+  "gabarito": "A",
+  "ideiaCentral": "A coação moral irresistível exclui a culpabilidade, e só o autor da coação é punido (CP, art. 22).",
+  "aprofundada": "Se o fato é cometido sob coação irresistível, só é punível o autor da coação. A coação moral irresistível exclui a culpabilidade por inexigibilidade de conduta diversa, e não necessariamente a tipicidade. Se a coação for resistível, o coagido responde, com atenuante (art. 65, III, c).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Coação",
+    "colunas": [
+      "Irresistível",
+      "Resistível"
+    ],
+    "itens": [
+      {
+        "titulo": "Coagido",
+        "valores": [
+          "Não é punido (inexigibilidade)",
+          "Punido, com atenuante"
+        ]
+      },
+      {
+        "titulo": "Coator",
+        "valores": [
+          "Punido",
+          "Punido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a coação irresistível torna inexigível conduta diversa.",
+  "alternativas": {
+    "A": "Correta. Só o coator é punível, e o coagido responde se a coação era resistível.",
+    "B": "Errada. O coagido nem sempre é punido como autor principal.",
+    "C": "Errada. A coação moral exclui a culpabilidade, e não a tipicidade.",
+    "D": "Errada. Não há punição por culpa sem tipo culposo.",
+    "E": "Errada. A regra alcança também a coação moral."
+  },
+  "exemplo": "O caixa de banco obrigado, sob ameaça de morte, a entregar o dinheiro.",
+  "dicaProva": "Coação irresistível: exclui a culpabilidade do coagido."
+},
+
+"autoral:8:5.2.10#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente, por vontade própria, ingere b",
+  "gabarito": "A",
+  "ideiaCentral": "A embriaguez voluntária ou culposa não exclui a imputabilidade (CP, art. 28, II).",
+  "aprofundada": "O art. 28, II, do CP dispõe que a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos, não exclui a imputabilidade penal (teoria da actio libera in causa). A embriaguez completa proveniente de caso fortuito ou força maior é tratada no § 1º e isenta de pena. A falta de memória posterior não decide a imputabilidade.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Embriaguez",
+    "colunas": [
+      "Voluntária ou culposa",
+      "Fortuita ou por força maior (completa)"
+    ],
+    "itens": [
+      {
+        "titulo": "Imputabilidade",
+        "valores": [
+          "Mantida",
+          "Excluída, se completa"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Responde pelo crime",
+          "Isenção de pena (§ 1º)"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a embriaguez não decorreu de caso fortuito ou força maior.",
+  "alternativas": {
+    "A": "Correta. A embriaguez voluntária ou culposa não exclui a imputabilidade.",
+    "B": "Errada. Nem toda embriaguez exclui a imputabilidade.",
+    "C": "Errada. A amnésia posterior não torna o agente inimputável.",
+    "D": "Errada. Não exclui o dolo nem converte em culposo.",
+    "E": "Errada. Não se exige planejamento prévio à embriaguez."
+  },
+  "exemplo": "Quem bebe por vontade própria e depois dirige causando acidente responde normalmente.",
+  "dicaProva": "Voluntária ou culposa: imputável."
+},
+
+"autoral:8:5.2.11#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em um roubo executado por três agentes, ",
+  "gabarito": "A",
+  "ideiaCentral": "A participação de menor importância permite redução de um sexto a um terço (CP, art. 29, § 1º).",
+  "aprofundada": "O art. 29, caput, alcança quem concorre para o crime na medida de sua culpabilidade, ainda que não execute o núcleo do tipo. O § 1º permite diminuir a pena de um sexto a um terço quando a participação for de menor importância. A minorante depende de reconhecimento concreto e não é automática por haver vários agentes.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Concurso de pessoas",
+    "colunas": [
+      "Autor",
+      "Partícipe"
+    ],
+    "itens": [
+      {
+        "titulo": "Conduta",
+        "valores": [
+          "Realiza o núcleo do tipo",
+          "Contribui sem realizar o núcleo"
+        ]
+      },
+      {
+        "titulo": "Responsabilidade",
+        "valores": [
+          "Na medida da culpabilidade",
+          "Na medida da culpabilidade"
+        ]
+      },
+      {
+        "titulo": "Redução",
+        "valores": [
+          "—",
+          "1/6 a 1/3 se de menor importância (§ 1º)"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a ausência de execução material não exclui a participação, e a menor importância autoriza a redução.",
+  "alternativas": {
+    "A": "Correta. A pena pode ser diminuída de um sexto a um terço, sem exigir execução material.",
+    "B": "Errada. Quem não executa o verbo do tipo pode responder como partícipe.",
+    "C": "Errada. A redução não é exatamente pela metade.",
+    "D": "Errada. Não é crime autônomo de favorecimento.",
+    "E": "Errada. A redução não é obrigatória por haver vários agentes."
+  },
+  "exemplo": "Quem empresta o carro de fuga, mas não entra na loja, é partícipe.",
+  "dicaProva": "Partícipe de menor importância: pena cai de 1/6 a 1/3."
+},
+
+"autoral:8:5.2.11#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em crime praticado em concurso, apenas u",
+  "gabarito": "A",
+  "ideiaCentral": "As circunstâncias e condições pessoais não se comunicam, salvo quando elementares (CP, art. 30).",
+  "aprofundada": "O art. 30 do CP estabelece que não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime. A elementar é componente essencial da figura típica e comunica-se aos concorrentes que dela tenham conhecimento. Conhecimento ou presença, por si sós, não alteram a regra para as circunstâncias.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Comunicabilidade (art. 30)",
+    "colunas": [
+      "Circunstância pessoal",
+      "Elementar do crime"
+    ],
+    "itens": [
+      {
+        "titulo": "Comunica-se aos coautores?",
+        "valores": [
+          "Não",
+          "Sim, se houver conhecimento"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Reincidência do coautor",
+          "Qualidade de funcionário público no peculato"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a circunstância pessoal, que não é elementar, não se comunica.",
+  "alternativas": {
+    "A": "Correta. Não se comunica, salvo quando elementar.",
+    "B": "Errada. A circunstância não se comunica só por conhecimento do concurso.",
+    "C": "Errada. A presença no local não altera a regra.",
+    "D": "Errada. Não transforma os concorrentes em autores diretos.",
+    "E": "Errada. O art. 30 admite a comunicação das elementares."
+  },
+  "exemplo": "A reincidência de um coautor não agrava a pena do outro.",
+  "dicaProva": "Pessoal não se comunica; elementar, sim."
+},
+
+"autoral:8:5.2.11#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas pessoas combinam a prática de um de",
+  "gabarito": "A",
+  "ideiaCentral": "O ajuste, a determinação, a instigação e o auxílio não são puníveis se o crime não chega a ser tentado (CP, art. 31).",
+  "aprofundada": "O art. 31 do CP dispõe que o ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis se o crime não chega, pelo menos, a ser tentado. O mero acordo não configura tentativa, mas a lei pode tipificar de forma autônoma certas condutas preparatórias, como a associação criminosa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Participação e tentativa",
+    "itens": [
+      "Ajuste, instigação ou auxílio",
+      "Crime nem chega a ser tentado",
+      "Não há punição (art. 31)",
+      "Salvo tipo autônomo expresso"
+    ]
+  },
+  "porQueGabarito": "Porque ninguém iniciou a execução, e a lei não previu crime autônomo.",
+  "alternativas": {
+    "A": "Correta. Não são puníveis se o crime não chega ao menos a ser tentado.",
+    "B": "Errada. O acordo não configura tentativa.",
+    "C": "Errada. Quem sugere o plano não responde como autor se nada se executa.",
+    "D": "Errada. A preparação não é punível em todos os crimes dolosos.",
+    "E": "Errada. A desistência de um não torna punível o outro por crime consumado."
+  },
+  "exemplo": "Dois amigos combinam um furto, mas nada fazem: não há crime punível.",
+  "dicaProva": "Art. 31: sem tentativa, sem punição pela participação."
+},
+
+"autoral:8:5.2.12#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em momentos distintos, mediante duas açõ",
+  "gabarito": "A",
+  "ideiaCentral": "No concurso material, as penas privativas de liberdade são somadas (CP, art. 69).",
+  "aprofundada": "O concurso material do art. 69 do CP ocorre quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não. Aplicam-se cumulativamente as penas privativas de liberdade. O aumento de um sexto até metade é regra do concurso formal próprio (art. 70).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Concursos de crimes",
+    "colunas": [
+      "Material (art. 69)",
+      "Formal (art. 70)",
+      "Continuidade delitiva (art. 71)"
+    ],
+    "itens": [
+      {
+        "titulo": "Ações",
+        "valores": [
+          "Várias",
+          "Uma",
+          "Várias, da mesma espécie"
+        ]
+      },
+      {
+        "titulo": "Pena",
+        "valores": [
+          "Soma",
+          "Pena mais grave aumentada de 1/6 até 1/2",
+          "Uma pena aumentada de 1/6 a 2/3"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque são duas ações autônomas, e as penas se somam.",
+  "alternativas": {
+    "A": "Correta. Cumulação das penas privativas de liberdade.",
+    "B": "Errada. O aumento de 1/6 até 1/2 é do concurso formal.",
+    "C": "Errada. A pena do crime mais grave sozinha seria absorção, não prevista aqui.",
+    "D": "Errada. Não há substituição obrigatória.",
+    "E": "Errada. Não há absorção por serem no mesmo dia."
+  },
+  "exemplo": "Furtar hoje e roubar amanhã: somam-se as penas.",
+  "dicaProva": "Duas ações, dois crimes: soma."
+},
+
+"autoral:8:5.2.12#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Com uma única ação culposa, um motorista",
+  "gabarito": "A",
+  "ideiaCentral": "No concurso formal próprio, aplica-se a pena mais grave aumentada de um sexto até metade (CP, art. 70).",
+  "aprofundada": "O art. 70, caput, primeira parte, prevê, quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes sem desígnios autônomos, a aplicação da pena mais grave, ou, se iguais, de uma delas, aumentada de um sexto até metade. Se houver desígnios autônomos, aplica-se a regra do concurso material.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Concurso formal",
+    "colunas": [
+      "Próprio",
+      "Impróprio"
+    ],
+    "itens": [
+      {
+        "titulo": "Desígnios",
+        "valores": [
+          "Único",
+          "Autônomos"
+        ]
+      },
+      {
+        "titulo": "Pena",
+        "valores": [
+          "Mais grave aumentada de 1/6 até 1/2",
+          "Somam-se as penas"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque houve uma só ação sem desígnios autônomos.",
+  "alternativas": {
+    "A": "Correta. Pena mais grave, ou uma delas, aumentada de um sexto até metade.",
+    "B": "Errada. Somar integralmente é regra do concurso material.",
+    "C": "Errada. Há aumento, e não pena de um crime sem aumento.",
+    "D": "Errada. Não se aplica a pena do menos grave com 2/3.",
+    "E": "Errada. Os resultados múltiplos não são absorvidos."
+  },
+  "exemplo": "Um acidente culposo que fere duas pessoas.",
+  "dicaProva": "Formal próprio: uma ação, 1/6 até 1/2."
+},
+
+"autoral:8:5.2.12#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente pratica crimes da mesma espéci",
+  "gabarito": "A",
+  "ideiaCentral": "No crime continuado, aplica-se uma só pena aumentada de um sexto a dois terços (CP, art. 71).",
+  "aprofundada": "O art. 71 exige crimes da mesma espécie e condições semelhantes de tempo, lugar, maneira de execução e outras circunstâncias que permitam reconhecer a continuação. Presentes os requisitos, aplica-se a pena de um só crime, se idênticas, ou a mais grave, se diversas, aumentada de um sexto a dois terços. A identidade de espécie não torna a continuidade automática.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crime continuado",
+    "colunas": [
+      "Requisitos",
+      "Pena"
+    ],
+    "itens": [
+      {
+        "titulo": "Crimes",
+        "valores": [
+          "Da mesma espécie",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Condições",
+        "valores": [
+          "Tempo, lugar e modo semelhantes",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Aumento",
+        "valores": [
+          "—",
+          "1/6 a 2/3 sobre uma só pena"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os requisitos do art. 71 permitem considerar uma continuação.",
+  "alternativas": {
+    "A": "Correta. Uma pena, aumentada de um sexto a dois terços.",
+    "B": "Errada. Não há soma obrigatória.",
+    "C": "Errada. Não se aplica a pena mais leve reduzida.",
+    "D": "Errada. A mesma espécie, isoladamente, não basta.",
+    "E": "Errada. Os crimes posteriores não são extintos."
+  },
+  "exemplo": "Furtos semelhantes, praticados na mesma rua e no mesmo modo, em dias seguidos.",
+  "dicaProva": "Continuidade: mesma espécie e condições semelhantes."
+},
+
+"autoral:8:5.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao fixar a pena de um réu, o juiz analis",
+  "gabarito": "A",
+  "ideiaCentral": "A dosimetria segue o sistema trifásico do art. 68 do CP.",
+  "aprofundada": "O art. 68 do CP estrutura a fixação da pena em três fases: na primeira, a pena-base, com as circunstâncias judiciais do art. 59; na segunda, as circunstâncias agravantes e atenuantes; na terceira, as causas de aumento e de diminuição. O regime de cumprimento e o concurso de crimes são temas distintos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Sistema trifásico",
+    "itens": [
+      "1ª fase: circunstâncias judiciais (art. 59)",
+      "2ª fase: agravantes e atenuantes",
+      "3ª fase: causas de aumento e de diminuição",
+      "Pena definitiva"
+    ]
+  },
+  "porQueGabarito": "Porque o método descrito corresponde às três fases do art. 68.",
+  "alternativas": {
+    "A": "Correta. Sistema trifásico do art. 68.",
+    "B": "Errada. Não é bifásico.",
+    "C": "Errada. O regime progressivo trata do cumprimento da pena.",
+    "D": "Errada. A soma de penas é do concurso material.",
+    "E": "Errada. Medida de segurança é instituto distinto."
+  },
+  "exemplo": "O juiz fixa a pena-base, depois reincidência ou confissão, depois a tentativa ou o concurso.",
+  "dicaProva": "Pena-base, agravantes/atenuantes, majorantes/minorantes."
+},
+
+"autoral:8:5.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em condenação a pena privativa de liberd",
+  "gabarito": "A",
+  "ideiaCentral": "A substituição por pena restritiva de direitos depende dos requisitos do art. 44, e não é automática.",
+  "aprofundada": "O art. 44 do CP exige, entre outros requisitos, pena aplicada não superior a quatro anos e crime cometido sem violência ou grave ameaça à pessoa (ou, se culposo, qualquer pena), além da análise subjetiva: culpabilidade, antecedentes, conduta social, personalidade e motivos. A substituição não decorre apenas da quantidade da pena nem do início do cumprimento.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Requisitos do art. 44",
+    "colunas": [
+      "Objetivos",
+      "Subjetivos"
+    ],
+    "itens": [
+      {
+        "titulo": "Pena",
+        "valores": [
+          "Não superior a 4 anos (dolosos)",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Crime",
+        "valores": [
+          "Sem violência ou grave ameaça",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Condenado",
+        "valores": [
+          "Não reincidente em crime doloso, em regra",
+          "Culpabilidade, antecedentes, conduta social, personalidade e motivos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a substituição depende de requisitos legais cumulativos.",
+  "alternativas": {
+    "A": "Correta. Depende dos requisitos legais, incluindo limite de pena e circunstâncias do crime e do condenado.",
+    "B": "Errada. Não é automática apenas pela quantidade de pena.",
+    "C": "Errada. Não é vedada em todos os dolosos sem violência ou grave ameaça.",
+    "D": "Errada. Não depende exclusivamente da primariedade.",
+    "E": "Errada. Não ocorre apenas depois do início do cumprimento."
+  },
+  "exemplo": "Condenado a 2 anos por furto simples, primário e de bons antecedentes, tende a obter a substituição.",
+  "dicaProva": "Art. 44: até 4 anos, sem violência ou grave ameaça, e análise subjetiva."
+},
+
+"autoral:8:5.3.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após o trânsito em julgado da condenação",
+  "gabarito": "A",
+  "ideiaCentral": "A morte do agente extingue a punibilidade, e a pena não passa da pessoa do condenado.",
+  "aprofundada": "A morte do agente é causa de extinção da punibilidade prevista no art. 107, I, do CP, em respeito ao princípio da pessoalidade da pena (CF, art. 5º, XLV). A multa penal, por ser pena, não se transmite. A obrigação civil de reparar o dano, essa sim, pode alcançar sucessores até o limite da herança.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Efeitos da morte do agente",
+    "colunas": [
+      "Pena (inclusive multa)",
+      "Reparação civil do dano"
+    ],
+    "itens": [
+      {
+        "titulo": "Transmite-se aos herdeiros?",
+        "valores": [
+          "Não",
+          "Sim, até o limite da herança"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "CF, art. 5º, XLV; CP, art. 107, I",
+          "CF, art. 5º, XLV; Código Civil"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a morte extingue a punibilidade e a pena é personalíssima.",
+  "alternativas": {
+    "A": "Correta. A morte extingue a punibilidade, e a pena não passa da pessoa do condenado.",
+    "B": "Errada. A multa penal não se transmite como dívida civil.",
+    "C": "Errada. A extinção alcança a punibilidade em geral, inclusive a multa.",
+    "D": "Errada. A extinção não depende de declaração de inocência.",
+    "E": "Errada. A responsabilidade penal não se transmite aos herdeiros."
+  },
+  "exemplo": "Condenado que morre antes de pagar a multa: a família não responde por ela.",
+  "dicaProva": "Morreu: extingue-se a punibilidade; a pena não passa."
+},
+
+"autoral:8:5.3.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Antes do trânsito em julgado da condenaç",
+  "gabarito": "A",
+  "ideiaCentral": "Antes do trânsito em julgado, a prescrição é calculada pela pena máxima em abstrato (CP, art. 109).",
+  "aprofundada": "O art. 109 do CP fixa os prazos prescricionais conforme a pena máxima cominada ao crime (prescrição da pretensão punitiva em abstrato). A contagem é feita observando-se as regras de início, interrupção, suspensão e redução dos arts. 110 a 117. Não há prazo único para todos os crimes nem depende apenas da instauração do inquérito.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prescrição",
+    "colunas": [
+      "Antes do trânsito (PPP)",
+      "Após o trânsito (PPE)"
+    ],
+    "itens": [
+      {
+        "titulo": "Base de cálculo",
+        "valores": [
+          "Pena máxima em abstrato ou pena aplicada",
+          "Pena aplicada na sentença"
+        ]
+      },
+      {
+        "titulo": "Norma",
+        "valores": [
+          "Art. 109",
+          "Art. 109 c/c 110"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a análise deve seguir os prazos do art. 109 e as regras correlatas.",
+  "alternativas": {
+    "A": "Correta. Os prazos do art. 109, ressalvadas as regras de redução, suspensão e interrupção.",
+    "B": "Errada. Não há prazo fixo de cinco anos para todo crime.",
+    "C": "Errada. O prazo civil geral não se aplica.",
+    "D": "Errada. A instauração do inquérito não é o único critério.",
+    "E": "Errada. A contagem não é exclusiva do recebimento da sentença."
+  },
+  "exemplo": "Crime com pena máxima de 8 anos prescreve em 12 anos, antes do trânsito.",
+  "dicaProva": "Art. 109: pena máxima em abstrato define o prazo."
+},
+
+"autoral:8:5.3.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei concede anistia a determinada ca",
+  "gabarito": "A",
+  "ideiaCentral": "A anistia extingue a punibilidade (CP, art. 107, II).",
+  "aprofundada": "Anistia, graça e indulto são causas de extinção da punibilidade previstas no art. 107, II, do CP. A anistia é concedida por lei do Congresso e apaga o crime em si. A extinção da punibilidade não equivale a decisão de mérito que declare inexistente o fato e não elimina automaticamente os efeitos civis da condenação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Formas de clemência",
+    "colunas": [
+      "Anistia",
+      "Graça",
+      "Indulto"
+    ],
+    "itens": [
+      {
+        "titulo": "Concedida por",
+        "valores": [
+          "Lei (Congresso Nacional)",
+          "Presidente da República",
+          "Presidente da República"
+        ]
+      },
+      {
+        "titulo": "Alcance",
+        "valores": [
+          "Fatos",
+          "Pessoa determinada",
+          "Grupo de condenados"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 107, II, prevê a extinção da punibilidade pela anistia.",
+  "alternativas": {
+    "A": "Correta. Extingue a punibilidade, sem se confundir com absolvição.",
+    "B": "Errada. Não apenas suspende a execução.",
+    "C": "Errada. Não apaga automaticamente os efeitos civis.",
+    "D": "Errada. Não converte a pena em multa.",
+    "E": "Errada. Não depende do cumprimento integral da pena."
+  },
+  "exemplo": "Lei de anistia para crimes políticos de determinado período.",
+  "dicaProva": "Anistia, graça e indulto: extinguem a punibilidade."
+},
+
+"autoral:8:5.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após discussão, um agente dispara contra",
+  "gabarito": "A",
+  "ideiaCentral": "Matar alguém com intenção, sem qualificadora, é homicídio simples (CP, art. 121, caput).",
+  "aprofundada": "O art. 121, caput, do CP tipifica o ato de matar alguém. A intenção de matar afasta a hipótese de lesão corporal seguida de morte, que exige dolo de lesionar e culpa no resultado agravador. Discussão ou vulnerabilidade, sem elementos legais específicos, não transformam o fato em homicídio culposo ou infanticídio.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Homicídio e figuras próximas",
+    "colunas": [
+      "Homicídio doloso",
+      "Lesão corporal seguida de morte",
+      "Homicídio culposo"
+    ],
+    "itens": [
+      {
+        "titulo": "Dolo",
+        "valores": [
+          "De matar",
+          "De lesionar"
+        ]
+      },
+      {
+        "titulo": "Morte",
+        "valores": [
+          "Querida ou aceita",
+          "Culposa (preterdolo)"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque houve intenção de matar e a vítima morreu, sem qualificadora.",
+  "alternativas": {
+    "A": "Correta. Homicídio simples, art. 121, caput.",
+    "B": "Errada. Dolo de matar afasta a lesão seguida de morte.",
+    "C": "Errada. Disparar com intenção de matar não é culposo.",
+    "D": "Errada. Infanticídio exige requisitos específicos da mãe e do recém-nascido.",
+    "E": "Errada. A omissão de socorro não absorve o homicídio."
+  },
+  "exemplo": "Disparar contra a vítima após discussão, com a intenção de matá-la.",
+  "dicaProva": "Matar alguém: art. 121."
+},
+
+"autoral:8:5.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma briga, uma pessoa desfere soco em",
+  "gabarito": "A",
+  "ideiaCentral": "A lesão corporal simples ofende a integridade corporal ou a saúde, sem as consequências dos §§ 1º e 2º (CP, art. 129, caput).",
+  "aprofundada": "O art. 129, caput, do CP pune quem ofende a integridade corporal ou a saúde de outrem. As formas grave (§ 1º) e gravíssima (§ 2º) dependem de consequências descritas expressamente, como incapacidade por mais de 30 dias, perigo de vida ou debilidade permanente. O simples atendimento médico não torna a lesão grave.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Lesão corporal",
+    "colunas": [
+      "Simples",
+      "Grave",
+      "Gravíssima"
+    ],
+    "itens": [
+      {
+        "titulo": "Artigo",
+        "valores": [
+          "129, caput",
+          "129, § 1º",
+          "129, § 2º"
+        ]
+      },
+      {
+        "titulo": "Exemplos",
+        "valores": [
+          "Sem as consequências dos parágrafos",
+          "Incapacidade por mais de 30 dias, perigo de vida, debilidade, aceleração de parto",
+          "Incapacidade permanente, enfermidade incurável, perda de membro"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o ferimento não gerou as consequências que qualificam a lesão como grave ou gravíssima.",
+  "alternativas": {
+    "A": "Correta. Pode configurar lesão corporal simples.",
+    "B": "Errada. Atendimento médico não caracteriza perigo de vida.",
+    "C": "Errada. Força física não é tentativa de homicídio sem dolo de matar.",
+    "D": "Errada. Lesão corporal é crime, e não contravenção.",
+    "E": "Errada. Qualquer ferimento não gera lesão gravíssima."
+  },
+  "exemplo": "Soco que causa um corte, tratado em pronto-socorro, sem incapacidade prolongada.",
+  "dicaProva": "Grave e gravíssima: só pelas consequências do § 1º e § 2º."
+},
+
+"autoral:8:5.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Por mensagem dirigida à vítima, um agent",
+  "gabarito": "A",
+  "ideiaCentral": "A ameaça (CP, art. 147) é crime formal: não exige que o mal prometido se concretize.",
+  "aprofundada": "O art. 147 do CP tipifica ameaçar alguém, por palavra, escrito, gesto ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave. O crime se consuma quando a ameaça chega ao conhecimento da vítima, e não é necessária a concretização do mal. A ameaça pode ser feita à distância, inclusive por mensagem.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ameaça",
+    "itens": [
+      "Promessa de mal injusto e grave",
+      "Meio idôneo para intimidar",
+      "Chega ao conhecimento da vítima",
+      "Crime consumado, ainda que o mal não se realize"
+    ]
+  },
+  "porQueGabarito": "Porque o crime não depende da efetivação do mal.",
+  "alternativas": {
+    "A": "Correta. Pode configurar ameaça, mesmo sem agressão.",
+    "B": "Errada. A concretização do mal não é requisito.",
+    "C": "Errada. Não exige vantagem econômica.",
+    "D": "Errada. Constrangimento ilegal exige que a vítima seja obrigada a fazer, tolerar ou deixar de fazer algo.",
+    "E": "Errada. Pode ser praticada por meio remoto."
+  },
+  "exemplo": "Enviar mensagem prometendo agredir a vítima.",
+  "dicaProva": "Ameaça: mal injusto e grave, por qualquer meio."
+},
+
+"autoral:8:5.4.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para subtrair a carteira de um pedestre,",
+  "gabarito": "A",
+  "ideiaCentral": "O que diferencia o roubo do furto é o emprego de violência, grave ameaça ou redução da resistência (CP, art. 157).",
+  "aprofundada": "O art. 157 do CP exige a subtração mediante grave ameaça, violência a pessoa ou qualquer meio que reduza a vítima à impossibilidade de resistência. O valor do bem, o local público e a fuga não substituem esse elemento, e a ausência de consentimento já é compatível com o furto.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Furto e roubo",
+    "colunas": [
+      "Furto (art. 155)",
+      "Roubo (art. 157)"
+    ],
+    "itens": [
+      {
+        "titulo": "Violência ou grave ameaça",
+        "valores": [
+          "Ausente",
+          "Presente"
+        ]
+      },
+      {
+        "titulo": "Consentimento da vítima",
+        "valores": [
+          "Ausente",
+          "Ausente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente segurou a vítima com força, ou seja, houve violência contra a pessoa.",
+  "alternativas": {
+    "A": "Correta. O emprego de violência contra a pessoa.",
+    "B": "Errada. O valor do bem não transforma furto em roubo.",
+    "C": "Errada. A ausência de consentimento não basta.",
+    "D": "Errada. A fuga não é elementar do roubo.",
+    "E": "Errada. Via pública não é grave ameaça presumida."
+  },
+  "exemplo": "Segurar a vítima pelo braço e arrancar-lhe a carteira.",
+  "dicaProva": "Roubo = subtração + violência ou grave ameaça."
+},
+
+"autoral:8:5.4.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Mediante grave ameaça, o agente obriga a",
+  "gabarito": "A",
+  "ideiaCentral": "Na extorsão, a vantagem depende de comportamento da vítima, constrangida mediante violência ou grave ameaça (CP, art. 158).",
+  "aprofundada": "O art. 158 do CP pune constranger alguém, mediante violência ou grave ameaça, com o intuito de obter vantagem econômica indevida, a fazer, tolerar que se faça ou deixar de fazer alguma coisa. No roubo, o agente subtrai; na extorsão, a vítima colabora, constrangida. Segundo entendimento consolidado, a extorsão se consuma com o constrangimento, ainda que a vantagem não seja recebida.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Roubo e extorsão",
+    "colunas": [
+      "Roubo",
+      "Extorsão"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem retira o bem",
+        "valores": [
+          "O agente subtrai",
+          "A vítima entrega ou faz algo, constrangida"
+        ]
+      },
+      {
+        "titulo": "Meio",
+        "valores": [
+          "Violência ou grave ameaça",
+          "Violência ou grave ameaça"
+        ]
+      },
+      {
+        "titulo": "Consumação",
+        "valores": [
+          "Subtração",
+          "Constrangimento, sem exigir a vantagem"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a vantagem depende de ato da vítima, obrigada pela ameaça.",
+  "alternativas": {
+    "A": "Correta. A obtenção depende de comportamento da vítima, constrangida.",
+    "B": "Errada. A subtração direta é característica do roubo.",
+    "C": "Errada. Há grave ameaça ou violência.",
+    "D": "Errada. Não exige recebimento da vantagem para consumar.",
+    "E": "Errada. A vítima não precisa ser funcionária pública."
+  },
+  "exemplo": "Obrigar alguém, sob ameaça, a fazer uma transferência bancária.",
+  "dicaProva": "Roubo: o agente toma. Extorsão: a vítima entrega, constrangida."
+},
+
+"autoral:8:5.4.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa reproduz integralmente, sem a",
+  "gabarito": "A",
+  "ideiaCentral": "Reproduzir e vender obra protegida, com intuito de lucro, configura a forma qualificada do art. 184, § 2º.",
+  "aprofundada": "O art. 184, § 2º, do CP alcança quem, com intuito de lucro direto ou indireto, distribui, vende, expõe à venda, aluga, introduz no país, adquire, oculta, empresta, troca ou mantém em depósito original ou cópia de obra intelectual produzida sem autorização. O intuito de lucro integra a forma qualificada, e não a afasta.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Violação de direito autoral",
+    "itens": [
+      "Reprodução sem autorização",
+      "Intuito de lucro",
+      "Distribuição ou venda",
+      "Art. 184, § 2º"
+    ]
+  },
+  "porQueGabarito": "Porque houve reprodução, venda e intuito de lucro.",
+  "alternativas": {
+    "A": "Correta. Art. 184, § 2º.",
+    "B": "Errada. Não é furto, pois a obra intelectual não é subtraída.",
+    "C": "Errada. Não há grave ameaça.",
+    "D": "Errada. O lucro não impede a forma qualificada.",
+    "E": "Errada. Obra intelectual tem proteção penal."
+  },
+  "exemplo": "Imprimir e vender cópias piratas de um livro.",
+  "dicaProva": "Lucro: qualificado."
+},
+
+"autoral:8:5.4.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Sem autorização do titular, uma pessoa d",
+  "gabarito": "A",
+  "ideiaCentral": "A disponibilização de obra ao público em plataforma digital, com intuito de lucro, pode configurar o art. 184, § 3º.",
+  "aprofundada": "O art. 184, § 3º, do CP contempla a oferta ao público, mediante cabo, fibra ótica, satélite, ondas ou qualquer outro sistema que permita ao usuário realizar a seleção da obra e recebê-la em um tempo e lugar previamente determinados por quem formula a demanda, com intuito de lucro direto ou indireto e sem autorização. O lucro indireto também é relevante. A proteção autoral não depende de registro.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Disponibilização digital",
+    "itens": [
+      "Obra protegida",
+      "Oferta ao público por sistema digital",
+      "Sem autorização, com intuito de lucro direto ou indireto",
+      "Art. 184, § 3º"
+    ]
+  },
+  "porQueGabarito": "Porque a lei prevê expressamente a disponibilização digital com intuito de lucro.",
+  "alternativas": {
+    "A": "Correta. Pode alcançar a disponibilização não autorizada com intuito de lucro (§ 3º).",
+    "B": "Errada. O meio digital não exclui a incidência penal.",
+    "C": "Errada. O lucro indireto não afasta a tipicidade.",
+    "D": "Errada. A proteção autoral não exige registro em cartório.",
+    "E": "Errada. Há consequências penais, além das civis."
+  },
+  "exemplo": "Disponibilizar filmes em site com anúncios pagos, sem autorização.",
+  "dicaProva": "Meio digital e lucro indireto também contam."
+},
+
+"autoral:8:5.4.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Mediante grave ameaça, um agente constra",
+  "gabarito": "A",
+  "ideiaCentral": "Constranger, mediante violência ou grave ameaça, a ato libidinoso configura estupro (CP, art. 213).",
+  "aprofundada": "O art. 213 do CP abrange tanto a conjunção carnal quanto outros atos libidinosos quando impostos mediante violência ou grave ameaça. A importunação sexual (art. 215-A) é subsidiária e não envolve violência ou grave ameaça; o assédio sexual (art. 216-A) exige relação de hierarquia ou ascendência funcional.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes sexuais",
+    "colunas": [
+      "Estupro (art. 213)",
+      "Importunação sexual (art. 215-A)",
+      "Assédio sexual (art. 216-A)"
+    ],
+    "itens": [
+      {
+        "titulo": "Violência ou grave ameaça",
+        "valores": [
+          "Exigida",
+          "Ausente",
+          "Ausente (há constrangimento)"
+        ]
+      },
+      {
+        "titulo": "Relação funcional",
+        "valores": [
+          "Não exigida",
+          "Não exigida",
+          "Superioridade hierárquica ou ascendência"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque houve grave ameaça para impor ato libidinoso.",
+  "alternativas": {
+    "A": "Correta. Pode configurar estupro.",
+    "B": "Errada. Com grave ameaça, não é importunação sexual.",
+    "C": "Errada. O assédio exige relação hierárquica.",
+    "D": "Errada. Não exige lesão corporal comprovada.",
+    "E": "Errada. Atos libidinosos diversos da conjunção carnal também são abrangidos."
+  },
+  "exemplo": "Obrigar alguém, mediante ameaça, a praticar sexo oral.",
+  "dicaProva": "Estupro: conjunção ou outro ato libidinoso com violência ou grave ameaça."
+},
+
+"autoral:8:5.4.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em local público, sem violência ou grave",
+  "gabarito": "A",
+  "ideiaCentral": "Ato libidinoso sem anuência, sem violência ou grave ameaça, pode configurar importunação sexual (CP, art. 215-A).",
+  "aprofundada": "O art. 215-A do CP tipifica praticar contra alguém, sem a sua anuência, ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro, se o ato não constitui crime mais grave. O estupro exige violência ou grave ameaça, e o assédio exige superioridade hierárquica ou ascendência.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Importunação sexual",
+    "itens": [
+      "Ato libidinoso contra alguém",
+      "Sem anuência",
+      "Sem violência ou grave ameaça",
+      "Art. 215-A, se não houver crime mais grave"
+    ]
+  },
+  "porQueGabarito": "Porque o tipo é subsidiário e exige ausência de violência ou grave ameaça.",
+  "alternativas": {
+    "A": "Correta. Importunação sexual, art. 215-A.",
+    "B": "Errada. O estupro exige violência ou grave ameaça.",
+    "C": "Errada. O assédio exige relação hierárquica.",
+    "D": "Errada. O ato obsceno não se aplica a qualquer situação em local público.",
+    "E": "Errada. O constrangimento ilegal não absorve todo ato libidinoso."
+  },
+  "exemplo": "Passar a mão no corpo de alguém no transporte público, sem violência.",
+  "dicaProva": "Importunação: ato libidinoso sem anuência e sem violência."
+},
+
+"autoral:8:5.4.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um superior hierárquico constrange subor",
+  "gabarito": "A",
+  "ideiaCentral": "O assédio sexual exige constrangimento para obter favorecimento sexual, com prevalecimento da superioridade hierárquica ou ascendência (CP, art. 216-A).",
+  "aprofundada": "O art. 216-A do CP exige constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função. Não exige violência física nem conjunção carnal, e a consumação independe da aceitação da vítima.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Assédio sexual",
+    "itens": [
+      "Superior hierárquico ou ascendência",
+      "Constrangimento da vítima",
+      "Intuito de obter vantagem ou favorecimento sexual",
+      "Consumação, independentemente de aceitação"
+    ]
+  },
+  "porQueGabarito": "Porque o tipo exige o prevalecimento da superioridade funcional.",
+  "alternativas": {
+    "A": "Correta. Constrangimento com intuito sexual e prevalecimento de hierarquia ou ascendência.",
+    "B": "Errada. Elogio ou convite entre colegas não configura o crime.",
+    "C": "Errada. O crime não exige violência física nem conjunção carnal.",
+    "D": "Errada. A hierarquia refere-se ao emprego, cargo ou função.",
+    "E": "Errada. A aceitação da vítima não é requisito."
+  },
+  "exemplo": "Chefe que condiciona a promoção a um favor sexual.",
+  "dicaProva": "Assédio sexual: chefe + constrangimento + fim sexual."
+},
+
+"autoral:8:5.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na sentença condenatória, o juiz avalia ",
+  "gabarito": "A",
+  "ideiaCentral": "O Código Penal classifica as penas em privativas de liberdade, restritivas de direitos e multa (art. 32).",
+  "aprofundada": "O art. 32 do CP prevê três espécies de pena: privativas de liberdade, restritivas de direitos e multa. A reclusão e a detenção são espécies de pena privativa de liberdade. A prisão preventiva é medida cautelar, e não pena.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Penas (art. 32)",
+    "colunas": [
+      "Privativas de liberdade",
+      "Restritivas de direitos",
+      "Multa"
+    ],
+    "itens": [
+      {
+        "titulo": "Espécies",
+        "valores": [
+          "Reclusão, detenção e prisão simples",
+          "Prestação pecuniária, perda de bens, prestação de serviço, interdição e limitação de fim de semana",
+          "Pecuniária, em dias-multa"
+        ]
+      },
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Restringe a liberdade de locomoção",
+          "Substitui a prisão em hipóteses do art. 44",
+          "Atinge o patrimônio do condenado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 32 apresenta essas três categorias.",
+  "alternativas": {
+    "A": "Correta. Privativas de liberdade, restritivas de direitos e multa.",
+    "B": "Errada. Reclusão, detenção e prisão simples são espécies da privativa de liberdade.",
+    "C": "Errada. Advertência não é espécie de pena do CP.",
+    "D": "Errada. Medidas cautelares não são penas.",
+    "E": "Errada. Prisão preventiva é cautelar, e não pena."
+  },
+  "exemplo": "Condenado a detenção: é pena privativa de liberdade.",
+  "dicaProva": "Três espécies: PRIVAR, RESTRINGIR, MULTAR."
+},
+
+"autoral:8:5.4.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Sem violência ou grave ameaça, uma pesso",
+  "gabarito": "A",
+  "ideiaCentral": "Subtrair coisa alheia móvel sem violência ou grave ameaça é furto (CP, art. 155).",
+  "aprofundada": "O art. 155 do CP tipifica subtrair, para si ou para outrem, coisa alheia móvel. O roubo (art. 157) exige violência ou grave ameaça; a apropriação indébita (art. 168) pressupõe posse ou detenção legítima anterior; o estelionato (art. 171) exige fraude; a extorsão (art. 158) exige constrangimento.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes patrimoniais",
+    "colunas": [
+      "Furto",
+      "Roubo",
+      "Apropriação indébita",
+      "Extorsão"
+    ],
+    "itens": [
+      {
+        "titulo": "Elemento central",
+        "valores": [
+          "Subtração sem violência",
+          "Subtração com violência ou grave ameaça",
+          "Posse legítima anterior que vira domínio",
+          "Constrangimento para obter vantagem"
+        ]
+      },
+      {
+        "titulo": "Artigo",
+        "valores": [
+          "155",
+          "157",
+          "168",
+          "158"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque houve subtração de bem móvel alheio sem violência ou grave ameaça.",
+  "alternativas": {
+    "A": "Correta. Furto, art. 155.",
+    "B": "Errada. Não se presume grave ameaça em repartição pública.",
+    "C": "Errada. Não havia posse legítima anterior.",
+    "D": "Errada. Não houve constrangimento para entregar.",
+    "E": "Errada. Não houve fraude."
+  },
+  "exemplo": "Pegar o telefone esquecido sobre a mesa e sair com ele.",
+  "dicaProva": "Furto: subtrai sem violência."
+},
+
+"autoral:8:5.4.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação de violação de direito a",
+  "gabarito": "A",
+  "ideiaCentral": "A ação penal nos crimes contra o direito autoral varia conforme a modalidade (CP, art. 186).",
+  "aprofundada": "O art. 186 do CP diferencia a ação penal: no caput do art. 184, é privada; nos §§ 1º e 2º, pública incondicionada; no § 3º, pública condicionada à representação; e nos crimes em detrimento de entidades de direito público, a ação é pública incondicionada. Assim, não há regra única para todas as hipóteses.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ação penal (art. 186)",
+    "colunas": [
+      "Art. 184, caput",
+      "Art. 184, §§ 1º e 2º",
+      "Art. 184, § 3º"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Privada",
+          "Pública incondicionada",
+          "Pública condicionada à representação"
+        ]
+      },
+      {
+        "titulo": "Quem provoca",
+        "valores": [
+          "Ofendido, por queixa-crime",
+          "Ministério Público",
+          "Ministério Público, com representação do ofendido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 186 distingue a ação conforme a modalidade.",
+  "alternativas": {
+    "A": "Correta. A ação varia conforme a modalidade do art. 184.",
+    "B": "Errada. Nem todos dependem de representação.",
+    "C": "Errada. Nem todos são de ação privada.",
+    "D": "Errada. Não é pública incondicionada em qualquer hipótese.",
+    "E": "Errada. O valor da obra não define a ação penal."
+  },
+  "exemplo": "Violação simples: queixa-crime. Pirataria com lucro: ação pública.",
+  "dicaProva": "Art. 186: a ação depende do parágrafo."
 }
 };
