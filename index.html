@@ -19865,7 +19865,7 @@ function studyReviewHtml(answers){
     const acao=assunto&&Number.isInteger(item.subjectIndex)&&item.subjectIndex>=0
       ?'<button onclick="materiaRevisarErros('+item.subjectIndex+')">Revisar erros da matéria</button>'
       :'<button onclick="smartRedoScheduledQuestion(\''+escapeAcademyHtml(item.questaoId||"")+'\')">Refazer questão</button>';
-    return '<article class="box"><b>'+escapeAcademyHtml(titulo)+'</b><p class="mut">'+detalhe+' · '+(item.data===PCMGSmart.ymd(new Date())?"Hoje":"Atrasada")+'</p><div class="row">'+acao+'<button onclick="smartToggleItem(\''+item.id+'\',true)">Concluir revisão</button></div></article>';
+    return '<article class="box"><b>'+escapeAcademyHtml(titulo)+'</b><p class="mut">'+detalhe+' · '+(item.data===PCMGSmart.ymd(new Date())?"Hoje":"Atrasada")+'</p><div class="row">'+acao+'<button onclick="smartCompleteDailyItem(\''+item.id+'\',true)">Concluir revisão</button></div></article>';
   }).join("");
   const blocoQuestoes=questoes.length?'<h3>Questões e assuntos prioritários</h3><p><b>'+questoes.length+'</b> revisão(ões) para hoje ou em atraso.</p>'+fila:"";
   const blocoTags=reviews.length?'<h3>Revisões de tópicos do glossário</h3><p><b>'+due.length+'</b> tópico(s) para revisar hoje ou em atraso'+(due.length>shown.length?' · mostrando '+shown.length:"")+'.</p>'+rows+'<p class="mut">Responda às três questões para atualizar o prazo. Repita primeiro sem consultar e confira a explicação após responder. Como as questões são as mesmas, alterne também com exercícios novos para não confundir reconhecimento com domínio.</p>':"";
