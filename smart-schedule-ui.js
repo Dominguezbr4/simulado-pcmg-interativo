@@ -104,8 +104,12 @@ function smartRecordAttempt(evento,entrada){
   try{
     if(!evento.answered||evento.neutral)return;
     const repo=smartRepo();smartEnsureMigrated(repo);
-    PCMGSmart.registrarTentativa(repo,{id:evento.id,...smartResolveAttempt(evento,entrada)});
-    PCMGSmart.adaptar(repo,new Date());
+    const tentativa={id:evento.id,...smartResolveAttempt(evento,entrada)};
+    if(PCMGSmart.registrarTentativa(repo,tentativa)){
+      const hoje=new Date();
+      PCMGSmart.agendarRevisaoQuestao(repo,tentativa,hoje);
+      PCMGSmart.adaptar(repo,hoje);
+    }
   }catch(erro){}
 }
 
@@ -178,10 +182,15 @@ function submitSmartSchedule(evento){
 }
 
 function smartItemHtml(item,hojeTexto){
+  const estado=item.status==="feito"?"Feito":item.status==="atrasado"?"Atrasado":item.data===hojeTexto?"Hoje":"Pendente";
+  if(item.tipo==="revisao-questao"){
+    const rotulo=`Revisão de questão FGV · intervalo de ${item.intervalo} dias`;
+    const acoes=[item.status==="feito"?`<button type="button" onclick="smartToggleItem('${item.id}',false)">Reabrir revisão</button>`:`<button type="button" class="p" onclick="smartRedoScheduledQuestion('${item.questaoId}')">Refazer questão</button>`];
+    return `<li class="box smart-item smart-${item.status}"><div class="row"><span class="tag">${rotulo}</span><span class="tag smart-estado">${estado}</span><span class="sp"></span><span class="mut">${escapeAcademyHtml(smartDate(item.data))}</span></div><p><b>Questão ${item.numero} · ${escapeAcademyHtml(item.disciplina||"PCMG")}</b><br><span class="mut">${escapeAcademyHtml(item.tema||"Questão oficial FGV")} · ${item.acertosSeguidos||0} acerto(s) consecutivo(s)</span></p><div class="row">${acoes.join("")}</div></li>`;
+  }
   const aula=smartAula(item.aulaId);
   if(!aula)return "";
   const rotulo=item.tipo==="estudo"?"Estudo":item.origem==="adaptacao"?"Revisão extra · acerto abaixo de 70%":`Revisão${item.intervalo?` · +${item.intervalo} dia(s)`:""}`;
-  const estado=item.status==="feito"?"Feito":item.status==="atrasado"?"Atrasado":item.data===hojeTexto?"Hoje":"Pendente";
   const acoes=[`<button type="button" onclick="openPlanTopic(${aula.subjectIndex},'${aula.code}')">Abrir aula</button>`];
   if(item.tipo==="estudo")acoes.push(item.status==="feito"?`<button type="button" onclick="smartUndoLesson('${aula.aulaId}')">Desfazer conclusão</button>`:`<button type="button" class="p" onclick="smartDoneLesson('${aula.aulaId}')">Marcar como concluída</button>`);
   else acoes.push(item.status==="feito"?`<button type="button" onclick="smartToggleItem('${item.id}',false)">Reabrir revisão</button>`:`<button type="button" class="p" onclick="smartToggleItem('${item.id}',true)">Marcar revisão como feita</button>`);
@@ -279,6 +288,14 @@ function smartAbrirAulaHtml(tentativa,aula){
   const indice=S.findIndex(linha=>linha[2]===tentativa.disciplina);
   if(indice>=0&&typeof materiaTemAula==="function"&&materiaTemAula(indice))return ` <button type="button" onclick="openSubjectLessons(${indice})">Abrir aula</button>`;
   return ` <span class="mut" role="status">Aula indisponível</span>`;
+}
+
+function smartRedoScheduledQuestion(questaoId){
+  const m=String(questaoId||"").match(/^pcmg2025-(\\d+)$/),numero=m?Number(m[1]):0,index=numero-1;
+  if(index<0||index>=70||AN.includes(index))return;
+  clearInterval(tick);
+  st={a:Array(70).fill(-1),m:[],c:index,end:0,done:false,ids:[index],nt:true,historyId:newStudySessionId(),title:`Revisão espaçada FGV — questão ${numero}`};
+  save();exam();
 }
 
 function smartRedoWrong(){
