@@ -3665,5 +3665,1755 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "A polícia testa uma estratégia em um bairro, compara com antes e depois e com outras áreas, e ajusta o plano.",
   "dicaProva": "Evidência = diagnóstico + indicadores + avaliação + revisão."
+},
+
+"autoral:6:3.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma conduta socialmente reprovável não e",
+  "gabarito": "A",
+  "ideiaCentral": "Não há crime nem pena sem lei anterior que os defina: legalidade e anterioridade.",
+  "aprofundada": "A conduta não era crime quando praticada, e a lei posterior só pode valer para fatos futuros. O art. 5º, XXXIX, da CF e o art. 1º do CP consagram legalidade e anterioridade. Costume e analogia prejudicial não podem criar crime nem agravar sanção.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Legalidade e anterioridade",
+    "itens": [
+      "Conduta praticada em um momento",
+      "Não havia lei definindo o crime",
+      "Lei posterior criminaliza",
+      "Não retroage: não há crime sem lei anterior"
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição e o Código Penal exigem lei anterior que defina o crime e a pena.",
+  "alternativas": {
+    "A": "Correta. Não há crime nem pena sem lei anterior (CF, art. 5º, XXXIX; CP, art. 1º).",
+    "B": "Errada. O costume não cria crime.",
+    "C": "Errada. Lei posterior mais gravosa não retroage.",
+    "D": "Errada. A analogia em prejuízo do acusado não pode criar tipo penal.",
+    "E": "Errada. A legalidade vale também para a definição do crime, e não só para a execução da pena."
+  },
+  "exemplo": "Se em 2020 uma conduta não era crime e uma lei de 2024 a criminalizou, ela não alcança o fato de 2020.",
+  "dicaProva": "Palavras como «sempre retroage» e «costume cria crime» denunciam alternativa errada em legalidade."
+},
+
+"autoral:6:3.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após condenação definitiva, lei nova red",
+  "gabarito": "A",
+  "ideiaCentral": "A lei penal não retroage, salvo para beneficiar o réu, mesmo após o trânsito em julgado.",
+  "aprofundada": "O art. 5º, XL, da CF e o art. 2º, parágrafo único, do CP permitem a retroatividade da lei que beneficia o réu, inclusive para condenações já transitadas em julgado. Lei mais gravosa não retroage, e a regra não depende de concordância do Ministério Público.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Retroatividade penal",
+    "colunas": [
+      "Lei mais benéfica",
+      "Lei mais gravosa"
+    ],
+    "itens": [
+      {
+        "titulo": "Fato anterior",
+        "valores": [
+          "Retroage",
+          "Não retroage"
+        ]
+      },
+      {
+        "titulo": "Condenação definitiva",
+        "valores": [
+          "Alcança",
+          "Não alcança"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "CF, art. 5º, XL; CP, art. 2º, parágrafo único",
+          "Legalidade e anterioridade"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei nova mais benéfica retroage para beneficiar o condenado, conforme CF, art. 5º, XL.",
+  "alternativas": {
+    "A": "Correta. Pode retroagir para beneficiar o condenado.",
+    "B": "Errada. A lei benéfica alcança fatos anteriores.",
+    "C": "Errada. Não depende de concordância do Ministério Público.",
+    "D": "Errada. Alcança também condenação transitada em julgado, e não só a fase anterior à denúncia.",
+    "E": "Errada. A lei que agrava a pena não retroage."
+  },
+  "exemplo": "Uma lei nova reduz a pena de um crime: o condenado definitivo pode pedir a revisão da pena.",
+  "dicaProva": "Lei benéfica retroage; lei gravosa não."
+},
+
+"autoral:6:3.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um condenado falece e a acusação pretend",
+  "gabarito": "A",
+  "ideiaCentral": "Nenhuma pena passará da pessoa do condenado (princípio da pessoalidade ou intranscendência).",
+  "aprofundada": "O art. 5º, XLV, da CF veda transmitir a pena criminal aos herdeiros. A obrigação de reparar o dano e o perdimento de bens podem alcançar os sucessores, nos termos da lei, até o limite do patrimônio transferido, sem transmitir a pena criminal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "O que passa e o que não passa aos herdeiros",
+    "colunas": [
+      "Pode passar",
+      "Não passa"
+    ],
+    "itens": [
+      {
+        "titulo": "Pena privativa de liberdade",
+        "valores": [
+          "—",
+          "Não passa"
+        ]
+      },
+      {
+        "titulo": "Reparação do dano",
+        "valores": [
+          "Até o limite do patrimônio",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Perdimento de bens",
+        "valores": [
+          "Até o limite do patrimônio",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a pena criminal é pessoal e não se transmite aos herdeiros, sem prejuízo da reparação civil.",
+  "alternativas": {
+    "A": "Correta. Nenhuma pena passará da pessoa do condenado (art. 5º, XLV).",
+    "B": "Errada. A reparação do dano pode alcançar sucessores nos limites da lei.",
+    "C": "Errada. Herdeiros não assumem pena privativa de liberdade.",
+    "D": "Errada. A pena criminal não se converte em sanção contra a família.",
+    "E": "Errada. A pessoalidade vale também após a sentença."
+  },
+  "exemplo": "Quando o condenado morre, ninguém cumpre sua pena de prisão, mas os herdeiros podem responder pela reparação civil até o valor da herança.",
+  "dicaProva": "Pena = pessoal. Reparação civil = pode alcançar herdeiros, até o limite da herança."
+},
+
+"autoral:6:3.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente pratica a ação no dia anterior",
+  "gabarito": "A",
+  "ideiaCentral": "Tempo do crime: teoria da atividade, momento da ação ou omissão (CP, art. 4º).",
+  "aprofundada": "O crime considera-se praticado no momento da ação ou omissão, ainda que outro seja o do resultado. No exemplo, a ação ocorreu antes dos 18 anos, então o agente era inimputável por idade mesmo que o resultado venha depois. A ubiquidade vale para o lugar do crime.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Tempo do crime",
+    "itens": [
+      "Ação ocorre aos 17 anos e 364 dias",
+      "Resultado vem depois dos 18",
+      "Vale o momento da ação (art. 4º)",
+      "Aplica-se o regime de menor de 18 anos"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 4º do CP adota a teoria da atividade para fixar o tempo do crime.",
+  "alternativas": {
+    "A": "Correta. Teoria da atividade (CP, art. 4º).",
+    "B": "Errada. A teoria do resultado não é a adotada para o tempo.",
+    "C": "Errada. A ubiquidade é adotada para o lugar do crime.",
+    "D": "Errada. O registro do boletim de ocorrência não define o tempo do crime.",
+    "E": "Errada. A instauração do inquérito também não."
+  },
+  "exemplo": "Disparo hoje e a vítima morre no mês que vem: o crime considera-se praticado hoje.",
+  "dicaProva": "Tempo = atividade (art. 4º). Lugar = ubiquidade (art. 6º)."
+},
+
+"autoral:6:3.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A ação criminosa ocorre em um Estado e o",
+  "gabarito": "A",
+  "ideiaCentral": "Lugar do crime: teoria da ubiquidade (CP, art. 6º).",
+  "aprofundada": "O crime considera-se praticado onde ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado. É a teoria da ubiquidade, distinta da teoria da atividade, que vale para o tempo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Teorias do lugar do crime",
+    "colunas": [
+      "Local da conduta",
+      "Local do resultado"
+    ],
+    "itens": [
+      {
+        "titulo": "Atividade",
+        "valores": [
+          "Só ele conta",
+          "Não conta"
+        ]
+      },
+      {
+        "titulo": "Resultado",
+        "valores": [
+          "Não conta",
+          "Só ele conta"
+        ]
+      },
+      {
+        "titulo": "Ubiquidade (art. 6º)",
+        "valores": [
+          "Conta",
+          "Conta"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 6º do CP considera o lugar da conduta e do resultado, o que é a ubiquidade.",
+  "alternativas": {
+    "A": "Correta. Ubiquidade: lugar da ação ou omissão e do resultado.",
+    "B": "Errada. A atividade considera só o local da conduta e não é a do art. 6º.",
+    "C": "Errada. A teoria do resultado considera só o local do dano.",
+    "D": "Errada. O local da prisão não define o lugar do crime.",
+    "E": "Errada. O domicílio da vítima não é critério do art. 6º."
+  },
+  "exemplo": "Disparo em um Estado e morte em outro: o crime se considera praticado em ambos.",
+  "dicaProva": "Ubiquidade = ação e resultado, no todo ou em parte."
+},
+
+"autoral:6:3.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em caso de crime à distância, o candidat",
+  "gabarito": "A",
+  "ideiaCentral": "O CP usa teorias diferentes: atividade para o tempo (art. 4º) e ubiquidade para o lugar (art. 6º).",
+  "aprofundada": "Em crime à distância, o candidato deve separar os critérios. O art. 4º adota a teoria da atividade para o tempo do crime, e o art. 6º adota a teoria da ubiquidade para o lugar. Confundi-los pode alterar a análise da lei aplicável e da competência.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tempo e lugar",
+    "colunas": [
+      "Art. 4º",
+      "Art. 6º"
+    ],
+    "itens": [
+      {
+        "titulo": "Assunto",
+        "valores": [
+          "Tempo do crime",
+          "Lugar do crime"
+        ]
+      },
+      {
+        "titulo": "Teoria",
+        "valores": [
+          "Atividade",
+          "Ubiquidade"
+        ]
+      },
+      {
+        "titulo": "Critério",
+        "valores": [
+          "Momento da ação ou omissão",
+          "Ação, omissão ou resultado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a combinação correta é tempo pela atividade (art. 4º) e lugar pela ubiquidade (art. 6º).",
+  "alternativas": {
+    "A": "Correta. Tempo: atividade (art. 4º); lugar: ubiquidade (art. 6º).",
+    "B": "Errada. Inverte tempo e lugar e atribui ao tempo a teoria do resultado.",
+    "C": "Errada. A atividade não é adotada para o lugar.",
+    "D": "Errada. O resultado não é a teoria adotada em nenhum dos dois.",
+    "E": "Errada. A ubiquidade não é a do tempo, e o resultado não é a do lugar."
+  },
+  "exemplo": "Memorize: «4º = atividade (tempo), 6º = ubiquidade (lugar)».",
+  "dicaProva": "Troque a ordem na cabeça e erre de propósito: tempo ≠ ubiquidade."
+},
+
+"autoral:6:3.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pena começa a ser cumprida em 10 de ",
+  "gabarito": "A",
+  "ideiaCentral": "Prazo penal: o dia do começo inclui-se, contando-se pelo calendário comum (CP, art. 10).",
+  "aprofundada": "Na contagem do prazo penal, inclui-se o dia do começo e excluem-se o do vencimento. Dias, meses e anos são contados pelo calendário comum. Não se aplica automaticamente a regra processual de excluir o dia inicial.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prazo penal e prazo processual",
+    "colunas": [
+      "Penal (art. 10 CP)",
+      "Processual"
+    ],
+    "itens": [
+      {
+        "titulo": "Dia do começo",
+        "valores": [
+          "Inclui",
+          "Em regra, exclui"
+        ]
+      },
+      {
+        "titulo": "Calendário",
+        "valores": [
+          "Comum",
+          "Conforme a regra processual"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 10 do CP manda incluir o dia do começo e contar pelo calendário comum.",
+  "alternativas": {
+    "A": "Correta. Inclui-se o dia do começo, pelo calendário comum.",
+    "B": "Errada. O dia inicial não é excluído e não se contam só dias úteis.",
+    "C": "Errada. Não se aplica a regra processual civil.",
+    "D": "Errada. Mês não é sempre período fixo de trinta dias.",
+    "E": "Errada. Há regra legal, e não decisão judicial caso a caso."
+  },
+  "exemplo": "Pena iniciada em 10 de março: o dia 10 de março já conta como o primeiro dia.",
+  "dicaProva": "Prazo penal inclui o dia do começo, ao contrário do prazo processual."
+},
+
+"autoral:6:3.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No cálculo de uma pena, a operação aritm",
+  "gabarito": "A",
+  "ideiaCentral": "Frações de dia são desprezadas nas penas; na multa, desprezam-se as frações da unidade monetária (CP, art. 11).",
+  "aprofundada": "O art. 11 do CP manda desprezar as frações de dia nas penas privativas de liberdade e restritivas de direitos e as frações da unidade monetária na pena de multa. Não há arredondamento discricionário para agravar a sanção.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Art. 11 do CP",
+    "colunas": [
+      "Penas de prisão e restritivas",
+      "Pena de multa"
+    ],
+    "itens": [
+      {
+        "titulo": "O que se despreza",
+        "valores": [
+          "Frações de dia",
+          "Frações da unidade monetária"
+        ]
+      },
+      {
+        "titulo": "Arredondar para cima?",
+        "valores": [
+          "Não",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 11 do CP determina o desprezo dessas frações.",
+  "alternativas": {
+    "A": "Correta. Despreza-se fração de dia nas privativas e restritivas e fração monetária na multa.",
+    "B": "Errada. As frações não são arredondadas para cima.",
+    "C": "Errada. Fração de dia não vira multa.",
+    "D": "Errada. O art. 11 trata das privativas e restritivas e também da multa, no que diz respeito à unidade monetária.",
+    "E": "Errada. O juiz não escolhe livremente arredondar."
+  },
+  "exemplo": "Uma pena calculada em 10 meses e 15,7 dias: despreza-se a fração de dia.",
+  "dicaProva": "Art. 11: fração desprezada, jamais arredondada para agravar."
+},
+
+"autoral:6:3.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao contar prazo penal em meses, a secret",
+  "gabarito": "A",
+  "ideiaCentral": "Meses se contam pelo calendário comum, sem converter tudo em trinta dias.",
+  "aprofundada": "O art. 10 do CP manda contar dias, meses e anos pelo calendário comum. Assim, um prazo em meses não é convertido em períodos uniformes de trinta dias. Também não se excluem fins de semana e feriados, nem se adota calendário fiscal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Como contar um mês",
+    "colunas": [
+      "Calendário comum",
+      "Conversão em trinta dias"
+    ],
+    "itens": [
+      {
+        "titulo": "Fevereiro",
+        "valores": [
+          "Mês com 28 ou 29 dias",
+          "Trataria como 30"
+        ]
+      },
+      {
+        "titulo": "Resultado",
+        "valores": [
+          "Conforme o calendário",
+          "Distorce o prazo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a regra exige o calendário comum, sem conversão automática de cada mês em trinta dias.",
+  "alternativas": {
+    "A": "Correta. Contagem pelo calendário comum.",
+    "B": "Errada. Não há conversão obrigatória em trinta dias.",
+    "C": "Errada. Não se contam só dias úteis.",
+    "D": "Errada. Fins de semana e feriados não são excluídos.",
+    "E": "Errada. O calendário fiscal não é adotado."
+  },
+  "exemplo": "Dois meses a partir de 15 de janeiro vão até 14 de março, e não 60 dias fixos.",
+  "dicaProva": "Calendário comum = meses reais, não bloco de 30 dias."
+},
+
+"autoral:6:3.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma análise penal verifica se a conduta ",
+  "gabarito": "A",
+  "ideiaCentral": "Na concepção analítica tripartida, crime é fato típico, ilícito e culpável.",
+  "aprofundada": "A análise que verifica se a conduta é típica, ilícita e culpável corresponde à concepção analítica tripartida. A verificação do fato típico inclui conduta, resultado quando exigido, nexo causal e tipicidade; depois se analisam as justificantes e a culpabilidade.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Crime em três camadas",
+    "itens": [
+      "Fato típico: conduta, resultado, nexo, tipicidade",
+      "Ilicitude: ausência de justificantes",
+      "Culpabilidade: reprovabilidade do agente",
+      "Crime, na concepção analítica tripartida"
+    ]
+  },
+  "porQueGabarito": "Porque examinar fato típico, ilicitude e culpabilidade é a concepção analítica tripartida.",
+  "alternativas": {
+    "A": "Correta. Analítica tripartida de crime.",
+    "B": "Errada. A visão naturalística só considera o resultado material.",
+    "C": "Errada. Não é a denúncia, instrução e sentença que formam o crime.",
+    "D": "Errada. Infração funcional administrativa não é o conceito de crime.",
+    "E": "Errada. Conduta e culpabilidade não são dispensadas."
+  },
+  "exemplo": "Para saber se há crime, primeiro vê-se se o fato é típico, depois se é ilícito e por fim se é culpável.",
+  "dicaProva": "Três palavras: típico, ilícito, culpável."
+},
+
+"autoral:6:3.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em delito material, o resultado ocorreu,",
+  "gabarito": "A",
+  "ideiaCentral": "A atribuição do resultado exige nexo causal entre a ação ou omissão e o resultado (CP, art. 13).",
+  "aprofundada": "O art. 13, caput, considera causa a ação ou omissão sem a qual o resultado não teria ocorrido. Se a perícia mostra que a conduta não contribuiu, não há nexo causal. Proximidade no tempo ou presença no local não substituem o nexo, e não existe responsabilidade penal objetiva.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Nexo causal",
+    "itens": [
+      "Ação ou omissão",
+      "Contribuição causal para o resultado",
+      "Resultado atribuído ao agente",
+      "Sem nexo, sem atribuição do resultado"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 13 exige que a conduta tenha contribuído para o resultado.",
+  "alternativas": {
+    "A": "Correta. Exige nexo causal entre ação ou omissão e resultado.",
+    "B": "Errada. A proximidade de tempo não basta.",
+    "C": "Errada. Estar no local não basta.",
+    "D": "Errada. Não há responsabilidade objetiva no direito penal.",
+    "E": "Errada. A confissão não dispensa o nexo causal."
+  },
+  "exemplo": "Se a morte teria ocorrido do mesmo jeito sem o ato do acusado, não há nexo causal.",
+  "dicaProva": "«Sem o qual o resultado não teria ocorrido»: esse é o teste do art. 13."
+},
+
+"autoral:6:3.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O agente produz resultado por negligênci",
+  "gabarito": "A",
+  "ideiaCentral": "Crime culposo só existe quando a lei o prevê expressamente (CP, art. 18, parágrafo único).",
+  "aprofundada": "O art. 18, parágrafo único, estabelece que, salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime senão quando o pratica dolosamente. Se o tipo não prevê a modalidade culposa, a negligência não é punida, e a analogia não pode criar forma penal prejudicial.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Dolo e culpa",
+    "colunas": [
+      "Dolo",
+      "Culpa"
+    ],
+    "itens": [
+      {
+        "titulo": "Regra",
+        "valores": [
+          "Punível quando previsto como crime",
+          "Só quando a lei prevê expressamente"
+        ]
+      },
+      {
+        "titulo": "Se o tipo não prevê culpa",
+        "valores": [
+          "Aplica-se o dolo",
+          "Não há crime"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o crime culposo é excepcional e depende de previsão expressa em lei.",
+  "alternativas": {
+    "A": "Correta. Não se pune a culpa se a lei não a prevê expressamente.",
+    "B": "Errada. Culpa não se presume só pelo resultado lesivo.",
+    "C": "Errada. Negligência não vira dolo eventual automaticamente.",
+    "D": "Errada. O juiz não cria forma culposa por analogia.",
+    "E": "Errada. A gravidade do dano não supre a falta de previsão."
+  },
+  "exemplo": "Dano culposo ao patrimônio alheio é, em regra, atípico no direito penal comum, porque a lei só pune o dano doloso.",
+  "dicaProva": "Culpa é exceção: precisa estar escrita no tipo."
+},
+
+"autoral:6:3.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas pessoas, de forma consciente e com ",
+  "gabarito": "A",
+  "ideiaCentral": "Quem concorre para o crime responde na medida de sua culpabilidade (CP, art. 29).",
+  "aprofundada": "No concurso de pessoas, quem concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade. A contribuição pode ser material ou moral, mas exige vínculo subjetivo e relevância: a presença passiva não basta, e as penas não são necessariamente idênticas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quem responde",
+    "colunas": [
+      "Responde",
+      "Não responde só por isso"
+    ],
+    "itens": [
+      {
+        "titulo": "Contribuição consciente",
+        "valores": [
+          "Sim, na medida da culpabilidade",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Presença no local",
+        "valores": [
+          "—",
+          "Não basta"
+        ]
+      },
+      {
+        "titulo": "Penas",
+        "valores": [
+          "Individualizadas",
+          "Não precisam ser idênticas"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 29 pune quem concorre para o crime na medida de sua culpabilidade.",
+  "alternativas": {
+    "A": "Correta. Responde na medida de sua culpabilidade, ainda que a contribuição seja participação.",
+    "B": "Errada. Não só quem executa o verbo do tipo responde.",
+    "C": "Errada. As penas não são necessariamente idênticas.",
+    "D": "Errada. Presença sem vínculo subjetivo não basta.",
+    "E": "Errada. Contribuição posterior ao crime não é, sempre, coautoria."
+  },
+  "exemplo": "Um motorista que, ciente do plano, leva os assaltantes ao local contribui para o roubo.",
+  "dicaProva": "Concurso exige vínculo subjetivo e contribuição relevante."
+},
+
+"autoral:6:3.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O juiz reconhece que um partícipe contri",
+  "gabarito": "A",
+  "ideiaCentral": "Participação de menor importância pode reduzir a pena de um sexto a um terço (CP, art. 29, § 1º).",
+  "aprofundada": "O art. 29, § 1º, prevê que, se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço. A aplicação depende da relevância concreta da contribuição e não significa isenção automática de pena.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Participação de menor importância",
+    "itens": [
+      {
+        "rotulo": "Fundamento",
+        "texto": "CP, art. 29, § 1º"
+      },
+      {
+        "rotulo": "Efeito",
+        "texto": "Pena pode ser diminuída de 1/6 a 1/3"
+      },
+      {
+        "rotulo": "Condição",
+        "texto": "Contribuição realmente secundária"
+      },
+      {
+        "rotulo": "Não é",
+        "texto": "Absolvição automática"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 29, § 1º, prevê diminuição de um sexto a um terço.",
+  "alternativas": {
+    "A": "Correta. Diminuição de um sexto a um terço.",
+    "B": "Errada. Não há redução exata pela metade.",
+    "C": "Errada. O partícipe não fica isento automaticamente.",
+    "D": "Errada. A pena não é aumentada nessa hipótese.",
+    "E": "Errada. A redução vale para quem teve participação de menor importância, e não só para o autor."
+  },
+  "exemplo": "Quem apenas emprestou uma ferramenta de uso comum pode ter participação de menor importância.",
+  "dicaProva": "Fração do art. 29, § 1º: 1/6 a 1/3."
+},
+
+"autoral:6:3.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas pessoas combinam um crime, mas nenh",
+  "gabarito": "A",
+  "ideiaCentral": "Ajuste, determinação, instigação e auxílio não são puníveis se o crime nem chega a ser tentado (CP, art. 31).",
+  "aprofundada": "O art. 31 do CP estabelece que essas condutas não são puníveis se o crime não chega, pelo menos, a ser tentado, salvo disposição expressa em contrário. O mero acordo não é início de execução, embora a lei possa criar tipos autônomos específicos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 31 do CP",
+    "itens": [
+      "Combinam o crime",
+      "Ninguém inicia a execução",
+      "Não há tentativa",
+      "Ajuste, em regra, não punível (salvo tipo autônomo)"
+    ]
+  },
+  "porQueGabarito": "Porque o ajuste não vira crime punível se a execução nem começa, salvo disposição expressa em contrário.",
+  "alternativas": {
+    "A": "Correta. Não são puníveis se o crime não chega pelo menos a ser tentado.",
+    "B": "Errada. O mero acordo não configura tentativa.",
+    "C": "Errada. Quem propôs o plano não responde por crime consumado.",
+    "D": "Errada. O ajuste não é punido automaticamente como associação criminosa.",
+    "E": "Errada. A desistência de um não torna os demais culpados automaticamente."
+  },
+  "exemplo": "Dois amigos combinam um roubo e desistem antes de qualquer ato de execução.",
+  "dicaProva": "Cogitação e ajuste, sem início de execução, em regra não são puníveis."
+},
+
+"autoral:6:3.5.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante um roubo, dois agentes combinam ",
+  "gabarito": "A",
+  "ideiaCentral": "Divisão de tarefas consciente pode gerar coautoria, mas exige vínculo subjetivo e contribuição individual.",
+  "aprofundada": "Quem vigia a via de fuga, de forma consciente, contribui para o roubo. O art. 29, caput, alcança quem concorre para o crime na medida de sua culpabilidade. A responsabilização não é automática: devem ser demonstrados o vínculo subjetivo e a contribuição individual de cada um.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Coautoria no roubo",
+    "itens": [
+      {
+        "rotulo": "Quem aborda a vítima",
+        "texto": "Executa o núcleo do tipo"
+      },
+      {
+        "rotulo": "Quem vigia a fuga",
+        "texto": "Contribui conscientemente"
+      },
+      {
+        "rotulo": "Vínculo",
+        "texto": "Subjetivo, previamente combinado"
+      },
+      {
+        "rotulo": "Pena",
+        "texto": "Individualizada pela culpabilidade"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque ambos podem responder, desde que haja contribuição e vínculo subjetivo, com pena individualizada.",
+  "alternativas": {
+    "A": "Correta. A responsabilidade pode alcançar ambos, com pena individualizada segundo a culpabilidade.",
+    "B": "Errada. Não só quem subtrai pessoalmente pode ser autor ou coautor.",
+    "C": "Errada. Quem desconhecia o plano não responde automaticamente.",
+    "D": "Errada. A divisão de tarefas não impõe penas idênticas.",
+    "E": "Errada. Ser o primeiro a chegar não define a autoria."
+  },
+  "exemplo": "Um assaltante pega o celular e outro vigia: ambos podem responder pelo roubo.",
+  "dicaProva": "Concurso = vínculo subjetivo + contribuição relevante, nunca automatismo."
+},
+
+"autoral:6:3.5.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma ação conjunta, um dos participant",
+  "gabarito": "A",
+  "ideiaCentral": "Cooperação dolosamente distinta: quem quis crime menos grave responde por ele (CP, art. 29, § 2º).",
+  "aprofundada": "Se um dos participantes pratica, por decisão própria, delito mais grave que não estava abrangido pelo dolo dos demais, quem quis participar de crime menos grave responde por este. Se o resultado mais grave era previsível, a pena pode ser aumentada até a metade. Não há responsabilidade objetiva.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Cooperação dolosamente distinta",
+    "colunas": [
+      "Quem quis o crime menos grave",
+      "Quem praticou o mais grave"
+    ],
+    "itens": [
+      {
+        "titulo": "Responde por",
+        "valores": [
+          "O crime menos grave",
+          "O crime mais grave"
+        ]
+      },
+      {
+        "titulo": "Aumento",
+        "valores": [
+          "Até 1/2, se o resultado era previsível",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 29, § 2º, limita a responsabilidade ao que o agente quis, com aumento se o resultado mais grave era previsível.",
+  "alternativas": {
+    "A": "Correta. Responde pelo crime menos grave; se o mais grave era previsível, a pena aumenta até metade.",
+    "B": "Errada. Não há responsabilidade por todo resultado imprevisível e alheio ao plano.",
+    "C": "Errada. Não ficam sempre isentos se o resultado era previsível.",
+    "D": "Errada. Quem executou o mais grave responde por ele.",
+    "E": "Errada. A pena do crime menos grave não é obrigatoriamente reduzida."
+  },
+  "exemplo": "Combinam um furto, mas um dos agentes usa violência e comete roubo: os demais respondem pelo furto, com aumento se o roubo era previsível.",
+  "dicaProva": "Art. 29, § 2º: responde pelo que quis; aumento até metade se previsível."
+},
+
+"autoral:6:3.5.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Dois agentes concorrem para um delito. A",
+  "gabarito": "A",
+  "ideiaCentral": "Circunstâncias pessoais não se comunicam, salvo as elementares do crime (CP, art. 30).",
+  "aprofundada": "O art. 30 determina que circunstâncias e condições de caráter pessoal não se comunicam entre os concorrentes, salvo quando elementares do crime. A atuação conjunta, por si só, não transfere a qualidade pessoal de um agente aos demais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Comunicação de circunstâncias",
+    "colunas": [
+      "Comunica",
+      "Não comunica"
+    ],
+    "itens": [
+      {
+        "titulo": "Elementar do crime",
+        "valores": [
+          "Sim (art. 30)",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Circunstância pessoal que só agrava",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      },
+      {
+        "titulo": "Atuar em conjunto",
+        "valores": [
+          "—",
+          "Não basta"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a qualidade pessoal não é elementar do crime e, por isso, não se comunica aos demais.",
+  "alternativas": {
+    "A": "Correta. Não se comunica, salvo quando for elementar do crime.",
+    "B": "Errada. Nem toda circunstância pessoal se comunica.",
+    "C": "Errada. A atuação conjunta não faz comunicar.",
+    "D": "Errada. As elementares do tipo se comunicam.",
+    "E": "Errada. A comunicação não depende de quem executou o verbo."
+  },
+  "exemplo": "A reincidência de um agente não se estende ao comparsa primário.",
+  "dicaProva": "Art. 30: circunstância pessoal não se comunica; elementar se comunica."
+},
+
+"autoral:6:3.5.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Sem executar o núcleo do tipo, uma pesso",
+  "gabarito": "A",
+  "ideiaCentral": "Participação moral é induzir ou instigar alguém, e se pune pelo art. 29 se houver causalidade e vínculo subjetivo.",
+  "aprofundada": "Quem convence conscientemente outra pessoa a praticar o crime, sem executar o núcleo do tipo, pode ser partícipe por induzimento ou instigação, desde que a execução se inicie e haja contribuição causal e vínculo subjetivo. A participação pode ser material ou moral.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Participação moral e material",
+    "colunas": [
+      "Moral",
+      "Material"
+    ],
+    "itens": [
+      {
+        "titulo": "Forma",
+        "valores": [
+          "Induzir ou instigar",
+          "Prestar auxílio concreto"
+        ]
+      },
+      {
+        "titulo": "Executa o núcleo do tipo?",
+        "valores": [
+          "Não",
+          "Não"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "CP, art. 29",
+          "CP, art. 29"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque induzir ou instigar quem então pratica o crime é participação punível pelo art. 29.",
+  "alternativas": {
+    "A": "Correta. Participação por induzimento ou instigação.",
+    "B": "Errada. Após o crime ser tentado, o ajuste não fica impune em qualquer hipótese.",
+    "C": "Errada. Participação moral não equivale a execução material.",
+    "D": "Errada. O favorecimento posterior ocorre depois do crime; aqui a atuação foi antes.",
+    "E": "Errada. Quem não pratica o verbo principal pode concorrer como partícipe."
+  },
+  "exemplo": "O mandante que convence o executor a cometer um crime é partícipe por induzimento.",
+  "dicaProva": "Induzir, instigar ou auxiliar, com execução iniciada: participação."
+},
+
+"autoral:6:3.5.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No julgamento, fica demonstrado que a co",
+  "gabarito": "A",
+  "ideiaCentral": "Participação de menor importância: diminuição de um sexto a um terço (CP, art. 29, § 1º).",
+  "aprofundada": "Se a contribuição de um partícipe é secundária, mas consciente e relevante, o juiz pode reconhecer a participação de menor importância e diminuir a pena de um sexto a um terço. Não é absolvição automática e depende do caso concreto.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Participação de menor importância",
+    "itens": [
+      {
+        "rotulo": "Quem",
+        "texto": "Partícipe com contribuição secundária"
+      },
+      {
+        "rotulo": "Efeito",
+        "texto": "Diminuição de 1/6 a 1/3"
+      },
+      {
+        "rotulo": "Condição",
+        "texto": "Avaliação concreta da contribuição"
+      },
+      {
+        "rotulo": "Não é",
+        "texto": "Absolvição ou aumento"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 29, § 1º, autoriza reduzir a pena de um sexto a um terço.",
+  "alternativas": {
+    "A": "Correta. Diminuir a pena de um sexto a um terço.",
+    "B": "Errada. Não há absolvição obrigatória por falta de execução direta.",
+    "C": "Errada. Não há aumento por ser contribuição secundária.",
+    "D": "Errada. Não é redução fixa pela metade.",
+    "E": "Errada. A redução vale para o partícipe de menor importância."
+  },
+  "exemplo": "Quem apenas avisou o horário em que o local estaria vazio pode ter participação de menor importância.",
+  "dicaProva": "Fração: 1/6 a 1/3."
+},
+
+"autoral:6:3.5.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas pessoas combinam a prática de um cr",
+  "gabarito": "A",
+  "ideiaCentral": "O ajuste sem início de execução, em regra, não é punível (CP, art. 31).",
+  "aprofundada": "O art. 31 do CP estabelece a impunibilidade do ajuste, da determinação, da instigação e do auxílio quando o crime não chega ao menos a ser tentado, ressalvada disposição expressa em contrário. O início de execução e a existência de tipo autônomo devem ser analisados separadamente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Aplicação do art. 31",
+    "itens": [
+      "Combinam o crime",
+      "Nenhum ato de execução",
+      "Não há tipo autônomo aplicável",
+      "Em regra, não punível"
+    ]
+  },
+  "porQueGabarito": "Porque o crime não chegou nem a ser tentado, e a regra do art. 31 afasta a punição do ajuste.",
+  "alternativas": {
+    "A": "Correta. Não são puníveis se o crime não chega pelo menos a ser tentado.",
+    "B": "Errada. O plano detalhado, por si, não configura tentativa.",
+    "C": "Errada. A proposta do crime não gera responsabilidade pelo delito consumado.",
+    "D": "Errada. O art. 31 não pune o ajuste como associação criminosa.",
+    "E": "Errada. A desistência não transforma o acordo em crime impossível."
+  },
+  "exemplo": "Dois colegas planejam um furto e abandonam a ideia sem iniciar nada: não há crime punível.",
+  "dicaProva": "Art. 31: sem tentativa, sem punição do ajuste, salvo tipo autônomo."
+},
+
+"autoral:6:3.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Recebidos elementos sobre crime de ação ",
+  "gabarito": "A",
+  "ideiaCentral": "O titular da ação penal pública é o Ministério Público, que a promove por denúncia.",
+  "aprofundada": "A ação penal pública é promovida pelo Ministério Público mediante denúncia (CF, art. 129, I; CPP, art. 24). A polícia investiga e reúne elementos, mas não é titular da ação. A vítima só atua nas hipóteses legais de ação privada ou subsidiária.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quem faz o quê",
+    "colunas": [
+      "Polícia",
+      "Ministério Público",
+      "Juiz"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Investiga",
+          "Promove a ação pública",
+          "Julga"
+        ]
+      },
+      {
+        "titulo": "Peça",
+        "valores": [
+          "Inquérito",
+          "Denúncia",
+          "Sentença"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a titularidade da ação penal pública é do Ministério Público (CF, art. 129, I; CPP, art. 24).",
+  "alternativas": {
+    "A": "Correta. Ministério Público.",
+    "B": "Errada. A autoridade policial investiga, mas não é titular da ação.",
+    "C": "Errada. O juiz não oferece a denúncia.",
+    "D": "Errada. A vítima não apresenta denúncia em nome próprio.",
+    "E": "Errada. O perito não é titular da ação."
+  },
+  "exemplo": "O delegado conclui o inquérito e o encaminha ao promotor, que decide se denuncia.",
+  "dicaProva": "Titular da ação pública = MP; peça inicial = denúncia."
+},
+
+"autoral:6:3.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em crime de ação penal pública, o Minist",
+  "gabarito": "A",
+  "ideiaCentral": "Ação privada subsidiária da pública: possível quando o MP não age no prazo legal.",
+  "aprofundada": "A ação privada subsidiária é admitida quando a ação pública não é intentada no prazo legal (CF, art. 5º, LIX; CPP, art. 29). O Ministério Público conserva as faculdades legais de aditar a queixa, repudiá-la e oferecer denúncia substitutiva, além de retomar a ação em caso de negligência do querelante.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Subsidiária",
+    "itens": [
+      "Crime de ação pública",
+      "MP não age no prazo legal",
+      "Ofendido ajuíza queixa subsidiária",
+      "MP pode aditar, repudiar, denunciar ou retomar"
+    ]
+  },
+  "porQueGabarito": "Porque a inércia do MP no prazo legal autoriza a ação privada subsidiária (CF, art. 5º, LIX; CPP, art. 29).",
+  "alternativas": {
+    "A": "Correta. Cabe ação privada subsidiária da pública.",
+    "B": "Errada. A vítima não substitui o MP definitivamente e sem fiscalização.",
+    "C": "Errada. O juiz não oferece denúncia de ofício.",
+    "D": "Errada. A ação pública não se converte automaticamente em exclusivamente privada.",
+    "E": "Errada. A autoridade policial não apresenta queixa-crime."
+  },
+  "exemplo": "O promotor deixa o prazo passar sem denunciar nem pedir arquivamento: a vítima pode ajuizar queixa subsidiária.",
+  "dicaProva": "Subsidiária só surge da inércia do MP, que continua com suas faculdades."
+},
+
+"autoral:6:3.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em hipótese legal de ação penal privada ",
+  "gabarito": "A",
+  "ideiaCentral": "Na ação privada personalíssima, só o próprio ofendido pode exercer o direito de queixa.",
+  "aprofundada": "A ação privada personalíssima somente pode ser exercida pelo próprio ofendido, e não se aplica a sucessão do art. 31 do CPP, prevista para a ação privada comum. A consequência da morte do ofendido deve observar o tipo penal e sua disciplina específica, sem conversão automática em ação pública.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ação privada comum e personalíssima",
+    "colunas": [
+      "Comum",
+      "Personalíssima"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem exerce",
+        "valores": [
+          "Ofendido ou sucessores (art. 31 CPP)",
+          "Só o ofendido"
+        ]
+      },
+      {
+        "titulo": "Morte do ofendido",
+        "valores": [
+          "Sucessão prevista",
+          "Sucessão não se aplica automaticamente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o exercício é reservado ao próprio ofendido e a sucessão da ação comum não se aplica automaticamente.",
+  "alternativas": {
+    "A": "Correta. Não se aplica automaticamente à personalíssima.",
+    "B": "Errada. Nem qualquer familiar pode oferecer queixa no prazo de seis meses.",
+    "C": "Errada. A titularidade não passa ao MP sem previsão legal.",
+    "D": "Errada. A polícia não ajuíza a queixa.",
+    "E": "Errada. A ação não vira pública incondicionada após a morte."
+  },
+  "exemplo": "Em crime de ação privada personalíssima, se o ofendido morre antes da queixa, em regra ninguém a oferece por ele.",
+  "dicaProva": "Personalíssima = só o ofendido, sem sucessão automática."
+},
+
+"autoral:6:3.6.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A lei não exige representação da vítima ",
+  "gabarito": "A",
+  "ideiaCentral": "Sem condição legal, a ação penal é pública incondicionada (CP, art. 100).",
+  "aprofundada": "Segundo o art. 100 do CP, a ação penal é pública, salvo quando a lei a declara privativa do ofendido. Se a lei não exige representação nem requisição, a ação é pública incondicionada, promovida pelo Ministério Público.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Qual é a ação?",
+    "itens": [
+      "A lei diz que só se procede mediante queixa? Então é privada",
+      "A lei exige representação ou requisição? Então é pública condicionada",
+      "Nenhuma exigência? Pública incondicionada",
+      "Regra do art. 100 do CP: a ação é pública"
+    ]
+  },
+  "porQueGabarito": "Porque, sem exigência de representação ou requisição, a ação segue a regra do art. 100: pública incondicionada.",
+  "alternativas": {
+    "A": "Correta. Pública incondicionada, promovida pelo MP (art. 100 do CP).",
+    "B": "Errada. A privada exige que a lei a declare privativa do ofendido.",
+    "C": "Errada. Não existe condicionamento à autorização judicial.",
+    "D": "Errada. A personalíssima também depende de previsão legal.",
+    "E": "Errada. A subsidiária só cabe com inércia do MP."
+  },
+  "exemplo": "Em regra, o homicídio é de ação pública incondicionada: o MP denuncia independentemente de vontade da vítima.",
+  "dicaProva": "Regra do art. 100 do CP: ação pública, salvo se a lei disser o contrário."
+},
+
+"autoral:6:3.6.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para determinado delito, a lei exige rep",
+  "gabarito": "A",
+  "ideiaCentral": "Na ação pública condicionada, a representação é condição de procedibilidade, e o MP continua titular.",
+  "aprofundada": "A representação da vítima condiciona o oferecimento da denúncia, mas a titularidade permanece do Ministério Público (CP, art. 100; CPP, art. 24). A manifestação da vítima não transforma a ação em privada.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Condicionada e privada",
+    "colunas": [
+      "Pública condicionada",
+      "Privada"
+    ],
+    "itens": [
+      {
+        "titulo": "Titular",
+        "valores": [
+          "Ministério Público",
+          "Ofendido"
+        ]
+      },
+      {
+        "titulo": "Peça inicial",
+        "valores": [
+          "Denúncia",
+          "Queixa"
+        ]
+      },
+      {
+        "titulo": "Condição",
+        "valores": [
+          "Representação ou requisição",
+          "Não aplicável"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a representação é só uma condição para o MP agir, que continua titular da ação.",
+  "alternativas": {
+    "A": "Correta. Pública condicionada à representação, com titularidade do MP.",
+    "B": "Errada. A participação da vítima não torna a ação privada.",
+    "C": "Errada. Se a lei exige representação, a ação não é incondicionada.",
+    "D": "Errada. Subsidiária depende de inércia do MP.",
+    "E": "Errada. Personalíssima é espécie de ação privada, e não pública."
+  },
+  "exemplo": "Em ameaça, a vítima precisa representar; depois, o MP oferece a denúncia.",
+  "dicaProva": "Representação = condição de procedibilidade. Titular continua o MP."
+},
+
+"autoral:6:3.6.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A lei declara que determinado crime some",
+  "gabarito": "A",
+  "ideiaCentral": "Quando o crime só se procede mediante queixa, a ação é privada.",
+  "aprofundada": "Se a lei declara que o crime somente se procede mediante queixa, a ação é privativa do ofendido (CP, art. 100). A iniciativa cabe ao querelante, por queixa-crime, observados os arts. 30 e seguintes do CPP. Denúncia é peça inicial da ação pública.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Peça inicial",
+    "colunas": [
+      "Denúncia",
+      "Queixa-crime"
+    ],
+    "itens": [
+      {
+        "titulo": "Ação",
+        "valores": [
+          "Pública",
+          "Privada"
+        ]
+      },
+      {
+        "titulo": "Quem oferece",
+        "valores": [
+          "Ministério Público",
+          "Ofendido ou representante legal"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque «somente se procede mediante queixa» indica ação privada, iniciada por queixa-crime.",
+  "alternativas": {
+    "A": "Correta. Ação privada, iniciada por queixa-crime.",
+    "B": "Errada. A ação pública é iniciada por denúncia do MP, e não da autoridade policial.",
+    "C": "Errada. Não existe condicionamento à autorização do juiz.",
+    "D": "Errada. A subsidiária exige inércia do MP.",
+    "E": "Errada. A ação privada não é iniciada por denúncia do MP."
+  },
+  "exemplo": "«Somente se procede mediante queixa» aparece na lei quando o crime é de ação privada.",
+  "dicaProva": "Expressão «mediante queixa» = ação privada."
+},
+
+"autoral:6:3.6.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em crime de ação pública condicionada, a",
+  "gabarito": "A",
+  "ideiaCentral": "A representação não exige forma especial, mas deve revelar vontade inequívoca de que haja persecução.",
+  "aprofundada": "A vítima pode comunicar à autoridade, sem formalismo, o desejo de ver o fato apurado. Se a manifestação é inequívoca e observa o prazo e os requisitos legais, pode constituir representação (CPP, arts. 24 e 39). A representação é condição para a atuação do MP e não substitui a denúncia.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Representação válida",
+    "itens": [
+      "Vítima comunica o fato",
+      "Manifesta de modo inequívoco o desejo de apuração",
+      "Observa o prazo legal",
+      "MP pode oferecer a denúncia"
+    ]
+  },
+  "porQueGabarito": "Porque a lei não exige forma sacramental, e sim manifestação inequívoca de vontade, no prazo.",
+  "alternativas": {
+    "A": "Correta. Pode constituir representação se for vontade inequívoca, observados prazo e requisitos.",
+    "B": "Errada. Não exige petição judicial assinada por advogado.",
+    "C": "Errada. Não substitui a denúncia nem torna a vítima titular.",
+    "D": "Errada. Não precisa esperar o recebimento da denúncia.",
+    "E": "Errada. A manifestação deve identificar o fato e a autoridade."
+  },
+  "exemplo": "A vítima vai à delegacia e diz que quer que o autor seja processado: isso pode ser representação.",
+  "dicaProva": "Representação: sem formalismo, mas com vontade inequívoca."
+},
+
+"autoral:6:3.6.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A vítima conhece a autoria de crime de a",
+  "gabarito": "A",
+  "ideiaCentral": "Prazo decadencial geral: seis meses, a partir do dia em que se sabe quem é o autor (CP, art. 103; CPP, art. 38).",
+  "aprofundada": "O direito de queixa ou de representação decai em seis meses, contados do dia em que o ofendido vem a saber quem é o autor do crime, ressalvadas disposições específicas (CP, art. 103; CPP, art. 38). Não conta da data do fato se a autoria é desconhecida.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Início do prazo",
+    "colunas": [
+      "Regra",
+      "Não é"
+    ],
+    "itens": [
+      {
+        "titulo": "Marco inicial",
+        "valores": [
+          "Dia em que sabe quem é o autor",
+          "Data do fato com autoria desconhecida"
+        ]
+      },
+      {
+        "titulo": "Prazo",
+        "valores": [
+          "Seis meses",
+          "Um ano, trinta dias ou dois anos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o prazo geral é de seis meses, a partir do conhecimento da autoria.",
+  "alternativas": {
+    "A": "Correta. Seis meses, a partir de saber quem é o autor.",
+    "B": "Errada. A contagem não é sempre da data do fato, se a autoria é desconhecida.",
+    "C": "Errada. Não é um ano do recebimento do inquérito pelo MP.",
+    "D": "Errada. Não são trinta dias.",
+    "E": "Errada. Não são dois anos do trânsito em julgado."
+  },
+  "exemplo": "A vítima descobre a identidade do autor em 1º de março: o prazo vai até 1º de setembro.",
+  "dicaProva": "Decadência: 6 meses, a contar da ciência da autoria."
+},
+
+"autoral:6:3.6.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em hipótese de ação penal pública condic",
+  "gabarito": "A",
+  "ideiaCentral": "A requisição do Ministro da Justiça é condição para o MP agir, não é a denúncia.",
+  "aprofundada": "Nas hipóteses legais, a requisição do Ministro da Justiça condiciona a promoção da ação pública. A denúncia continua sendo oferecida pelo Ministério Público (CP, art. 100; CPP, art. 24). A requisição não é denúncia nem decisão sobre culpa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Requisição e denúncia",
+    "colunas": [
+      "Requisição",
+      "Denúncia"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem faz",
+        "valores": [
+          "Ministro da Justiça",
+          "Ministério Público"
+        ]
+      },
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Condição de procedibilidade",
+          "Peça que inicia a ação"
+        ]
+      },
+      {
+        "titulo": "Decide culpa?",
+        "valores": [
+          "Não",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a requisição apenas condiciona a atuação do MP, que continua titular da denúncia.",
+  "alternativas": {
+    "A": "Correta. Condição legal para o MP promover a ação, sem transferir a titularidade.",
+    "B": "Errada. A requisição não é a denúncia.",
+    "C": "Errada. Não é ordem ao juiz para condenar.",
+    "D": "Errada. Não autoriza a polícia a substituir o MP.",
+    "E": "Errada. Não é exigida em toda ação pública."
+  },
+  "exemplo": "Em certos crimes, o MP só denuncia se houver requisição do Ministro da Justiça.",
+  "dicaProva": "Requisição é só condição; quem denuncia é o MP."
+},
+
+"autoral:6:3.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma questão pede que se relacione cada t",
+  "gabarito": "A",
+  "ideiaCentral": "Cada crime protege um bem jurídico, e os títulos do Código Penal ajudam a identificá-lo.",
+  "aprofundada": "Homicídio (art. 121) está entre os crimes contra a vida; furto (art. 155), entre os crimes contra o patrimônio; estupro (art. 213), entre os crimes contra a dignidade sexual. A associação decorre dos títulos do Código Penal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tipo e bem jurídico",
+    "colunas": [
+      "Tipo",
+      "Bem jurídico"
+    ],
+    "itens": [
+      {
+        "titulo": "Homicídio (art. 121)",
+        "valores": [
+          "Crime contra a pessoa",
+          "Vida"
+        ]
+      },
+      {
+        "titulo": "Furto (art. 155)",
+        "valores": [
+          "Crime contra o patrimônio",
+          "Patrimônio"
+        ]
+      },
+      {
+        "titulo": "Estupro (art. 213)",
+        "valores": [
+          "Crime contra a dignidade sexual",
+          "Dignidade sexual"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a associação segue o título em que cada crime está no Código Penal.",
+  "alternativas": {
+    "A": "Correta. Homicídio: vida; furto: patrimônio; estupro: dignidade sexual.",
+    "B": "Errada. Inverte homicídio, furto e estupro.",
+    "C": "Errada. Nenhum desses três tipos protege a Administração Pública.",
+    "D": "Errada. Troca os bens jurídicos dos três crimes.",
+    "E": "Errada. Os três tipos não protegem exclusivamente a Administração Pública."
+  },
+  "exemplo": "Quem subtrai um relógio ofende o patrimônio; quem mata ofende a vida.",
+  "dicaProva": "Memorize o título do CP onde cada crime está."
+},
+
+"autoral:6:3.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao analisar um fato concreto, o investig",
+  "gabarito": "A",
+  "ideiaCentral": "Sem tipo penal definido em lei anterior, a reprovação social não basta para condenar.",
+  "aprofundada": "A legalidade (CF, art. 5º, XXXIX; CP, art. 1º) exige lei anterior que defina a conduta e a pena. Reprovação social, costume, gravidade do resultado ou analogia prejudicial não substituem a tipicidade legal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Legalidade na prática",
+    "itens": [
+      "Conduta socialmente reprovável",
+      "Existe tipo penal definindo-a?",
+      "Se não: não há crime",
+      "Costume, analogia e gravidade não criam tipo"
+    ]
+  },
+  "porQueGabarito": "Porque a reprovação social, por si só, não autoriza condenação sem tipo penal definido em lei.",
+  "alternativas": {
+    "A": "Correta. Sem correspondência a tipo definido em lei, não há condenação.",
+    "B": "Errada. A analogia não cria tipo penal em prejuízo do acusado.",
+    "C": "Errada. O costume não define crime e pena.",
+    "D": "Errada. A autoridade policial não amplia o tipo por interpretação em prejuízo do investigado.",
+    "E": "Errada. A gravidade do resultado não dispensa a análise dos elementos legais."
+  },
+  "exemplo": "Uma conduta imoral, mas sem lei que a tipifique, não permite condenação.",
+  "dicaProva": "Sem tipo legal, não há crime."
+},
+
+"autoral:6:3.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma apuração patrimonial, a equipe de",
+  "gabarito": "A",
+  "ideiaCentral": "Furto não tem violência nem grave ameaça; roubo tem (CP, arts. 155 e 157).",
+  "aprofundada": "O roubo do art. 157 envolve subtração mediante violência ou grave ameaça, ou após reduzir a vítima à impossibilidade de resistência. O furto do art. 155 não contém esse elemento. Valor do bem, horário, testemunhas e recuperação do objeto não distinguem os dois.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Furto e roubo",
+    "colunas": [
+      "Furto (art. 155)",
+      "Roubo (art. 157)"
+    ],
+    "itens": [
+      {
+        "titulo": "Violência ou grave ameaça",
+        "valores": [
+          "Não há",
+          "Há (ou impossibilidade de resistência)"
+        ]
+      },
+      {
+        "titulo": "Valor do bem",
+        "valores": [
+          "Irrelevante para a distinção",
+          "Irrelevante para a distinção"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a violência ou a grave ameaça à pessoa distingue o roubo do furto.",
+  "alternativas": {
+    "A": "Correta. Violência ou grave ameaça caracteriza o roubo, e o furto não a contém.",
+    "B": "Errada. O valor do bem não transforma furto em roubo.",
+    "C": "Errada. O horário noturno não converte furto em roubo.",
+    "D": "Errada. Testemunha não é elemento do roubo.",
+    "E": "Errada. A recuperação do bem não define o crime."
+  },
+  "exemplo": "Subtrair uma bolsa sem violência é furto; arrancá-la ameaçando a vítima é roubo.",
+  "dicaProva": "Violência ou grave ameaça = roubo. Sem isso, furto."
+},
+
+"autoral:6:3.7.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante uma discussão, o agente desfere ",
+  "gabarito": "A",
+  "ideiaCentral": "Matar alguém com intenção é homicídio doloso (CP, art. 121).",
+  "aprofundada": "O art. 121 do CP tipifica matar alguém. Demonstrada a intenção de matar e a relação causal com o resultado, a hipótese é de homicídio doloso. A classificação final depende da prova e das circunstâncias.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Homicídio doloso",
+    "itens": [
+      "Conduta: golpe contra a vítima",
+      "Dolo: intenção de matar",
+      "Nexo causal com a morte",
+      "Art. 121: homicídio doloso"
+    ]
+  },
+  "porQueGabarito": "Porque o golpe com intenção de matar, seguido de morte, corresponde ao art. 121.",
+  "alternativas": {
+    "A": "Correta. Homicídio doloso, art. 121 do CP.",
+    "B": "Errada. Lesão corporal seguida de morte exige que não houvesse dolo de matar.",
+    "C": "Errada. Com intenção de matar, não é lesão culposa.",
+    "D": "Errada. Omissão de socorro é outro crime.",
+    "E": "Errada. Não é crime contra o patrimônio."
+  },
+  "exemplo": "Quem, com intenção de matar, golpeia e causa a morte comete homicídio doloso.",
+  "dicaProva": "Intenção de matar + morte = homicídio doloso."
+},
+
+"autoral:6:3.7.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O agente agride a vítima com intenção de",
+  "gabarito": "A",
+  "ideiaCentral": "Lesão corporal seguida de morte é preterdolosa: dolo na lesão, sem dolo na morte (CP, art. 129, § 3º).",
+  "aprofundada": "No art. 129, § 3º, a lesão é dolosa, mas a morte resulta sem ser querida nem assumida. A morte, por si só, não prova dolo homicida. Se houvesse intenção de matar ou assunção do risco, o crime seria homicídio.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Preterdolo",
+    "itens": [
+      "Dolo na agressão (lesão)",
+      "Sem querer nem assumir a morte",
+      "Morte sobrevém",
+      "Art. 129, § 3º: lesão corporal seguida de morte"
+    ]
+  },
+  "porQueGabarito": "Porque a lesão foi dolosa, e o resultado morte, não querido nem assumido, é preterdoloso.",
+  "alternativas": {
+    "A": "Correta. Lesão corporal seguida de morte, forma preterdolosa.",
+    "B": "Errada. A morte não torna o fato automaticamente homicídio doloso.",
+    "C": "Errada. A lesão inicial foi intencional, não culposa.",
+    "D": "Errada. Houve resultado morte, e não só lesão leve.",
+    "E": "Errada. Houve resultado morte, e não tentativa."
+  },
+  "exemplo": "Alguém dá um soco apenas para machucar; a vítima cai, bate a cabeça e morre.",
+  "dicaProva": "Dolo na lesão + culpa na morte = preterdolo."
+},
+
+"autoral:6:3.7.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em exame de um caso de agressão, a vítim",
+  "gabarito": "A",
+  "ideiaCentral": "Lesão corporal (CP, art. 129) tem formas distintas conforme as consequências da ofensa.",
+  "aprofundada": "O art. 129 tipifica ofender a integridade corporal ou a saúde de outrem e prevê formas distintas conforme as consequências. A diferença para a tentativa de homicídio depende do dolo e dos fatos, e não apenas da ausência de morte ou da fratura.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Lesão corporal e tentativa de homicídio",
+    "colunas": [
+      "Lesão corporal",
+      "Tentativa de homicídio"
+    ],
+    "itens": [
+      {
+        "titulo": "Dolo",
+        "valores": [
+          "Ofender a integridade corporal",
+          "Intenção de matar"
+        ]
+      },
+      {
+        "titulo": "Classificação",
+        "valores": [
+          "Pela natureza e consequências da ofensa",
+          "Pelo dolo e pelos fatos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 129 tipifica a ofensa à integridade corporal, e a classificação considera natureza e consequências.",
+  "alternativas": {
+    "A": "Correta. Lesão corporal prevista no art. 129, com classificação conforme as consequências.",
+    "B": "Errada. Nem toda agressão sem morte é tentativa de homicídio.",
+    "C": "Errada. O art. 129 não exige incapacidade permanente.",
+    "D": "Errada. A ausência de morte não torna o fato atípico.",
+    "E": "Errada. O tipo não depende exclusivamente de fratura."
+  },
+  "exemplo": "Uma agressão que causa hematomas é lesão corporal, ainda que não tenha havido morte.",
+  "dicaProva": "Lesão ≠ tentativa de homicídio: o que decide é o dolo."
+},
+
+"autoral:6:3.7.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente retira para si o celular de ou",
+  "gabarito": "A",
+  "ideiaCentral": "Subtrair coisa alheia móvel sem violência ou grave ameaça é furto (CP, art. 155).",
+  "aprofundada": "O art. 155 do CP tipifica subtrair coisa alheia móvel para si ou para outrem. Sem violência, grave ameaça ou redução da vítima à impossibilidade de resistência, a descrição corresponde ao furto. O roubo exige os elementos do art. 157.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Qual crime?",
+    "itens": [
+      "Subtração de coisa alheia móvel",
+      "Houve violência ou grave ameaça?",
+      "Não: furto (art. 155)",
+      "Sim: roubo (art. 157)"
+    ]
+  },
+  "porQueGabarito": "Porque o agente subtraiu o celular sem violência nem grave ameaça, o que caracteriza furto.",
+  "alternativas": {
+    "A": "Correta. Furto, art. 155 do CP.",
+    "B": "Errada. Qualquer subtração não exige violência presumida.",
+    "C": "Errada. Extorsão exige constrangimento da vítima.",
+    "D": "Errada. Não houve fraude nem indução em erro.",
+    "E": "Errada. O bem nunca esteve na posse legítima do agente, o que afasta a apropriação indébita."
+  },
+  "exemplo": "Pegar o celular de cima da mesa sem ninguém notar é furto.",
+  "dicaProva": "Sem violência ou ameaça e sem fraude: furto."
+},
+
+"autoral:6:3.7.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para obter a bolsa da vítima, o agente a",
+  "gabarito": "A",
+  "ideiaCentral": "A grave ameaça no roubo não exige exibição de arma nem lesão física.",
+  "aprofundada": "Anunciar que está armado e forçar a entrega da bolsa pode configurar grave ameaça, mesmo sem exibir arma. A grave ameaça não depende necessariamente da exibição de arma nem de lesão física; sua existência deve ser apreciada pelo contexto probatório.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Grave ameaça no art. 157",
+    "itens": [
+      {
+        "rotulo": "Meio",
+        "texto": "Anúncio de que está armado"
+      },
+      {
+        "rotulo": "Efeito",
+        "texto": "Vítima entrega o bem por medo"
+      },
+      {
+        "rotulo": "Prova",
+        "texto": "Apreciação das circunstâncias concretas"
+      },
+      {
+        "rotulo": "Não exige",
+        "texto": "Exibir arma nem lesionar"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a grave ameaça empregada para viabilizar a subtração é a elementar relevante, apreciada no caso concreto.",
+  "alternativas": {
+    "A": "Correta. Grave ameaça, avaliada pelas circunstâncias concretas.",
+    "B": "Errada. A exibição de arma não é obrigatória.",
+    "C": "Errada. A lesão corporal não é necessária.",
+    "D": "Errada. A entrega sob grave ameaça não é estelionato.",
+    "E": "Errada. A recuperação do objeto não exclui a tipicidade."
+  },
+  "exemplo": "Dizer «estou armado, passa a bolsa» já pode ser roubo, ainda que a arma não apareça.",
+  "dicaProva": "Roubo exige grave ameaça, não necessariamente arma à mostra."
+},
+
+"autoral:6:3.7.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um vendedor apresenta documento falso e ",
+  "gabarito": "A",
+  "ideiaCentral": "Estelionato: vantagem ilícita mediante fraude que induz ou mantém alguém em erro (CP, art. 171).",
+  "aprofundada": "O art. 171 descreve obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, mantendo ou induzindo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento. A entrega provocada por fraude distingue o estelionato da subtração clandestina do furto.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Estelionato",
+    "itens": [
+      "Fraude (por exemplo, documento falso)",
+      "Vítima é induzida em erro",
+      "Vítima entrega o bem ou o dinheiro",
+      "Vantagem ilícita em prejuízo alheio"
+    ]
+  },
+  "porQueGabarito": "Porque há fraude que induz em erro e gera vantagem ilícita em prejuízo da vítima, como no art. 171.",
+  "alternativas": {
+    "A": "Correta. Vantagem ilícita mediante meio fraudulento que induz ou mantém em erro.",
+    "B": "Errada. A subtração clandestina sem interação é característica do furto.",
+    "C": "Errada. Violência física não é requisito do art. 171.",
+    "D": "Errada. Apropriação de coisa já na posse legítima é apropriação indébita, não estelionato.",
+    "E": "Errada. O estelionato não exige função pública."
+  },
+  "exemplo": "O vendedor mostra um documento falso e a vítima transfere o dinheiro acreditando na venda.",
+  "dicaProva": "Fraude + erro da vítima + vantagem ilícita = estelionato."
+},
+
+"autoral:6:3.7.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Mediante grave ameaça, o agente constran",
+  "gabarito": "A",
+  "ideiaCentral": "Estupro: constranger mediante violência ou grave ameaça a conjunção carnal ou outro ato libidinoso (CP, art. 213).",
+  "aprofundada": "O art. 213 tipifica constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso. O tipo não exige casamento nem lesão corporal visível.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Estupro",
+    "itens": [
+      "Constrangimento da vítima",
+      "Meio: violência ou grave ameaça",
+      "Finalidade: conjunção carnal ou outro ato libidinoso",
+      "Art. 213 do CP"
+    ]
+  },
+  "porQueGabarito": "Porque o tipo exige constrangimento mediante violência ou grave ameaça para conjunção carnal ou ato libidinoso.",
+  "alternativas": {
+    "A": "Correta. Constrangimento mediante violência ou grave ameaça para conjunção carnal ou outro ato libidinoso.",
+    "B": "Errada. Outros atos libidinosos também configuram o crime.",
+    "C": "Errada. Importunação verbal não é estupro.",
+    "D": "Errada. Não é exigido casamento entre autor e vítima.",
+    "E": "Errada. Não é exigida lesão corporal visível."
+  },
+  "exemplo": "Forçar alguém, sob ameaça, a um ato libidinoso configura estupro.",
+  "dicaProva": "Estupro exige violência ou grave ameaça; sem elas, pense em importunação sexual."
+},
+
+"autoral:6:3.7.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em transporte público lotado, uma pessoa",
+  "gabarito": "A",
+  "ideiaCentral": "Importunação sexual: ato libidinoso sem anuência, para satisfazer a lascívia, sem crime mais grave (CP, art. 215-A).",
+  "aprofundada": "O art. 215-A tipifica praticar contra alguém, sem sua anuência, ato libidinoso para satisfazer a própria lascívia ou a de terceiro, desde que o ato não constitua crime mais grave. Violência ou grave ameaça não são elementos necessários desse tipo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Importunação e estupro",
+    "colunas": [
+      "Importunação (215-A)",
+      "Estupro (213)"
+    ],
+    "itens": [
+      {
+        "titulo": "Violência ou grave ameaça",
+        "valores": [
+          "Não exigida",
+          "Exigida"
+        ]
+      },
+      {
+        "titulo": "Anuência da vítima",
+        "valores": [
+          "Ausente",
+          "Ausente"
+        ]
+      },
+      {
+        "titulo": "Subsidiariedade",
+        "valores": [
+          "Só se não houver crime mais grave",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o ato libidinoso sem anuência e sem violência ou grave ameaça se enquadra no art. 215-A.",
+  "alternativas": {
+    "A": "Correta. Ato libidinoso sem anuência, para satisfazer lascívia, se não for crime mais grave.",
+    "B": "Errada. Violência ou grave ameaça é elemento do art. 213, não do 215-A.",
+    "C": "Errada. Apenas palavras sem ato libidinoso não bastam.",
+    "D": "Errada. Parentesco não é exigido.",
+    "E": "Errada. Finalidade patrimonial não faz parte do tipo."
+  },
+  "exemplo": "Em um ônibus lotado, alguém se esfrega em uma passageira sem consentimento: importunação sexual.",
+  "dicaProva": "Sem violência nem ameaça, mas com ato libidinoso não consentido: 215-A."
+},
+
+"autoral:6:3.7.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A vítima tem 13 anos e consente com a pr",
+  "gabarito": "A",
+  "ideiaCentral": "Menor de 14 anos: o consentimento não afasta o estupro de vulnerável (CP, art. 217-A).",
+  "aprofundada": "O art. 217-A, caput, tipifica ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 anos. O § 5º estabelece que as penas se aplicam independentemente do consentimento da vítima, de sua experiência sexual anterior ou do fato de ela ter mantido relacionamento sexual com o agente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Vulnerável",
+    "itens": [
+      "Vítima com 13 anos",
+      "Ato libidinoso ou conjunção carnal",
+      "Consentimento é irrelevante (art. 217-A, § 5º)",
+      "Incide o estupro de vulnerável"
+    ]
+  },
+  "porQueGabarito": "Porque a lei tipifica o ato com menor de 14 anos e o consentimento não afasta o crime.",
+  "alternativas": {
+    "A": "Correta. O consentimento não afasta a tipicidade.",
+    "B": "Errada. A ausência de violência física não afasta o crime.",
+    "C": "Errada. O relacionamento afetivo não torna o fato atípico.",
+    "D": "Errada. A idade legal não é substituída por avaliação de maturidade.",
+    "E": "Errada. O art. 217-A não exige ameaça."
+  },
+  "exemplo": "Ato libidinoso com uma criança de 13 anos, ainda que ela concorde, é estupro de vulnerável.",
+  "dicaProva": "Menor de 14: consentimento não conta."
+},
+
+"autoral:6:3.7.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Servidor público, valendo-se do cargo, a",
+  "gabarito": "A",
+  "ideiaCentral": "Peculato-apropriação: o funcionário público se apropria de bem que tem em razão do cargo (CP, art. 312).",
+  "aprofundada": "O art. 312, caput, inclui a apropriação, pelo funcionário público, de dinheiro, valor ou outro bem móvel de que tem a posse em razão do cargo, em proveito próprio ou alheio. A posse funcional distingue essa modalidade da subtração sem posse prévia.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Peculato e outros crimes",
+    "colunas": [
+      "Peculato-apropriação",
+      "Outros"
+    ],
+    "itens": [
+      {
+        "titulo": "Posse em razão do cargo",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Concussão",
+        "valores": [
+          "—",
+          "Exigir vantagem"
+        ]
+      },
+      {
+        "titulo": "Corrupção passiva",
+        "valores": [
+          "—",
+          "Solicitar, receber ou aceitar promessa"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a apropriação de valor que está na posse do servidor em razão do cargo é peculato-apropriação.",
+  "alternativas": {
+    "A": "Correta. Peculato-apropriação, art. 312, caput.",
+    "B": "Errada. A concussão exige que o agente exija vantagem.",
+    "C": "Errada. A corrupção passiva exige solicitar, receber ou aceitar promessa de vantagem.",
+    "D": "Errada. A prevaricação é retardar ou deixar de praticar ato de ofício.",
+    "E": "Errada. Havia posse funcional prévia, o que afasta o furto simples."
+  },
+  "exemplo": "O servidor responsável pelo caixa fica com o dinheiro que guardava em razão da função.",
+  "dicaProva": "Posse em razão do cargo + apropriação = peculato."
+},
+
+"autoral:6:3.7.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um funcionário público exige vantagem in",
+  "gabarito": "A",
+  "ideiaCentral": "Concussão é exigir vantagem indevida; corrupção passiva é solicitar, receber ou aceitar promessa.",
+  "aprofundada": "O art. 316 tipifica exigir vantagem indevida em razão da função. O art. 317 prevê solicitar ou receber vantagem indevida, ou aceitar promessa dela. A diferença entre exigir e solicitar ou receber é central para a classificação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Concussão e corrupção passiva",
+    "colunas": [
+      "Concussão (art. 316)",
+      "Corrupção passiva (art. 317)"
+    ],
+    "itens": [
+      {
+        "titulo": "Verbo",
+        "valores": [
+          "Exigir",
+          "Solicitar, receber ou aceitar promessa"
+        ]
+      },
+      {
+        "titulo": "Autor",
+        "valores": [
+          "Funcionário público",
+          "Funcionário público"
+        ]
+      },
+      {
+        "titulo": "Ligação com a função",
+        "valores": [
+          "Em razão da função",
+          "Em razão da função"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o núcleo da concussão é exigir, enquanto a corrupção passiva envolve solicitar, receber ou aceitar promessa.",
+  "alternativas": {
+    "A": "Correta. Concussão: exigir vantagem (art. 316); corrupção passiva: solicitar, receber ou aceitar promessa (art. 317).",
+    "B": "Errada. A concussão não exige que o funcionário receba o valor.",
+    "C": "Errada. A concussão é praticada por funcionário público, e não por particular sem vínculo.",
+    "D": "Errada. Exige relação entre a vantagem e a função.",
+    "E": "Errada. Apropriar-se de bem sob posse funcional é o peculato do art. 312."
+  },
+  "exemplo": "Exigir dinheiro para praticar o ato é concussão; pedir ou receber é corrupção passiva.",
+  "dicaProva": "Exigir = concussão. Solicitar, receber ou aceitar promessa = corrupção passiva."
+},
+
+"autoral:6:3.7.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um servidor, sem exigir a vantagem, soli",
+  "gabarito": "A",
+  "ideiaCentral": "Corrupção passiva inclui o verbo solicitar, ainda que o servidor não exija (CP, art. 317).",
+  "aprofundada": "O art. 317 prevê solicitar ou receber, para si ou para outrem, vantagem indevida, ou aceitar promessa de tal vantagem, em razão da função. A exigência é núcleo da concussão (art. 316), e a apropriação de bem sob posse funcional é peculato (art. 312).",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Verbos do art. 317",
+    "itens": [
+      {
+        "rotulo": "1",
+        "texto": "Solicitar vantagem indevida"
+      },
+      {
+        "rotulo": "2",
+        "texto": "Receber vantagem indevida"
+      },
+      {
+        "rotulo": "3",
+        "texto": "Aceitar promessa de vantagem indevida"
+      },
+      {
+        "rotulo": "Fora",
+        "texto": "Exigir (concussão) e apropriar-se (peculato)"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque solicitar vantagem indevida em razão da função é conduta do art. 317, ainda que não haja exigência.",
+  "alternativas": {
+    "A": "Correta. Solicitar vantagem indevida em razão da função.",
+    "B": "Errada. Exigir é núcleo da concussão, não do art. 317.",
+    "C": "Errada. Subtrair coisa móvel sem violência é o furto, do art. 155.",
+    "D": "Errada. Apropriar-se de bem sob posse funcional é peculato, e não única modalidade do art. 317.",
+    "E": "Errada. Retardar ato de ofício por sentimento pessoal é prevaricação."
+  },
+  "exemplo": "O servidor pede dinheiro a um particular para agilizar um processo: corrupção passiva.",
+  "dicaProva": "Pediu, recebeu ou aceitou promessa: corrupção passiva. Exigiu: concussão."
 }
 };
