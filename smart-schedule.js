@@ -222,7 +222,7 @@ function adaptar(repo,hoje){
 function agendarRevisaoQuestao(repo,tentativa,hoje){
   if(!tentativa||typeof tentativa.questaoId!=="string"||!tentativa.questaoId||tentativa.correta===undefined||tentativa.anulada===true)return false;
   const cronograma=repo.ativo();
-  if(!cronograma||!/^\\d{4}-\\d{2}-\\d{2}$/.test(cronograma.dataProva||""))return false;
+  if(!cronograma||!/^\d{4}-\d{2}-\d{2}$/.test(cronograma.dataProva||""))return false;
   const limite=addDays(fromYmd(cronograma.dataProva),-1);
   const base=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate());
   if(limite<addDays(base,1))return false;
