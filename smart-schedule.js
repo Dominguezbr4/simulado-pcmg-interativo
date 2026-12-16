@@ -218,6 +218,39 @@ function adaptar(repo,hoje){
   return criadas;
 }
 
+
+function agendarRevisaoQuestao(repo,tentativa,hoje){
+  if(!tentativa||tentativa.concurso!=="PCMG"||!/^pcmg2025-\\d+$/.test(tentativa.questaoId||"")||tentativa.correta===undefined)return false;
+  const cronograma=repo.ativo();
+  if(!cronograma||!/^\\d{4}-\\d{2}-\\d{2}$/.test(cronograma.dataProva||""))return false;
+  const numero=Number(tentativa.questaoId.split("-").pop());
+  if(!Number.isInteger(numero)||numero<1||numero>70)return false;
+  const limite=addDays(fromYmd(cronograma.dataProva),-1);
+  const base=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate());
+  if(limite<addDays(base,1))return false;
+  const historico=repo.tentativas().filter(t=>t.concurso==="PCMG"&&t.questaoId===tentativa.questaoId&&t.correta!==undefined)
+    .sort((a,b)=>String(a.data).localeCompare(String(b.data)));
+  let acertosSeguidos=0;
+  for(let i=historico.length-1;i>=0&&historico[i].correta===true;i--)acertosSeguidos++;
+  const intervalos=[3,7,15,30,45,60];
+  const intervalo=tentativa.correta===false?3:(acertosSeguidos<=intervalos.length?intervalos[Math.max(0,acertosSeguidos-1)]:30);
+  const alvo=addDays(base,intervalo);
+  const data=diaDisponivel(alvo,limite,cronograma.diasDaSemana,1);
+  for(const item of cronograma.itens){
+    if(item.questaoId===tentativa.questaoId&&item.tipo==="revisao-questao"&&item.status!=="feito")item.status="feito";
+  }
+  if(data){
+    cronograma.itens.push({
+      id:novoId("qrv"),data:ymd(data),questaoId:tentativa.questaoId,numero,
+      disciplina:tentativa.disciplina||"PCMG",tema:tentativa.tema||"Questão oficial FGV",
+      tipo:"revisao-questao",status:"pendente",origem:"repeticao-espacada",
+      intervalo,acertosSeguidos,criadoEm:new Date().toISOString()
+    });
+  }
+  cronograma.itens.sort((a,b)=>a.data.localeCompare(b.data));
+  return repo.atualizarCronograma(cronograma);
+}
+
 function refazerCronograma(repo,parametros,catalogo,pesos,hoje){
   const anterior=repo.ativo();
   const concluidas=new Set(repo.aulas().filter(a=>a.concluida).map(a=>a.aulaId));
@@ -302,6 +335,6 @@ return {
   ymd,fromYmd,addDays,diffDays,
   criarRepositorio,datasDeRevisao,criarCronograma,refazerCronograma,
   atualizarStatus,visoes,concluirAula,desfazerConclusao,marcarItem,
-  registrarTentativa,adaptar,desempenho,questoesErradas,migrar,filtrarConcurso,concursoDe
+  registrarTentativa,adaptar,agendarRevisaoQuestao,desempenho,questoesErradas,migrar,filtrarConcurso,concursoDe
 };
 });
