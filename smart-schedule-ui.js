@@ -203,7 +203,7 @@ function smartListHtml(titulo,itens,vazio,hojeTexto){
 
 function renderSmartView(repo,cronograma,hoje){
   const hojeTexto=PCMGSmart.ymd(hoje),visao=PCMGSmart.visoes(cronograma,hoje);
-  const estudos=cronograma.itens.filter(i=>i.tipo==="estudo"),revisoes=cronograma.itens.filter(i=>i.tipo==="revisao");
+  const estudos=cronograma.itens.filter(i=>i.tipo==="estudo"),revisoes=cronograma.itens.filter(i=>i.tipo==="revisao"||i.tipo==="revisao-questao");
   const estudosFeitos=estudos.filter(i=>i.status==="feito").length,revisoesFeitas=revisoes.filter(i=>i.status==="feito").length;
   const restantes=PCMGSmart.diffDays(hojeTexto,cronograma.dataProva);
   const nomes=cronograma.disciplinas.map(i=>S[i]?S[i][2]:"").filter(Boolean);
