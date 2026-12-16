@@ -273,6 +273,11 @@ function smartToggleItem(itemId,feito){
   PCMGSmart.marcarItem(smartRepo(),itemId,feito,new Date());
   smartRerender();
 }
+
+function smartCompleteDailyItem(itemId){
+  PCMGSmart.marcarItem(smartRepo(),itemId,true,new Date());
+  openStudyHistory();
+}
 function smartAskRedo(){
   $("smartRedoBox").innerHTML=`<div class="box" role="alertdialog" aria-labelledby="smartRedoTitulo"><b id="smartRedoTitulo">Refazer o cronograma?</b><p>Seu histórico de desempenho será mantido. As aulas já concluídas continuam concluídas e o cronograma atual será arquivado.</p><div class="row"><button class="p" type="button" onclick="openSmartSchedule(true,true)">Sim, refazer</button><button type="button" onclick="$('smartRedoBox').innerHTML=''">Cancelar</button></div></div>`;
   $("smartRedoBox").querySelector("button").focus();
