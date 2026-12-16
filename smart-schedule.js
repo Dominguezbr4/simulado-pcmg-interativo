@@ -220,15 +220,13 @@ function adaptar(repo,hoje){
 
 
 function agendarRevisaoQuestao(repo,tentativa,hoje){
-  if(!tentativa||tentativa.concurso!=="PCMG"||!/^pcmg2025-\\d+$/.test(tentativa.questaoId||"")||tentativa.correta===undefined)return false;
+  if(!tentativa||typeof tentativa.questaoId!=="string"||!tentativa.questaoId||tentativa.correta===undefined||tentativa.anulada===true)return false;
   const cronograma=repo.ativo();
   if(!cronograma||!/^\\d{4}-\\d{2}-\\d{2}$/.test(cronograma.dataProva||""))return false;
-  const numero=Number(tentativa.questaoId.split("-").pop());
-  if(!Number.isInteger(numero)||numero<1||numero>70)return false;
   const limite=addDays(fromYmd(cronograma.dataProva),-1);
   const base=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate());
   if(limite<addDays(base,1))return false;
-  const historico=repo.tentativas().filter(t=>t.concurso==="PCMG"&&t.questaoId===tentativa.questaoId&&t.correta!==undefined)
+  const historico=repo.tentativas().filter(t=>t.questaoId===tentativa.questaoId&&t.correta!==undefined&&t.anulada!==true)
     .sort((a,b)=>String(a.data).localeCompare(String(b.data)));
   let acertosSeguidos=0;
   for(let i=historico.length-1;i>=0&&historico[i].correta===true;i--)acertosSeguidos++;
@@ -241,8 +239,10 @@ function agendarRevisaoQuestao(repo,tentativa,hoje){
   }
   if(data){
     cronograma.itens.push({
-      id:novoId("qrv"),data:ymd(data),questaoId:tentativa.questaoId,numero,
-      disciplina:tentativa.disciplina||"PCMG",tema:tentativa.tema||"Questão oficial FGV",
+      id:novoId("qrv"),data:ymd(data),questaoId:tentativa.questaoId,
+      exerciseId:tentativa.exerciseId||null,subjectIndex:Number.isInteger(tentativa.subjectIndex)?tentativa.subjectIndex:null,
+      concurso:tentativa.concurso||"Outros",source:tentativa.source||"Questões do aplicativo",
+      disciplina:tentativa.disciplina||"Outros",tema:tentativa.tema||"Questão do aplicativo",
       tipo:"revisao-questao",status:"pendente",origem:"repeticao-espacada",
       intervalo,acertosSeguidos,criadoEm:new Date().toISOString()
     });
@@ -254,7 +254,7 @@ function agendarRevisaoQuestao(repo,tentativa,hoje){
 function refazerCronograma(repo,parametros,catalogo,pesos,hoje){
   const anterior=repo.ativo();
   const concluidas=new Set(repo.aulas().filter(a=>a.concluida).map(a=>a.aulaId));
-  const herdados=anterior?anterior.itens.filter(i=>i.tipo==="revisao"&&i.status!=="feito"):[];
+  const herdados=anterior?anterior.itens.filter(i=>(i.tipo==="revisao"||i.tipo==="revisao-questao")&&i.status!=="feito"):[];
   const resultado=criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados);
   if(resultado.erro)return resultado;
   const todos=repo.cronogramas();
