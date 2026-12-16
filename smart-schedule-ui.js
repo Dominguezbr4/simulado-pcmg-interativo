@@ -41,6 +41,18 @@ function smartTagAula(numero){
   return chave&&smartAula(chave)?chave:null;
 }
 
+function smartCalcularStatusMateria(evento){
+  try{
+    if(!Number.isInteger(evento.subjectIndex)||evento.subjectIndex<0)return "atencao";
+    const respostas=typeof loadStudyHistory==="function"?loadStudyHistory().answers:[];
+    const eventos=respostas.filter(e=>e.subjectIndex===evento.subjectIndex&&e.answered&&!e.neutral);
+    if(!eventos.some(e=>e.id===evento.id))eventos.push(evento);
+    const acertos=eventos.filter(e=>e.correct).length;
+    const ultimaEm=eventos.reduce((max,e)=>Math.max(max,Number(e.answeredAt)||0),0);
+    return PCMGStatus.classificar({avaliadas:eventos.length,acertos,ultimaEm},Date.now()).nivel;
+  }catch(e){return "atencao"}
+}
+
 function smartResolveAttempt(evento,entrada){
   const id=String(evento.exerciseId||"");let questaoId=id,numero=null,achado;
   if((achado=id.match(/^pcmg-(\d+)$/))){numero=Number(achado[1])+1;questaoId=`pcmg2025-${numero}`}
@@ -59,7 +71,7 @@ function smartResolveAttempt(evento,entrada){
   }
   if(concurso==="Questões geradas")questaoId=`app:${Number.isInteger(evento.subjectIndex)?evento.subjectIndex:-1}:${encodeURIComponent(`${id}|${String(evento.topic||"")}`)}`;
   return {
-    questaoId,exerciseId:id,subjectIndex:evento.subjectIndex,source:evento.source||"Questões do aplicativo",
+    questaoId,exerciseId:id,subjectIndex:evento.subjectIndex,source:evento.source||"Questões do aplicativo",statusMateria:smartCalcularStatusMateria(evento),
     aulaId,concurso,disciplina:evento.subjectName,
     tema:aula?aula.title:evento.topic,
     respostaDada:entrada&&typeof entrada.chosen==="string"?entrada.chosen:null,
@@ -189,8 +201,14 @@ function submitSmartSchedule(evento){
 
 function smartItemHtml(item,hojeTexto){
   const estado=item.status==="feito"?"Feito":item.status==="atrasado"?"Atrasado":item.data===hojeTexto?"Hoje":"Pendente";
+  if(item.tipo==="revisao-assunto"){
+    const indice=item.subjectIndex,acao=Number.isInteger(indice)&&indice>=0&&indice<S.length
+      ?'<button type="button" class="p" onclick="materiaRevisarErros('+indice+')">Revisar erros da matéria</button>'
+      :'<button type="button" class="p" onclick="openStudyHistory()">Abrir desempenho</button>';
+    return '<li class="box smart-item smart-'+item.status+'"><div class="row"><span class="tag">Reforço de assunto · prioridade crítica</span><span class="tag smart-estado">'+estado+'</span><span class="sp"></span><span class="mut">'+escapeAcademyHtml(smartDate(item.data))+'</span></div><p><b>'+escapeAcademyHtml(item.disciplina)+' · '+escapeAcademyHtml(item.tema)+'</b><br><span class="mut">'+(item.questoesDistintas||3)+' questões diferentes erradas em até 7 dias</span></p><div class="row">'+acao+'<button type="button" onclick="smartToggleItem(\\''+item.id+'\\',true)">Marcar reforço como feito</button></div></li>';
+  }
   if(item.tipo==="revisao-questao"){
-    const rotulo=`Revisão de questão · ${item.intervalo} dias`;
+    const rotulo=`${item.statusMateria==="critico"?"Prioridade crítica · ":""}Revisão de questão · ${item.intervalo} dia(s)`;
     const nome=item.numero?`Questão ${item.numero}`:"Questão do banco";
     const podeAbrir=/^pcmg2025-\d+$/.test(item.questaoId||"")||/^pcrj-/.test(item.questaoId||"");
     const acoes=[item.status==="feito"?`<button type="button" onclick="smartToggleItem('${item.id}',false)">Reabrir revisão</button>`:`<button type="button" class="p" onclick="smartRedoScheduledQuestion('${item.questaoId}')">${podeAbrir?"Refazer questão":"Ver registro no histórico"}</button>`];
