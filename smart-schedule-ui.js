@@ -50,15 +50,17 @@ function smartResolveAttempt(evento,entrada){
   if(codigo&&evento.subjectIndex>=0&&smartAula(`${evento.subjectIndex}:${codigo[1]}`))aulaId=`${evento.subjectIndex}:${codigo[1]}`;
   if(!aulaId&&numero)aulaId=smartTagAula(numero);
   const aula=aulaId?smartAula(aulaId):null;
-  let concurso="PCMG";
+  let concurso="Questões geradas";
+  if(/^pcmg2025-\d+$/.test(questaoId))concurso="PCMG/FGV";
   if(/^other-/.test(id)){
     concurso="Outros concursos";
     const rj=id.match(/^other-2-(\d+)$/);
     if(rj){concurso="PC-RJ";questaoId=`pcrj-2022-t1-q${String(rj[1]).padStart(3,"0")}`}
   }
+  if(concurso==="Questões geradas")questaoId=`app:${Number.isInteger(evento.subjectIndex)?evento.subjectIndex:-1}:${id}`;
   return {
-    questaoId,aulaId,concurso,
-    disciplina:evento.subjectName,
+    questaoId,exerciseId:id,subjectIndex:evento.subjectIndex,source:evento.source||"Questões do aplicativo",
+    aulaId,concurso,disciplina:evento.subjectName,
     tema:aula?aula.title:evento.topic,
     respostaDada:entrada&&typeof entrada.chosen==="string"?entrada.chosen:null,
     correta:evento.correct===true,
@@ -184,9 +186,10 @@ function submitSmartSchedule(evento){
 function smartItemHtml(item,hojeTexto){
   const estado=item.status==="feito"?"Feito":item.status==="atrasado"?"Atrasado":item.data===hojeTexto?"Hoje":"Pendente";
   if(item.tipo==="revisao-questao"){
-    const rotulo=`Revisão de questão FGV · intervalo de ${item.intervalo} dias`;
+    const rotulo=`Revisão de questão · ${item.intervalo} dias`;
+    const nome=item.numero?`Questão ${item.numero}`:"Questão do banco";
     const acoes=[item.status==="feito"?`<button type="button" onclick="smartToggleItem('${item.id}',false)">Reabrir revisão</button>`:`<button type="button" class="p" onclick="smartRedoScheduledQuestion('${item.questaoId}')">Refazer questão</button>`];
-    return `<li class="box smart-item smart-${item.status}"><div class="row"><span class="tag">${rotulo}</span><span class="tag smart-estado">${estado}</span><span class="sp"></span><span class="mut">${escapeAcademyHtml(smartDate(item.data))}</span></div><p><b>Questão ${item.numero} · ${escapeAcademyHtml(item.disciplina||"PCMG")}</b><br><span class="mut">${escapeAcademyHtml(item.tema||"Questão oficial FGV")} · ${item.acertosSeguidos||0} acerto(s) consecutivo(s)</span></p><div class="row">${acoes.join("")}</div></li>`;
+    return `<li class="box smart-item smart-${item.status}"><div class="row"><span class="tag">${rotulo}</span><span class="tag smart-estado">${estado}</span><span class="sp"></span><span class="mut">${escapeAcademyHtml(smartDate(item.data))}</span></div><p><b>${nome} · ${escapeAcademyHtml(item.disciplina||"Outros")}</b><br><span class="mut">${escapeAcademyHtml(item.tema||item.source||"Questão do aplicativo")} · ${escapeAcademyHtml(item.concurso||"Outros")} · ${item.acertosSeguidos||0} acerto(s) consecutivo(s)</span></p><div class="row">${acoes.join("")}</div></li>`;
   }
   const aula=smartAula(item.aulaId);
   if(!aula)return "";
@@ -291,11 +294,17 @@ function smartAbrirAulaHtml(tentativa,aula){
 }
 
 function smartRedoScheduledQuestion(questaoId){
-  const m=String(questaoId||"").match(/^pcmg2025-(\\d+)$/),numero=m?Number(m[1]):0,index=numero-1;
-  if(index<0||index>=70||AN.includes(index))return;
-  clearInterval(tick);
-  st={a:Array(70).fill(-1),m:[],c:index,end:0,done:false,ids:[index],nt:true,historyId:newStudySessionId(),title:`Revisão espaçada FGV — questão ${numero}`};
-  save();exam();
+  const id=String(questaoId||"");
+  const m=id.match(/^pcmg2025-(\d+)$/),numero=m?Number(m[1]):0,index=numero-1;
+  if(m){
+    if(index<0||index>=70||AN.includes(index))return;
+    clearInterval(tick);
+    st={a:Array(70).fill(-1),m:[],c:index,end:0,done:false,ids:[index],nt:true,historyId:newStudySessionId(),title:`Revisão espaçada FGV — questão ${numero}`};
+    save();exam();return;
+  }
+  if(/^pcrj-/.test(id)&&typeof rjAbrir==="function"){rjAbrir(id);return}
+  // Para exercícios de outros módulos, abre o histórico preservado do perfil.
+  openStudyHistory();
 }
 
 function smartRedoWrong(){
