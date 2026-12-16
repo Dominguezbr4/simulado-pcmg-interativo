@@ -2147,5 +2147,1523 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "Se faltar o registro de uma transferência, o juiz avalia se a integridade do vestígio foi comprometida e quanto isso pesa no caso.",
   "dicaProva": "Respostas absolutas («sempre autêntico», «nulidade automática») costumam ser as erradas aqui."
+},
+
+"autoral:11:8.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma equipe entrevista vítimas, consulta ",
+  "gabarito": "A",
+  "ideiaCentral": "A Criminologia é ciência empírica e interdisciplinar: observa o fenômeno criminal na realidade.",
+  "aprofundada": "Entrevistar vítimas, consultar registros e comparar contextos sociais é pesquisa de campo e análise de dados, com contribuição de áreas diferentes. Esse é o método criminológico. Deduzir a pena do tipo penal ou interpretar normas literalmente é tarefa da dogmática jurídica, e entrevistas não substituem o processo criminal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Criminologia e dogmática penal",
+    "colunas": [
+      "Criminologia",
+      "Dogmática penal"
+    ],
+    "itens": [
+      {
+        "titulo": "Método",
+        "valores": [
+          "Empírico e interdisciplinar",
+          "Interpretação de normas"
+        ]
+      },
+      {
+        "titulo": "Pergunta",
+        "valores": [
+          "Como e por que o fenômeno ocorre?",
+          "O que a lei prevê e que pena cabe?"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Estudar a subnotificação",
+          "Aplicar o tipo penal ao caso"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a equipe investiga empiricamente o fenômeno criminal usando dados e contextos de diferentes áreas.",
+  "alternativas": {
+    "A": "Correta. Investigação empírica e interdisciplinar do fenômeno criminal.",
+    "B": "Errada. Deduzir a pena do tipo penal é dogmática jurídica.",
+    "C": "Errada. Limitar-se à interpretação literal de normas é a dogmática, não a criminologia.",
+    "D": "Errada. Entrevistas não substituem o processo criminal.",
+    "E": "Errada. Relato não equivale a condenação, e nada disso é presumido."
+  },
+  "exemplo": "Comparar dados de saúde, registros policiais e entrevistas para estimar crimes não notificados é trabalho criminológico.",
+  "dicaProva": "Criminologia = ciência empírica. Se a alternativa fala em interpretar norma ou fixar pena, é dogmática."
+},
+
+"autoral:11:8.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao estudar um delito, uma pesquisa crimi",
+  "gabarito": "A",
+  "ideiaCentral": "O objeto tradicional da Criminologia é o crime, o autor, a vítima e o controle social.",
+  "aprofundada": "Ao considerar a infração, a pessoa autora, a vítima e as formas de controle social, a pesquisa trabalha o objeto criminológico tradicional. O estudo é descritivo e explicativo e não substitui a análise jurídica da responsabilidade individual.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Os quatro elementos do objeto",
+    "itens": [
+      {
+        "rotulo": "1",
+        "texto": "Crime (a infração)"
+      },
+      {
+        "rotulo": "2",
+        "texto": "Autor (a pessoa autora)"
+      },
+      {
+        "rotulo": "3",
+        "texto": "Vítima"
+      },
+      {
+        "rotulo": "4",
+        "texto": "Controle social (reação e instituições)"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque crime, autor, vítima e controle social compõem o objeto tradicional da Criminologia.",
+  "alternativas": {
+    "A": "Correta. É o objeto tradicional de estudo da Criminologia.",
+    "B": "Errada. Não é exclusivo da dogmática penal.",
+    "C": "Errada. Não são requisitos legais para condenação.",
+    "D": "Errada. Não são circunstâncias judiciais obrigatórias.",
+    "E": "Errada. A perícia criminal tem outro objeto e outra finalidade."
+  },
+  "exemplo": "Uma pesquisa sobre roubos que analisa o fato, o perfil dos autores, as vítimas e a resposta da polícia cobre os quatro elementos.",
+  "dicaProva": "Decore o quarteto: crime, autor, vítima e controle social."
+},
+
+"autoral:11:8.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pesquisa criminológica identifica fa",
+  "gabarito": "A",
+  "ideiaCentral": "A Criminologia explica padrões e subsidia a prevenção, sem decidir a culpa de ninguém.",
+  "aprofundada": "Uma pesquisa que identifica fatores associados à repetição de violência e propõe intervenções contribui para compreender o fenômeno e para formular políticas de prevenção. Associação coletiva não prova autoria nem determina o destino de uma pessoa, e a responsabilidade individual depende do processo e da lei.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Da pesquisa à política",
+    "itens": [
+      "Identificar fatores associados ao fenômeno",
+      "Compreender os padrões",
+      "Subsidiar políticas de prevenção",
+      "Responsabilidade individual: só pelo processo e pela lei"
+    ]
+  },
+  "porQueGabarito": "Porque a função do trabalho é explicar o fenômeno e subsidiar prevenção, sem determinar culpa individual.",
+  "alternativas": {
+    "A": "Correta. Compreensão e prevenção, sem determinar culpa individual.",
+    "B": "Errada. Exposição a fatores comuns não torna ninguém culpado.",
+    "C": "Errada. Fixar pena sem processo não é função criminológica.",
+    "D": "Errada. A criminologia não substitui a prova exigida para condenação.",
+    "E": "Errada. Classificar grupos como criminosos por natureza é determinismo, refutado pela pesquisa séria."
+  },
+  "exemplo": "Um estudo mostra que falta de iluminação se associa a mais furtos em uma rua e leva a nova política de iluminação.",
+  "dicaProva": "Se a alternativa liga fator coletivo a culpa individual, ela está errada."
+},
+
+"autoral:11:8.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma corrente criminológica iluminista en",
+  "gabarito": "A",
+  "ideiaCentral": "A Escola Clássica, iluminista, defende legalidade, livre-arbítrio e proporcionalidade da pena.",
+  "aprofundada": "A descrição corresponde à Escola Clássica, associada ao pensamento iluminista e a autores como Beccaria. Ela vê o crime como escolha livre, defende que a pena seja proporcional e limita o poder punitivo. Não se confunde com o positivismo, que busca causas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Clássica e positivista",
+    "colunas": [
+      "Escola Clássica",
+      "Positivismo"
+    ],
+    "itens": [
+      {
+        "titulo": "Foco",
+        "valores": [
+          "O ato e a escolha",
+          "O autor e suas causas"
+        ]
+      },
+      {
+        "titulo": "Ideia central",
+        "valores": [
+          "Livre-arbítrio, legalidade, proporcionalidade",
+          "Determinismo e causas do comportamento"
+        ]
+      },
+      {
+        "titulo": "Origem",
+        "valores": [
+          "Iluminismo (Beccaria)",
+          "Pretensão científica"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque legalidade, livre-arbítrio e proporcionalidade, com limite ao poder punitivo, caracterizam a Escola Clássica.",
+  "alternativas": {
+    "A": "Correta. É a Escola Clássica do Direito Penal.",
+    "B": "Errada. O determinismo biológico é característica do positivismo.",
+    "C": "Errada. O etiquetamento analisa a reação social e não é o que a descrição indica.",
+    "D": "Errada. A Escola de Chicago estuda a ecologia urbana.",
+    "E": "Errada. A criminologia crítica contemporânea examina poder e seletividade."
+  },
+  "exemplo": "Beccaria defendeu que a pena deve ser proporcional ao crime e prevista em lei, contra punições arbitrárias.",
+  "dicaProva": "Iluminismo, legalidade, livre-arbítrio e proporcionalidade: Escola Clássica."
+},
+
+"autoral:11:8.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma abordagem histórica procura identifi",
+  "gabarito": "A",
+  "ideiaCentral": "O positivismo criminológico busca causas do comportamento criminal e põe o foco no autor.",
+  "aprofundada": "A abordagem que procura fatores explicativos do crime por observação e com pretensão científica, deslocando o foco do ato para o autor, é o positivismo criminológico. Ele desenvolveu um paradigma etiológico. Suas formulações históricas devem ser contextualizadas, e não usadas como determinismo individual atual.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Paradigma etiológico",
+    "itens": [
+      "Observar o autor e seu ambiente",
+      "Procurar causas do comportamento criminal",
+      "Foco desloca do ato para o autor",
+      "Leitura hoje: histórica, nunca determinismo individual"
+    ]
+  },
+  "porQueGabarito": "Porque a busca de causas por observação, com foco no autor, caracteriza o positivismo criminológico.",
+  "alternativas": {
+    "A": "Correta. É o positivismo criminológico.",
+    "B": "Errada. O modelo clássico trata do livre-arbítrio e da proporcionalidade.",
+    "C": "Errada. A legalidade penal é um princípio, não uma escola explicativa.",
+    "D": "Errada. A justiça restaurativa é um modelo de resposta ao conflito.",
+    "E": "Errada. O método dogmático trata da interpretação das normas."
+  },
+  "exemplo": "Pesquisadores positivistas tentavam explicar o crime por fatores do autor, como hereditariedade e meio, e não pela escolha racional.",
+  "dicaProva": "Causas e foco no autor: positivismo. Escolha e limite da pena: Escola Clássica."
+},
+
+"autoral:11:8.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Qual alternativa distingue de modo mais ",
+  "gabarito": "A",
+  "ideiaCentral": "O enfoque clássico centra-se no ato e na escolha; o positivista, nas causas do comportamento.",
+  "aprofundada": "A tradição clássica concentra-se no ato, na escolha e nos limites jurídicos da punição. O positivismo busca explicações causais do comportamento. São paradigmas históricos distintos e não servem de regra atual para presumir a periculosidade de pessoas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Clássico × positivista",
+    "colunas": [
+      "Clássico",
+      "Positivista"
+    ],
+    "itens": [
+      {
+        "titulo": "Pergunta",
+        "valores": [
+          "Que ato foi praticado e que limite à pena?",
+          "Por que a pessoa agiu?"
+        ]
+      },
+      {
+        "titulo": "Ênfase",
+        "valores": [
+          "Escolha, legalidade, limites da pena",
+          "Causas e fatores do comportamento"
+        ]
+      },
+      {
+        "titulo": "Uso hoje",
+        "valores": [
+          "Base de garantias penais",
+          "Contexto histórico"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a alternativa A associa corretamente cada escola ao seu foco histórico.",
+  "alternativas": {
+    "A": "Correta. Clássico: escolha, legalidade e limites da pena; positivista: causas e fatores.",
+    "B": "Errada. Inverte as escolas: fatores biológicos são do positivismo.",
+    "C": "Errada. As escolas não são idênticas.",
+    "D": "Errada. O positivismo é empírico, não rejeita a investigação empírica.",
+    "E": "Errada. A Escola Clássica não surgiu para classificar vítimas, e o positivismo não tratou só do processo penal."
+  },
+  "exemplo": "Para o clássico: «o que fez e qual pena proporcional?». Para o positivista: «que fatores levaram a isso?».",
+  "dicaProva": "Alternativas que invertem as escolas (biológico para o clássico) são armadilha comum."
+},
+
+"autoral:11:8.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pesquisa combina dados sobre desenvo",
+  "gabarito": "A",
+  "ideiaCentral": "Modelos biológicos, psicológicos e sociológicos explicam em níveis diferentes e se complementam.",
+  "aprofundada": "Uma pesquisa que combina desenvolvimento individual, processos psicológicos e contexto comunitário reconhece que nenhum nível sozinho explica o crime. Cada hipótese exige evidência adequada, e nenhuma associação isolada determina comportamento ou responsabilidade individual.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Níveis explicativos",
+    "itens": [
+      "Individual: desenvolvimento e biologia",
+      "Psicológico: processos mentais",
+      "Comunitário e social: contexto",
+      "Integração sem causa única"
+    ]
+  },
+  "porQueGabarito": "Porque a pesquisa combina níveis distintos sem reduzir o fenômeno a uma causa única.",
+  "alternativas": {
+    "A": "Correta. Níveis distintos contribuem sem causa única.",
+    "B": "Errada. Não só fatores biológicos são objeto de pesquisa.",
+    "C": "Errada. Fatores sociais não provam culpa individual.",
+    "D": "Errada. Nenhuma característica psicológica determina inevitavelmente o crime.",
+    "E": "Errada. A criminologia científica é interdisciplinar."
+  },
+  "exemplo": "Estudar juntas a impulsividade, a escola e o bairro de jovens sem concluir que um fator isolado explica tudo.",
+  "dicaProva": "Palavras como «apenas», «inevitavelmente» e «exclui» indicam alternativa errada."
+},
+
+"autoral:11:8.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um estudo encontra associação entre deso",
+  "gabarito": "A",
+  "ideiaCentral": "Correlação não é causalidade e não permite concluir sobre cada pessoa.",
+  "aprofundada": "A associação entre desorganização social e mais registros criminais merece investigação, mas não prova causalidade nem que cada morador praticará crime. A pesquisa deve considerar método, variáveis, qualidade dos dados e explicações alternativas, inclusive o efeito do policiamento sobre os registros.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "O que a associação permite",
+    "colunas": [
+      "Permite",
+      "Não permite"
+    ],
+    "itens": [
+      {
+        "titulo": "Hipótese",
+        "valores": [
+          "Investigar a relação",
+          "Concluir causa sem teste"
+        ]
+      },
+      {
+        "titulo": "Indivíduo",
+        "valores": [
+          "Nada sobre uma pessoa",
+          "Presumir periculosidade"
+        ]
+      },
+      {
+        "titulo": "Dados",
+        "valores": [
+          "Checar método e alternativas",
+          "Dispensar análise"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque associação estatística não demonstra causalidade nem autoriza inferir conduta individual.",
+  "alternativas": {
+    "A": "Correta. A associação merece investigação, mas não prova causalidade nem conduta individual.",
+    "B": "Errada. Nenhum morador é potencial autor só por morar ali.",
+    "C": "Errada. Correlação não é prova de autoria.",
+    "D": "Errada. O contexto não elimina a análise de dados.",
+    "E": "Errada. Não se presume periculosidade individual."
+  },
+  "exemplo": "Sorvete e afogamentos sobem no verão: há associação, mas um não causa o outro.",
+  "dicaProva": "Se a alternativa transforma estatística de grupo em conclusão sobre pessoa, descarte."
+},
+
+"autoral:11:8.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma teoria explica parte do comportament",
+  "gabarito": "A",
+  "ideiaCentral": "A associação diferencial, de Sutherland, explica o crime como comportamento aprendido em interações.",
+  "aprofundada": "Edwin Sutherland propôs que se aprendem, em interações sociais, técnicas e definições favoráveis ou contrárias à violação da lei. É um modelo sociológico explicativo, e não uma presunção de autoria ou culpa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Associação diferencial",
+    "itens": [
+      "Convivência em grupos",
+      "Aprendizado de técnicas",
+      "Aprendizado de definições favoráveis ou contrárias à lei",
+      "Predominância favorável aumenta a chance do comportamento"
+    ]
+  },
+  "porQueGabarito": "Porque aprendizagem de técnicas e definições em interações sociais descreve a associação diferencial, de Sutherland.",
+  "alternativas": {
+    "A": "Correta. Associação diferencial, ligada a Edwin Sutherland.",
+    "B": "Errada. A Escola Clássica trata do livre-arbítrio e da proporcionalidade.",
+    "C": "Errada. Não é teoria biológica de uma característica física única.",
+    "D": "Errada. A neutralização não é sinônimo de perícia penal.",
+    "E": "Errada. O art. 26 do Código Penal trata de inimputabilidade."
+  },
+  "exemplo": "Um adolescente aprende com colegas como furtar e que furtar «não é grave»: aprendizagem em interação.",
+  "dicaProva": "Aprendizagem em grupo e definições favoráveis ao crime: Sutherland."
+},
+
+"autoral:11:8.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma transformação social rápida enfraque",
+  "gabarito": "A",
+  "ideiaCentral": "Anomia, em Durkheim, é a fragilidade ou a falta de regulação normativa, em geral em tempos de mudança.",
+  "aprofundada": "Uma transformação social rápida que enfraquece as referências normativas aproxima-se da anomia. O conceito é explicativo e não significa ausência absoluta de regras em cada caso individual.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Anomia",
+    "itens": [
+      "Mudança social rápida",
+      "Normas perdem força de regulação",
+      "Expectativas e desejos ficam sem referência",
+      "Situação descrita como anomia"
+    ]
+  },
+  "porQueGabarito": "Porque o enfraquecimento das regras que regulavam expectativas e desejos coletivos é o que Durkheim chama de anomia.",
+  "alternativas": {
+    "A": "Correta. Anomia: insuficiência ou desregulação das normas sociais.",
+    "B": "Errada. Etiquetamento é a reação institucional ao desvio.",
+    "C": "Errada. Associação diferencial trata de aprendizagem em grupos.",
+    "D": "Errada. Livre-arbítrio clássico não explica toda infração.",
+    "E": "Errada. Vitimização secundária decorre do atendimento institucional à vítima."
+  },
+  "exemplo": "Após uma crise econômica brusca, as pessoas perdem referências do que é aceitável e as regras deixam de orientar a conduta.",
+  "dicaProva": "Anomia = desregulação normativa (Durkheim). Etiquetamento = reação social."
+},
+
+"autoral:11:8.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No esquema de Robert Merton, uma pessoa ",
+  "gabarito": "A",
+  "ideiaCentral": "Na tipologia de Merton, inovação é aceitar as metas culturais e usar meios ilegítimos.",
+  "aprofundada": "Merton combina aceitação ou rejeição das metas culturais e dos meios institucionalizados. A inovação mantém as metas de sucesso e substitui os meios legítimos por outros. Conformidade aceita metas e meios; ritualismo reduz as metas; retraimento rejeita ambos; rebelião busca substituí-los.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Adaptações de Merton",
+    "colunas": [
+      "Metas",
+      "Meios"
+    ],
+    "itens": [
+      {
+        "titulo": "Conformidade",
+        "valores": [
+          "Aceita",
+          "Aceita"
+        ]
+      },
+      {
+        "titulo": "Inovação",
+        "valores": [
+          "Aceita",
+          "Rejeita (usa ilegítimos)"
+        ]
+      },
+      {
+        "titulo": "Ritualismo",
+        "valores": [
+          "Reduz",
+          "Aceita"
+        ]
+      },
+      {
+        "titulo": "Retraimento",
+        "valores": [
+          "Rejeita",
+          "Rejeita"
+        ]
+      },
+      {
+        "titulo": "Rebelião",
+        "valores": [
+          "Substitui",
+          "Substitui"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a pessoa mantém a meta de sucesso, mas usa meios ilegítimos: é a inovação.",
+  "alternativas": {
+    "A": "Correta. Inovação: aceita metas e recorre a meios ilegítimos.",
+    "B": "Errada. Conformidade aceita metas e meios.",
+    "C": "Errada. Ritualismo reduz as metas e mantém os meios.",
+    "D": "Errada. Retraimento rejeita metas e meios.",
+    "E": "Errada. Rebelião busca substituir metas e meios."
+  },
+  "exemplo": "Quem quer enriquecer, mas sem acesso a meios legítimos, recorre ao tráfico ou à fraude.",
+  "dicaProva": "Meta aceita + meio ilegítimo = inovação."
+},
+
+"autoral:11:8.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma leitura funcionalista sustenta que a",
+  "gabarito": "A",
+  "ideiaCentral": "A análise funcionalista pode apontar funções sociais do desvio sem aprová-lo.",
+  "aprofundada": "A reação coletiva a uma transgressão pode reafirmar limites normativos compartilhados. Descrever uma função social não equivale a aprovar a infração nem a justificar punição automática.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Função social do desvio",
+    "itens": [
+      "Ocorre uma transgressão",
+      "A sociedade reage",
+      "A reação reafirma as normas e os limites",
+      "Descrição analítica, não aprovação do crime"
+    ]
+  },
+  "porQueGabarito": "Porque a análise descreve funções do desvio, mas não torna a conduta desejável ou legítima.",
+  "alternativas": {
+    "A": "Correta. O desvio pode ter funções sociais em certas análises, sem tornar a conduta desejável.",
+    "B": "Errada. A teoria não propõe incentivar delitos.",
+    "C": "Errada. As normas continuam relevantes após a infração.",
+    "D": "Errada. A função social não prova a culpabilidade de ninguém.",
+    "E": "Errada. A criminalidade não é causada exclusivamente por fatores biológicos."
+  },
+  "exemplo": "Um escândalo gera debates e reformas que fortalecem as normas violadas, mas isso não justifica o ato.",
+  "dicaProva": "Descrever função não é aprovar o crime: fuja de alternativas que incentivam o delito."
+},
+
+"autoral:11:8.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma teoria explica que certos grupos juv",
+  "gabarito": "A",
+  "ideiaCentral": "As teorias das subculturas criminais associam o crime a grupos com valores e status próprios, em conflito com os convencionais.",
+  "aprofundada": "A explicação de que grupos juvenis criam valores e critérios de status próprios, conflitantes com os convencionais, está ligada à teoria das subculturas criminais, na formulação de Albert K. Cohen. É uma explicação sociológica, e não uma afirmação de que todo jovem de uma classe praticará delitos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Subcultura delinquente",
+    "itens": [
+      "Grupo com dificuldade de obter status pelos critérios convencionais",
+      "Cria valores e critérios próprios",
+      "Valores entram em conflito com os convencionais",
+      "Subcultura delinquente (Cohen)"
+    ]
+  },
+  "porQueGabarito": "Porque a criação de valores e status próprios que conflitam com os convencionais é a ideia central da teoria de Cohen.",
+  "alternativas": {
+    "A": "Correta. Teoria das subculturas criminais, de Albert K. Cohen.",
+    "B": "Errada. A teoria clássica da legalidade não trata disso.",
+    "C": "Errada. O etiquetamento não nega a existência de grupos sociais.",
+    "D": "Errada. Não é teoria biológica de um traço físico.",
+    "E": "Errada. A vitimologia estuda a vítima, não só a reparação civil."
+  },
+  "exemplo": "Jovens excluídos da escola formam um grupo que valoriza ousadia e rebeldia como forma de prestígio.",
+  "dicaProva": "Valores próprios e status de grupo contra o convencional: subcultura (Cohen)."
+},
+
+"autoral:11:8.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na teoria de Cohen, a experiência de dif",
+  "gabarito": "A",
+  "ideiaCentral": "A frustração de status ajuda a explicar a formação de subculturas com critérios alternativos de aprovação.",
+  "aprofundada": "Na teoria de Cohen, a dificuldade de obter reconhecimento pelos critérios convencionais pode contribuir para a formação de uma subcultura que oferece critérios alternativos de status entre pares. Trata-se de hipótese social, não de diagnóstico nem de destino individual.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Frustração de status",
+    "itens": [
+      "Dificuldade de reconhecimento pelos critérios convencionais",
+      "Frustração",
+      "Busca de aprovação entre pares",
+      "Subcultura com critérios alternativos de status"
+    ]
+  },
+  "porQueGabarito": "Porque a frustração pode levar à formação de uma subcultura com critérios alternativos de status.",
+  "alternativas": {
+    "A": "Correta. Subcultura que oferece critérios alternativos de status e aprovação entre pares.",
+    "B": "Errada. Não é prova de responsabilidade penal individual.",
+    "C": "Errada. Não tem relação com incapacidade civil.",
+    "D": "Errada. Não é causa biológica inevitável.",
+    "E": "Errada. Não é decisão judicial de absolvição."
+  },
+  "exemplo": "Quem nunca recebe reconhecimento na escola passa a buscar prestígio em um grupo que valoriza outras coisas.",
+  "dicaProva": "Hipótese social ≠ destino individual: evite alternativas absolutas."
+},
+
+"autoral:11:8.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Cloward e Ohlin destacam que o acesso de",
+  "gabarito": "A",
+  "ideiaCentral": "A teoria das oportunidades diferenciais, de Cloward e Ohlin, trata do acesso desigual a oportunidades legítimas e ilegítimas.",
+  "aprofundada": "Cloward e Ohlin destacam que o acesso desigual a oportunidades legítimas e ilegítimas influencia as formas de adaptação disponíveis. A teoria não autoriza presumir criminalidade a partir da posição social. As demais alternativas são teorias de outros temas: tempo do crime, lugar do crime, domínio do fato e causalidade.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Oportunidades legítimas e ilegítimas",
+    "colunas": [
+      "Legítimas",
+      "Ilegítimas"
+    ],
+    "itens": [
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Escola, emprego formal",
+          "Redes criminosas organizadas"
+        ]
+      },
+      {
+        "titulo": "Acesso",
+        "valores": [
+          "Desigual",
+          "Desigual"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Define as adaptações possíveis",
+          "Define as adaptações possíveis"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o acesso desigual a oportunidades legítimas e ilegítimas é o núcleo da teoria das oportunidades diferenciais.",
+  "alternativas": {
+    "A": "Correta. É a teoria das oportunidades diferenciais.",
+    "B": "Errada. A teoria da atividade é do direito penal e trata do tempo do crime.",
+    "C": "Errada. A teoria da ubiquidade trata do lugar do crime.",
+    "D": "Errada. O domínio do fato trata de autoria.",
+    "E": "Errada. A equivalência dos antecedentes trata de causalidade."
+  },
+  "exemplo": "Em um bairro com poucas oportunidades legítimas e redes ilícitas presentes, as alternativas disponíveis são diferentes das de outro bairro.",
+  "dicaProva": "Duplas de autores ajudam: Cloward e Ohlin = oportunidades diferenciais."
+},
+
+"autoral:11:8.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O labeling approach desloca o foco da ex",
+  "gabarito": "A",
+  "ideiaCentral": "O labeling approach desloca o foco do crime como atributo do indivíduo para a reação social e a rotulação.",
+  "aprofundada": "O enfoque do etiquetamento analisa como a reação social e institucional participa da definição do desvio e da construção de identidades desviantes. Isso não significa negar fatos nem concluir que a rotulação seja a única causa de toda conduta.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Etiquetamento",
+    "itens": [
+      "Conduta é definida socialmente como desviante",
+      "Instituições selecionam pessoas",
+      "A pessoa recebe um rótulo",
+      "O rótulo influencia a identidade e a trajetória"
+    ]
+  },
+  "porQueGabarito": "Porque o labeling approach examina os processos de definição, seleção e rotulação de condutas e pessoas.",
+  "alternativas": {
+    "A": "Correta. Processos de definição, seleção e rotulação social.",
+    "B": "Errada. Não propõe aplicar penas segundo a personalidade biológica.",
+    "C": "Errada. Não afirma que normas penais não influenciam comportamentos.",
+    "D": "Errada. Não identifica exclusivamente causas genéticas.",
+    "E": "Errada. Não mede a capacidade civil do investigado."
+  },
+  "exemplo": "Duas pessoas cometem o mesmo ato; só uma é rotulada de «criminosa» pelo sistema.",
+  "dicaProva": "Etiquetamento = reação social, seleção e rótulo."
+},
+
+"autoral:11:8.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa pratica uma infração inicial;",
+  "gabarito": "A",
+  "ideiaCentral": "Desvio secundário é a reorganização da identidade e da conduta em torno do rótulo recebido.",
+  "aprofundada": "Depois de uma infração inicial (desvio primário), o rótulo estigmatizante pode levar a pessoa a reorganizar sua identidade e conduta em torno dele, o que se chama desvio secundário. Isso não é automático nem inevitável para toda pessoa rotulada.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Do primário ao secundário",
+    "itens": [
+      "Infração inicial: desvio primário",
+      "Reação social e rótulo estigmatizante",
+      "Reorganização da identidade em torno do rótulo",
+      "Desvio secundário"
+    ]
+  },
+  "porQueGabarito": "Porque a reorganização da conduta após o rótulo é o conceito de desvio secundário.",
+  "alternativas": {
+    "A": "Correta. Desvio secundário.",
+    "B": "Errada. O primário é a infração inicial, e não a reorganização posterior.",
+    "C": "Errada. Anomia, de Durkheim, é outro conceito.",
+    "D": "Errada. Crime impossível é instituto penal sobre a tentativa.",
+    "E": "Errada. O enunciado fala de reorganização em torno do rótulo, e não de conformidade."
+  },
+  "exemplo": "Um jovem rotulado de «bandido» passa a se ver e a agir como tal.",
+  "dicaProva": "Rótulo que reorganiza identidade e conduta: desvio secundário."
+},
+
+"autoral:11:8.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma análise crítica pergunta quais inter",
+  "gabarito": "A",
+  "ideiaCentral": "A criminologia crítica examina poder, criminalização e seletividade do sistema penal.",
+  "aprofundada": "A análise que pergunta quais interesses e relações de poder influenciam a definição legal dos crimes e a seleção de quem é submetido ao sistema penal é a criminologia crítica. Ela não elimina a necessidade de apurar fatos e aplicar garantias e normas jurídicas no caso concreto.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Visão crítica",
+    "colunas": [
+      "Investiga",
+      "Rejeita"
+    ],
+    "itens": [
+      {
+        "titulo": "Definição de crime",
+        "valores": [
+          "Processos de criminalização",
+          "Crime como categoria neutra e imutável"
+        ]
+      },
+      {
+        "titulo": "Aplicação da lei",
+        "valores": [
+          "Seletividade",
+          "Aplicação igual a todos, sempre"
+        ]
+      },
+      {
+        "titulo": "Prova e garantias",
+        "valores": [
+          "Continuam necessárias",
+          "Substituí-las por diagnóstico"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque investiga processos de criminalização e seletividade, em vez de tratar o crime como categoria neutra.",
+  "alternativas": {
+    "A": "Correta. Investiga criminalização e seletividade.",
+    "B": "Errada. Não afirma que toda pessoa processada é inocente.",
+    "C": "Errada. Não substitui a análise empírica por diagnóstico clínico.",
+    "D": "Errada. Questiona, e não afirma, a aplicação sempre igual da lei penal.",
+    "E": "Errada. Não define criminalidade por características físicas."
+  },
+  "exemplo": "Perguntar por que certos crimes são tipificados e outros não, e por que alguns grupos são mais processados.",
+  "dicaProva": "Poder, interesses e seletividade: criminologia crítica."
+},
+
+"autoral:11:8.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A criação, pelo legislador, de normas qu",
+  "gabarito": "A",
+  "ideiaCentral": "Criminalização primária é a seleção legislativa das condutas que serão crimes.",
+  "aprofundada": "A criação, pelo legislador, de normas que definem condutas como crimes e cominam sanções é a criminalização primária. A criminalização secundária é a aplicação concreta das normas por polícia, Ministério Público e Judiciário.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Primária e secundária",
+    "colunas": [
+      "Primária",
+      "Secundária"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem atua",
+        "valores": [
+          "Legislador",
+          "Polícia, MP, Judiciário"
+        ]
+      },
+      {
+        "titulo": "Ato",
+        "valores": [
+          "Define crimes e penas",
+          "Aplica a casos concretos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque definir condutas como crime e cominar sanções é ato legislativo, isto é, criminalização primária.",
+  "alternativas": {
+    "A": "Correta. Criminalização primária.",
+    "B": "Errada. A secundária é a aplicação concreta das normas.",
+    "C": "Errada. Vitimização terciária refere-se à vítima.",
+    "D": "Errada. Desvio secundário é o conceito do etiquetamento.",
+    "E": "Errada. A execução individual da pena é fase da aplicação."
+  },
+  "exemplo": "O Congresso aprova uma lei que tipifica uma nova conduta: criminalização primária.",
+  "dicaProva": "Legislador = primária; agências do sistema = secundária."
+},
+
+"autoral:11:8.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas pessoas praticam condutas semelhant",
+  "gabarito": "A",
+  "ideiaCentral": "A seletividade é a distribuição desigual da reação penal na aplicação concreta do sistema.",
+  "aprofundada": "Quando duas pessoas praticam condutas semelhantes e apenas uma é identificada e processada, em contexto de desigualdade institucional, a criminologia crítica vê possível seletividade. Essa análise estrutural não substitui a avaliação individual das provas nem presume culpa ou inocência.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Seletividade",
+    "itens": [
+      "Duas condutas semelhantes",
+      "Só uma é detectada e processada",
+      "Fatores institucionais e sociais influenciam a seleção",
+      "Análise estrutural, sem presumir culpa ou inocência"
+    ]
+  },
+  "porQueGabarito": "Porque a diferença no tratamento de condutas parecidas expressa seletividade na aplicação do sistema penal.",
+  "alternativas": {
+    "A": "Correta. Seletividade na aplicação concreta do sistema penal.",
+    "B": "Errada. Ser processado não prova automaticamente o fato.",
+    "C": "Errada. A criminalização primária é legislativa, e o caso trata da aplicação concreta.",
+    "D": "Errada. A criminologia crítica examina justamente a influência institucional.",
+    "E": "Errada. Desigualdade social não é inimputabilidade."
+  },
+  "exemplo": "O mesmo furto é investigado em um bairro e ignorado em outro.",
+  "dicaProva": "Aplicação desigual do sistema: seletividade (secundária)."
+},
+
+"autoral:11:8.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Polícia, acusação, Judiciário e institui",
+  "gabarito": "A",
+  "ideiaCentral": "As agências que aplicam concretamente as normas realizam a criminalização secundária.",
+  "aprofundada": "Polícia, acusação, Judiciário e instituições penitenciárias detectam, selecionam e processam casos concretos. Essa atuação é a criminalização secundária. O modo de funcionamento dessas instituições pode ser analisado em termos de seletividade e reprodução social.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Agências da criminalização secundária",
+    "itens": [
+      {
+        "rotulo": "Polícia",
+        "texto": "Detecta e investiga"
+      },
+      {
+        "rotulo": "Ministério Público",
+        "texto": "Acusa"
+      },
+      {
+        "rotulo": "Judiciário",
+        "texto": "Julga"
+      },
+      {
+        "rotulo": "Sistema penitenciário",
+        "texto": "Executa a pena"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a atuação concreta de polícia, MP, Judiciário e prisões é criminalização secundária.",
+  "alternativas": {
+    "A": "Correta. Criminalização secundária e funcionamento do sistema penal.",
+    "B": "Errada. A criminalização primária é legislativa, não é a atuação concreta dessas instituições.",
+    "C": "Errada. Objeto material do delito é conceito de dogmática.",
+    "D": "Errada. Capacidade civil não é o tema.",
+    "E": "Errada. Crime formal ou material é classificação dogmática."
+  },
+  "exemplo": "Uma prisão em flagrante, a denúncia e a sentença são atos da criminalização secundária.",
+  "dicaProva": "Atores que aplicam a lei ao caso concreto = secundária."
+},
+
+"autoral:11:8.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma análise criminológica investiga como",
+  "gabarito": "A",
+  "ideiaCentral": "O cárcere pode ampliar o estigma e a marginalidade, e a criminologia analisa esses efeitos sociais.",
+  "aprofundada": "A análise criminológica considera como o encarceramento pode ampliar estigma, romper vínculos e dificultar a reinserção. Isso não pressupõe que toda pessoa presa reincidirá. A Lei de Execução Penal, art. 1º, prevê proporcionar condições para a integração social do condenado e do internado.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Efeitos sociais do cárcere",
+    "itens": [
+      "Encarceramento",
+      "Estigma e rompimento de vínculos",
+      "Obstáculos à reinserção",
+      "Possível reprodução da marginalidade"
+    ]
+  },
+  "porQueGabarito": "Porque a criminologia analisa os efeitos sociais do cárcere e sua possível relação com a reprodução da marginalidade.",
+  "alternativas": {
+    "A": "Correta. Considera efeitos sociais do cárcere e a reprodução da marginalidade.",
+    "B": "Errada. A prisão tem efeitos além da contenção física.",
+    "C": "Errada. A marginalidade não prova propensão criminal individual.",
+    "D": "Errada. Estigmatização não é requisito legal da pena.",
+    "E": "Errada. A reincidência não é consequência inevitável de toda prisão."
+  },
+  "exemplo": "Quem sai da prisão perde o emprego e o convívio e enfrenta barreiras para recomeçar.",
+  "dicaProva": "Evite alternativas que tratam efeito social como destino inevitável."
+},
+
+"autoral:11:8.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Lei de Execução Penal estabelece como ",
+  "gabarito": "A",
+  "ideiaCentral": "A execução penal efetiva a sentença e deve proporcionar condições para a integração social.",
+  "aprofundada": "O art. 1º da Lei nº 7.210/1984 (LEP) dispõe que a execução penal tem por objetivo efetivar as disposições da sentença ou decisão criminal e proporcionar condições para a harmônica integração social do condenado e do internado.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Objetivos do art. 1º da LEP",
+    "itens": [
+      {
+        "rotulo": "1",
+        "texto": "Efetivar as disposições da sentença ou decisão criminal"
+      },
+      {
+        "rotulo": "2",
+        "texto": "Proporcionar condições para a integração social do condenado e do internado"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 1º da LEP traz esses dois objetivos para a execução penal.",
+  "alternativas": {
+    "A": "Correta. Efetivar a sentença e proporcionar condições de integração social.",
+    "B": "Errada. Agravar a marginalização não é finalidade da lei.",
+    "C": "Errada. Decisão administrativa não substitui a sentença.",
+    "D": "Errada. A lei não impede vínculos familiares como regra de execução.",
+    "E": "Errada. A lei não presume reincidência."
+  },
+  "exemplo": "A execução da pena inclui trabalho, estudo e assistência, voltados à reintegração.",
+  "dicaProva": "Duas ideias: cumprir a sentença e favorecer a integração social."
+},
+
+"autoral:11:8.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após cumprir pena, uma pessoa enfrenta b",
+  "gabarito": "A",
+  "ideiaCentral": "O estigma posterior ao cárcere dificulta a reinserção, mas não prova reincidência.",
+  "aprofundada": "As barreiras de moradia e trabalho após a pena mostram como a reação social e a exclusão podem dificultar a reinserção. Isso não prova que a pessoa voltará a delinquir, nem elimina a finalidade de integração social prevista no art. 1º da LEP.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Estigma e reinserção",
+    "itens": [
+      "Pena cumprida",
+      "Estigma de ter sido preso",
+      "Barreiras de moradia e trabalho",
+      "Reinserção dificultada, sem presumir reincidência"
+    ]
+  },
+  "porQueGabarito": "Porque o cenário revela como exclusão e reação social dificultam a reinserção, sem provar nova prática delitiva.",
+  "alternativas": {
+    "A": "Correta. Dificulta a reinserção sem provar que a pessoa voltará a delinquir.",
+    "B": "Errada. A reincidência não é inevitável.",
+    "C": "Errada. O estigma não é elemento do tipo penal.",
+    "D": "Errada. A finalidade de integração continua prevista na LEP.",
+    "E": "Errada. Não se presume culpa em novos fatos sem prova."
+  },
+  "exemplo": "Um ex-detento recusado em vagas de emprego por causa dos antecedentes.",
+  "dicaProva": "Efeito social não é prova de reincidência."
+},
+
+"autoral:11:8.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma prática restaurativa relacionada ",
+  "gabarito": "A",
+  "ideiaCentral": "Práticas restaurativas dependem de participação voluntária e informada.",
+  "aprofundada": "Em uma prática restaurativa, a vítima ou o autor que não deseja participar não pode ser forçado. A voluntariedade deve ser respeitada, sem impor participação ou acordo como condição automática de acesso à Justiça. A Resolução CNJ nº 225/2016 disciplina a política de Justiça Restaurativa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Justiça restaurativa e consenso",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Participação",
+        "valores": [
+          "Voluntária e informada",
+          "Imposta"
+        ]
+      },
+      {
+        "titulo": "Recusa",
+        "valores": [
+          "Respeitada",
+          "Presumida como culpa"
+        ]
+      },
+      {
+        "titulo": "Garantias",
+        "valores": [
+          "Mantidas",
+          "Dispensadas"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lógica consensual exige voluntariedade, com respeito aos direitos e garantias.",
+  "alternativas": {
+    "A": "Correta. Respeitar a voluntariedade e não impor participação ou acordo.",
+    "B": "Errada. Obrigar a vítima ao encontro viola a voluntariedade.",
+    "C": "Errada. A prática não substitui automaticamente a investigação.",
+    "D": "Errada. A recusa não comprova culpa ou falta de arrependimento.",
+    "E": "Errada. O consenso não dispensa as garantias processuais."
+  },
+  "exemplo": "A vítima diz que não quer participar do círculo restaurativo: o caso segue pelas vias ordinárias, sem prejuízo.",
+  "dicaProva": "Restaurativa = voluntária. Alternativas com «obrigar» estão erradas."
+},
+
+"autoral:11:8.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma prática restaurativa busca compreend",
+  "gabarito": "A",
+  "ideiaCentral": "Justiça restaurativa não é impunidade: busca responsabilização e reparação dentro da lei.",
+  "aprofundada": "A prática restaurativa procura compreender danos, necessidades e responsabilidades, com participação segura das pessoas. Ela pode promover responsabilização e reparação sem afastar os limites legais e as garantias aplicáveis, conforme a política da Resolução CNJ nº 225/2016.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Responsabilização restaurativa",
+    "itens": [
+      "Compreender o dano",
+      "Ouvir necessidades das pessoas",
+      "Definir responsabilidades e reparação",
+      "Tudo dentro dos limites legais e das garantias"
+    ]
+  },
+  "porQueGabarito": "Porque a prática restaurativa promove responsabilização e reparação sem afastar a lei.",
+  "alternativas": {
+    "A": "Correta. Promove responsabilização e reparação, observando limites legais e garantias.",
+    "B": "Errada. Não impede o reconhecimento de dano ou consequência.",
+    "C": "Errada. Não obriga a vítima a perdoar.",
+    "D": "Errada. Não declara inocência independentemente dos fatos.",
+    "E": "Errada. Não permite sanção sem previsão legal."
+  },
+  "exemplo": "O autor reconhece o dano, ouve a vítima e se compromete com a reparação, sem perder as garantias legais.",
+  "dicaProva": "Restaurativa ≠ impunidade: há responsabilização."
+},
+
+"autoral:11:8.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Qual característica é indispensável para",
+  "gabarito": "A",
+  "ideiaCentral": "Solução consensual legítima exige informação, voluntariedade e respeito às garantias.",
+  "aprofundada": "Para que uma solução consensual em matéria criminal seja legítima, é preciso informação adequada, participação voluntária e respeito ao regime legal. Ela não autoriza coagir a vítima, eliminar garantias nem substituir o processo em situações não previstas.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Requisitos do consenso legítimo",
+    "itens": [
+      {
+        "rotulo": "1",
+        "texto": "Informação adequada"
+      },
+      {
+        "rotulo": "2",
+        "texto": "Participação voluntária"
+      },
+      {
+        "rotulo": "3",
+        "texto": "Respeito às garantias legais"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque informação, voluntariedade e garantias são as condições da legitimidade do consenso.",
+  "alternativas": {
+    "A": "Correta. Informação adequada, voluntariedade e garantias legais.",
+    "B": "Errada. Não se renuncia ao contraditório em toda hipótese.",
+    "C": "Errada. Controle de legalidade, quando exigido, é mantido.",
+    "D": "Errada. A vítima não é obrigada a aceitar reparação proposta.",
+    "E": "Errada. A negociação não substitui universalmente a jurisdição."
+  },
+  "exemplo": "Antes de aceitar um acordo, o investigado é informado de seus direitos e conta com defensor.",
+  "dicaProva": "Consenso legítimo: informado, livre e dentro da lei."
+},
+
+"autoral:11:8.10#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa investigada é exposta publica",
+  "gabarito": "A",
+  "ideiaCentral": "A suspeita não retira a dignidade nem os direitos da pessoa investigada.",
+  "aprofundada": "A dignidade da pessoa humana é fundamento da República (CF, art. 1º, III) e a igualdade é assegurada pelo art. 5º, caput. A investigação não transforma suspeita em culpa nem autoriza tratamento degradante ou exposição pública como se houvesse condenação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Dignidade na investigação",
+    "itens": [
+      "Pessoa é investigada",
+      "Continua titular de dignidade e direitos",
+      "Exposição como culpada é indevida",
+      "Investigação segue por prova e lei"
+    ]
+  },
+  "porQueGabarito": "Porque a condição de investigado não elimina a dignidade e os direitos constitucionais.",
+  "alternativas": {
+    "A": "Correta. A suspeita não retira a dignidade e os direitos assegurados pela Constituição.",
+    "B": "Errada. Investigação formal não torna legítima a exposição como culpada.",
+    "C": "Errada. A dignidade não depende de aprovação social.",
+    "D": "Errada. O reconhecimento não exige impedir a investigação.",
+    "E": "Errada. A presunção de culpa não substitui a prova."
+  },
+  "exemplo": "Divulgar o nome do investigado como «criminoso» antes do julgamento fere sua dignidade.",
+  "dicaProva": "Suspeito continua sendo sujeito de direitos."
+},
+
+"autoral:11:8.10#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma unidade policial apura um crime e, a",
+  "gabarito": "A",
+  "ideiaCentral": "Respeitar a vítima e investigar com base em prova e lei são compatíveis.",
+  "aprofundada": "Fornecer informação compreensível, proteção contra exposição indevida e tratamento respeitoso à vítima não impede a apuração regular. Os direitos do investigado também permanecem protegidos. A dignidade e a igualdade constitucionais não dependem da posição processual da pessoa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Vítima e investigado",
+    "colunas": [
+      "Vítima",
+      "Investigado"
+    ],
+    "itens": [
+      {
+        "titulo": "Tratamento",
+        "valores": [
+          "Respeitoso e protegido",
+          "Digno e com garantias"
+        ]
+      },
+      {
+        "titulo": "Apuração",
+        "valores": [
+          "Não deve ser abandonada",
+          "Exige prova e lei"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque reconhecimento da dignidade pode coexistir com investigação e responsabilização baseadas em prova.",
+  "alternativas": {
+    "A": "Correta. Reconhecimento da dignidade coexiste com investigação baseada em prova e lei.",
+    "B": "Errada. Respeitar a vítima não exige abandonar a apuração.",
+    "C": "Errada. A proteção não permite presumir a culpa do investigado.",
+    "D": "Errada. A dignidade se aplica também a quem é investigado.",
+    "E": "Errada. Tratamento respeitoso não substitui o devido processo."
+  },
+  "exemplo": "A delegacia acolhe a vítima com cuidado e, ao mesmo tempo, apura o fato com regularidade.",
+  "dicaProva": "Dignidade e apuração andam juntas; desconfie de alternativas que as opõem."
+},
+
+"autoral:11:8.10#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma política institucional trata determi",
+  "gabarito": "A",
+  "ideiaCentral": "Tratar um grupo como suspeito pela origem social substitui fatos por estigma.",
+  "aprofundada": "A criminologia do reconhecimento examina desumanização, estigma e exclusão. A atuação estatal deve observar igualdade e dignidade (CF, arts. 1º, III, e 5º) e avaliar fatos individualizados, em vez de atribuir culpa por pertencimento social.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Estigma coletivo",
+    "itens": [
+      "Grupo é tratado como suspeito",
+      "Origem social substitui fatos individualizados",
+      "Falta de reconhecimento e tratamento desigual",
+      "Contrário à igualdade e à dignidade"
+    ]
+  },
+  "porQueGabarito": "Porque a prática troca análise de fatos por estigma e pode reproduzir falta de reconhecimento e desigualdade.",
+  "alternativas": {
+    "A": "Correta. Substitui análise de fatos por estigma e reproduz desigualdade.",
+    "B": "Errada. Grupos sociais não determinam o comportamento individual.",
+    "C": "Errada. Pertencer ao grupo não prova que cada integrante praticou delito.",
+    "D": "Errada. A dignidade humana não exige essa prática.",
+    "E": "Errada. Não se dispensam critérios legais de abordagem."
+  },
+  "exemplo": "Abordar pessoas só por serem de determinado bairro, sem nenhum fato concreto.",
+  "dicaProva": "Fato concreto individualizado, sempre: não basta o pertencimento a um grupo."
+},
+
+"autoral:11:8.11#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma comunidade relata episódios de violê",
+  "gabarito": "A",
+  "ideiaCentral": "A ausência de registro não prova a inexistência do fenômeno.",
+  "aprofundada": "Quando a comunidade relata violência que não aparece nos registros oficiais, a falta de registro pode decorrer de subnotificação, classificação inadequada ou barreiras institucionais. Essas hipóteses precisam ser investigadas. Nem a ausência de registro prova inexistência, nem relatos isolados dispensam verificação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Diante da lacuna nos registros",
+    "itens": [
+      "Relatos sem registro oficial",
+      "Hipóteses: subnotificação, classificação, barreiras",
+      "Investigar fontes e limites",
+      "Concluir de forma proporcional aos dados"
+    ]
+  },
+  "porQueGabarito": "Porque a falta de registro não prova ausência do fenômeno e deve levar à investigação de suas causas.",
+  "alternativas": {
+    "A": "Correta. Investigar subnotificação, barreiras de acesso e limites das fontes.",
+    "B": "Errada. A ausência de estatística não prova que a violência não existe.",
+    "C": "Errada. Relato comunitário não é fato comprovado automaticamente.",
+    "D": "Errada. A causa da diferença não está demonstrada sem pesquisa.",
+    "E": "Errada. Registros oficiais não são sempre falsos."
+  },
+  "exemplo": "Pessoas deixam de registrar agressões por medo ou desconfiança: a estatística fica abaixo da realidade.",
+  "dicaProva": "Nem «não existe» nem «está provado»: investigar."
+},
+
+"autoral:11:8.11#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao investigar fontes de violência em uma",
+  "gabarito": "A",
+  "ideiaCentral": "O pesquisador deve analisar contexto e qualidade das evidências, sem atribuir causa única nem determinismo de grupo.",
+  "aprofundada": "Ao investigar fontes de violência, é preciso considerar contexto, relações de poder e experiências, além da qualidade das evidências. As conclusões devem ser proporcionais aos dados e não podem converter pertencimento a um grupo em explicação determinista.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Boa e má pesquisa",
+    "colunas": [
+      "Boa prática",
+      "Evitar"
+    ],
+    "itens": [
+      {
+        "titulo": "Causa",
+        "valores": [
+          "Considerar vários fatores",
+          "Causa única sem suporte"
+        ]
+      },
+      {
+        "titulo": "Fontes",
+        "valores": [
+          "Várias e avaliadas",
+          "Só números policiais"
+        ]
+      },
+      {
+        "titulo": "Grupos",
+        "valores": [
+          "Contextualizar",
+          "Característica fixa do grupo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a análise criminológica exige contexto e evidências, evitando causa única e determinismo.",
+  "alternativas": {
+    "A": "Correta. Analisar contexto, relações de poder, experiências e evidências.",
+    "B": "Errada. Não se presume característica fixa do grupo.",
+    "C": "Errada. Números policiais não retratam todo o fenômeno.",
+    "D": "Errada. Correlação temporal não é prova causal definitiva.",
+    "E": "Errada. Ignorar as pessoas afetadas não evita viés."
+  },
+  "exemplo": "Combinar boletins de ocorrência, dados de saúde e entrevistas para entender a violência em um bairro.",
+  "dicaProva": "Palavras como «apenas», «único» e «definitivo» indicam armadilha."
+},
+
+"autoral:11:8.11#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma instituição revê seus canais de aten",
+  "gabarito": "A",
+  "ideiaCentral": "Rever canais de atendimento reduz barreiras de reconhecimento sem presumir que todo relato está comprovado.",
+  "aprofundada": "Quando uma instituição identifica obstáculos que certos grupos enfrentam para registrar agressões, rever os canais melhora o acesso e a qualidade dos dados. A resposta deve combinar acolhimento, registro adequado, proteção e apuração, distinguindo relato, confirmação e conclusão.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Do relato à conclusão",
+    "itens": [
+      "Barreiras identificadas",
+      "Canais de atendimento revistos",
+      "Registro adequado e proteção",
+      "Apuração: relato, confirmação, conclusão"
+    ]
+  },
+  "porQueGabarito": "Porque a medida busca reduzir barreiras e melhorar dados, mantendo a verificação das ocorrências.",
+  "alternativas": {
+    "A": "Correta. Reduz barreiras de reconhecimento e melhora dados, sem presumir comprovação.",
+    "B": "Errada. Estatística de atendimento não substitui a investigação.",
+    "C": "Errada. A medida não impede a verificação das denúncias.",
+    "D": "Errada. Não se trata de estimar autoria sem evidência.",
+    "E": "Errada. Não elimina a proteção de dados pessoais."
+  },
+  "exemplo": "Uma delegacia cria canal de atendimento acessível para um grupo que não registrava ocorrências.",
+  "dicaProva": "Acolher e registrar não é o mesmo que provar: a apuração continua."
+},
+
+"autoral:11:8.12#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pesquisa examina como discursos de o",
+  "gabarito": "A",
+  "ideiaCentral": "O método genealógico reconstrói historicamente como discursos e instituições punitivas se formaram e se legitimaram.",
+  "aprofundada": "Uma abordagem genealógica vai além da cronologia. Investiga como discursos, práticas e instituições punitivas se formaram e foram legitimados, bem como continuidades e rupturas no exercício do controle.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Genealogia da punição",
+    "itens": [
+      "Discursos sobre ordem e punição",
+      "Instituições e práticas",
+      "Condições e relações de poder",
+      "Legitimação e mudanças ao longo do tempo"
+    ]
+  },
+  "porQueGabarito": "Porque a genealogia reconstrói as condições e relações de poder que constituíram o imaginário punitivo.",
+  "alternativas": {
+    "A": "Correta. Reconstrói historicamente as condições e relações de poder.",
+    "B": "Errada. Não se limita a ordenar datas de leis.",
+    "C": "Errada. Não prova culpa individual pela origem social.",
+    "D": "Errada. Não define pena sem consultar a legislação.",
+    "E": "Errada. Não trata toda prática atual como idêntica às do passado."
+  },
+  "exemplo": "Estudar como a prisão se tornou a pena principal e como essa escolha foi justificada em cada época.",
+  "dicaProva": "Genealogia = história crítica de discursos, instituições e poder."
+},
+
+"autoral:11:8.12#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao analisar a tensão entre regulação e e",
+  "gabarito": "A",
+  "ideiaCentral": "A tensão entre regulação e emancipação exige examinar efeitos desiguais das práticas de ordem e proteção.",
+  "aprofundada": "Ao analisar essa tensão no pensamento punitivo moderno, o pesquisador deve demonstrar vínculos históricos e efeitos observados, examinando como práticas justificadas como ordem ou proteção também podem organizar controle social e afetar grupos de modo desigual. Conclusões absolutas ou causais sem suporte devem ser evitadas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Regulação e emancipação",
+    "colunas": [
+      "Pode",
+      "Não deve"
+    ],
+    "itens": [
+      {
+        "titulo": "Leitura",
+        "valores": [
+          "Examinar efeitos desiguais",
+          "Presumir que toda regulação emancipa"
+        ]
+      },
+      {
+        "titulo": "Proteção",
+        "valores": [
+          "Avaliar caso a caso",
+          "Tratar toda proteção como punitiva"
+        ]
+      },
+      {
+        "titulo": "Causa",
+        "valores": [
+          "Exigir evidências",
+          "Causa única para tudo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a análise deve evitar conclusões absolutas e examinar efeitos e contextos históricos.",
+  "alternativas": {
+    "A": "Correta. Examinar como a ordem e a proteção também organizam controle e afetam grupos desigualmente.",
+    "B": "Errada. Nem toda regulação é emancipatória.",
+    "C": "Errada. Nem toda política de proteção é necessariamente punitiva.",
+    "D": "Errada. O contexto histórico e os sujeitos afetados não podem ser ignorados.",
+    "E": "Errada. Não há causa única para toda transformação institucional."
+  },
+  "exemplo": "Uma política «de proteção» pode, na prática, aumentar a vigilância sobre grupos específicos.",
+  "dicaProva": "Em tópicos críticos, desconfie de respostas absolutas (toda, nenhuma, única)."
+},
+
+"autoral:11:8.12#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Qual questão é própria de uma investigaç",
+  "gabarito": "A",
+  "ideiaCentral": "A pergunta genealógica é como ideias sobre perigo, ordem e punição foram construídas e institucionalizadas.",
+  "aprofundada": "A genealogia do imaginário punitivo pergunta como categorias, discursos e práticas punitivas foram constituídos e legitimados historicamente. Ela não substitui a prova ou o julgamento individual nem autoriza punição baseada em origem social.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Pergunta genealógica",
+    "itens": [
+      "Como surgiu a ideia de perigo?",
+      "Como se institucionalizou a punição?",
+      "Que discursos a legitimaram?",
+      "Como mudou ao longo do tempo?"
+    ]
+  },
+  "porQueGabarito": "Porque a pergunta sobre a construção histórica das ideias punitivas é a própria da genealogia.",
+  "alternativas": {
+    "A": "Correta. Como ideias sobre perigo, ordem e punição foram construídas e institucionalizadas.",
+    "B": "Errada. Condenação por classe social não é pergunta de pesquisa legítima.",
+    "C": "Errada. Dispensar prova individual não é objetivo da genealogia.",
+    "D": "Errada. Aplicar a mesma sanção a todos os períodos ignora a mudança histórica.",
+    "E": "Errada. Opinião moral não substitui análise institucional."
+  },
+  "exemplo": "Como o «delinquente perigoso» virou categoria de política pública?",
+  "dicaProva": "Genealogia pergunta «como se construiu?», não «quem deve ser punido?»."
+},
+
+"autoral:11:8.13#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para estudar um dano possivelmente invis",
+  "gabarito": "A",
+  "ideiaCentral": "A triangulação de fontes compara registros diferentes e explicita limites de cada um.",
+  "aprofundada": "Comparar registros policiais, dados de saúde e entrevistas comunitárias, explicitando as limitações de cada fonte, é triangulação. Permite identificar lacunas e comparar perspectivas sem presumir que uma base isolada seja completa, e sem tornar cada relato prova conclusiva.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Triangulação",
+    "itens": [
+      "Fonte 1: registros policiais",
+      "Fonte 2: dados de saúde",
+      "Fonte 3: entrevistas comunitárias",
+      "Comparar, apontar lacunas e limites de cada uma"
+    ]
+  },
+  "porQueGabarito": "Porque a comparação de fontes diferentes, explicitando limites, é a triangulação.",
+  "alternativas": {
+    "A": "Correta. Triangulação de fontes, útil para examinar lacunas.",
+    "B": "Errada. As fontes não medem exatamente o mesmo fenômeno.",
+    "C": "Errada. Não substitui a análise por opinião.",
+    "D": "Errada. Não serve para atribuir autoria sem investigação.",
+    "E": "Errada. Não garante que não haverá subnotificação."
+  },
+  "exemplo": "Cruzar BO, atendimentos hospitalares e entrevistas para estimar a violência doméstica.",
+  "dicaProva": "Várias fontes, limites explícitos: triangulação."
+},
+
+"autoral:11:8.13#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma estatística oficial registra poucos ",
+  "gabarito": "A",
+  "ideiaCentral": "Diferença entre estatística oficial e relatos exige investigar barreiras de registro e metodologia.",
+  "aprofundada": "Fontes diferentes podem captar populações, definições e períodos distintos. A comparação pode revelar invisibilidade ou subnotificação, mas exige examinar metodologia, cobertura e confiabilidade antes de concluir sobre a dimensão do fenômeno.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Duas leituras",
+    "colunas": [
+      "Prudente",
+      "Precipitada"
+    ],
+    "itens": [
+      {
+        "titulo": "Estatística baixa",
+        "valores": [
+          "Pode indicar subnotificação",
+          "Prova que o dano inexiste"
+        ]
+      },
+      {
+        "titulo": "Relatos",
+        "valores": [
+          "Verificar",
+          "Tratar como comprovados"
+        ]
+      },
+      {
+        "titulo": "Conclusão",
+        "valores": [
+          "Após examinar método",
+          "Imediata"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque é preciso examinar barreiras de registro e diferenças metodológicas antes de concluir.",
+  "alternativas": {
+    "A": "Correta. Investigar barreiras e diferenças metodológicas antes de concluir.",
+    "B": "Errada. Não se declara falsa a estatística automaticamente.",
+    "C": "Errada. Relato sem verificação não é comprovado.",
+    "D": "Errada. Baixa notificação policial não prova inexistência.",
+    "E": "Errada. Não se atribui o fenômeno a característica essencial do grupo."
+  },
+  "exemplo": "Os hospitais registram muito mais agressões do que a polícia: vale investigar por que.",
+  "dicaProva": "Quando duas fontes divergem, investigue a metodologia antes de concluir."
+},
+
+"autoral:11:8.13#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma política busca dar visibilidade a ex",
+  "gabarito": "A",
+  "ideiaCentral": "Dar visibilidade a grupos exige escuta, proteção dos participantes e cuidado com generalizações.",
+  "aprofundada": "Reconhecimento exige escuta e visibilidade com proteção e rigor metodológico. Os resultados devem distinguir experiências individuais de padrões coletivos e não reforçar estigmas nem inferir culpa sem prova.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Política responsável de visibilidade",
+    "itens": [
+      {
+        "rotulo": "Escuta",
+        "texto": "Ampliar canais de escuta e coleta"
+      },
+      {
+        "rotulo": "Proteção",
+        "texto": "Resguardar os participantes"
+      },
+      {
+        "rotulo": "Rigor",
+        "texto": "Distinguir caso individual de padrão coletivo"
+      },
+      {
+        "rotulo": "Cuidado",
+        "texto": "Evitar estereótipos e inferência de culpa"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a política deve ampliar escuta e coleta, proteger participantes e evitar generalizações.",
+  "alternativas": {
+    "A": "Correta. Ampliar canais, proteger participantes e evitar generalizações.",
+    "B": "Errada. Estereótipos não substituem dados.",
+    "C": "Errada. A experiência de uma pessoa não representa todo o grupo.",
+    "D": "Errada. Publicar identificadores pessoais expõe os participantes.",
+    "E": "Errada. Relatos não são prova automática de culpa de terceiros."
+  },
+  "exemplo": "Pesquisa com entrevistas anônimas sobre experiências de um grupo pouco representado nos registros.",
+  "dicaProva": "Visibilidade com proteção: sem expor pessoas e sem generalizar."
+},
+
+"autoral:11:8.14#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma gestão divulga o aumento do número d",
+  "gabarito": "A",
+  "ideiaCentral": "Número de operações mede atividade, não resultado.",
+  "aprofundada": "Divulgar mais operações e afirmar redução da violência sem comparar taxas, períodos ou mudanças na notificação não avalia a política. É preciso definir indicadores de resultado, considerar contexto e verificar efeitos sobre direitos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Atividade e resultado",
+    "colunas": [
+      "Atividade",
+      "Resultado"
+    ],
+    "itens": [
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Número de operações",
+          "Taxa de violência comparável"
+        ]
+      },
+      {
+        "titulo": "O que mostra",
+        "valores": [
+          "Quanto se fez",
+          "Se houve mudança"
+        ]
+      },
+      {
+        "titulo": "Cuidado",
+        "valores": [
+          "Não prova impacto",
+          "Considerar notificação e contexto"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque contar operações mede atividade; a avaliação exige indicadores de resultado e contexto.",
+  "alternativas": {
+    "A": "Correta. Definir indicadores de resultado e considerar contexto; operações medem atividade.",
+    "B": "Errada. O número de operações, sozinho, não comprova redução da violência.",
+    "C": "Errada. A avaliação deve considerar alterações na notificação.",
+    "D": "Errada. A divulgação institucional não substitui dados comparáveis.",
+    "E": "Errada. Mais atividade policial não demonstra, por si, maior segurança."
+  },
+  "exemplo": "Fazer 500 operações não mostra se a violência caiu: é preciso comparar taxas ao longo do tempo.",
+  "dicaProva": "Atividade ≠ resultado."
+},
+
+"autoral:11:8.14#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma política de segurança pública busca ",
+  "gabarito": "A",
+  "ideiaCentral": "Segurança pública e direitos podem ser perseguidos juntos, com legalidade, transparência e avaliação.",
+  "aprofundada": "A criminologia contemporânea examina efetividade, legitimidade e impactos da política. A segurança pública é dever do Estado e responsabilidade de todos (CF, art. 144), exercida com respeito aos direitos e garantias constitucionais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Segurança com direitos",
+    "itens": [
+      "Desenho da política",
+      "Legalidade e controle do uso da força",
+      "Transparência",
+      "Avaliação de resultados e impactos"
+    ]
+  },
+  "porQueGabarito": "Porque segurança e direitos são compatíveis quando há legalidade, transparência e avaliação.",
+  "alternativas": {
+    "A": "Correta. Podem ser perseguidos conjuntamente por desenho, legalidade, transparência e avaliação.",
+    "B": "Errada. Proteger direitos não impede toda atividade policial.",
+    "C": "Errada. Prevenção não autoriza afastar garantias constitucionais.",
+    "D": "Errada. A legitimidade não depende apenas do número de prisões.",
+    "E": "Errada. Controle do uso da força não é incompatível com segurança."
+  },
+  "exemplo": "Câmeras corporais e relatórios públicos ajudam a controlar o uso da força e a avaliar resultados.",
+  "dicaProva": "Se a alternativa opõe segurança e direitos, desconfie."
+},
+
+"autoral:11:8.14#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Antes de ampliar uma estratégia de polic",
+  "gabarito": "A",
+  "ideiaCentral": "Policiamento baseado em evidências liga diagnóstico, indicadores e avaliação dos efeitos.",
+  "aprofundada": "Identificar o problema, definir indicadores e acompanhar efeitos em diferentes comunidades favorece decisão baseada em evidências e revisão da política conforme os resultados. As comparações devem considerar mudanças de contexto e possíveis impactos sobre direitos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ciclo baseado em evidências",
+    "itens": [
+      "Diagnóstico do problema",
+      "Objetivos e indicadores",
+      "Implementação",
+      "Avaliação de resultados e efeitos; revisão da política"
+    ]
+  },
+  "porQueGabarito": "Porque o método descrito permite decidir com base em evidências e rever a política conforme os resultados.",
+  "alternativas": {
+    "A": "Correta. Decisão baseada em evidências e revisão conforme resultados e efeitos.",
+    "B": "Errada. Mais abordagens não tornam a intervenção eficaz por si.",
+    "C": "Errada. Direitos não são substituídos por metas quantitativas.",
+    "D": "Errada. Indicador único, sem comparação temporal, não basta.",
+    "E": "Errada. Não se conclui causalidade ignorando mudanças de contexto."
+  },
+  "exemplo": "A polícia testa uma estratégia em um bairro, compara com antes e depois e com outras áreas, e ajusta o plano.",
+  "dicaProva": "Evidência = diagnóstico + indicadores + avaliação + revisão."
 }
 };
