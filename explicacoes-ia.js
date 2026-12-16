@@ -17086,5 +17086,5557 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "Violação simples: queixa-crime. Pirataria com lucro: ação pública.",
   "dicaProva": "Art. 186: a ação depende do parágrafo."
+},
+
+"autoral:8:5.4.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa ateia fogo em depósito alheio",
+  "gabarito": "A",
+  "ideiaCentral": "O incêndio (CP, art. 250) é crime de perigo comum, e o fogo ateado em bem alheio que expõe terceiros a perigo se enquadra nele.",
+  "aprofundada": "O art. 250 do CP tipifica causar incêndio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem. O elemento que o distingue do dano simples é o perigo comum, isto é, o risco a um número indeterminado de pessoas ou bens. A explosão exige emprego de explosivo ou material análogo (art. 251), e o crime de perigo para a vida ou a saúde (art. 132) é subsidiário.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes de perigo comum",
+    "colunas": [
+      "Incêndio (art. 250)",
+      "Explosão (art. 251)",
+      "Dano simples (art. 163)"
+    ],
+    "itens": [
+      {
+        "titulo": "Meio",
+        "valores": [
+          "Fogo",
+          "Explosivo ou substância análoga",
+          "Destruir, inutilizar ou deteriorar coisa alheia"
+        ]
+      },
+      {
+        "titulo": "Perigo comum",
+        "valores": [
+          "Exigido",
+          "Exigido",
+          "Não exigido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o fogo ateado expôs a perigo a vida, a integridade física ou o patrimônio de terceiros.",
+  "alternativas": {
+    "A": "Correta. Incêndio, art. 250, que exige perigo comum.",
+    "B": "Errada. O perigo comum altera a classificação em relação ao dano simples.",
+    "C": "Errada. O incêndio não é necessariamente culposo; aqui o fogo foi ateado.",
+    "D": "Errada. Explosão exige explosivo ou material de efeitos análogos.",
+    "E": "Errada. Há tipo específico aplicável, o incêndio."
+  },
+  "exemplo": "Atear fogo a um depósito encostado em outros imóveis.",
+  "dicaProva": "Fogo + perigo comum = incêndio."
+},
+
+"autoral:8:5.4.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em área habitada, um agente provoca expl",
+  "gabarito": "A",
+  "ideiaCentral": "A explosão (CP, art. 251) exige engenho de dinamite ou substância de efeitos análogos, com perigo comum.",
+  "aprofundada": "O art. 251 do CP trata de expor a perigo a vida, a integridade física ou o patrimônio de outrem, mediante explosão, arremesso ou simples colocação de engenho de dinamite ou de substância de efeitos análogos. O incêndio é tipo distinto (art. 250). O fato de a explosão ocorrer em local aberto não torna a conduta impossível se houver perigo comum.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Incêndio e explosão",
+    "colunas": [
+      "Incêndio",
+      "Explosão"
+    ],
+    "itens": [
+      {
+        "titulo": "Artigo",
+        "valores": [
+          "250",
+          "251"
+        ]
+      },
+      {
+        "titulo": "Meio",
+        "valores": [
+          "Fogo",
+          "Dinamite ou substância análoga"
+        ]
+      },
+      {
+        "titulo": "Resultado exigido",
+        "valores": [
+          "Perigo comum",
+          "Perigo comum"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o meio empregado foi substância explosiva, criando perigo comum em área habitada.",
+  "alternativas": {
+    "A": "Correta. Explosão, art. 251, sem prejuízo de qualificadoras e resultados do dispositivo.",
+    "B": "Errada. Explosão não é necessariamente incêndio.",
+    "C": "Errada. Dano qualificado não absorve a exposição da coletividade a perigo.",
+    "D": "Errada. Moeda falsa é crime contra a fé pública.",
+    "E": "Errada. O local aberto não torna o crime impossível."
+  },
+  "exemplo": "Detonar uma bomba artesanal em um prédio residencial.",
+  "dicaProva": "Explosivo = explosão, e fogo = incêndio."
+},
+
+"autoral:8:5.4.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Com intenção de disseminar doença contag",
+  "gabarito": "A",
+  "ideiaCentral": "Causar epidemia mediante propagação de germes patogênicos é crime do art. 267 do CP.",
+  "aprofundada": "O art. 267 tipifica causar epidemia, mediante a propagação de germes patogênicos, e prevê forma qualificada quando do fato resulta morte. O art. 268, de outro lado, pune quem infringe determinação do poder público destinada a impedir a introdução ou a propagação de doença contagiosa, sem exigir que a epidemia seja efetivamente causada.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes contra a saúde pública",
+    "colunas": [
+      "Epidemia (art. 267)",
+      "Infração de medida sanitária (art. 268)"
+    ],
+    "itens": [
+      {
+        "titulo": "Conduta",
+        "valores": [
+          "Causar epidemia por propagação de germes",
+          "Infringir determinação do poder público"
+        ]
+      },
+      {
+        "titulo": "Epidemia efetiva",
+        "valores": [
+          "Exigida",
+          "Não exigida"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o enunciado descreve a propagação de germes patogênicos que causa epidemia.",
+  "alternativas": {
+    "A": "Correta. Art. 267 do CP.",
+    "B": "Errada. O art. 268 não exige a causação da epidemia.",
+    "C": "Errada. A lesão individual não abarca a propagação coletiva.",
+    "D": "Errada. O contágio venéreo é figura distinta.",
+    "E": "Errada. A omissão de socorro não descreve a propagação."
+  },
+  "exemplo": "Espalhar deliberadamente um agente infeccioso que provoca epidemia em uma cidade.",
+  "dicaProva": "267: causa a epidemia. 268: descumpre a medida."
+},
+
+"autoral:8:5.4.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Quatro pessoas se associam de modo estáv",
+  "gabarito": "A",
+  "ideiaCentral": "A associação criminosa (CP, art. 288) exige três ou mais pessoas associadas para cometer crimes, com vínculo estável.",
+  "aprofundada": "O art. 288 do CP tipifica associarem-se três ou mais pessoas, para o fim específico de cometer crimes. Exige vínculo associativo estável e permanente, e não simples concurso ocasional de agentes. O crime se consuma com a associação, sem depender da execução de qualquer crime-fim. A organização criminosa tem requisitos próprios na Lei nº 12.850/2013.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Associação e concurso",
+    "colunas": [
+      "Associação criminosa",
+      "Concurso eventual de pessoas"
+    ],
+    "itens": [
+      {
+        "titulo": "Vínculo",
+        "valores": [
+          "Estável e permanente",
+          "Ocasional, para um crime"
+        ]
+      },
+      {
+        "titulo": "Consumação",
+        "valores": [
+          "Com a associação",
+          "Com o crime em que concorrem"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o grupo estável com fim de cometer crimes configura o art. 288, mesmo antes de qualquer crime.",
+  "alternativas": {
+    "A": "Correta. Associação criminosa, desde que comprovado o vínculo e a finalidade.",
+    "B": "Errada. O art. 288 não exige a prática de crime-fim.",
+    "C": "Errada. A organização criminosa tem requisitos próprios.",
+    "D": "Errada. A forma armada depende de arma ou circunstância correspondente.",
+    "E": "Errada. A associação é punível independentemente do crime planejado."
+  },
+  "exemplo": "Quatro pessoas combinam fazer assaltos de forma continuada e se organizam para isso.",
+  "dicaProva": "Associação: 3 ou mais, estável, para cometer crimes."
+},
+
+"autoral:8:5.4.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante transmissão aberta ao público, u",
+  "gabarito": "A",
+  "ideiaCentral": "A incitação ao crime (CP, art. 286) consiste em estimular publicamente a prática de crime.",
+  "aprofundada": "O art. 286 do CP pune incitar publicamente a prática de crime. A conduta é dirigida a um número indeterminado de pessoas e o crime se consuma com a incitação, ainda que ninguém pratique o delito. A apologia, do art. 287, tem outro núcleo: enaltecer fato criminoso ou autor de crime.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Incitação e apologia",
+    "colunas": [
+      "Incitação (art. 286)",
+      "Apologia (art. 287)"
+    ],
+    "itens": [
+      {
+        "titulo": "Núcleo",
+        "valores": [
+          "Estimular a prática de crime",
+          "Elogiar fato criminoso ou seu autor"
+        ]
+      },
+      {
+        "titulo": "Tempo",
+        "valores": [
+          "Voltada ao futuro",
+          "Voltada ao passado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente estimula diretamente os ouvintes a praticar um crime.",
+  "alternativas": {
+    "A": "Correta. Art. 286, incitar publicamente a prática de crime.",
+    "B": "Errada. A apologia é o elogio de fato já praticado ou de seu autor.",
+    "C": "Errada. Não há associação de pessoas.",
+    "D": "Errada. A incitação não torna o agente partícipe se o crime não é executado.",
+    "E": "Errada. A ameaça não depende de incitação a terceiros."
+  },
+  "exemplo": "Pedir, em transmissão ao vivo, que o público invada e destrua um prédio público.",
+  "dicaProva": "Incita: estimula o crime. Apologia: elogia o crime."
+},
+
+"autoral:8:5.4.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em evento público, um agente enaltece fa",
+  "gabarito": "A",
+  "ideiaCentral": "A apologia de crime (CP, art. 287) é enaltecer publicamente fato criminoso ou seu autor.",
+  "aprofundada": "O art. 287 do CP tipifica fazer, publicamente, apologia de fato criminoso ou de autor de crime. Diferentemente da incitação (art. 286), que estimula a prática de novo crime, a apologia exalta fato ou pessoa. A análise exige exame do conteúdo e do contexto, para não ferir a liberdade de expressão.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Apologia",
+    "itens": [
+      "Fato criminoso determinado ou autor de crime",
+      "Enaltecimento público",
+      "Sem convocar a novos crimes",
+      "Art. 287"
+    ]
+  },
+  "porQueGabarito": "Porque o agente apenas exaltou o fato e seu autor, sem convocar a novos delitos.",
+  "alternativas": {
+    "A": "Correta. Apologia do art. 287, e não incitação do art. 286.",
+    "B": "Errada. Elogio não equivale a ordem para praticar crime.",
+    "C": "Errada. A associação criminosa exige pluralidade de agentes.",
+    "D": "Errada. O favorecimento pessoal exige ajudar o autor a escapar da autoridade.",
+    "E": "Errada. A manifestação pública pode ter relevância penal."
+  },
+  "exemplo": "Fazer discurso elogiando um assassinato já cometido e seu autor.",
+  "dicaProva": "Apologia: elogia o passado. Incitação: estimula o futuro."
+},
+
+"autoral:8:5.4.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Com intenção de alterar prova em procedi",
+  "gabarito": "A",
+  "ideiaCentral": "Falsificar ou alterar documento público verdadeiro é falsidade material (CP, art. 297).",
+  "aprofundada": "O art. 297 do CP pune falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro. Trata-se de falsidade material, que atinge a forma ou a autenticidade do documento. A falsidade ideológica (art. 299) recai sobre o conteúdo em documento formalmente verdadeiro, e o uso de documento falso (art. 304) exige efetivo uso.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Falsidades documentais",
+    "colunas": [
+      "Material (art. 297)",
+      "Ideológica (art. 299)",
+      "Uso de documento falso (art. 304)"
+    ],
+    "itens": [
+      {
+        "titulo": "Atinge",
+        "valores": [
+          "A forma do documento",
+          "O conteúdo, em documento formalmente verdadeiro",
+          "O ato de usar o documento falso"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Alterar certidão verdadeira",
+          "Inserir declaração falsa",
+          "Apresentar a certidão alterada"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente alterou materialmente certidão pública verdadeira.",
+  "alternativas": {
+    "A": "Correta. Falsificação de documento público, art. 297.",
+    "B": "Errada. A alteração material não é falsidade ideológica.",
+    "C": "Errada. O documento é público, e não particular.",
+    "D": "Errada. O uso exige que o documento seja efetivamente utilizado.",
+    "E": "Errada. O caso não trata de reconhecimento de firma."
+  },
+  "exemplo": "Alterar a data de uma certidão de nascimento autêntica.",
+  "dicaProva": "Material: mexeu no documento. Ideológica: mentiu no conteúdo."
+},
+
+"autoral:8:5.4.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em formulário público formalmente autênt",
+  "gabarito": "A",
+  "ideiaCentral": "Inserir declaração falsa em documento formalmente autêntico é falsidade ideológica (CP, art. 299).",
+  "aprofundada": "O art. 299 do CP trata de omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante. O documento é formalmente verdadeiro, e a mentira está no conteúdo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Falsidade ideológica",
+    "itens": [
+      "Documento formalmente autêntico",
+      "Declaração falsa inserida ou omitida",
+      "Fim de prejudicar direito, criar obrigação ou alterar a verdade",
+      "Art. 299"
+    ]
+  },
+  "porQueGabarito": "Porque a falsidade está na informação, e não na forma do documento.",
+  "alternativas": {
+    "A": "Correta. Falsidade ideológica, art. 299.",
+    "B": "Errada. Não houve alteração da forma do documento.",
+    "C": "Errada. O uso exige apresentação do documento.",
+    "D": "Errada. Não há atribuição de identidade de outra pessoa.",
+    "E": "Errada. Não houve falsificação de selo."
+  },
+  "exemplo": "Declarar falsamente, em formulário público, que mora em outro endereço para obter benefício.",
+  "dicaProva": "Ideológica: documento verdadeiro, conteúdo mentiroso."
+},
+
+"autoral:8:5.4.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para obter vantagem e evitar identificaç",
+  "gabarito": "A",
+  "ideiaCentral": "A falsa identidade (CP, art. 307) pode se configurar apenas pela atribuição verbal, sem falsificar documento.",
+  "aprofundada": "O art. 307 do CP pune atribuir-se ou atribuir a terceiro falsa identidade, para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem. A conduta pode ser meramente verbal. A falsificação ou o uso de documento materialmente falso são figuras distintas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Falsa identidade",
+    "colunas": [
+      "Art. 307",
+      "Uso de documento falso (art. 304)"
+    ],
+    "itens": [
+      {
+        "titulo": "Conduta",
+        "valores": [
+          "Atribuir a si ou a outrem falsa identidade",
+          "Usar documento falsificado"
+        ]
+      },
+      {
+        "titulo": "Documento falso",
+        "valores": [
+          "Não exigido",
+          "Exigido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o investigado atribuiu a si falsa identidade para obter vantagem.",
+  "alternativas": {
+    "A": "Correta. Pode configurar falsa identidade, ainda que sem documento falsificado.",
+    "B": "Errada. A falsificação física de documento não é requisito.",
+    "C": "Errada. Não é falsidade ideológica necessariamente.",
+    "D": "Errada. A conduta perante autoridade policial é típica.",
+    "E": "Errada. Sem documento exibido, não há uso de documento falso."
+  },
+  "exemplo": "Dar o nome do irmão à polícia para evitar o registro dos próprios antecedentes.",
+  "dicaProva": "Falsa identidade: basta atribuir-se identidade falsa para ter vantagem."
+},
+
+"autoral:8:5.4.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Servidor público que tem a posse de valo",
+  "gabarito": "A",
+  "ideiaCentral": "O peculato-apropriação (CP, art. 312, caput) é o ato do funcionário que se apropria de bem de que tem a posse em razão do cargo.",
+  "aprofundada": "O art. 312, caput, do CP pune o funcionário público que se apropria de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia, em proveito próprio ou alheio. A concussão exige exigir vantagem (art. 316), e a corrupção ativa é praticada por particular (art. 333).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes funcionais",
+    "colunas": [
+      "Peculato",
+      "Concussão",
+      "Corrupção passiva",
+      "Corrupção ativa"
+    ],
+    "itens": [
+      {
+        "titulo": "Núcleo",
+        "valores": [
+          "Apropriar-se ou desviar bem de que tem posse",
+          "Exigir vantagem indevida",
+          "Solicitar, receber ou aceitar promessa",
+          "Oferecer ou prometer vantagem"
+        ]
+      },
+      {
+        "titulo": "Autor",
+        "valores": [
+          "Funcionário público",
+          "Funcionário público",
+          "Funcionário público",
+          "Particular"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o servidor se apropriou de valor de que tinha a posse em razão do cargo.",
+  "alternativas": {
+    "A": "Correta. Peculato-apropriação, art. 312, caput.",
+    "B": "Errada. A concussão exige exigência de vantagem.",
+    "C": "Errada. Corrupção ativa é crime do particular.",
+    "D": "Errada. A prevaricação exige retardar, omitir ou praticar ato de ofício.",
+    "E": "Errada. O furto não se aplica quando há posse em razão do cargo."
+  },
+  "exemplo": "O tesoureiro que fica com parte do dinheiro que guarda por dever funcional.",
+  "dicaProva": "Peculato: já tem a posse e se apropria."
+},
+
+"autoral:8:5.4.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente público, valendo-se do cargo, ",
+  "gabarito": "A",
+  "ideiaCentral": "A concussão (CP, art. 316) consiste em exigir vantagem indevida em razão da função.",
+  "aprofundada": "O art. 316 do CP tipifica exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida. O verbo é exigir, e há intimidação implícita. Solicitar, receber ou aceitar promessa é corrupção passiva (art. 317); oferecer ou prometer é corrupção ativa (art. 333).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Concussão e corrupção",
+    "colunas": [
+      "Concussão (art. 316)",
+      "Corrupção passiva (art. 317)",
+      "Corrupção ativa (art. 333)"
+    ],
+    "itens": [
+      {
+        "titulo": "Verbo",
+        "valores": [
+          "Exigir",
+          "Solicitar, receber ou aceitar promessa",
+          "Oferecer ou prometer"
+        ]
+      },
+      {
+        "titulo": "Autor",
+        "valores": [
+          "Funcionário",
+          "Funcionário",
+          "Particular"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente exigiu vantagem indevida, e esse é o verbo da concussão.",
+  "alternativas": {
+    "A": "Correta. Concussão, art. 316, cujo verbo é exigir.",
+    "B": "Errada. A corrupção passiva não tem o verbo exigir.",
+    "C": "Errada. A corrupção ativa é do particular que oferece vantagem.",
+    "D": "Errada. O peculato envolve apropriação ou desvio de bem.",
+    "E": "Errada. A prevaricação não se confunde com a exigência."
+  },
+  "exemplo": "Fiscal que exige dinheiro para não aplicar uma multa.",
+  "dicaProva": "Exige: concussão. Solicita: corrupção passiva."
+},
+
+"autoral:8:5.4.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Funcionário público solicita vantagem in",
+  "gabarito": "A",
+  "ideiaCentral": "A corrupção passiva (CP, art. 317) é solicitar, receber ou aceitar promessa de vantagem indevida em razão da função.",
+  "aprofundada": "O art. 317 do CP inclui solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem. O recebimento não é indispensável quando há solicitação. A corrupção ativa é do particular, e a concussão exige exigência.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Corrupção passiva",
+    "itens": [
+      "Funcionário público",
+      "Solicita, recebe ou aceita promessa",
+      "Vantagem indevida, em razão da função",
+      "Art. 317, consumado com a solicitação"
+    ]
+  },
+  "porQueGabarito": "Porque o funcionário solicitou a vantagem, verbo da corrupção passiva.",
+  "alternativas": {
+    "A": "Correta. Corrupção passiva, art. 317.",
+    "B": "Errada. A corrupção ativa é do particular que oferece.",
+    "C": "Errada. A concussão exige exigência.",
+    "D": "Errada. O peculato envolve apropriação ou desvio.",
+    "E": "Errada. A prevaricação não se confunde com a solicitação."
+  },
+  "exemplo": "O servidor pede dinheiro para agilizar um processo.",
+  "dicaProva": "Solicita: passiva. Oferece: ativa."
+},
+
+"autoral:8:5.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após notícia de possível crime, a políci",
+  "gabarito": "A",
+  "ideiaCentral": "O inquérito policial é a investigação da polícia judiciária para apurar infração e autoria (CPP, art. 4º).",
+  "aprofundada": "O art. 4º do CPP atribui à polícia judiciária a apuração das infrações penais e de sua autoria. O inquérito reúne elementos informativos para formar a convicção do titular da ação penal (opinio delicti). Não julga culpabilidade e não substitui a ação penal ou a execução da pena.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Persecução penal",
+    "itens": [
+      "Notícia do crime",
+      "Inquérito policial (investigação)",
+      "Denúncia ou queixa (ação penal)",
+      "Processo e sentença",
+      "Execução penal"
+    ]
+  },
+  "porQueGabarito": "Porque as diligências para apurar materialidade e autoria são função investigativa do inquérito.",
+  "alternativas": {
+    "A": "Correta. Função investigativa do inquérito policial, art. 4º do CPP.",
+    "B": "Errada. O inquérito não julga a responsabilidade penal.",
+    "C": "Errada. A ação penal pública é promovida pelo Ministério Público.",
+    "D": "Errada. A execução penal ocorre após a condenação.",
+    "E": "Errada. O inquérito não tem contraditório judicial integral."
+  },
+  "exemplo": "A polícia ouve testemunhas e requisita perícia antes de a denúncia ser oferecida.",
+  "dicaProva": "Inquérito: investiga; não julga."
+},
+
+"autoral:8:5.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Ministério Público recebe documentação",
+  "gabarito": "A",
+  "ideiaCentral": "O inquérito é dispensável quando o titular da ação penal já tem elementos suficientes (CPP, art. 39, § 5º).",
+  "aprofundada": "O inquérito é procedimento informativo, e o Ministério Público pode oferecer a denúncia sem ele, se dispuser de elementos suficientes sobre materialidade e autoria. A ausência do inquérito não torna ilícita a documentação lícita nem transfere ao juiz a condução da investigação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Inquérito",
+    "colunas": [
+      "É necessário?",
+      "Quem decide"
+    ],
+    "itens": [
+      {
+        "titulo": "Quando há elementos suficientes",
+        "valores": [
+          "Não, é dispensável",
+          "O titular da ação penal"
+        ]
+      },
+      {
+        "titulo": "Quando faltam elementos",
+        "valores": [
+          "Sim, ou outra investigação",
+          "A polícia ou o Ministério Público apura"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o inquérito não é condição da ação penal.",
+  "alternativas": {
+    "A": "Correta. Não impede a denúncia se já existem elementos suficientes.",
+    "B": "Errada. O inquérito não é condição obrigatória.",
+    "C": "Errada. O juiz não instaura inquérito nem conduz diligências.",
+    "D": "Errada. A documentação lícita não vira prova ilícita pela falta de inquérito.",
+    "E": "Errada. Diligências posteriores continuam possíveis."
+  },
+  "exemplo": "O Ministério Público recebe documentos de uma auditoria e já denuncia.",
+  "dicaProva": "Inquérito é dispensável com elementos suficientes."
+},
+
+"autoral:8:5.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na sentença, o juiz pretende condenar o ",
+  "gabarito": "A",
+  "ideiaCentral": "A condenação não pode se basear exclusivamente em elementos informativos do inquérito (CPP, art. 155).",
+  "aprofundada": "O art. 155 do CPP determina que o juiz forme sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar a decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas. A origem policial não converte a informação em prova judicial.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Elementos informativos e prova",
+    "colunas": [
+      "Elementos do inquérito",
+      "Prova judicial"
+    ],
+    "itens": [
+      {
+        "titulo": "Contraditório",
+        "valores": [
+          "Em regra, ausente",
+          "Presente"
+        ]
+      },
+      {
+        "titulo": "Condenação",
+        "valores": [
+          "Não pode fundamentar sozinha, salvo exceções",
+          "Pode fundamentar"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a sentença se apoiaria somente em declarações informais não confirmadas em juízo.",
+  "alternativas": {
+    "A": "Correta. Não podem, por si sós, fundamentar a condenação, art. 155.",
+    "B": "Errada. Os elementos do inquérito não têm o mesmo valor da prova judicial.",
+    "C": "Errada. O juiz não dispensa a prova judicial.",
+    "D": "Errada. A declaração informal não é prova irrepetível.",
+    "E": "Errada. A regra não se limita a processos sem prisão cautelar."
+  },
+  "exemplo": "A testemunha ouvida na delegacia não repete o depoimento em juízo: a sentença não pode se apoiar só no que foi dito na polícia.",
+  "dicaProva": "Inquérito informa, e prova se faz em juízo."
+},
+
+"autoral:8:5.5.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em defesa, alega-se que o inquérito poli",
+  "gabarito": "A",
+  "ideiaCentral": "O inquérito é procedimento administrativo, pré-processual e investigativo.",
+  "aprofundada": "O inquérito policial é procedimento administrativo de investigação, normalmente pré-processual, presidido pela autoridade policial nos limites legais. Não é processo judicial, não exerce jurisdição e não declara de forma definitiva a culpabilidade. As garantias fundamentais continuam aplicáveis.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Inquérito e processo",
+    "colunas": [
+      "Inquérito policial",
+      "Processo judicial"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Administrativo, pré-processual",
+          "Jurisdicional"
+        ]
+      },
+      {
+        "titulo": "Presidido por",
+        "valores": [
+          "Autoridade policial",
+          "Juiz"
+        ]
+      },
+      {
+        "titulo": "Contraditório pleno",
+        "valores": [
+          "Não, em regra",
+          "Sim"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o inquérito não é processo judicial.",
+  "alternativas": {
+    "A": "Correta. Procedimento administrativo e pré-processual, sem natureza de processo.",
+    "B": "Errada. Não é processo judicial contraditório presidido por delegado.",
+    "C": "Errada. A ação penal não pertence à autoridade policial.",
+    "D": "Errada. O investigado não exerce defesa plena sobre a acusação no inquérito.",
+    "E": "Errada. Não se confunde com execução penal."
+  },
+  "exemplo": "O delegado preside o inquérito, mas só o juiz condena.",
+  "dicaProva": "Inquérito: administrativo e pré-processual."
+},
+
+"autoral:8:5.5.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante a investigação, a autoridade pol",
+  "gabarito": "A",
+  "ideiaCentral": "O relatório final do inquérito resume as diligências e não vincula o titular da ação penal (CPP, art. 10, § 1º).",
+  "aprofundada": "O art. 10, § 1º, do CPP determina que a autoridade policial faça minucioso relatório do que tiver sido apurado e o encaminhe ao juiz. Esse relatório não equivale a denúncia, não declara culpabilidade e não vincula o Ministério Público, que pode denunciar, requerer diligências ou o arquivamento.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Relatório final",
+    "itens": [
+      "Autoridade policial conclui as diligências",
+      "Elabora relatório (art. 10, § 1º)",
+      "Titular da ação penal avalia",
+      "Denúncia, diligências ou arquivamento"
+    ]
+  },
+  "porQueGabarito": "Porque o relatório apenas sintetiza o que foi apurado.",
+  "alternativas": {
+    "A": "Correta. Resume as diligências e não vincula o titular da ação penal nem o juiz.",
+    "B": "Errada. O relatório não equivale à denúncia.",
+    "C": "Errada. Não declara a culpabilidade do investigado.",
+    "D": "Errada. Não impede novos pedidos de diligência pelo Ministério Público.",
+    "E": "Errada. Não substitui o contraditório e a prova judicial."
+  },
+  "exemplo": "O delegado indicia o investigado, mas o Ministério Público pode pedir arquivamento.",
+  "dicaProva": "Relatório informa; quem acusa é o MP."
+},
+
+"autoral:8:5.5.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao estudar a evolução histórica do inqué",
+  "gabarito": "A",
+  "ideiaCentral": "A investigação preliminar atual se submete à Constituição e às garantias fundamentais.",
+  "aprofundada": "A história e a natureza inquisitiva mitigada do inquérito não afastam a supremacia da Constituição. Direitos como o silêncio, a integridade física, a assistência jurídica e a vedação de provas ilícitas decorrem do art. 5º e incidem na investigação, com as particularidades da fase pré-processual.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Investigação e garantias",
+    "colunas": [
+      "Natureza inquisitiva mitigada",
+      "Garantias fundamentais"
+    ],
+    "itens": [
+      {
+        "titulo": "Aplicação na fase pré-processual",
+        "valores": [
+          "Sem contraditório pleno",
+          "Aplicam-se (silêncio, advogado, integridade)"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "CPP, art. 4º e seguintes",
+          "CF, art. 5º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição de 1988 vincula todas as fases da persecução penal.",
+  "alternativas": {
+    "A": "Correta. Incorreta a afirmação; a investigação se submete à Constituição e às garantias.",
+    "B": "Errada. O caráter inquisitivo não afasta o art. 5º.",
+    "C": "Errada. Os direitos fundamentais valem desde a investigação.",
+    "D": "Errada. Não se aplica só quando o investigado está preso.",
+    "E": "Errada. O relatório final não condiciona a incidência das garantias."
+  },
+  "exemplo": "O investigado tem direito de permanecer calado e de ser assistido por advogado já na delegacia.",
+  "dicaProva": "Inquérito não é zona sem direitos."
+},
+
+"autoral:8:5.5.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação de infração penal de com",
+  "gabarito": "A",
+  "ideiaCentral": "A polícia judiciária apura as infrações penais e sua autoria, sem prejuízo de outras competências legais (CPP, art. 4º).",
+  "aprofundada": "O art. 4º do CPP atribui à polícia judiciária a apuração das infrações e de sua autoria. A competência não impede outras atribuições legais, como as do Ministério Público, e não faz do delegado um juiz: a autoridade policial não exerce jurisdição nem aplica pena.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Atribuições",
+    "colunas": [
+      "Polícia judiciária",
+      "Juiz",
+      "Ministério Público"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Apurar infração e autoria",
+          "Julgar e aplicar a pena",
+          "Titular da ação penal, com atribuições legais de investigação"
+        ]
+      },
+      {
+        "titulo": "Preside",
+        "valores": [
+          "Inquérito policial",
+          "Processo judicial",
+          "Não preside o inquérito ordinário"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a regra geral do CPP atribui à polícia judiciária a apuração das infrações.",
+  "alternativas": {
+    "A": "Correta. A polícia judiciária apura infrações e autoria, art. 4º, sem prejuízo de outras competências.",
+    "B": "Errada. O juiz não preside inquérito ordinário.",
+    "C": "Errada. O Ministério Público não é impedido de qualquer atividade investigativa.",
+    "D": "Errada. A autoridade policial não exerce jurisdição.",
+    "E": "Errada. A polícia investiga antes da denúncia."
+  },
+  "exemplo": "O delegado instaura o inquérito por portaria e determina oitivas e perícias.",
+  "dicaProva": "Polícia judiciária investiga; juiz julga."
+},
+
+"autoral:8:5.5.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em aula sobre a formação histórica do in",
+  "gabarito": "A",
+  "ideiaCentral": "O inquérito não ser processo judicial não autoriza condenar com base apenas em seus elementos informativos (CPP, art. 155).",
+  "aprofundada": "O fato de o inquérito ser fase pré-processual não converte seus elementos em prova suficiente para a condenação. O art. 155 do CPP exige prova produzida sob contraditório judicial e veda a decisão fundada exclusivamente em elementos informativos, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Inquérito e prova",
+    "colunas": [
+      "Elementos informativos",
+      "Provas"
+    ],
+    "itens": [
+      {
+        "titulo": "Onde são produzidos",
+        "valores": [
+          "Investigação",
+          "Instrução judicial"
+        ]
+      },
+      {
+        "titulo": "Contraditório",
+        "valores": [
+          "Em regra, não",
+          "Sim"
+        ]
+      },
+      {
+        "titulo": "Fundamentam sozinhos a condenação?",
+        "valores": [
+          "Não (art. 155)",
+          "Sim"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a primeira premissa, por si só, não gera a segunda conclusão.",
+  "alternativas": {
+    "A": "Correta. O art. 155 limita o uso de elementos informativos para fundamentar a condenação.",
+    "B": "Errada. O inquérito não substitui a instrução criminal.",
+    "C": "Errada. A conclusão do relatório não basta para condenar.",
+    "D": "Errada. A Constituição não exige contraditório judicial em cada diligência investigativa.",
+    "E": "Errada. O art. 155 vale para todos os elementos informativos, e não só para as periciais."
+  },
+  "exemplo": "A sentença não pode se apoiar apenas no depoimento colhido na delegacia e negado em juízo.",
+  "dicaProva": "Inquérito informa; prova é judicial."
+},
+
+"autoral:8:5.5.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante investigação, a autoridade prete",
+  "gabarito": "A",
+  "ideiaCentral": "O silêncio é direito do investigado e não pode ser tratado como confissão (CF, art. 5º, LXIII).",
+  "aprofundada": "O direito de permanecer calado e de não produzir prova contra si decorre do art. 5º, LXIII, da CF e se aplica também na investigação. A ausência de advogado não elimina esse direito, e o silêncio não pode ser interpretado como confissão ficta, nem a autoridade pode compelir a confissão.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Direito ao silêncio",
+    "itens": [
+      "Investigado é ouvido na fase pré-processual",
+      "Opta por permanecer calado",
+      "Silêncio não é confissão",
+      "Garantia contra a autoincriminação"
+    ]
+  },
+  "porQueGabarito": "Porque a garantia contra a autoincriminação protege o investigado desde a investigação.",
+  "alternativas": {
+    "A": "Correta. O silêncio não pode ser tratado como confissão.",
+    "B": "Errada. Não há confissão ficta até a denúncia.",
+    "C": "Errada. O direito ao silêncio existe também na investigação.",
+    "D": "Errada. A presença do advogado não é condição do direito.",
+    "E": "Errada. A autoridade não pode compelir a confissão."
+  },
+  "exemplo": "A autoridade não pode dizer que o silêncio será usado como confissão.",
+  "dicaProva": "Silêncio: direito, e não confissão."
+},
+
+"autoral:8:5.5.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade policial reúne diligências ",
+  "gabarito": "A",
+  "ideiaCentral": "O inquérito policial é o procedimento investigativo disciplinado pelo CPP.",
+  "aprofundada": "O inquérito é procedimento investigativo destinado à apuração de infrações penais e de sua autoria, nos termos do art. 4º do CPP. Reúne diligências documentadas antes da ação penal. Não é denúncia, nem processo de conhecimento, nem execução da pena.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Inquérito e figuras próximas",
+    "colunas": [
+      "Inquérito",
+      "Processo de conhecimento",
+      "Execução penal"
+    ],
+    "itens": [
+      {
+        "titulo": "Fase",
+        "valores": [
+          "Pré-processual",
+          "Processual",
+          "Posterior à condenação"
+        ]
+      },
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Apurar infração e autoria",
+          "Julgar a acusação",
+          "Cumprir a pena"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o conjunto de diligências documentadas antes da ação penal é o inquérito.",
+  "alternativas": {
+    "A": "Correta. Inquérito policial.",
+    "B": "Errada. Processo de conhecimento termina em sentença.",
+    "C": "Errada. Execução penal cumpre pena já imposta.",
+    "D": "Errada. A denúncia é peça do titular da ação penal.",
+    "E": "Errada. A sindicância é administrativa e não apura crime."
+  },
+  "exemplo": "Conjunto de oitivas e perícias que a polícia reúne para esclarecer o crime.",
+  "dicaProva": "Inquérito: investiga antes da ação."
+},
+
+"autoral:8:5.5.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante o inquérito, são colhidos depoim",
+  "gabarito": "A",
+  "ideiaCentral": "As peças do inquérito são escritas e rubricadas pela autoridade (CPP, art. 9º).",
+  "aprofundada": "O art. 9º do CPP estabelece que todas as peças do inquérito serão, num só processado, reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade. A formalização permite controle e rastreabilidade, mas não transforma a informação investigativa em prova produzida sob contraditório.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Documentação do inquérito",
+    "colunas": [
+      "Regra",
+      "Efeito"
+    ],
+    "itens": [
+      {
+        "titulo": "Forma",
+        "valores": [
+          "Escrita e rubricada",
+          "Controle e rastreabilidade"
+        ]
+      },
+      {
+        "titulo": "Valor",
+        "valores": [
+          "Elemento informativo",
+          "Não vira prova judicial automaticamente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 9º determina a forma escrita das peças.",
+  "alternativas": {
+    "A": "Correta. Peças reduzidas a escrito e rubricadas pela autoridade.",
+    "B": "Errada. Não é exclusivamente oral e sem registro.",
+    "C": "Errada. Todas as diligências devem ser documentadas.",
+    "D": "Errada. O registro não depende de autorização judicial em cada ato.",
+    "E": "Errada. A documentação não converte informação em prova judicial."
+  },
+  "exemplo": "Os depoimentos são reduzidos a termo e assinados.",
+  "dicaProva": "Art. 9º: tudo por escrito."
+},
+
+"autoral:8:5.5.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Concluídas as diligências, a autoridade ",
+  "gabarito": "A",
+  "ideiaCentral": "O relatório final do inquérito não vincula o titular da ação penal (CPP, art. 10, § 1º).",
+  "aprofundada": "O art. 10, § 1º, do CPP exige que a autoridade policial faça minucioso relatório do que tiver sido apurado. Esse relatório não substitui a denúncia, não declara culpa, não fixa pena e não impede novas diligências. A decisão de acusar pertence ao titular da ação penal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Encerramento do inquérito",
+    "itens": [
+      "Diligências concluídas",
+      "Relatório minucioso (art. 10, § 1º)",
+      "Remessa ao juiz",
+      "Titular da ação decide: denúncia, diligências ou arquivamento"
+    ]
+  },
+  "porQueGabarito": "Porque o relatório resume a investigação e não substitui a decisão do titular da ação.",
+  "alternativas": {
+    "A": "Correta. Encerra a apresentação do inquérito sem vincular o titular da ação penal.",
+    "B": "Errada. Não substitui a denúncia nem inicia o processo automaticamente.",
+    "C": "Errada. Não obriga o Ministério Público a denunciar.",
+    "D": "Errada. Não declara a culpa nem fixa a pena.",
+    "E": "Errada. Novas diligências podem ser requeridas."
+  },
+  "exemplo": "O delegado relata os fatos, e o Ministério Público decide se denuncia.",
+  "dicaProva": "Relatório: resumo, e não acusação."
+},
+
+"autoral:8:5.5.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A polícia recebe notícia de possível del",
+  "gabarito": "A",
+  "ideiaCentral": "A finalidade do inquérito é reunir elementos informativos e preservar fontes de prova para o titular da ação penal.",
+  "aprofundada": "O art. 4º do CPP atribui à polícia judiciária a apuração das infrações e da autoria, e o art. 6º prevê diligências para esclarecer o fato. O inquérito não julga a culpabilidade nem se limita à prisão do suspeito: serve para subsidiar a atuação do titular da ação penal, sem antecipar decisão definitiva sobre culpa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Finalidade do inquérito",
+    "colunas": [
+      "Faz",
+      "Não faz"
+    ],
+    "itens": [
+      {
+        "titulo": "Reúne",
+        "valores": [
+          "Elementos informativos",
+          "Condenação"
+        ]
+      },
+      {
+        "titulo": "Preserva",
+        "valores": [
+          "Fontes de prova",
+          "Culpa definitiva"
+        ]
+      },
+      {
+        "titulo": "Objetivo",
+        "valores": [
+          "Subsidiar a ação penal",
+          "Substituir o processo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o inquérito informa a decisão do titular da ação, sem antecipar o julgamento.",
+  "alternativas": {
+    "A": "Correta. Reúne elementos informativos e preserva fontes de prova.",
+    "B": "Errada. Não tem por finalidade condenar antes da instrução.",
+    "C": "Errada. Não substitui o processo nem dispensa prova judicial.",
+    "D": "Errada. A autoridade não deve apenas confirmar a culpa indicada.",
+    "E": "Errada. Não serve exclusivamente a localizar e prender o suspeito."
+  },
+  "exemplo": "A perícia e as oitivas colhidas permitem ao MP avaliar a denúncia.",
+  "dicaProva": "Inquérito: informa, e não condena."
+},
+
+"autoral:8:5.5.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação de furto, a autoridade d",
+  "gabarito": "A",
+  "ideiaCentral": "As diligências do inquérito são adequadas quando pertinentes ao esclarecimento do fato e dentro dos limites legais (CPP, art. 6º).",
+  "aprofundada": "O art. 6º do CPP prevê providências destinadas a esclarecer o fato e suas circunstâncias, sempre com legalidade, pertinência e respeito a direitos fundamentais. Medidas sujeitas à reserva de jurisdição continuam dependendo de autorização judicial, e a investigação deve registrar elementos favoráveis e desfavoráveis ao investigado.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Diligência válida",
+    "itens": [
+      "Pertinência com o fato investigado",
+      "Atribuição legal da autoridade",
+      "Autorização judicial, se houver reserva de jurisdição",
+      "Registro de elementos favoráveis e desfavoráveis"
+    ]
+  },
+  "porQueGabarito": "Porque a pertinência e a legalidade da medida a tornam adequada.",
+  "alternativas": {
+    "A": "Correta. Pertinência com o esclarecimento da infração e atuação dentro dos limites legais.",
+    "B": "Errada. Não se escolhem só medidas confirmatórias da hipótese inicial.",
+    "C": "Errada. A reserva de jurisdição continua exigindo autorização judicial.",
+    "D": "Errada. O objetivo não é provar exclusivamente a versão acusatória.",
+    "E": "Errada. A preservação de vestígios é necessária mesmo no inquérito."
+  },
+  "exemplo": "Perícia no local do furto e coleta de imagens de câmeras.",
+  "dicaProva": "Diligência: pertinente, legal e documentada."
+},
+
+"autoral:8:5.5.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao final da investigação, o Ministério P",
+  "gabarito": "A",
+  "ideiaCentral": "Os elementos do inquérito subsidiam a decisão do Ministério Público, sem obrigá-lo a acusar.",
+  "aprofundada": "O inquérito é suporte informativo para que o titular da ação penal decida a providência cabível: denunciar, pedir novas diligências ou promover o arquivamento. Não obriga a denunciar nem vincula o Ministério Público à conclusão da polícia. A presunção de inocência permanece aplicável.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Papéis",
+    "colunas": [
+      "Polícia judiciária",
+      "Ministério Público"
+    ],
+    "itens": [
+      {
+        "titulo": "Função",
+        "valores": [
+          "Investigar e relatar",
+          "Avaliar e decidir sobre a ação penal"
+        ]
+      },
+      {
+        "titulo": "Vinculação",
+        "valores": [
+          "Não vincula o MP",
+          "Livre convencimento sobre denunciar"
+        ]
+      },
+      {
+        "titulo": "Culpa do investigado",
+        "valores": [
+          "Não é declarada",
+          "Presumida inocência até condenação"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o MP é o titular da ação e não está preso à conclusão policial.",
+  "alternativas": {
+    "A": "Correta. Os elementos subsidiam a decisão, sem obrigá-lo a acusar.",
+    "B": "Errada. A conclusão policial não vincula integralmente o MP.",
+    "C": "Errada. A instauração do inquérito não obriga a denunciar.",
+    "D": "Errada. O relatório não transfere à polícia a titularidade da ação.",
+    "E": "Errada. O investigado não é considerado culpado até a rejeição do relatório."
+  },
+  "exemplo": "O MP pode pedir novas diligências, mesmo que o delegado conclua pela autoria.",
+  "dicaProva": "MP é o titular da ação."
+},
+
+"autoral:8:5.5.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para preservar diligência ainda em andam",
+  "gabarito": "A",
+  "ideiaCentral": "O sigilo do inquérito é relativo: a defesa tem acesso aos elementos já documentados (Súmula Vinculante 14).",
+  "aprofundada": "A Súmula Vinculante 14 assegura ao defensor acesso amplo aos elementos de prova já documentados que digam respeito ao exercício da defesa. O sigilo é relativo: pode proteger diligências em curso cujo conhecimento comprometeria a eficácia, mas não justifica ocultação irrestrita do que já está formalizado.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Acesso da defesa",
+    "colunas": [
+      "Elementos já documentados",
+      "Diligências em andamento"
+    ],
+    "itens": [
+      {
+        "titulo": "Acesso do defensor",
+        "valores": [
+          "Assegurado",
+          "Pode ser restringido temporariamente"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "Súmula Vinculante 14",
+          "Eficácia da investigação"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a defesa tem acesso ao que já foi documentado, sem alcançar diligências em curso.",
+  "alternativas": {
+    "A": "Correta. Acesso aos elementos documentados, sem acesso irrestrito às diligências em curso.",
+    "B": "Errada. O sigilo não é absoluto.",
+    "C": "Errada. A defesa não acompanha em tempo real o que ainda não foi documentado.",
+    "D": "Errada. O acesso não depende de autorização da vítima.",
+    "E": "Errada. O sigilo não pode ocultar indefinidamente o que já está documentado."
+  },
+  "exemplo": "O advogado pede cópia dos depoimentos já juntados aos autos do inquérito.",
+  "dicaProva": "SV 14: documentado, a defesa acessa."
+},
+
+"autoral:8:5.5.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O delegado decide manter os depoimentos ",
+  "gabarito": "A",
+  "ideiaCentral": "O inquérito é escrito e documentado (CPP, art. 9º), e a inquisitividade não dispensa registro.",
+  "aprofundada": "O art. 9º do CPP exige que as peças do inquérito sejam reduzidas a escrito ou datilografadas e rubricadas pela autoridade. Ser inquisitivo significa que a condução cabe à autoridade, sem contraditório pleno, e não que os atos fiquem sem registro. Também não se exige que o investigado assine depoimento que não prestou.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Características do inquérito",
+    "colunas": [
+      "Escrito",
+      "Inquisitivo",
+      "Dispensável"
+    ],
+    "itens": [
+      {
+        "titulo": "Significa",
+        "valores": [
+          "Peças documentadas e rubricadas",
+          "Condução pela autoridade, sem contraditório pleno",
+          "Pode ser dispensado se há elementos suficientes"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "CPP, art. 9º",
+          "CPP, art. 4º e seguintes",
+          "CPP, art. 39, § 5º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a prática de não registrar depoimentos contraria o caráter escrito do inquérito.",
+  "alternativas": {
+    "A": "Correta. A forma escrita e documentada, art. 9º.",
+    "B": "Errada. O inquérito não é oral absoluto.",
+    "C": "Errada. O inquérito não tem publicidade plena.",
+    "D": "Errada. Não exige sentença em cada diligência.",
+    "E": "Errada. Não é contraditório nem obriga o investigado a assinar termos."
+  },
+  "exemplo": "O delegado deve reduzir a termo e juntar os depoimentos ao procedimento.",
+  "dicaProva": "Inquisitivo ≠ informal."
+},
+
+"autoral:8:5.5.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente afirma que, por ser inquisitiv",
+  "gabarito": "A",
+  "ideiaCentral": "A natureza inquisitiva do inquérito não afasta as garantias constitucionais do investigado.",
+  "aprofundada": "A inquisitividade descreve a ausência de contraditório pleno próprio do processo judicial, mas não suprime direitos fundamentais. O investigado mantém o direito ao silêncio, à integridade física e à assistência jurídica, conforme o art. 5º da CF. Esses direitos não surgem apenas depois da denúncia.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Inquisitividade e garantias",
+    "colunas": [
+      "Sem contraditório pleno",
+      "Permanecem"
+    ],
+    "itens": [
+      {
+        "titulo": "Em relação a",
+        "valores": [
+          "Natureza da fase",
+          "Direitos do investigado"
+        ]
+      },
+      {
+        "titulo": "Exemplos",
+        "valores": [
+          "Condução pela autoridade",
+          "Silêncio, advogado, integridade, legalidade"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os direitos fundamentais valem na investigação.",
+  "alternativas": {
+    "A": "Correta. A natureza inquisitiva não afasta garantias constitucionais.",
+    "B": "Errada. Direitos fundamentais não surgem só após a denúncia.",
+    "C": "Errada. O sigilo não permite ignorar o silêncio e a assistência jurídica.",
+    "D": "Errada. A proteção não depende de estar preso preventivamente.",
+    "E": "Errada. A conclusão do relatório não condiciona os direitos."
+  },
+  "exemplo": "O preso tem direito a advogado desde a delegacia.",
+  "dicaProva": "Inquérito sigiloso ≠ sem garantias."
+},
+
+"autoral:8:5.5.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A investigação de infrações penais comun",
+  "gabarito": "A",
+  "ideiaCentral": "A Polícia Civil, dirigida por delegados de carreira, apura infrações comuns (CF, art. 144, § 4º).",
+  "aprofundada": "O art. 144, § 4º, da CF atribui às polícias civis, dirigidas por delegados de polícia de carreira, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares. Os demais dispositivos citados nas alternativas tratam de matérias distintas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Polícias (art. 144)",
+    "colunas": [
+      "Polícia Civil",
+      "Polícia Federal",
+      "Polícia Militar"
+    ],
+    "itens": [
+      {
+        "titulo": "Função principal",
+        "valores": [
+          "Judiciária estadual e apuração de infrações comuns",
+          "Judiciária da União",
+          "Ostensiva e preservação da ordem"
+        ]
+      },
+      {
+        "titulo": "Dirigida por",
+        "valores": [
+          "Delegado de carreira",
+          "Delegado de carreira",
+          "Oficial"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o § 4º do art. 144 é a base direta da atribuição da Polícia Civil.",
+  "alternativas": {
+    "A": "Correta. Art. 144, § 4º, da CF.",
+    "B": "Errada. O art. 5º, XXXV, trata do acesso à Justiça.",
+    "C": "Errada. O art. 93 não atribui a função de julgar às polícias.",
+    "D": "Errada. O art. 129, I, trata do Ministério Público.",
+    "E": "Errada. O art. 37 não determina a condução de todo inquérito por órgão federal."
+  },
+  "exemplo": "Furto simples em uma cidade mineira é investigado pela Polícia Civil.",
+  "dicaProva": "144, § 4º: Polícia Civil."
+},
+
+"autoral:8:5.5.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No curso de inquérito, a autoridade pret",
+  "gabarito": "A",
+  "ideiaCentral": "A investigação não afasta a inviolabilidade do domicílio (CF, art. 5º, XI).",
+  "aprofundada": "A existência de inquérito ou de suspeita não autoriza ingresso na casa à noite sem consentimento, flagrante, desastre, socorro ou mandado. O art. 5º, XI, da CF protege o domicílio e prevê hipóteses específicas de ingresso. O mandado só vale durante o dia.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Entrada em domicílio",
+    "itens": [
+      "Sem consentimento do morador",
+      "Flagrante, desastre ou socorro?",
+      "Durante o dia, determinação judicial?",
+      "Se não, a entrada é ilegal"
+    ]
+  },
+  "porQueGabarito": "Porque o simples interesse investigativo não é hipótese do art. 5º, XI.",
+  "alternativas": {
+    "A": "Correta. Devem ser respeitadas as hipóteses do art. 5º, XI.",
+    "B": "Errada. O inquérito não autoriza ingresso a qualquer hora.",
+    "C": "Errada. A autoridade policial não substitui mandado judicial por suspeita.",
+    "D": "Errada. O sigilo investigativo não prevalece sobre o domicílio automaticamente.",
+    "E": "Errada. O art. 4º do CPP não autoriza busca domiciliar sem limites."
+  },
+  "exemplo": "Entrar em uma casa à noite apenas por conveniência da investigação é ilegal.",
+  "dicaProva": "Casa: asilo inviolável, com hipóteses taxativas."
+},
+
+"autoral:8:5.5.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao investigar uma infração, a autoridade",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 6º do CPP traz as providências gerais da autoridade policial ao tomar conhecimento da infração.",
+  "aprofundada": "O art. 6º do CPP lista providências como preservar o local, apreender objetos relacionados após liberação pelos peritos, colher provas úteis e ouvir o ofendido e as testemunhas. Cada ato permanece sujeito às regras de legalidade, à autorização judicial quando necessária e à documentação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Providências do art. 6º",
+    "itens": [
+      "Preservar o local",
+      "Apreender objetos após a liberação pericial",
+      "Colher provas úteis ao esclarecimento",
+      "Ouvir ofendido, indiciado e testemunhas"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 6º prevê, de forma geral, essas medidas, observados os direitos fundamentais.",
+  "alternativas": {
+    "A": "Correta. Art. 6º do CPP.",
+    "B": "Errada. O art. 144, § 4º, não autoriza qualquer meio de prova.",
+    "C": "Errada. O art. 155 trata da apreciação da prova.",
+    "D": "Errada. O art. 157 veda as provas ilícitas.",
+    "E": "Errada. O art. 10 não dispensa registro nem cadeia de custódia."
+  },
+  "exemplo": "Isolar o local do crime até a chegada da perícia.",
+  "dicaProva": "Art. 6º: preservar, apreender, colher."
+},
+
+"autoral:8:5.5.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em regra, a Polícia Civil apura infraçõe",
+  "gabarito": "A",
+  "ideiaCentral": "A atribuição da Polícia Civil decorre do art. 144, § 4º, da CF e do art. 4º do CPP.",
+  "aprofundada": "O art. 144, § 4º, da CF e o art. 4º do CPP fundamentam a função de polícia judiciária e a apuração das infrações penais comuns de competência estadual. A Polícia Civil não julga crimes, e a investigação não é exclusiva em todas as hipóteses, pois a Constituição também prevê competências do Ministério Público.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Fundamentos da atribuição",
+    "colunas": [
+      "CF, art. 144, § 4º",
+      "CPP, art. 4º"
+    ],
+    "itens": [
+      {
+        "titulo": "Conteúdo",
+        "valores": [
+          "Polícia Civil: polícia judiciária e apuração de infrações",
+          "Polícia judiciária apura infrações e autoria"
+        ]
+      },
+      {
+        "titulo": "Não faz",
+        "valores": [
+          "Julgar crimes",
+          "Julgar crimes"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os dois dispositivos tratam diretamente da atribuição da Polícia Civil.",
+  "alternativas": {
+    "A": "Correta. Art. 144, § 4º, da CF e art. 4º do CPP.",
+    "B": "Errada. O art. 129, I, não torna toda investigação exclusiva do MP.",
+    "C": "Errada. O art. 5º, XXXV, não entrega a investigação ao Judiciário.",
+    "D": "Errada. A Polícia Civil não julga os crimes.",
+    "E": "Errada. O art. 4º não limita a polícia aos crimes já denunciados."
+  },
+  "exemplo": "A Polícia Civil investiga um roubo comum em Belo Horizonte.",
+  "dicaProva": "CF 144, § 4º + CPP 4º."
+},
+
+"autoral:8:5.5.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A defesa sustenta que toda investigação ",
+  "gabarito": "A",
+  "ideiaCentral": "O Ministério Público pode realizar investigação criminal, observados direitos e controles.",
+  "aprofundada": "A polícia judiciária exerce função constitucional relevante, mas não detém exclusividade absoluta sobre toda atividade investigativa. O Ministério Público pode realizar investigação criminal conforme os parâmetros constitucionais e jurisprudenciais, preservando direitos, documentando os atos e sujeitando-se ao controle jurisdicional.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quem investiga",
+    "colunas": [
+      "Polícia judiciária",
+      "Ministério Público"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Apuração de infrações e autoria",
+          "Titular da ação penal; pode investigar diretamente"
+        ]
+      },
+      {
+        "titulo": "Limites",
+        "valores": [
+          "Legalidade e direitos fundamentais",
+          "Legalidade, documentação e controle jurisdicional"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a exclusividade da polícia judiciária não é absoluta.",
+  "alternativas": {
+    "A": "Correta. A Constituição e a jurisprudência admitem a investigação pelo MP.",
+    "B": "Errada. O art. 144 não proíbe toda investigação fora da Polícia Civil.",
+    "C": "Errada. Não depende de autorização do delegado.",
+    "D": "Errada. Não é admitida apenas em crimes federais.",
+    "E": "Errada. O consentimento do investigado não é requisito."
+  },
+  "exemplo": "O MP conduz procedimento investigatório próprio em casos de improbidade com repercussão criminal.",
+  "dicaProva": "Polícia investiga, mas não monopoliza a investigação."
+},
+
+"autoral:8:5.5.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Surge notícia de crime militar praticado",
+  "gabarito": "A",
+  "ideiaCentral": "As infrações militares são ressalvadas da atribuição ordinária da Polícia Civil (CF, art. 144, § 4º).",
+  "aprofundada": "O art. 144, § 4º, da CF ressalva as infrações penais militares da atribuição ordinária da Polícia Civil, sem eliminar a investigação: aplicam-se as competências e os procedimentos próprios da Justiça Militar e da polícia militar, conforme a legislação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crime comum e crime militar",
+    "colunas": [
+      "Comum",
+      "Militar"
+    ],
+    "itens": [
+      {
+        "titulo": "Investigação",
+        "valores": [
+          "Polícia Civil",
+          "Procedimentos próprios da Justiça e polícia militares"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "CF, art. 144, § 4º",
+          "Ressalva do art. 144, § 4º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição afasta o crime militar da atribuição ordinária das polícias civis.",
+  "alternativas": {
+    "A": "Correta. O art. 144, § 4º, ressalva as infrações militares.",
+    "B": "Errada. Nem toda infração em território estadual é comum.",
+    "C": "Errada. A competência não depende só do local da ocorrência.",
+    "D": "Errada. O MP não julga o fato.",
+    "E": "Errada. A ressalva não elimina a investigação criminal."
+  },
+  "exemplo": "Crime militar por policial militar em serviço segue apuração própria da Justiça Militar.",
+  "dicaProva": "Militar: fora da atribuição ordinária da Polícia Civil."
+},
+
+"autoral:8:5.5.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No inquérito, a autoridade analisa eleme",
+  "gabarito": "A",
+  "ideiaCentral": "A cognição do inquérito é sumária e informativa, e não forma juízo definitivo de culpa.",
+  "aprofundada": "O inquérito busca reunir elementos informativos em cognição preliminar. Não forma juízo definitivo de culpa: a condenação exige prova judicial, observado o art. 155 do CPP e a presunção de inocência. A autoridade policial não exerce jurisdição.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Cognição",
+    "colunas": [
+      "Inquérito",
+      "Processo judicial"
+    ],
+    "itens": [
+      {
+        "titulo": "Grau",
+        "valores": [
+          "Sumário, informativo",
+          "Exauriente"
+        ]
+      },
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Formar opinio delicti",
+          "Julgar a acusação"
+        ]
+      },
+      {
+        "titulo": "Culpa definitiva",
+        "valores": [
+          "Não declara",
+          "Pode declarar"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a fase investigativa não equivale a juízo definitivo.",
+  "alternativas": {
+    "A": "Correta. Sumário e informativo, insuficiente para equivaler a juízo definitivo.",
+    "B": "Errada. Não é exauriente.",
+    "C": "Errada. Não é jurisdicional.",
+    "D": "Errada. Elementos podem ser avaliados antes da denúncia.",
+    "E": "Errada. A instauração não presume autoria e materialidade."
+  },
+  "exemplo": "O delegado avalia indícios para decidir diligências, sem condenar.",
+  "dicaProva": "Cognição sumária."
+},
+
+"autoral:8:5.5.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade policial decide formalizar ",
+  "gabarito": "A",
+  "ideiaCentral": "O indiciamento é ato privativo do delegado de polícia e deve ser fundamentado (Lei nº 12.830/2013, art. 2º, § 6º).",
+  "aprofundada": "O art. 2º, § 6º, da Lei nº 12.830/2013 prevê que o indiciamento é ato privativo do delegado de polícia e deve ser fundamentado, mediante análise técnico-jurídica do fato, que indique a autoria, a materialidade e suas circunstâncias. Não equivale a denúncia nem a condenação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Indiciamento",
+    "itens": [
+      "Elementos reunidos no inquérito",
+      "Análise técnico-jurídica do delegado",
+      "Ato fundamentado de indiciamento",
+      "Não equivale a denúncia nem a condenação"
+    ]
+  },
+  "porQueGabarito": "Porque a Lei nº 12.830 exige fundamentação e atribui o ato ao delegado.",
+  "alternativas": {
+    "A": "Correta. Privativo do delegado e fundamentado, com análise técnico-jurídica.",
+    "B": "Errada. Não é automático nem independe de fundamentação.",
+    "C": "Errada. Não é decretado pelo MP ao oferecer denúncia.",
+    "D": "Errada. Não é decidido pelo juiz como declaração de culpa.",
+    "E": "Errada. Não se baseia apenas em notícia anônima sem verificação."
+  },
+  "exemplo": "O delegado indicia o suspeito expondo os indícios de autoria e materialidade.",
+  "dicaProva": "Indiciamento: delegado, fundamentado."
+},
+
+"autoral:8:5.5.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No relatório investigativo, a autoridade",
+  "gabarito": "A",
+  "ideiaCentral": "Indício é a circunstância conhecida e provada que, por indução, permite concluir outra circunstância (CPP, art. 239).",
+  "aprofundada": "O art. 239 do CPP define indício como a circunstância conhecida e provada que, tendo relação com o fato, autoriza, por indução, concluir-se a existência de outra ou outras circunstâncias. Indício não é confissão, nem prova ilícita, nem prova plena automática de culpa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Raciocínio indiciário",
+    "itens": [
+      "Fato conhecido e provado",
+      "Relação com o fato investigado",
+      "Indução lógica",
+      "Conclusão sobre outra circunstância"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 239 do CPP traz a definição legal de indício.",
+  "alternativas": {
+    "A": "Correta. Art. 239 do CPP.",
+    "B": "Errada. O art. 155 trata da apreciação da prova, e não define indício.",
+    "C": "Errada. O art. 157 trata das provas ilícitas.",
+    "D": "Errada. O art. 6º trata das providências da autoridade policial.",
+    "E": "Errada. O art. 312 trata da prisão preventiva e não define indício como prova plena."
+  },
+  "exemplo": "Pegadas do investigado na cena do crime são indício de sua presença no local.",
+  "dicaProva": "Indício: fato provado que leva, por indução, a outro fato."
+},
+
+"autoral:8:5.5.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A sentença condenatória se apoia exclusi",
+  "gabarito": "A",
+  "ideiaCentral": "A condenação não pode se fundar exclusivamente em elementos informativos do inquérito (CPP, art. 155).",
+  "aprofundada": "O art. 155 do CPP determina que a convicção judicial se forme pela prova produzida em contraditório judicial e veda fundamentar a decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas. A origem policial não basta para condenar.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Elementos informativos e prova",
+    "colunas": [
+      "Elementos informativos",
+      "Provas cautelares, não repetíveis e antecipadas"
+    ],
+    "itens": [
+      {
+        "titulo": "Podem fundamentar sozinhos a condenação?",
+        "valores": [
+          "Não",
+          "Sim, com contraditório possível"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Depoimento policial não confirmado em juízo",
+          "Perícia sobre vestígio perecível"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a sentença se apoiou só em depoimento do inquérito não confirmado em juízo.",
+  "alternativas": {
+    "A": "Correta. Contraria o art. 155.",
+    "B": "Errada. O art. 4º não exige condenação em todo inquérito.",
+    "C": "Errada. O art. 20 trata do sigilo, e não da publicidade integral.",
+    "D": "Errada. O art. 239 define indício e não proíbe a prova testemunhal.",
+    "E": "Errada. O art. 6º não atribui ao delegado o julgamento."
+  },
+  "exemplo": "Condenar alguém só com o que foi dito na delegacia, sem repetir em juízo.",
+  "dicaProva": "Art. 155: prova judicial, ressalvadas as exceções."
+},
+
+"autoral:8:5.5.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante a investigação, é realizado exam",
+  "gabarito": "A",
+  "ideiaCentral": "A prova não repetível produzida na investigação pode ser considerada, com contraditório possível.",
+  "aprofundada": "O art. 155 do CPP ressalva as provas cautelares, não repetíveis e antecipadas. A impossibilidade de repetição pode justificar a produção na investigação, como no exame de vestígio perecível, mas deve haver oportunidade de controle e contraditório possível, além de observância da cadeia de custódia.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Prova não repetível",
+    "itens": [
+      "Vestígio pode desaparecer",
+      "Perícia na fase de investigação",
+      "Contraditório possível e cadeia de custódia",
+      "Juiz pode considerar a prova"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 155 ressalva a prova não repetível.",
+  "alternativas": {
+    "A": "Correta. O juiz pode considerar a prova não repetível, submetendo-a ao contraditório possível.",
+    "B": "Errada. Não deve descartá-la só por ter sido produzida antes da denúncia.",
+    "C": "Errada. Elementos repetíveis não bastam sozinhos para condenar.",
+    "D": "Errada. Não se exige perícia nova de vestígio desaparecido.",
+    "E": "Errada. A defesa tem acesso ao laudo."
+  },
+  "exemplo": "Laudo sobre mancha de sangue que se deteriora rapidamente.",
+  "dicaProva": "Não repetível: vale com contraditório possível."
+},
+
+"autoral:8:5.5.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante a investigação, obtém-se element",
+  "gabarito": "A",
+  "ideiaCentral": "A prova obtida por violação de garantia é inadmissível e deve ser desentranhada (CPP, art. 157).",
+  "aprofundada": "O art. 157 do CPP determina a inadmissibilidade das provas ilícitas, obtidas em violação a normas constitucionais ou legais, e seu desentranhamento do processo. Disciplina também as provas derivadas e as exceções. A gravidade do crime ou a confirmação informal por testemunha não saneiam a ilicitude.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prova ilícita",
+    "colunas": [
+      "Regra",
+      "Observação"
+    ],
+    "itens": [
+      {
+        "titulo": "Admissibilidade",
+        "valores": [
+          "Inadmissível (art. 157)",
+          "Provas derivadas também são analisadas"
+        ]
+      },
+      {
+        "titulo": "Providência",
+        "valores": [
+          "Desentranhamento",
+          "Exceções legais (fonte independente, descoberta inevitável)"
+        ]
+      },
+      {
+        "titulo": "Gravidade do crime",
+        "valores": [
+          "Não sana a ilicitude",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a garantia constitucional foi violada na obtenção.",
+  "alternativas": {
+    "A": "Correta. Inadmissibilidade e desentranhamento, art. 157.",
+    "B": "Errada. Não há admissibilidade automática por confirmar a hipótese policial.",
+    "C": "Errada. O relatório final não converte prova ilícita em indício válido.",
+    "D": "Errada. A gravidade do crime não permite uso irrestrito.",
+    "E": "Errada. A testemunha não valida a prova ilícita."
+  },
+  "exemplo": "Escuta telefônica sem autorização judicial.",
+  "dicaProva": "Prova ilícita: fora dos autos."
+},
+
+"autoral:8:5.5.10#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade policial toma conhecimento,",
+  "gabarito": "A",
+  "ideiaCentral": "O inquérito nos crimes de ação pública incondicionada pode ser instaurado de ofício (CPP, art. 5º, I).",
+  "aprofundada": "O art. 5º, I, do CPP prevê que, nos crimes de ação pública, o inquérito será iniciado de ofício pela autoridade policial. A exigência de representação aplica-se às hipóteses condicionadas. Ordem judicial ou confissão não são requisitos gerais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Início do inquérito",
+    "colunas": [
+      "Ação pública incondicionada",
+      "Ação pública condicionada",
+      "Ação privada"
+    ],
+    "itens": [
+      {
+        "titulo": "Como inicia",
+        "valores": [
+          "De ofício, ou por requisição ou requerimento",
+          "Com representação do ofendido",
+          "Com requerimento de quem pode intentar a ação"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "CPP, art. 5º, I e II",
+          "CPP, art. 5º, § 4º",
+          "CPP, art. 5º, § 5º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o crime é de ação pública incondicionada.",
+  "alternativas": {
+    "A": "Correta. De ofício, art. 5º, I.",
+    "B": "Errada. Não depende da representação da vítima.",
+    "C": "Errada. Não exige ordem judicial.",
+    "D": "Errada. Não depende de denúncia prévia.",
+    "E": "Errada. Não exige confissão."
+  },
+  "exemplo": "Homicídio chega ao conhecimento da polícia: o inquérito é aberto de ofício.",
+  "dicaProva": "Incondicionada: de ofício."
+},
+
+"autoral:8:5.5.10#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Chega à delegacia notícia de crime cuja ",
+  "gabarito": "A",
+  "ideiaCentral": "Na ação pública condicionada, o inquérito exige representação (CPP, art. 5º, § 4º).",
+  "aprofundada": "Nos crimes de ação pública condicionada à representação, o art. 5º, § 4º, do CPP condiciona a instauração do inquérito à representação do ofendido ou de seu representante legal. A vítima não oferece denúncia: o titular da ação continua sendo o Ministério Público.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Crime de ação condicionada",
+    "itens": [
+      "Notícia chega à delegacia",
+      "Autoridade verifica a representação",
+      "Com representação, instaura o inquérito",
+      "Sem representação, não instaura"
+    ]
+  },
+  "porQueGabarito": "Porque a representação é condição de procedibilidade.",
+  "alternativas": {
+    "A": "Correta. Verificar a representação, art. 5º, § 4º.",
+    "B": "Errada. Não se dispensa a vítima em qualquer hipótese.",
+    "C": "Errada. Não depende de sentença judicial.",
+    "D": "Errada. A vítima não apresenta denúncia ao juiz.",
+    "E": "Errada. A polícia pode investigar crimes condicionados."
+  },
+  "exemplo": "Ameaça: a vítima precisa representar.",
+  "dicaProva": "Condicionada: representação antes do inquérito."
+},
+
+"autoral:8:5.5.10#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa é apresentada presa em flagra",
+  "gabarito": "A",
+  "ideiaCentral": "O auto de prisão em flagrante pode dar início ao inquérito (CPP, art. 8º).",
+  "aprofundada": "O art. 8º do CPP disciplina a instauração do inquérito quando há prisão em flagrante, por meio do auto correspondente. A instauração por portaria, de ofício, e a requisição da autoridade judiciária ou do Ministério Público, previstas no art. 5º, também são formas. A sentença não é pressuposto da investigação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Formas de instauração",
+    "colunas": [
+      "De ofício (portaria)",
+      "Por requisição ou requerimento",
+      "Por auto de prisão em flagrante"
+    ],
+    "itens": [
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "CPP, art. 5º, I",
+          "CPP, art. 5º, II",
+          "CPP, art. 8º"
+        ]
+      },
+      {
+        "titulo": "Quando",
+        "valores": [
+          "Ação pública",
+          "Juiz, MP ou ofendido",
+          "Prisão em flagrante"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o auto de prisão em flagrante é forma legal de iniciar o inquérito.",
+  "alternativas": {
+    "A": "Correta. Com o auto de prisão em flagrante, art. 8º.",
+    "B": "Errada. Não depende de audiência de instrução.",
+    "C": "Errada. Não depende de decisão do tribunal.",
+    "D": "Errada. Não se inicia com a sentença condenatória.",
+    "E": "Errada. Não exige representação do preso."
+  },
+  "exemplo": "Preso em flagrante com drogas: o auto de prisão inaugura o inquérito.",
+  "dicaProva": "Flagrante: art. 8º."
+},
+
+"autoral:8:5.5.11#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade policial presencia a prátic",
+  "gabarito": "A",
+  "ideiaCentral": "A autoridade que presencia a infração recebe notícia de cognição imediata e pode instaurar o inquérito de ofício.",
+  "aprofundada": "A notitia criminis de cognição imediata ocorre quando a própria autoridade policial toma conhecimento do fato no exercício de suas funções. Para crimes de ação pública incondicionada, ela pode instaurar o inquérito de ofício, nos termos do art. 5º, I, do CPP. O conhecimento inicial não equivale a prova judicial definitiva.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Notitia criminis",
+    "colunas": [
+      "Cognição imediata",
+      "Cognição mediata",
+      "Cognição coercitiva"
+    ],
+    "itens": [
+      {
+        "titulo": "Como a autoridade toma conhecimento",
+        "valores": [
+          "Diretamente, no exercício da função",
+          "Por comunicação de terceiro",
+          "Por prisão em flagrante"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Policial que presencia o crime",
+          "Vítima ou testemunha que comunica",
+          "Apresentação do preso"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a autoridade presenciou o fato.",
+  "alternativas": {
+    "A": "Correta. Notitia criminis de cognição imediata.",
+    "B": "Errada. Não exige requerimento formal da vítima.",
+    "C": "Errada. A autoridade presenciou o fato, e a notícia não é anônima.",
+    "D": "Errada. A representação não é só do Ministério Público.",
+    "E": "Errada. Não é prova judicial definitiva."
+  },
+  "exemplo": "Policial que presencia um roubo e instaura o inquérito.",
+  "dicaProva": "Imediata: a polícia vê."
+},
+
+"autoral:8:5.5.11#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma testemunha comunica à delegacia fato",
+  "gabarito": "A",
+  "ideiaCentral": "A comunicação de terceiro é notícia de crime e pode levar à verificação e instauração conforme a ação penal.",
+  "aprofundada": "A comunicação de terceiro permite à autoridade conhecer a notícia da infração e realizar providências legais. Ela não comprova automaticamente a autoria, não determina a prisão e não substitui a condição de procedibilidade que dependa da manifestação do ofendido.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Notícia por terceiro",
+    "itens": [
+      "Testemunha comunica o fato",
+      "Autoridade verifica a procedência",
+      "Instauração conforme a natureza da ação penal (art. 5º)",
+      "Diligências para apurar autoria e materialidade"
+    ]
+  },
+  "porQueGabarito": "Porque a comunicação é notícia de crime, mas não prova a autoria.",
+  "alternativas": {
+    "A": "Correta. Constitui notícia de crime e pode ensejar verificação e instauração.",
+    "B": "Errada. Não prova automaticamente a autoria.",
+    "C": "Errada. Não precisa ser feita só pela vítima.",
+    "D": "Errada. Não obriga a prisão imediata.",
+    "E": "Errada. Não substitui a representação exigida."
+  },
+  "exemplo": "Vizinho avisa que viu um arrombamento: a polícia verifica e instaura o inquérito.",
+  "dicaProva": "Notícia não é prova."
+},
+
+"autoral:8:5.5.11#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A polícia recebe comunicação anônima apo",
+  "gabarito": "A",
+  "ideiaCentral": "A denúncia anônima autoriza diligências preliminares, e não prisão ou medida invasiva automática.",
+  "aprofundada": "A notícia anônima pode justificar diligências preliminares de averiguação para checar a plausibilidade, mas não substitui a prova nem autoriza, isoladamente, prisão ou medida sujeita à reserva de jurisdição, como o ingresso em domicílio. A autoridade deve verificar a plausibilidade por meios legais antes de medidas mais gravosas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Denúncia anônima",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Justificar diligências preliminares",
+          "Autorizar prisão ou busca por si só"
+        ]
+      },
+      {
+        "titulo": "Valor probatório",
+        "valores": [
+          "Ponto de partida",
+          "Prova suficiente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a verificação prévia é cabível, mas o anonimato não substitui a prova nem o mandado.",
+  "alternativas": {
+    "A": "Correta. Realizar diligências preliminares, sem tratar o relato isolado como prova suficiente.",
+    "B": "Errada. Não se decreta prisão apenas pelo relato anônimo.",
+    "C": "Errada. Não se ignora informação que pode ser verificada.",
+    "D": "Errada. O anonimato não substitui mandado judicial.",
+    "E": "Errada. Não se condena com base no relato anônimo."
+  },
+  "exemplo": "Mensagem anônima aponta um endereço: a polícia confirma discretamente antes de pedir medidas.",
+  "dicaProva": "Anônima: averigua antes de agir."
+},
+
+"autoral:8:5.5.12#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa que não é vítima comunica à a",
+  "gabarito": "A",
+  "ideiaCentral": "Qualquer pessoa pode comunicar infração de ação pública à autoridade policial (CPP, art. 5º, § 3º).",
+  "aprofundada": "O art. 5º, § 3º, do CPP permite que qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública comunique o fato à autoridade policial, que verificará a procedência das informações. A comunicação não prova autoria, não torna obrigatório o indiciamento e não substitui a representação quando exigida.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Comunicação do cidadão",
+    "itens": [
+      "Pessoa do povo tem conhecimento do crime",
+      "Comunica à autoridade policial (art. 5º, § 3º)",
+      "Autoridade verifica a procedência",
+      "Instaura o inquérito, se procedente"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 5º, § 3º, abre a comunicação a qualquer pessoa.",
+  "alternativas": {
+    "A": "Correta. Qualquer pessoa pode comunicar, e a autoridade verifica a procedência.",
+    "B": "Errada. Não só a vítima pode comunicar.",
+    "C": "Errada. Não obriga a instaurar inquérito nem indiciar.",
+    "D": "Errada. Não substitui a representação em crime condicionado.",
+    "E": "Errada. Não exige prova judicial."
+  },
+  "exemplo": "Um vizinho comunica à polícia que presenciou um furto.",
+  "dicaProva": "Qualquer do povo pode comunicar."
+},
+
+"autoral:8:5.5.12#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A vítima de crime de ação pública condic",
+  "gabarito": "A",
+  "ideiaCentral": "A manifestação da vítima desejando a persecução é representação, condição para o inquérito (CPP, art. 5º, § 4º).",
+  "aprofundada": "Nos crimes de ação pública condicionada, a manifestação do ofendido ou de seu representante, de que deseja a persecução penal, constitui a representação, condição de procedibilidade. Não é denúncia (do Ministério Público) nem queixa-crime (própria da ação privada).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Manifestações",
+    "colunas": [
+      "Representação",
+      "Denúncia",
+      "Queixa-crime"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem faz",
+        "valores": [
+          "Ofendido",
+          "Ministério Público",
+          "Ofendido, na ação privada"
+        ]
+      },
+      {
+        "titulo": "Função",
+        "valores": [
+          "Condição de procedibilidade",
+          "Inicia a ação pública",
+          "Inicia a ação privada"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a vítima manifestou desejo de ver o fato apurado em crime condicionado.",
+  "alternativas": {
+    "A": "Correta. Representação, condição para instauração, art. 5º, § 4º.",
+    "B": "Errada. Não é denúncia, que cabe ao MP.",
+    "C": "Errada. Queixa-crime não é pública nem do MP.",
+    "D": "Errada. Não é confissão do suspeito.",
+    "E": "Errada. Não é ação civil ex delicto."
+  },
+  "exemplo": "A vítima de ameaça vai à delegacia e diz que quer processar o autor.",
+  "dicaProva": "Quer a apuração: representação."
+},
+
+"autoral:8:5.5.12#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em crime de ação penal privada, o ofendi",
+  "gabarito": "A",
+  "ideiaCentral": "Na ação privada, o inquérito só pode ser instaurado a requerimento de quem tenha qualidade para intentá-la (CPP, art. 5º, § 5º).",
+  "aprofundada": "O art. 5º, § 5º, do CPP dispõe que, nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la. A investigação não transforma a natureza da ação nem atribui ao Ministério Público uma titularidade que a lei não prevê.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Início do inquérito por tipo de ação",
+    "colunas": [
+      "Pública incondicionada",
+      "Pública condicionada",
+      "Privada"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem provoca",
+        "valores": [
+          "Polícia, de ofício",
+          "Ofendido, por representação",
+          "Ofendido, por requerimento"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "Art. 5º, I",
+          "Art. 5º, § 4º",
+          "Art. 5º, § 5º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o requerimento do legitimado é condição para investigar crime de ação privada.",
+  "alternativas": {
+    "A": "Correta. Somente a requerimento de quem tenha qualidade para intentar a ação.",
+    "B": "Errada. Não pode instaurar de ofício contra a vontade do legitimado.",
+    "C": "Errada. O MP não é obrigado a denunciar em ação privada.",
+    "D": "Errada. Terceiro sem legitimidade não substitui o ofendido.",
+    "E": "Errada. O inquérito não converte a ação em pública."
+  },
+  "exemplo": "Crime de injúria: o ofendido precisa requerer a investigação.",
+  "dicaProva": "Ação privada: requerimento do ofendido."
+},
+
+"autoral:8:5.5.13#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao chegar a local de crime, a primeira e",
+  "gabarito": "A",
+  "ideiaCentral": "A autoridade deve preservar o local do crime até a chegada dos peritos (CPP, art. 6º, I).",
+  "aprofundada": "O art. 6º, I, do CPP determina que a autoridade policial se dirija ao local, providenciando para que não se alterem o estado e a conservação das coisas, até a chegada dos peritos criminais. A coleta deve respeitar a perícia e a cadeia de custódia, e a equipe não substitui o exame técnico.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Preservação do local",
+    "itens": [
+      "Primeira equipe chega à cena",
+      "Isola o local e evita alterações",
+      "Aguarda os peritos",
+      "Coleta e perícia seguem a cadeia de custódia"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 6º, I, impõe a preservação do estado das coisas até a perícia.",
+  "alternativas": {
+    "A": "Correta. Preservar o estado e a conservação das coisas até a chegada dos peritos.",
+    "B": "Errada. Recolher tudo imediatamente compromete a perícia.",
+    "C": "Errada. Liberar a circulação contaminaria o local.",
+    "D": "Errada. A equipe não realiza a perícia no lugar do perito oficial.",
+    "E": "Errada. Alterar o cenário viola o dever de preservação."
+  },
+  "exemplo": "Isolar com fita a cena do homicídio até o perito terminar.",
+  "dicaProva": "Art. 6º, I: preservar."
+},
+
+"autoral:8:5.5.13#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um vestígio é reconhecido, coletado, aco",
+  "gabarito": "A",
+  "ideiaCentral": "A cadeia de custódia documenta a história cronológica do vestígio (CPP, arts. 158-A e seguintes).",
+  "aprofundada": "O art. 158-A do CPP define a cadeia de custódia como o conjunto de todos os procedimentos utilizados para manter e documentar a história cronológica do vestígio, rastreando sua posse e manuseio, do reconhecimento ao descarte. Ela não substitui a perícia nem torna lícita qualquer obtenção, e alterações e transferências devem ser registradas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cadeia de custódia",
+    "itens": [
+      "Reconhecimento e isolamento",
+      "Coleta e acondicionamento",
+      "Transporte e recebimento",
+      "Armazenamento e descarte, tudo documentado"
+    ]
+  },
+  "porQueGabarito": "Porque o objetivo é preservar e demonstrar a história do vestígio.",
+  "alternativas": {
+    "A": "Correta. Preservar e demonstrar a história cronológica do vestígio.",
+    "B": "Errada. Não substitui a perícia por declaração do policial.",
+    "C": "Errada. Não torna lícita qualquer apreensão.",
+    "D": "Errada. Não dispensa identificação e lacração.",
+    "E": "Errada. Alterações devem ser registradas."
+  },
+  "exemplo": "Lacrar e registrar a entrega do celular apreendido ao perito.",
+  "dicaProva": "Custódia: documentar cada etapa."
+},
+
+"autoral:8:5.5.13#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após tomar conhecimento de infração que ",
+  "gabarito": "A",
+  "ideiaCentral": "Ouvir ofendido e testemunhas, apreender objetos e determinar exame de corpo de delito são diligências do art. 6º do CPP.",
+  "aprofundada": "O art. 6º do CPP lista diligências como colher provas, ouvir o ofendido e as testemunhas, apreender objetos relacionados após liberação pelos peritos e determinar o exame de corpo de delito quando cabível. A confissão não substitui o exame obrigatório de vestígios (art. 158).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Diligências do art. 6º",
+    "colunas": [
+      "Podem",
+      "Não podem"
+    ],
+    "itens": [
+      {
+        "titulo": "Antes da denúncia",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Autorização judicial",
+        "valores": [
+          "Só para medidas sujeitas à reserva de jurisdição",
+          "Para ouvir testemunha voluntária"
+        ]
+      },
+      {
+        "titulo": "Exame pericial",
+        "valores": [
+          "Obrigatório quando há vestígios",
+          "Substituído pela confissão"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 6º prevê essas providências para esclarecer o fato.",
+  "alternativas": {
+    "A": "Correta. Integram as diligências do art. 6º, respeitada a preservação dos vestígios.",
+    "B": "Errada. Não são vedadas antes da denúncia.",
+    "C": "Errada. Nem todas dependem de autorização judicial.",
+    "D": "Errada. A confissão não dispensa exame pericial dos vestígios.",
+    "E": "Errada. A apreensão deve respeitar a liberação pericial."
+  },
+  "exemplo": "Ouvir a vítima, apreender a faca e pedir o exame de corpo de delito.",
+  "dicaProva": "Art. 6º: ouvir, apreender, periciar."
+},
+
+"autoral:8:5.5.14#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao concluir que há elementos de autoria ",
+  "gabarito": "A",
+  "ideiaCentral": "O indiciamento é ato privativo do delegado e fundamentado (Lei nº 12.830/2013, art. 2º, § 6º).",
+  "aprofundada": "O art. 2º, § 6º, da Lei nº 12.830/2013 atribui o indiciamento privativamente ao delegado de polícia e exige fundamentação, com análise técnico-jurídica do fato, que indique a autoria, a materialidade e suas circunstâncias. Não é denúncia nem decisão condenatória.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Indiciamento",
+    "colunas": [
+      "É",
+      "Não é"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Ato privativo e fundamentado do delegado",
+          "Denúncia ou decisão condenatória"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Imputa formalmente a autoria na investigação",
+          "Declara culpa ou impõe pena"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei de regência exige fundamentação e atribui o ato ao delegado.",
+  "alternativas": {
+    "A": "Correta. Privativo do delegado, fundamentado por análise técnico-jurídica.",
+    "B": "Errada. Não é exclusivo do MP ao denunciar.",
+    "C": "Errada. Não é decisão judicial de culpa.",
+    "D": "Errada. Não é automático com a instauração.",
+    "E": "Errada. Não pode ser feito por qualquer agente."
+  },
+  "exemplo": "O delegado indicia o suspeito, explicando os indícios de autoria.",
+  "dicaProva": "Indiciar: delegado, fundamentado."
+},
+
+"autoral:8:5.5.14#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa é investigada, mas a autorida",
+  "gabarito": "A",
+  "ideiaCentral": "Ser investigado não implica indiciamento automático.",
+  "aprofundada": "O indiciamento é ato formal e fundamentado, e não consequência automática da condição de investigado. A Lei nº 12.830/2013 exige análise técnico-jurídica, e o indiciamento não equivale a condenação. A investigação pode prosseguir para esclarecer os elementos ainda insuficientes.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Do investigado ao indiciado",
+    "itens": [
+      "Pessoa é investigada",
+      "Elementos individualizados de autoria",
+      "Decisão fundamentada do delegado",
+      "Indiciamento"
+    ]
+  },
+  "porQueGabarito": "Porque sem elementos suficientes não há indiciamento.",
+  "alternativas": {
+    "A": "Correta. Investigação não implica indiciamento; exige decisão fundamentada.",
+    "B": "Errada. Nem todo investigado deve ser indiciado no primeiro ato.",
+    "C": "Errada. A falta de indiciamento não impede diligências.",
+    "D": "Errada. O juiz não indicia após a denúncia.",
+    "E": "Errada. Investigado e condenado não são equivalentes."
+  },
+  "exemplo": "Suspeito é ouvido, mas só será indiciado se surgirem indícios individualizados.",
+  "dicaProva": "Investigado ≠ indiciado ≠ condenado."
+},
+
+"autoral:8:5.5.14#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No relatório final, a autoridade descrev",
+  "gabarito": "A",
+  "ideiaCentral": "O relatório com indiciamento não vincula o titular da ação penal nem o juiz.",
+  "aprofundada": "Indiciamento e relatório são atos investigativos. A decisão de oferecer denúncia pertence ao titular da ação penal, e as medidas cautelares dependem de requisitos legais e de decisão competente. Nenhum desses atos declara culpabilidade, e a defesa pode questionar a prova reunida.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Efeitos do relatório",
+    "colunas": [
+      "Vincula?",
+      "Observação"
+    ],
+    "itens": [
+      {
+        "titulo": "Ministério Público",
+        "valores": [
+          "Não",
+          "Pode denunciar, pedir diligências ou arquivar"
+        ]
+      },
+      {
+        "titulo": "Juiz",
+        "valores": [
+          "Não",
+          "Forma a convicção pela prova judicial"
+        ]
+      },
+      {
+        "titulo": "Prisão preventiva",
+        "valores": [
+          "Não é automática",
+          "Exige requisitos legais"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o indiciamento não equivale a denúncia ou condenação.",
+  "alternativas": {
+    "A": "Correta. Não vincula o titular da ação penal nem o juiz.",
+    "B": "Errada. Não obriga o MP a denunciar imediatamente.",
+    "C": "Errada. Não impede a defesa de questionar a prova.",
+    "D": "Errada. Não substitui o recebimento judicial da denúncia.",
+    "E": "Errada. Não determina automaticamente a prisão preventiva."
+  },
+  "exemplo": "O delegado indicia, mas o MP pede arquivamento.",
+  "dicaProva": "Relatório e indiciamento: não vinculam."
+},
+
+"autoral:8:5.5.15#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante interrogatório na delegacia, o i",
+  "gabarito": "A",
+  "ideiaCentral": "O direito ao silêncio decorre do art. 5º, LXIII, da CF e não pode ser tratado como confissão.",
+  "aprofundada": "O art. 5º, LXIII, da CF assegura ao preso o direito de permanecer calado, e a garantia contra a autoincriminação também protege o investigado. O silêncio não equivale a confissão e não autoriza a autoridade a usar coerção para obter declaração.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Interrogatório na delegacia",
+    "itens": [
+      "Investigado declara que ficará em silêncio",
+      "Autoridade respeita o direito (art. 5º, LXIII)",
+      "Silêncio não é confissão",
+      "Sem coerção para obter respostas"
+    ]
+  },
+  "porQueGabarito": "Porque o silêncio é garantia constitucional que protege também o investigado.",
+  "alternativas": {
+    "A": "Correta. O silêncio decorre do art. 5º, LXIII, e não pode ser tratado como confissão.",
+    "B": "Errada. Não há confissão ficta no inquérito.",
+    "C": "Errada. O direito vale já na investigação.",
+    "D": "Errada. A autoridade não pode compelir respostas.",
+    "E": "Errada. O silêncio não depende de autorização judicial."
+  },
+  "exemplo": "O preso diz que só falará em juízo, e a autoridade registra o silêncio sem interpretá-lo contra ele.",
+  "dicaProva": "Silêncio: direito, e não prova."
+},
+
+"autoral:8:5.5.15#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A defesa requer acesso a laudo já juntad",
+  "gabarito": "A",
+  "ideiaCentral": "A defesa tem acesso aos elementos já documentados, e o sigilo genérico não justifica negar laudo já juntado (SV 14).",
+  "aprofundada": "A Súmula Vinculante 14 assegura ao defensor o acesso amplo aos elementos de prova já documentados em procedimento investigatório e que digam respeito ao exercício do direito de defesa. O sigilo pode resguardar diligências em andamento, mas não justifica negar de forma genérica um laudo já juntado. A súmula não cria direito de participar em tempo real de toda diligência.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Acesso do defensor",
+    "colunas": [
+      "Já documentado",
+      "Diligência em curso"
+    ],
+    "itens": [
+      {
+        "titulo": "Acesso",
+        "valores": [
+          "Assegurado",
+          "Pode ser restringido para proteger a eficácia"
+        ]
+      },
+      {
+        "titulo": "Alegação genérica de sigilo",
+        "valores": [
+          "Não basta",
+          "Admitida se fundamentada"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o laudo já estava no inquérito e interessa à defesa.",
+  "alternativas": {
+    "A": "Correta. Acesso aos elementos documentados, sem prejuízo de diligências em curso.",
+    "B": "Errada. O sigilo não impede o acesso até o encerramento do inquérito.",
+    "C": "Errada. O acesso não se limita a documentos de peritos particulares.",
+    "D": "Errada. O acesso não depende de consentimento da vítima.",
+    "E": "Errada. A SV 14 não assegura participação em tempo real."
+  },
+  "exemplo": "O advogado pede cópia do laudo pericial já juntado ao inquérito.",
+  "dicaProva": "SV 14: o que está nos autos, a defesa vê."
+},
+
+"autoral:8:5.5.15#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante custódia para investigação, agen",
+  "gabarito": "A",
+  "ideiaCentral": "A ameaça ao preso para obter confissão viola a integridade física e moral e o direito de não se autoincriminar.",
+  "aprofundada": "A Constituição protege a integridade física e moral dos presos (art. 5º, XLIX), proíbe a tortura e o tratamento desumano ou degradante (art. 5º, III) e assegura o direito ao silêncio. A declaração obtida mediante coação pode ser ilícita, e não se torna válida por ter sido colhida na fase investigativa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Garantias do preso",
+    "colunas": [
+      "Dispositivo",
+      "Proteção"
+    ],
+    "itens": [
+      {
+        "titulo": "Art. 5º, III",
+        "valores": [
+          "Veda a tortura e o tratamento desumano"
+        ]
+      },
+      {
+        "titulo": "Art. 5º, XLIX",
+        "valores": [
+          "Assegura a integridade física e moral"
+        ]
+      },
+      {
+        "titulo": "Art. 5º, LXIII",
+        "valores": [
+          "Direito ao silêncio e à assistência"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a prática viola mais de uma garantia constitucional.",
+  "alternativas": {
+    "A": "Correta. Incompatível com a integridade, a vedação de tortura e o direito de não se autoincriminar.",
+    "B": "Errada. A prática repercute na validade da prova.",
+    "C": "Errada. O princípio da oportunidade não autoriza pressão.",
+    "D": "Errada. O art. 20 do CPP trata do sigilo, não da divulgação pública de confissão.",
+    "E": "Errada. O investigado também tem garantias."
+  },
+  "exemplo": "Ameaçar o preso para que ele confesse torna a confissão ilícita.",
+  "dicaProva": "Confissão sob ameaça: prova ilícita."
+},
+
+"autoral:8:5.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No processo penal, o juiz deve formar su",
+  "gabarito": "A",
+  "ideiaCentral": "O juiz forma sua convicção pela prova produzida em contraditório judicial (CPP, art. 155).",
+  "aprofundada": "O art. 155 do CPP impede a condenação exclusivamente baseada em elementos informativos do inquérito e ressalva as provas cautelares, não repetíveis e antecipadas. A origem investigativa não torna todo elemento ilícito: sua licitude e a possibilidade de contraditório devem ser analisadas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Inquérito e prova judicial",
+    "colunas": [
+      "Elementos do inquérito",
+      "Prova em contraditório judicial"
+    ],
+    "itens": [
+      {
+        "titulo": "Fundamenta sozinha a condenação?",
+        "valores": [
+          "Não (art. 155)",
+          "Sim"
+        ]
+      },
+      {
+        "titulo": "Exceções",
+        "valores": [
+          "Provas cautelares, não repetíveis e antecipadas",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a regra do art. 155 vale como limite à condenação baseada só na investigação.",
+  "alternativas": {
+    "A": "Correta. Elementos do inquérito não fundamentam sozinhos a condenação, ressalvadas as exceções.",
+    "B": "Errada. Nem todo elemento antes da denúncia é ilícito.",
+    "C": "Errada. O juiz pode considerar perícia irrepetível.",
+    "D": "Errada. O contraditório não elimina o exame da licitude.",
+    "E": "Errada. A prova policial não vale mais que o depoimento judicial."
+  },
+  "exemplo": "A sentença não pode se basear só no depoimento da delegacia.",
+  "dicaProva": "Art. 155: contraditório judicial."
+},
+
+"autoral:8:5.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A acusação apresenta imputação criminal ",
+  "gabarito": "A",
+  "ideiaCentral": "A prova da alegação incumbe a quem a fizer (CPP, art. 156), em harmonia com a presunção de inocência.",
+  "aprofundada": "O art. 156 do CPP dispõe que a prova da alegação incumbirá a quem a fizer. Isso é interpretado junto com a presunção de inocência e com o dever da acusação de provar a imputação, o que não permite inverter integralmente o ônus para exigir do acusado a demonstração de sua inocência.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ônus da prova",
+    "colunas": [
+      "Acusação",
+      "Defesa"
+    ],
+    "itens": [
+      {
+        "titulo": "Deve provar",
+        "valores": [
+          "Autoria, materialidade e elementos da imputação",
+          "Causas excludentes que alegar"
+        ]
+      },
+      {
+        "titulo": "Presunção de inocência",
+        "valores": [
+          "Permanece",
+          "Permanece"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o ônus acompanha a alegação, sem inverter a presunção de inocência.",
+  "alternativas": {
+    "A": "Correta. A prova incumbe a quem alega, sem afastar o dever acusatório nem a presunção de inocência.",
+    "B": "Errada. O acusado não prova sua inocência.",
+    "C": "Errada. A acusação precisa provar a autoria.",
+    "D": "Errada. O juiz não substitui integralmente as partes.",
+    "E": "Errada. O ônus da prova é relevante no processo penal."
+  },
+  "exemplo": "O MP prova a autoria; a defesa prova a legítima defesa que alega.",
+  "dicaProva": "Ônus: acusação prova o fato; defesa prova a excludente alegada."
+},
+
+"autoral:8:5.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma prova é obtida mediante violação de ",
+  "gabarito": "A",
+  "ideiaCentral": "A prova ilícita é inadmissível, e as derivadas podem ser excluídas, salvo exceções legais (CPP, art. 157).",
+  "aprofundada": "O art. 157 do CPP prevê a inadmissibilidade das provas ilícitas e disciplina a exclusão das derivadas, ressalvadas hipóteses como a ausência de nexo causal ou a fonte independente. Utilidade, gravidade do delito ou juntada formal não sanam automaticamente a violação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Teoria dos frutos da árvore envenenada",
+    "itens": [
+      "Prova obtida com violação de norma constitucional",
+      "Prova derivada da primeira",
+      "Inadmissíveis, em regra (art. 157, § 1º)",
+      "Salvo ausência de nexo causal ou fonte independente"
+    ]
+  },
+  "porQueGabarito": "Porque a derivada contaminada também pode ser excluída, sem exceção demonstrada.",
+  "alternativas": {
+    "A": "Correta. A ilícita é inadmissível, e as derivadas também podem ser excluídas.",
+    "B": "Errada. A utilidade na investigação não torna a prova admissível.",
+    "C": "Errada. As derivadas nem sempre são válidas.",
+    "D": "Errada. A juntada ao inquérito não sana a ilicitude.",
+    "E": "Errada. A gravidade do crime não autoriza prova ilícita."
+  },
+  "exemplo": "Confissão obtida por tortura e a arma localizada a partir dela.",
+  "dicaProva": "Fruto da árvore envenenada: derivada contaminada."
+},
+
+"autoral:8:5.6.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A primeira equipe policial chega a um lo",
+  "gabarito": "A",
+  "ideiaCentral": "A primeira equipe deve isolar e preservar o local até a chegada dos peritos (CPP, art. 6º, I).",
+  "aprofundada": "O art. 6º, I, do CPP determina preservar o local e o estado das coisas até a chegada dos peritos. O isolamento e o controle de acesso reduzem a contaminação e a alteração dos vestígios. A coleta deve seguir procedimentos periciais e a cadeia de custódia dos arts. 158-A e seguintes.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Chegada ao local de morte violenta",
+    "itens": [
+      "Isolar a área",
+      "Controlar e registrar o acesso",
+      "Evitar alterações desnecessárias",
+      "Aguardar os peritos"
+    ]
+  },
+  "porQueGabarito": "Porque a preservação do local garante a confiabilidade do exame.",
+  "alternativas": {
+    "A": "Correta. Isolar e preservar o local até a chegada dos peritos, registrando acessos.",
+    "B": "Errada. Recolher objetos antes da perícia compromete os vestígios.",
+    "C": "Errada. Permitir a entrada de familiares contamina o local.",
+    "D": "Errada. Alterar a posição dos objetos prejudica o exame.",
+    "E": "Errada. Liberar o local antes do exame perde vestígios."
+  },
+  "exemplo": "Fita de isolamento e policial de guarda na porta da cena do crime.",
+  "dicaProva": "Local preservado, perícia confiável."
+},
+
+"autoral:8:5.6.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um fragmento é reconhecido no local, col",
+  "gabarito": "A",
+  "ideiaCentral": "A cadeia de custódia documenta a história cronológica do vestígio (CPP, art. 158-A).",
+  "aprofundada": "O art. 158-A do CPP define a cadeia de custódia como o conjunto de procedimentos para manter e documentar a história cronológica do vestígio, rastreando sua posse e manuseio. Ela não prova automaticamente a licitude ou a veracidade e exige documentação das etapas e transferências.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Etapas da cadeia de custódia",
+    "itens": [
+      "Reconhecimento e coleta",
+      "Acondicionamento e transporte",
+      "Recebimento no laboratório",
+      "Registro contínuo da posse e do manuseio"
+    ]
+  },
+  "porQueGabarito": "Porque o registro permite rastrear o vestígio do local até a perícia.",
+  "alternativas": {
+    "A": "Correta. Documentar a história cronológica do vestígio e rastrear a posse.",
+    "B": "Errada. Não garante, por si só, licitude e veracidade.",
+    "C": "Errada. Não substitui o exame pericial.",
+    "D": "Errada. Não permite manipulação livre do vestígio.",
+    "E": "Errada. Exige o registro das transferências."
+  },
+  "exemplo": "Cada vez que o vestígio muda de mão, o responsável é registrado.",
+  "dicaProva": "Custódia: quem pegou, quando e como."
+},
+
+"autoral:8:5.6.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após a perícia liberar o local, a autori",
+  "gabarito": "A",
+  "ideiaCentral": "Cada vestígio deve ser identificado, acondicionado e lacrado, com registro das transferências (CPP, arts. 158-B a 158-F).",
+  "aprofundada": "Os arts. 158-B a 158-F do CPP disciplinam as etapas da cadeia de custódia: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. O material deve ser individualizado e as transferências documentadas. A mistura ou a manipulação sem registro pode comprometer a rastreabilidade.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Boas práticas e falhas",
+    "colunas": [
+      "Correto",
+      "Incorreto"
+    ],
+    "itens": [
+      {
+        "titulo": "Acondicionamento",
+        "valores": [
+          "Individualizado e lacrado",
+          "Vários objetos juntos, com risco de contaminação"
+        ]
+      },
+      {
+        "titulo": "Registro",
+        "valores": [
+          "Coleta, responsáveis e transferências",
+          "Troca de responsável sem anotação"
+        ]
+      },
+      {
+        "titulo": "Seleção de itens",
+        "valores": [
+          "Documentada na apreensão",
+          "Escolhida depois, sem documentação"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a individualização e o registro garantem a confiabilidade do material.",
+  "alternativas": {
+    "A": "Correta. Identificar, acondicionar e lacrar, registrando coleta e transferências.",
+    "B": "Errada. Misturar objetos pode contaminá-los.",
+    "C": "Errada. A entrega direta ao laboratório não dispensa registro.",
+    "D": "Errada. Reembalar sem anotar compromete a rastreabilidade.",
+    "E": "Errada. A seleção posterior sem documentação viola a cadeia."
+  },
+  "exemplo": "Cada celular apreendido vai em saco lacrado, com etiqueta e formulário.",
+  "dicaProva": "Individualizar, lacrar e registrar."
+},
+
+"autoral:8:5.6.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em ação penal, a acusação apresenta impu",
+  "gabarito": "A",
+  "ideiaCentral": "A insuficiência de prova não pode ser suprida exigindo que o acusado prove sua inocência.",
+  "aprofundada": "O art. 156 do CPP, em harmonia com a presunção de inocência (CF, art. 5º, LVII), impõe à acusação o dever de demonstrar a imputação. O silêncio ou a ausência de prova defensiva não convertem a suspeita em prova de culpa, e a mera existência de inquérito não basta para condenar.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Presunção de inocência",
+    "colunas": [
+      "Acusação",
+      "Acusado"
+    ],
+    "itens": [
+      {
+        "titulo": "Dever",
+        "valores": [
+          "Provar a imputação",
+          "Não precisa provar a própria inocência"
+        ]
+      },
+      {
+        "titulo": "Silêncio",
+        "valores": [
+          "—",
+          "Não supre falta de prova"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o ônus de provar a autoria é da acusação.",
+  "alternativas": {
+    "A": "Correta. Cabe à acusação demonstrar os elementos da imputação.",
+    "B": "Errada. A denúncia não desloca integralmente o ônus.",
+    "C": "Errada. O silêncio não supre a ausência de prova.",
+    "D": "Errada. O inquérito sozinho não basta para condenar.",
+    "E": "Errada. A versão acusatória não é presumida verdadeira."
+  },
+  "exemplo": "Sem provas de autoria, o juiz absolve, em respeito à presunção de inocência.",
+  "dicaProva": "Dúvida beneficia o réu."
+},
+
+"autoral:8:5.6.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Há vestígios materiais de lesão corporal",
+  "gabarito": "A",
+  "ideiaCentral": "O exame de corpo de delito é indispensável quando a infração deixa vestígios, e a confissão não o supre (CPP, art. 158).",
+  "aprofundada": "O art. 158 do CPP exige exame de corpo de delito, direto ou indireto, quando a infração deixar vestígios, e dispõe que a confissão do acusado não o supre. O exame indireto é admitido quando o direto não for possível. Testemunhos e confissão não afastam automaticamente a exigência pericial.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Exame de corpo de delito",
+    "colunas": [
+      "Direto",
+      "Indireto"
+    ],
+    "itens": [
+      {
+        "titulo": "Como é feito",
+        "valores": [
+          "Perícia sobre o vestígio",
+          "Por meios alternativos quando o direto não é possível"
+        ]
+      },
+      {
+        "titulo": "Confissão substitui?",
+        "valores": [
+          "Não",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a materialidade de infração com vestígios exige perícia.",
+  "alternativas": {
+    "A": "Correta. É indispensável o exame, e a confissão não o substitui.",
+    "B": "Errada. A confissão não substitui o exame.",
+    "C": "Errada. O exame é necessário independentemente da negativa de autoria.",
+    "D": "Errada. A testemunha presencial não dispensa o exame.",
+    "E": "Errada. O exame indireto é admitido."
+  },
+  "exemplo": "O acusado confessa a agressão, mas o laudo de lesões continua necessário.",
+  "dicaProva": "Vestígios: corpo de delito, sempre."
+},
+
+"autoral:8:5.6.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No processo, há um laudo pericial e depo",
+  "gabarito": "A",
+  "ideiaCentral": "O juiz aprecia as provas de forma fundamentada, sem hierarquia absoluta entre os meios.",
+  "aprofundada": "O sistema da livre apreciação fundamentada exige que o juiz explique a valoração das provas, sem hierarquia automática que torne um meio sempre decisivo. Devem ser observadas regras legais específicas, como a exigência de exame pericial quando há vestígios (art. 158), e a motivação da decisão.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Valoração da prova",
+    "colunas": [
+      "Sistema adotado",
+      "Sistema rejeitado"
+    ],
+    "itens": [
+      {
+        "titulo": "Critério",
+        "valores": [
+          "Livre convencimento motivado",
+          "Prova tarifada"
+        ]
+      },
+      {
+        "titulo": "Hierarquia entre provas",
+        "valores": [
+          "Não há, em regra",
+          "Há"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque nenhum meio de prova tem valor absoluto sobre os demais.",
+  "alternativas": {
+    "A": "Correta. O CPP não estabelece hierarquia absoluta, ressalvadas exigências específicas e a fundamentação.",
+    "B": "Errada. O laudo não prevalece sempre, se for inconclusivo ou falho.",
+    "C": "Errada. A prova testemunhal pode contrariar a pericial em hipóteses justificadas.",
+    "D": "Errada. A confissão não é prova tarifada.",
+    "E": "Errada. A origem institucional não confere valor superior."
+  },
+  "exemplo": "O juiz explica por que confiou mais no laudo do que em um depoimento, ou o inverso.",
+  "dicaProva": "Livre convencimento motivado."
+},
+
+"autoral:8:5.6.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Sem mandado ou situação constitucional q",
+  "gabarito": "A",
+  "ideiaCentral": "A prova obtida por ingresso noturno ilegal em residência é ilícita (CF, art. 5º, XI e LVI; CPP, art. 157).",
+  "aprofundada": "A inviolabilidade do domicílio é protegida pelo art. 5º, XI, da CF, e o inciso LVI inadmite as provas obtidas por meios ilícitos. O art. 157 do CPP determina o desentranhamento, ressalvadas as hipóteses constitucionais de ingresso e as exceções quanto às provas derivadas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ingresso sem mandado",
+    "itens": [
+      "Entrada à noite sem consentimento, flagrante, desastre ou socorro",
+      "Violação do art. 5º, XI",
+      "Prova obtida por meio ilícito (art. 5º, LVI)",
+      "Desentranhamento (art. 157)"
+    ]
+  },
+  "porQueGabarito": "Porque o ingresso desrespeitou a garantia do domicílio.",
+  "alternativas": {
+    "A": "Correta. À luz do art. 5º, XI e LVI, da CF e do art. 157 do CPP.",
+    "B": "Errada. O art. 155 não torna válida qualquer prova da investigação.",
+    "C": "Errada. A gravidade do crime não autoriza o ingresso domiciliar.",
+    "D": "Errada. Atos policiais estão sujeitos a controle judicial.",
+    "E": "Errada. O art. 156 não afasta direitos fundamentais."
+  },
+  "exemplo": "Documentos apreendidos em uma casa sem mandado, à noite, sem flagrante.",
+  "dicaProva": "Casa à noite: só flagrante, desastre ou socorro."
+},
+
+"autoral:8:5.6.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma informação obtida ilicitamente leva ",
+  "gabarito": "A",
+  "ideiaCentral": "A prova derivada da ilícita também pode ser inadmissível, salvo ausência de nexo causal ou fonte independente (CPP, art. 157, § 1º).",
+  "aprofundada": "O art. 157, § 1º, do CPP também inadmite as provas derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte independente. A localização em outro lugar ou a utilidade da prova não rompem automaticamente o nexo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prova derivada",
+    "colunas": [
+      "Contaminada",
+      "Aproveitável"
+    ],
+    "itens": [
+      {
+        "titulo": "Nexo causal com a ilícita",
+        "valores": [
+          "Presente",
+          "Ausente"
+        ]
+      },
+      {
+        "titulo": "Fonte independente",
+        "valores": [
+          "Não demonstrada",
+          "Demonstrada"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a informação ilícita levou diretamente ao objeto.",
+  "alternativas": {
+    "A": "Correta. A derivada também pode ser inadmissível, salvo exceção demonstrada.",
+    "B": "Errada. A derivada não é sempre válida só por estar em outro local.",
+    "C": "Errada. A exclusão não alcança apenas a primeira prova.",
+    "D": "Errada. A juntada não elimina a ilicitude.",
+    "E": "Errada. A confirmação da hipótese não torna a prova válida."
+  },
+  "exemplo": "A arma encontrada por indicação de confissão sob tortura.",
+  "dicaProva": "Derivada: contamina, salvo fonte independente ou nexo rompido."
+},
+
+"autoral:8:5.6.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A defesa pede exclusão de documento loca",
+  "gabarito": "A",
+  "ideiaCentral": "A fonte independente afasta a contaminação da prova derivada (CPP, art. 157, §§ 1º e 2º).",
+  "aprofundada": "O art. 157, §§ 1º e 2º, do CPP disciplina a fonte independente e a ausência de nexo causal como hipóteses relevantes para afastar a contaminação da prova derivada. É necessário demonstrar um percurso autônomo e lícito, e não apenas afirmar que o resultado seria útil ou provável.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Fonte independente",
+    "itens": [
+      "Diligência irregular",
+      "Documento já obtido por procedimento autônomo e lícito",
+      "Sem relação causal com a irregularidade",
+      "Prova válida, por fonte independente"
+    ]
+  },
+  "porQueGabarito": "Porque o documento tinha origem autônoma e lícita.",
+  "alternativas": {
+    "A": "Correta. Fonte independente, exceção do art. 157.",
+    "B": "Errada. A descoberta inevitável exige demonstrar o percurso lícito.",
+    "C": "Errada. O resultado útil não convalida a diligência irregular.",
+    "D": "Errada. Há exceções à ilicitude por derivação.",
+    "E": "Errada. Não é prova emprestada."
+  },
+  "exemplo": "O mesmo documento foi obtido antes por requisição judicial regular.",
+  "dicaProva": "Fonte independente: caminho próprio e lícito."
+},
+
+"autoral:8:5.6.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação, é juntado arquivo de áu",
+  "gabarito": "A",
+  "ideiaCentral": "Documento abrange escritos e outros registros, e o arquivo digital exige exame de autenticidade e integridade (CPP, art. 232).",
+  "aprofundada": "O art. 232 do CPP considera documentos quaisquer escritos, instrumentos ou papéis, públicos ou particulares, interpretação que alcança os registros aptos a documentar fatos. O arquivo digital exige exame de origem, integridade, contexto e possibilidade de impugnação, pois o formato eletrônico não garante autenticidade.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Documento digital",
+    "colunas": [
+      "Pode",
+      "Deve"
+    ],
+    "itens": [
+      {
+        "titulo": "Ser admitido como documento",
+        "valores": [
+          "Sim, como registro apto a documentar fatos",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Ser verificado",
+        "valores": [
+          "—",
+          "Origem, integridade, contexto e impugnação"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o formato digital não dispensa a análise de autenticidade.",
+  "alternativas": {
+    "A": "Correta. Abrange registros, devendo-se avaliar a autenticidade e a integridade.",
+    "B": "Errada. Não se limita a papel assinado.",
+    "C": "Errada. O envio por aplicativo não garante autenticidade.",
+    "D": "Errada. A coerência do conteúdo não dispensa verificação de origem.",
+    "E": "Errada. A juntada não depende sempre de autorização judicial."
+  },
+  "exemplo": "Áudio de ameaça juntado ao inquérito: examina-se se foi editado.",
+  "dicaProva": "Digital: verificar autenticidade e integridade."
+},
+
+"autoral:8:5.6.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante a instrução, uma parte pretende ",
+  "gabarito": "A",
+  "ideiaCentral": "As partes podem apresentar documentos em qualquer fase do processo, salvo casos expressos em lei (CPP, art. 231).",
+  "aprofundada": "O art. 231 do CPP permite, salvo os casos expressos em lei, que as partes apresentem documentos em qualquer fase do processo. A parte contrária deve ter oportunidade de se manifestar, e o juiz avalia a pertinência, a autenticidade e o valor probatório.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Juntada de documento",
+    "itens": [
+      "Parte apresenta o documento",
+      "Parte contrária é ouvida",
+      "Juiz avalia pertinência e autenticidade",
+      "Valor probatório definido na decisão"
+    ]
+  },
+  "porQueGabarito": "Porque a regra geral permite a juntada em qualquer fase.",
+  "alternativas": {
+    "A": "Correta. Podem apresentar documentos em qualquer fase, salvo casos expressos em lei.",
+    "B": "Errada. Não só antes do recebimento da denúncia.",
+    "C": "Errada. As partes têm iniciativa documental.",
+    "D": "Errada. A defesa não perde a faculdade após a resposta à acusação.",
+    "E": "Errada. Não depende sempre da concordância da parte contrária."
+  },
+  "exemplo": "A defesa junta, antes da sentença, um comprovante de residência.",
+  "dicaProva": "Art. 231: documento em qualquer fase."
+},
+
+"autoral:8:5.6.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma captura de tela de conversa é aprese",
+  "gabarito": "A",
+  "ideiaCentral": "A captura de tela sem origem identificada exige exame de autenticidade, integridade e contexto.",
+  "aprofundada": "A prova documental pode ser eletrônica, mas sua confiabilidade depende de autenticidade, integridade, contexto e possibilidade de contraditório. O CPP disciplina documentos nos arts. 231 a 238, e uma imagem de tela isolada não estabelece automaticamente autoria ou veracidade.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prova digital",
+    "colunas": [
+      "Correto",
+      "Incorreto"
+    ],
+    "itens": [
+      {
+        "titulo": "Postura",
+        "valores": [
+          "Verificar origem e integridade",
+          "Presumir autenticidade"
+        ]
+      },
+      {
+        "titulo": "Contraditório",
+        "valores": [
+          "Permitir impugnação",
+          "Dispensá-lo por sigilo"
+        ]
+      },
+      {
+        "titulo": "Documento eletrônico",
+        "valores": [
+          "Pode ser aceito",
+          "Rejeitar sempre"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a imagem isolada não prova, por si só, autoria ou veracidade.",
+  "alternativas": {
+    "A": "Correta. Examinar autenticidade, integridade, origem e contexto, permitindo impugnação.",
+    "B": "Errada. O formato digital não torna o conteúdo verdadeiro.",
+    "C": "Errada. O documento eletrônico não deve ser rejeitado só por não ser papel.",
+    "D": "Errada. O nome na tela não presume a autoria.",
+    "E": "Errada. O sigilo não dispensa o contraditório."
+  },
+  "exemplo": "Print de conversa sem metadados exige perícia para confirmar a origem.",
+  "dicaProva": "Print: sem origem, sem credibilidade automática."
+},
+
+"autoral:8:5.6.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma testemunha afirma que poderá reconhe",
+  "gabarito": "A",
+  "ideiaCentral": "No reconhecimento de pessoas, a testemunha descreve previamente a pessoa, que é colocada ao lado de outras semelhantes (CPP, art. 226).",
+  "aprofundada": "O art. 226 do CPP prevê que quem for fazer o reconhecimento seja convidado a descrever a pessoa que deva ser reconhecida e que esta, se possível, seja colocada ao lado de outras que com ela tiverem qualquer semelhança, para evitar a sugestão. A exibição isolada e direcionada reduz a confiabilidade e não corresponde ao procedimento legal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Reconhecimento de pessoa (art. 226)",
+    "itens": [
+      "Testemunha descreve a pessoa",
+      "Suspeito é colocado ao lado de outras semelhantes",
+      "Testemunha indica a pessoa reconhecida",
+      "Lavra-se auto pormenorizado"
+    ]
+  },
+  "porQueGabarito": "Porque o procedimento legal busca evitar indução da testemunha.",
+  "alternativas": {
+    "A": "Correta. Descrição prévia e colocação ao lado de pessoas semelhantes.",
+    "B": "Errada. Mostrar uma só fotografia induz a testemunha.",
+    "C": "Errada. Informar quem foi preso conduz a resposta.",
+    "D": "Errada. A descrição prévia não é dispensável.",
+    "E": "Errada. Pessoas muito diferentes destacam o suspeito."
+  },
+  "exemplo": "Alinhamento de pessoas de aparência similar para a vítima apontar o autor.",
+  "dicaProva": "Reconhecimento: descrição e semelhança, sem indução."
+},
+
+"autoral:8:5.6.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma vítima precisa identificar entre vár",
+  "gabarito": "A",
+  "ideiaCentral": "O reconhecimento de coisas segue, no que for aplicável, as cautelas do reconhecimento de pessoas (CPP, art. 227).",
+  "aprofundada": "O art. 227 do CPP determina que, no reconhecimento de objetos, seja observado, no que for aplicável, o disposto no art. 226. A apresentação sugestiva de um único objeto pode comprometer a confiabilidade do ato, e o contexto e o resultado devem ser registrados.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Reconhecimento",
+    "colunas": [
+      "De pessoas (art. 226)",
+      "De coisas (art. 227)"
+    ],
+    "itens": [
+      {
+        "titulo": "Descrição prévia",
+        "valores": [
+          "Exigida",
+          "Aplicável, no que couber"
+        ]
+      },
+      {
+        "titulo": "Apresentação",
+        "valores": [
+          "Ao lado de pessoas semelhantes",
+          "Entre objetos semelhantes"
+        ]
+      },
+      {
+        "titulo": "Registro",
+        "valores": [
+          "Auto pormenorizado",
+          "Contexto e resultado registrados"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 227 manda aplicar as cautelas do art. 226 ao reconhecimento de coisas.",
+  "alternativas": {
+    "A": "Correta. Segue as cautelas do reconhecimento de pessoas, com registro.",
+    "B": "Errada. A formalidade não é dispensada só porque se trata de objeto.",
+    "C": "Errada. Mostrar só o objeto indicado pela polícia é sugestivo.",
+    "D": "Errada. O reconhecimento não substitui a prova de origem e posse.",
+    "E": "Errada. Pode ocorrer na investigação."
+  },
+  "exemplo": "A vítima aponta o celular entre vários aparelhos semelhantes, e o ato é registrado.",
+  "dicaProva": "Coisas: mesmas cautelas das pessoas."
+},
+
+"autoral:8:5.6.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas testemunhas participarão do reconhe",
+  "gabarito": "A",
+  "ideiaCentral": "Várias pessoas que reconhecem o mesmo suspeito o fazem em separado (CPP, art. 228).",
+  "aprofundada": "O art. 228 do CPP prevê que, se várias pessoas forem chamadas a efetuar o reconhecimento de pessoa ou de coisa, cada uma fará a prova em separado, evitando-se qualquer comunicação entre elas. A independência reduz a sugestão e permite avaliar cada relato individualmente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Reconhecimento por várias testemunhas",
+    "itens": [
+      "Cada testemunha é chamada em separado",
+      "Sem comunicação entre elas",
+      "Cada uma descreve e reconhece individualmente",
+      "Relatos avaliados de forma independente"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 228 exige o reconhecimento em separado.",
+  "alternativas": {
+    "A": "Correta. Cada reconhecimento ocorre separadamente, sem comunicação.",
+    "B": "Errada. Conversar antes uniformiza versões e contamina o ato.",
+    "C": "Errada. Um reconhecedor não indica a resposta ao outro.",
+    "D": "Errada. Não se exige que apontem simultaneamente a mesma pessoa.",
+    "E": "Errada. Revelar o suspeito antes induz o reconhecimento."
+  },
+  "exemplo": "Duas testemunhas aguardam em salas distintas até serem chamadas.",
+  "dicaProva": "Reconhecimento: um de cada vez."
+},
+
+"autoral:8:5.6.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em juízo, duas testemunhas apresentam ve",
+  "gabarito": "A",
+  "ideiaCentral": "A acareação confronta pessoas cujas declarações divergem sobre fato relevante (CPP, art. 229).",
+  "aprofundada": "O art. 229 do CPP permite a acareação entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e a pessoa ofendida, e entre as pessoas ofendidas, sempre que divergirem em suas declarações sobre fatos ou circunstâncias relevantes. O ato serve para esclarecer a divergência, e não para substituir a análise do conjunto probatório nem para compelir concordância.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Acareação",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Hipótese",
+        "valores": [
+          "Declarações divergentes sobre fato relevante",
+          "Divergência inexistente ou irrelevante"
+        ]
+      },
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Esclarecer a divergência",
+          "Substituir a oitiva ou forçar uma versão"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque as testemunhas divergem sobre um fato relevante.",
+  "alternativas": {
+    "A": "Correta. Acareação entre pessoas cujas declarações divergem sobre fato relevante.",
+    "B": "Errada. Não é automática entre todas as testemunhas.",
+    "C": "Errada. Testemunhas podem ser acareadas.",
+    "D": "Errada. Não substitui a oitiva individual.",
+    "E": "Errada. Não serve para compelir a confirmação de uma versão."
+  },
+  "exemplo": "Duas testemunhas dão horários diferentes, e o juiz as confronta.",
+  "dicaProva": "Acareação: divergência relevante."
+},
+
+"autoral:8:5.6.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante acareação, as pessoas confrontad",
+  "gabarito": "A",
+  "ideiaCentral": "Na acareação, reperguntam-se as pessoas sobre os pontos de divergência, e o ato é reduzido a termo (CPP, art. 229).",
+  "aprofundada": "O art. 229 do CPP prevê que, no ato, as pessoas confrontadas sejam reperguntadas, para que expliquem os pontos de divergência, reduzindo-se a termo o ato de acareação. A persistência de versões distintas deve ser documentada, e a acareação não transforma mudança de relato em confissão automática.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Procedimento da acareação",
+    "itens": [
+      "Pessoas com versões divergentes são colocadas frente a frente",
+      "Reperguntadas sobre os pontos de divergência",
+      "Respostas registradas",
+      "Ato reduzido a termo"
+    ]
+  },
+  "porQueGabarito": "Porque o termo registra as respostas e a persistência de divergências.",
+  "alternativas": {
+    "A": "Correta. Reperguntas sobre os pontos de divergência, com registro em termo.",
+    "B": "Errada. A autoridade não escolhe uma versão nem impede o registro da outra.",
+    "C": "Errada. As declarações originais não são apagadas.",
+    "D": "Errada. O ato é documentado.",
+    "E": "Errada. A mudança de relato não é confissão."
+  },
+  "exemplo": "O termo registra que cada testemunha manteve sua versão.",
+  "dicaProva": "Acareação: reperguntas e termo."
+},
+
+"autoral:8:5.6.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas testemunhas que divergem residem em",
+  "gabarito": "A",
+  "ideiaCentral": "A acareação com pessoas em comarcas diferentes pode ser feita por carta precatória (CPP, art. 230).",
+  "aprofundada": "O art. 230 do CPP admite que a acareação se faça por precatória quando o acusado ou a testemunha que deva ser acareada residir em localidade diversa. Devem constar a indicação dos pontos de divergência e os esclarecimentos pretendidos. A diligência não transfere ao juízo deprecado o julgamento do mérito.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Acareação por precatória",
+    "colunas": [
+      "Juízo deprecante",
+      "Juízo deprecado"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Indica os pontos de divergência e as perguntas",
+          "Cumpre a diligência"
+        ]
+      },
+      {
+        "titulo": "Julgamento do mérito",
+        "valores": [
+          "Mantém",
+          "Não decide qual versão é verdadeira"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 230 prevê a diligência por carta precatória.",
+  "alternativas": {
+    "A": "Correta. Pode ser feita por carta precatória, com indicação dos pontos de divergência.",
+    "B": "Errada. A distância não obriga a dispensar a acareação.",
+    "C": "Errada. A oitiva apenas por escrito não é a regra do art. 230.",
+    "D": "Errada. O relatório policial não substitui a testemunha nem registra a divergência.",
+    "E": "Errada. O deprecado não julga qual versão é verdadeira."
+  },
+  "exemplo": "O juiz de Belo Horizonte deprecou o ato a uma comarca do interior.",
+  "dicaProva": "Comarcas diferentes: precatória."
+},
+
+"autoral:8:5.6.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No processo, está provado que o suspeito",
+  "gabarito": "A",
+  "ideiaCentral": "Indício é a circunstância conhecida e provada que, por indução, permite concluir outra (CPP, art. 239).",
+  "aprofundada": "O art. 239 do CPP define indício como a circunstância conhecida e provada que, tendo relação com o fato, autoriza, por indução, concluir-se a existência de outra ou outras circunstâncias. A inferência deve ser lógica e avaliada junto ao conjunto probatório, e o indício não equivale automaticamente a prova conclusiva de autoria.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Prova indiciária",
+    "itens": [
+      "Circunstância conhecida e provada (compra de munição)",
+      "Relação com o fato (calibre usado no crime)",
+      "Inferência lógica por indução",
+      "Conclusão sobre outra circunstância, avaliada com o conjunto"
+    ]
+  },
+  "porQueGabarito": "Porque a compra provada tem relação lógica com o fato.",
+  "alternativas": {
+    "A": "Correta. É circunstância conhecida e provada que permite inferir outra, art. 239.",
+    "B": "Errada. Mera suspeita não é indício legal.",
+    "C": "Errada. O indício não demonstra automaticamente autoria e dolo.",
+    "D": "Errada. Indícios também se submetem à admissibilidade da prova.",
+    "E": "Errada. A aceitação pela acusação não basta sem relação lógica."
+  },
+  "exemplo": "Compra de munição do mesmo calibre pouco antes do crime.",
+  "dicaProva": "Indício: fato provado + inferência lógica."
+},
+
+"autoral:8:5.6.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A polícia registra que uma pessoa tinha ",
+  "gabarito": "A",
+  "ideiaCentral": "O motivo não confirmado é mera suspeita, e não indício provado.",
+  "aprofundada": "O art. 239 do CPP exige circunstância conhecida e provada, relacionada ao fato, para que haja inferência indiciária. Um motivo apenas mencionado no relatório, sem confirmação, é suspeita, e não prova automática de autoria. O silêncio não supre a falta de evidência.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Suspeita e indício",
+    "colunas": [
+      "Suspeita",
+      "Indício"
+    ],
+    "itens": [
+      {
+        "titulo": "Base",
+        "valores": [
+          "Circunstância não comprovada",
+          "Circunstância conhecida e provada"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Não autoriza inferência",
+          "Autoriza inferência por indução"
+        ]
+      },
+      {
+        "titulo": "Prova de autoria",
+        "valores": [
+          "Não",
+          "Não, por si só, mas serve ao conjunto"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a circunstância precisa ser demonstrada, além de relacionada ao fato.",
+  "alternativas": {
+    "A": "Correta. Não se torna indício só por constar no relatório; é preciso demonstrá-la.",
+    "B": "Errada. O motivo não prova autoria por si só.",
+    "C": "Errada. O conflito anterior não dispensa prova da materialidade.",
+    "D": "Errada. O silêncio não equivale a confissão tácita.",
+    "E": "Errada. Pode ser considerada se for posteriormente comprovada."
+  },
+  "exemplo": "A polícia registra uma desavença, mas ninguém confirma que ela existiu.",
+  "dicaProva": "Indício exige circunstância provada."
+},
+
+"autoral:8:5.6.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A acusação apresenta diversos indícios c",
+  "gabarito": "A",
+  "ideiaCentral": "A prova indiciária exige análise da lógica das inferências e das hipóteses alternativas, em conjunto com as demais provas.",
+  "aprofundada": "O art. 239 do CPP admite a prova indiciária baseada na inferência de circunstância provada, mas a decisão deve ser fundamentada e considerar o conjunto probatório e as hipóteses alternativas plausíveis. Não há regra de contagem numérica que converta indícios em culpa automática.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Valoração de indícios",
+    "itens": [
+      "Verificar a confiabilidade das circunstâncias de base",
+      "Examinar a lógica das inferências",
+      "Considerar hipóteses alternativas plausíveis",
+      "Fundamentar a conclusão com o conjunto probatório"
+    ]
+  },
+  "porQueGabarito": "Porque indícios convergentes não eliminam a análise de explicação alternativa compatível.",
+  "alternativas": {
+    "A": "Correta. Examinar a lógica, a confiabilidade das circunstâncias e as hipóteses alternativas.",
+    "B": "Errada. Não se soma o número de indícios para condenar.",
+    "C": "Errada. A explicação alternativa não pode ser ignorada.",
+    "D": "Errada. Os indícios devem ser considerados em conjunto.",
+    "E": "Errada. Indícios circunstanciais não presumem culpabilidade."
+  },
+  "exemplo": "Vários indícios apontam para o réu, mas a defesa mostra um álibi compatível com os fatos.",
+  "dicaProva": "Indícios: qualidade e coerência, e não quantidade."
+},
+
+"autoral:8:5.6.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Com mandado judicial de busca em residên",
+  "gabarito": "A",
+  "ideiaCentral": "O ingresso na casa por determinação judicial só ocorre durante o dia (CF, art. 5º, XI).",
+  "aprofundada": "O art. 5º, XI, da CF declara que a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial. Os casos de flagrante, desastre e socorro valem a qualquer hora. O mandado não afasta a limitação constitucional de horário.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ingresso em domicílio",
+    "colunas": [
+      "Dia",
+      "Noite"
+    ],
+    "itens": [
+      {
+        "titulo": "Com mandado judicial",
+        "valores": [
+          "Permitido",
+          "Não permitido"
+        ]
+      },
+      {
+        "titulo": "Flagrante, desastre ou socorro",
+        "valores": [
+          "Permitido",
+          "Permitido"
+        ]
+      },
+      {
+        "titulo": "Consentimento do morador",
+        "valores": [
+          "Permitido",
+          "Permitido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o mandado só autoriza o ingresso durante o dia.",
+  "alternativas": {
+    "A": "Correta. O ingresso por determinação judicial ocorre durante o dia.",
+    "B": "Errada. O mandado não autoriza ingresso a qualquer hora.",
+    "C": "Errada. A gravidade do crime não substitui o requisito do horário.",
+    "D": "Errada. O mandado diurno dispensa o consentimento.",
+    "E": "Errada. O sigilo do inquérito não autoriza ingresso noturno sem mandado."
+  },
+  "exemplo": "Cumprir o mandado de busca às 14 horas, e não às 23 horas.",
+  "dicaProva": "Mandado: só de dia."
+},
+
+"autoral:8:5.6.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O mandado judicial autoriza busca em end",
+  "gabarito": "A",
+  "ideiaCentral": "A busca deve respeitar o endereço, a finalidade e o escopo do mandado (CPP, arts. 240 a 245).",
+  "aprofundada": "Os arts. 240 a 245 do CPP disciplinam a busca e a apreensão, que devem observar a finalidade, o local e os limites da ordem judicial e ser documentadas. A autorização não é licença genérica: a apreensão de outro objeto exige fundamento legal, pertinência e registro.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Escopo do mandado",
+    "colunas": [
+      "Válido",
+      "Excesso"
+    ],
+    "itens": [
+      {
+        "titulo": "Endereço e finalidade",
+        "valores": [
+          "Respeitados",
+          "Extrapolados"
+        ]
+      },
+      {
+        "titulo": "Itens relacionados",
+        "valores": [
+          "Documentados",
+          "Apreensão ampla sem registro"
+        ]
+      },
+      {
+        "titulo": "Duração",
+        "valores": [
+          "Limitada à diligência",
+          "Indeterminada"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o mandado delimita onde e o que se busca.",
+  "alternativas": {
+    "A": "Correta. Respeitar o endereço, a finalidade e o escopo, documentando os itens.",
+    "B": "Errada. O mandado não autoriza busca por qualquer prova de qualquer crime.",
+    "C": "Errada. A ausência do morador não dispensa o registro.",
+    "D": "Errada. Não se apreendem bens sem relação e sem documentação.",
+    "E": "Errada. A diligência não é por prazo indeterminado."
+  },
+  "exemplo": "Mandado para localizar uma arma não autoriza levar todo o conteúdo da casa.",
+  "dicaProva": "Mandado: delimitado e documentado."
+},
+
+"autoral:8:5.6.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante diligência, um agente pretende r",
+  "gabarito": "A",
+  "ideiaCentral": "A busca pessoal sem mandado exige fundada suspeita ou prisão (CPP, art. 244).",
+  "aprofundada": "O art. 244 do CPP admite a busca pessoal independente de mandado no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar. A mera intuição não fundamentada não basta.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Busca pessoal sem mandado",
+    "itens": [
+      "Prisão ou fundada suspeita",
+      "Circunstância objetiva que a justifique",
+      "Revista dentro dos limites legais",
+      "Registro do motivo"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 244 exige fundada suspeita, e não simples impressão do agente.",
+  "alternativas": {
+    "A": "Correta. Fundada suspeita de que a pessoa oculta arma proibida ou corpo de delito.",
+    "B": "Errada. Mera intuição não explicada não basta.",
+    "C": "Errada. A abordagem de rotina não dispensa a suspeita.",
+    "D": "Errada. A ordem verbal não cria hipótese legal.",
+    "E": "Errada. A denúncia anônima isolada não basta."
+  },
+  "exemplo": "Agente vê um volume de arma sob a roupa e faz a revista.",
+  "dicaProva": "Busca pessoal: fundada suspeita objetiva."
+},
+
+"autoral:8:5.6.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa é presa antes do trânsito em ",
+  "gabarito": "A",
+  "ideiaCentral": "Ninguém será preso senão em flagrante ou por ordem escrita e fundamentada da autoridade judiciária (CF, art. 5º, LXI).",
+  "aprofundada": "O art. 5º, LXI, da CF determina que ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar. A mera existência de investigação não autoriza a privação da liberdade.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prisão antes do trânsito em julgado",
+    "colunas": [
+      "Permitida",
+      "Não permitida"
+    ],
+    "itens": [
+      {
+        "titulo": "Hipóteses",
+        "valores": [
+          "Flagrante delito",
+          "Sem flagrante e sem ordem judicial"
+        ]
+      },
+      {
+        "titulo": "Ordem",
+        "valores": [
+          "Escrita e fundamentada da autoridade judiciária",
+          "Verbal ou administrativa"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a prisão não se enquadra nas hipóteses constitucionais.",
+  "alternativas": {
+    "A": "Correta. Contraria o art. 5º, LXI, da CF.",
+    "B": "Errada. Afeta diretamente a liberdade individual.",
+    "C": "Errada. O inciso LXVI trata de liberdade provisória.",
+    "D": "Errada. O art. 282 exige necessidade e adequação.",
+    "E": "Errada. A investigação não autoriza restringir a liberdade sem decisão."
+  },
+  "exemplo": "Prender alguém só por ser suspeito, sem flagrante nem ordem judicial.",
+  "dicaProva": "Prisão: flagrante ou ordem escrita fundamentada."
+},
+
+"autoral:8:5.6.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A autoridade requer prisão cautelar porq",
+  "gabarito": "A",
+  "ideiaCentral": "As medidas cautelares exigem necessidade e adequação concretas (CPP, art. 282) e não podem antecipar pena.",
+  "aprofundada": "O art. 282 do CPP exige a necessidade e a adequação das medidas cautelares, consideradas as circunstâncias do fato e as condições pessoais. A gravidade abstrata do crime ou a repercussão não substituem a fundamentação concreta, e a prisão cautelar não pode funcionar como antecipação de pena.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Requisitos da cautelar",
+    "itens": [
+      "Risco concreto à investigação, à aplicação da lei ou à ordem",
+      "Necessidade da medida",
+      "Adequação à gravidade e às condições pessoais",
+      "Fundamentação, sem antecipar a pena"
+    ]
+  },
+  "porQueGabarito": "Porque a gravidade abstrata não demonstra risco concreto.",
+  "alternativas": {
+    "A": "Correta. Exigem necessidade e adequação concretas e não podem antecipar pena.",
+    "B": "Errada. A gravidade abstrata não basta para prender antes da condenação.",
+    "C": "Errada. A prisão cautelar não é consequência automática do inquérito.",
+    "D": "Errada. A presunção de inocência vale em crimes graves.",
+    "E": "Errada. A repercussão na imprensa não torna a prisão obrigatória."
+  },
+  "exemplo": "O pedido que só diz que o crime é grave não justifica a prisão cautelar.",
+  "dicaProva": "Cautelar: risco concreto, e não só gravidade."
+},
+
+"autoral:8:5.6.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após prisão em flagrante, o juiz verific",
+  "gabarito": "A",
+  "ideiaCentral": "Ninguém será mantido preso quando a lei admitir liberdade provisória (CF, art. 5º, LXVI).",
+  "aprofundada": "O art. 5º, LXVI, da CF assegura que ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança. A análise deve observar o CPP e os requisitos cautelares, sem transformar o flagrante em prisão preventiva automática.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prisão em flagrante",
+    "colunas": [
+      "Flagrante",
+      "Depois do flagrante"
+    ],
+    "itens": [
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Prende, mas não é preventiva automática",
+          "Juiz analisa a manutenção da custódia"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "CF, art. 5º, LXI",
+          "CF, art. 5º, LXVI; CPP, arts. 282 e 312"
+        ]
+      },
+      {
+        "titulo": "Se faltam requisitos",
+        "valores": [
+          "—",
+          "Liberdade provisória, com ou sem fiança"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição garante a liberdade provisória quando a lei a admite.",
+  "alternativas": {
+    "A": "Correta. Art. 5º, LXVI.",
+    "B": "Errada. O inciso LXI não determina a prisão obrigatória em todo flagrante.",
+    "C": "Errada. O inciso LVII trata da presunção de inocência, e não impede toda cautelar.",
+    "D": "Errada. O silêncio não autoriza a prisão.",
+    "E": "Errada. A liberdade provisória não é exclusiva da autoridade policial."
+  },
+  "exemplo": "O juiz relaxa ou converte o flagrante em liberdade provisória quando não há requisitos para a preventiva.",
+  "dicaProva": "Liberdade provisória: se a lei admitir, ninguém fica preso."
+},
+
+"autoral:8:5.6.10#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente é surpreendido no momento em q",
+  "gabarito": "A",
+  "ideiaCentral": "O flagrante próprio ocorre quando o agente está cometendo a infração ou acaba de cometê-la (CPP, art. 302, I e II).",
+  "aprofundada": "O art. 302, I e II, do CPP considera em flagrante delito quem está cometendo a infração penal ou acaba de cometê-la. O flagrante impróprio envolve a perseguição logo após; o presumido, o encontro logo depois com instrumentos, armas, objetos ou papéis que façam presumir a autoria.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Espécies de flagrante",
+    "colunas": [
+      "Próprio",
+      "Impróprio",
+      "Presumido"
+    ],
+    "itens": [
+      {
+        "titulo": "Situação",
+        "valores": [
+          "Está cometendo ou acaba de cometer",
+          "É perseguido logo após",
+          "É encontrado logo depois com objetos que façam presumir a autoria"
+        ]
+      },
+      {
+        "titulo": "Art. 302",
+        "valores": [
+          "I e II",
+          "III",
+          "IV"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente foi surpreendido no ato e detido no local.",
+  "alternativas": {
+    "A": "Correta. Flagrante próprio, art. 302, I ou II.",
+    "B": "Errada. O impróprio exige perseguição.",
+    "C": "Errada. O presumido é o encontro posterior com objetos.",
+    "D": "Errada. Não houve induzimento policial.",
+    "E": "Errada. Não se trata de flagrante tardio."
+  },
+  "exemplo": "Ladrão detido ainda segurando o telefone da vítima.",
+  "dicaProva": "Próprio: no ato."
+},
+
+"autoral:8:5.6.10#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Logo após um roubo, a vítima aponta o su",
+  "gabarito": "A",
+  "ideiaCentral": "O flagrante impróprio exige perseguição logo após a infração, em situação que faça presumir a autoria (CPP, art. 302, III).",
+  "aprofundada": "O art. 302, III, do CPP considera em flagrante quem é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração. A perseguição deve começar logo após e ser contínua. O flagrante presumido é o do inciso IV, sem perseguição.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Flagrante impróprio",
+    "itens": [
+      "Infração consumada",
+      "Perseguição logo em seguida",
+      "Perseguição contínua e relevante",
+      "Captura em situação que faz presumir a autoria"
+    ]
+  },
+  "porQueGabarito": "Porque houve perseguição contínua logo após o roubo.",
+  "alternativas": {
+    "A": "Correta. Flagrante impróprio, art. 302, III.",
+    "B": "Errada. O presumido não envolve perseguição.",
+    "C": "Errada. O próprio é na prática ou logo ao término da infração.",
+    "D": "Errada. Não é flagrante forjado.",
+    "E": "Errada. Não se trata de crime permanente."
+  },
+  "exemplo": "A vítima corre atrás do ladrão, e a polícia o alcança em seguida.",
+  "dicaProva": "Impróprio: perseguição."
+},
+
+"autoral:8:5.6.10#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Pouco depois de um furto, um suspeito é ",
+  "gabarito": "A",
+  "ideiaCentral": "O flagrante presumido ocorre quando o agente é encontrado logo depois com objetos que façam presumir a autoria (CPP, art. 302, IV).",
+  "aprofundada": "O art. 302, IV, do CPP caracteriza o flagrante presumido quando o agente é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor da infração. A hipótese não exige perseguição, ao contrário do flagrante impróprio do inciso III.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Impróprio e presumido",
+    "colunas": [
+      "Impróprio (inciso III)",
+      "Presumido (inciso IV)"
+    ],
+    "itens": [
+      {
+        "titulo": "Perseguição",
+        "valores": [
+          "Exigida",
+          "Não exigida"
+        ]
+      },
+      {
+        "titulo": "Elemento marcante",
+        "valores": [
+          "Fuga perseguida",
+          "Encontro com objetos que presumem a autoria"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o suspeito foi encontrado com o bem e as ferramentas, sem perseguição.",
+  "alternativas": {
+    "A": "Correta. Flagrante presumido, art. 302, IV.",
+    "B": "Errada. O impróprio exige perseguição.",
+    "C": "Errada. O próprio exige que esteja cometendo ou acabe de cometer.",
+    "D": "Errada. A prisão temporária não é decretada pela polícia.",
+    "E": "Errada. A preventiva depende de ordem judicial."
+  },
+  "exemplo": "Suspeito abordado com o produto do furto e as ferramentas usadas.",
+  "dicaProva": "Presumido: achado com os objetos do crime."
+},
+
+"autoral:8:5.6.11#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Ministério Público requer prisão preve",
+  "gabarito": "A",
+  "ideiaCentral": "A prisão preventiva exige prova do crime, indício de autoria e perigo concreto (CPP, art. 312).",
+  "aprofundada": "O art. 312 do CPP exige a prova da existência do crime e indício suficiente de autoria, além de fundamento cautelar concreto: garantia da ordem pública ou econômica, conveniência da instrução criminal ou aplicação da lei penal. A prisão não pode ser decretada por gravidade abstrata nem como antecipação de pena.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prisão preventiva (art. 312)",
+    "colunas": [
+      "Pressupostos",
+      "Fundamentos"
+    ],
+    "itens": [
+      {
+        "titulo": "Exigências",
+        "valores": [
+          "Prova da existência do crime e indício suficiente de autoria",
+          "Ordem pública ou econômica, instrução criminal, aplicação da lei penal"
+        ]
+      },
+      {
+        "titulo": "Demonstração",
+        "valores": [
+          "Concreta",
+          "Concreta"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os elementos apresentados correspondem aos pressupostos e fundamentos do art. 312.",
+  "alternativas": {
+    "A": "Correta. Pressupostos e fundamentos cautelares do art. 312, concretamente demonstrados.",
+    "B": "Errada. A gravidade abstrata não basta.",
+    "C": "Errada. O delegado não decreta prisão temporária sem prazo.",
+    "D": "Errada. Preventiva não é execução provisória da pena.",
+    "E": "Errada. O art. 302 trata do flagrante."
+  },
+  "exemplo": "Réu que ameaça testemunhas: risco concreto à instrução.",
+  "dicaProva": "Preventiva: crime + autoria + risco concreto."
+},
+
+"autoral:8:5.6.11#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ainda que haja elementos de risco cautel",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 313 traz as hipóteses de cabimento da preventiva, sem dispensar o art. 312.",
+  "aprofundada": "O art. 313 do CPP prevê as hipóteses de admissibilidade da prisão preventiva, que devem ser lidas junto aos requisitos do art. 312 e à fundamentação exigida pelo art. 315. A presença de uma hipótese de cabimento não substitui a demonstração concreta da necessidade cautelar.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Cabimento e requisitos",
+    "colunas": [
+      "Art. 313",
+      "Art. 312",
+      "Art. 315"
+    ],
+    "itens": [
+      {
+        "titulo": "Trata de",
+        "valores": [
+          "Hipóteses de admissibilidade",
+          "Pressupostos e fundamentos",
+          "Fundamentação da decisão"
+        ]
+      },
+      {
+        "titulo": "Substitui os demais?",
+        "valores": [
+          "Não",
+          "Não",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 313 define quando a preventiva é admissível, mas não dispensa o art. 312.",
+  "alternativas": {
+    "A": "Correta. Art. 313, sem dispensar os requisitos do art. 312.",
+    "B": "Errada. O art. 302 trata do flagrante.",
+    "C": "Errada. O art. 155 trata da apreciação da prova.",
+    "D": "Errada. O art. 319 trata das medidas cautelares diversas da prisão.",
+    "E": "Errada. O art. 5º, LXIII, trata do direito ao silêncio."
+  },
+  "exemplo": "A preventiva cabe em crime doloso com pena máxima superior a quatro anos, desde que haja risco concreto.",
+  "dicaProva": "313: cabimento. 312: necessidade."
+},
+
+"autoral:8:5.6.11#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A decisão decreta prisão preventiva com ",
+  "gabarito": "A",
+  "ideiaCentral": "A decisão que decreta preventiva exige fundamentação concreta e individualizada (CPP, art. 315).",
+  "aprofundada": "O art. 315 do CPP exige decisão motivada e fundamentada, com a indicação de fatos concretos que justifiquem a cautelar. Fórmulas genéricas sobre gravidade ou clamor social não substituem a demonstração do risco processual e a análise dos requisitos legais, inclusive da suficiência de medidas menos gravosas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Decisão fundamentada",
+    "itens": [
+      "Indicar fatos concretos do risco",
+      "Individualizar a situação do investigado",
+      "Analisar medidas cautelares menos gravosas",
+      "Motivar a escolha da preventiva"
+    ]
+  },
+  "porQueGabarito": "Porque a frase genérica não aponta fato concreto nem o risco processual.",
+  "alternativas": {
+    "A": "Correta. Não satisfaz a exigência de fundamentação concreta, art. 315.",
+    "B": "Errada. A gravidade abstrata não substitui os requisitos do art. 312.",
+    "C": "Errada. Não dispensa a análise de medidas menos gravosas.",
+    "D": "Errada. A preventiva não é pena definitiva, mas medida cautelar.",
+    "E": "Errada. A investigação em andamento não valida a fundamentação genérica."
+  },
+  "exemplo": "Decisão que só cita clamor social e gravidade do delito é nula por falta de fundamentação.",
+  "dicaProva": "Preventiva: fato concreto e individualizado."
+},
+
+"autoral:8:5.6.12#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após analisar o auto de prisão em flagra",
+  "gabarito": "A",
+  "ideiaCentral": "Sem os requisitos da preventiva, o juiz concede liberdade provisória (CPP, art. 321).",
+  "aprofundada": "O art. 321 do CPP determina a concessão de liberdade provisória quando ausentes os requisitos que autorizam a prisão preventiva, aplicando, se necessário, as medidas cautelares diversas da prisão. A soltura não equivale a absolvição nem arquiva automaticamente a investigação ou o processo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Flagrante analisado pelo juiz",
+    "itens": [
+      "Auto de prisão em flagrante",
+      "Requisitos da preventiva ausentes",
+      "Liberdade provisória (art. 321)",
+      "Cautelares diversas da prisão, se necessárias"
+    ]
+  },
+  "porQueGabarito": "Porque a falta de requisitos cautelares impõe a soltura, e não a manutenção da prisão.",
+  "alternativas": {
+    "A": "Correta. Conceder liberdade provisória, com cautelares se necessário.",
+    "B": "Errada. A prisão não é mantida até o fim do inquérito sem risco.",
+    "C": "Errada. O flagrante não vira preventiva automaticamente.",
+    "D": "Errada. Soltura não é arquivamento nem declaração de inocência.",
+    "E": "Errada. A análise é judicial, e não do delegado."
+  },
+  "exemplo": "O juiz solta o preso em flagrante e impõe comparecimento periódico.",
+  "dicaProva": "Sem requisitos da preventiva: liberdade provisória."
+},
+
+"autoral:8:5.6.12#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Constituição classifica determinado cr",
+  "gabarito": "A",
+  "ideiaCentral": "A inafiançabilidade não implica prisão cautelar obrigatória (CF, art. 5º, LXVI).",
+  "aprofundada": "A Constituição prevê a liberdade provisória, com ou sem fiança, quando a lei a admitir (art. 5º, LXVI). A inafiançabilidade apenas impede o arbitramento de fiança, mas não dispensa os requisitos legais da prisão preventiva. A custódia cautelar não é consequência automática da classificação do crime.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Inafiançável e preso",
+    "colunas": [
+      "Inafiançável",
+      "Prisão preventiva"
+    ],
+    "itens": [
+      {
+        "titulo": "Significa",
+        "valores": [
+          "Não se concede fiança",
+          "Exige requisitos do art. 312"
+        ]
+      },
+      {
+        "titulo": "Efeito automático",
+        "valores": [
+          "Não gera prisão",
+          "Não decorre da inafiançabilidade"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a classificação do crime não substitui a análise dos requisitos da preventiva.",
+  "alternativas": {
+    "A": "Correta. Pode haver liberdade provisória sem fiança, se ausentes os requisitos da preventiva.",
+    "B": "Errada. Nem todo inafiançável exige prisão até o trânsito em julgado.",
+    "C": "Errada. A liberdade provisória pode ocorrer sem fiança.",
+    "D": "Errada. A conversão em preventiva não é automática.",
+    "E": "Errada. A inafiançabilidade não é condenação antecipada."
+  },
+  "exemplo": "Em crime inafiançável sem risco concreto, o juiz pode conceder liberdade provisória sem fiança.",
+  "dicaProva": "Inafiançável ≠ preso obrigatoriamente."
+},
+
+"autoral:8:5.6.12#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em infração cuja pena privativa de liber",
+  "gabarito": "A",
+  "ideiaCentral": "A autoridade policial pode conceder fiança nas infrações com pena máxima não superior a quatro anos (CPP, art. 322).",
+  "aprofundada": "O art. 322 do CPP autoriza a autoridade policial a conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a quatro anos, observados os impedimentos e demais regras legais. Nos demais casos, a competência é do juiz.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quem concede fiança",
+    "colunas": [
+      "Autoridade policial",
+      "Juiz"
+    ],
+    "itens": [
+      {
+        "titulo": "Pena máxima",
+        "valores": [
+          "Até 4 anos",
+          "Acima de 4 anos"
+        ]
+      },
+      {
+        "titulo": "Prazo para decidir",
+        "valores": [
+          "No ato da prisão",
+          "Em até 48 horas, conforme o CPP"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a pena máxima não passa de quatro anos.",
+  "alternativas": {
+    "A": "Correta. A autoridade policial pode concedê-la, observados os requisitos.",
+    "B": "Errada. Não somente o tribunal concede fiança.",
+    "C": "Errada. A autoridade policial não pode conceder em qualquer crime.",
+    "D": "Errada. Não é concedida automaticamente, sem análise.",
+    "E": "Errada. A autoridade pode arbitrar fiança em hipóteses legais."
+  },
+  "exemplo": "Delegado arbitra fiança em crime de pena máxima de 3 anos.",
+  "dicaProva": "Delegado: até 4 anos. Juiz: acima disso."
+},
+
+"autoral:8:5.6.13#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O juiz avalia impor cautelar diversa da ",
+  "gabarito": "A",
+  "ideiaCentral": "As cautelares diversas da prisão exigem necessidade e adequação, com fundamentação concreta (CPP, art. 282).",
+  "aprofundada": "O art. 282 do CPP submete as medidas cautelares à necessidade e à adequação, consideradas a aplicação da lei penal, a investigação ou instrução e, nos casos previstos, a prevenção de infrações, além das circunstâncias do fato e das condições pessoais. A decisão deve ser fundamentada, e a medida pode ser revista.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Imposição de cautelar",
+    "itens": [
+      "Analisar a necessidade",
+      "Verificar a adequação ao fato e ao investigado",
+      "Fundamentar a decisão",
+      "Revisão possível, a qualquer tempo"
+    ]
+  },
+  "porQueGabarito": "Porque a cautelar, mesmo diversa da prisão, restringe direitos e exige motivação.",
+  "alternativas": {
+    "A": "Correta. Necessária e adequada, com fundamentação concreta.",
+    "B": "Errada. Não é automática nem sem motivação.",
+    "C": "Errada. Não tem duração indeterminada.",
+    "D": "Errada. Não pode ser mais gravosa que a prisão.",
+    "E": "Errada. Está sujeita à revisão judicial."
+  },
+  "exemplo": "O juiz explica por que o comparecimento periódico é adequado ao caso.",
+  "dicaProva": "Cautelar: necessidade + adequação + fundamentação."
+},
+
+"autoral:8:5.6.13#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para acompanhar a investigação sem decre",
+  "gabarito": "A",
+  "ideiaCentral": "O comparecimento periódico em juízo é medida cautelar do art. 319, I, do CPP.",
+  "aprofundada": "O art. 319, I, do CPP prevê o comparecimento periódico em juízo, no prazo e nas condições fixadas pelo juiz, para informar e justificar atividades. A medida não é prisão e não se confunde com a proibição de ausentar-se do país (art. 320).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Cautelares diversas da prisão",
+    "colunas": [
+      "Art. 319, I",
+      "Art. 320"
+    ],
+    "itens": [
+      {
+        "titulo": "Medida",
+        "valores": [
+          "Comparecimento periódico em juízo",
+          "Proibição de ausentar-se do país"
+        ]
+      },
+      {
+        "titulo": "Providência",
+        "valores": [
+          "Informar e justificar atividades",
+          "Entrega do passaporte"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o comparecimento periódico está no inciso I do art. 319.",
+  "alternativas": {
+    "A": "Correta. Art. 319, I.",
+    "B": "Errada. O art. 320 trata da proibição de ausentar-se do país.",
+    "C": "Errada. O art. 312 trata da preventiva.",
+    "D": "Errada. O art. 302 trata do flagrante.",
+    "E": "Errada. O art. 155 trata da valoração da prova."
+  },
+  "exemplo": "O investigado deve assinar no fórum toda semana.",
+  "dicaProva": "319, I: comparecer. 320: não sair do país."
+},
+
+"autoral:8:5.6.13#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para assegurar a aplicação da lei penal,",
+  "gabarito": "A",
+  "ideiaCentral": "A proibição de ausentar-se do país, com entrega do passaporte, é cautelar do art. 320 do CPP.",
+  "aprofundada": "O art. 320 do CPP prevê a proibição de ausentar-se do país, com comunicação às autoridades encarregadas de fiscalizar as saídas do território nacional e a entrega do passaporte no prazo de 24 horas. A medida é cautelar diversa da prisão e deve observar necessidade, adequação e fundamentação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Proibição de sair do país",
+    "itens": [
+      "Risco à aplicação da lei penal",
+      "Decisão judicial fundamentada",
+      "Comunicação às autoridades de fiscalização",
+      "Entrega do passaporte"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 320 prevê exatamente essa restrição.",
+  "alternativas": {
+    "A": "Correta. Art. 320, proibição de ausentar-se do país.",
+    "B": "Errada. O art. 319, I, trata do comparecimento periódico.",
+    "C": "Errada. O art. 302 trata do flagrante, e não de cautelar.",
+    "D": "Errada. O art. 310 trata da decisão sobre o flagrante.",
+    "E": "Errada. O art. 312 é a preventiva."
+  },
+  "exemplo": "Investigado de crime financeiro com risco de fuga ao exterior.",
+  "dicaProva": "Art. 320: passaporte entregue."
+},
+
+"autoral:8:5.7.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na execução de uma pena, a administração",
+  "gabarito": "A",
+  "ideiaCentral": "A execução penal efetiva a sentença e proporciona condições para a integração social (LEP, art. 1º).",
+  "aprofundada": "O art. 1º da Lei nº 7.210/1984 determina que a execução penal tem por objetivo efetivar as disposições da sentença ou decisão criminal e proporcionar condições para a harmônica integração social do condenado e do internado. A execução não permite ampliar a pena nem transferi-la a familiares.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Finalidades da execução penal",
+    "colunas": [
+      "Retributiva",
+      "Ressocializadora"
+    ],
+    "itens": [
+      {
+        "titulo": "Objetivo",
+        "valores": [
+          "Efetivar a sentença",
+          "Integração social harmônica"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "LEP, art. 1º",
+          "LEP, art. 1º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a LEP prevê, além da custódia, a reintegração social.",
+  "alternativas": {
+    "A": "Correta. Proporcionar condições para a harmônica integração social.",
+    "B": "Errada. A execução não substitui a sentença por decisão administrativa.",
+    "C": "Errada. Não impede a reintegração.",
+    "D": "Errada. Não aplica sanções não previstas.",
+    "E": "Errada. Não estende a pena a familiares."
+  },
+  "exemplo": "Trabalho e estudo na prisão preparam o retorno à sociedade.",
+  "dicaProva": "LEP, art. 1º: efetivar a sentença e integrar."
+},
+
+"autoral:8:5.7.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa condenada tem restringida sua",
+  "gabarito": "A",
+  "ideiaCentral": "Ao condenado são assegurados todos os direitos não atingidos pela sentença ou pela lei (LEP, art. 3º).",
+  "aprofundada": "O art. 3º da Lei de Execução Penal assegura ao condenado e ao internado todos os direitos não atingidos pela sentença ou pela lei, sem distinção de natureza racial, social, religiosa ou política. A restrição da liberdade não elimina os direitos fundamentais compatíveis.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Direitos do condenado",
+    "colunas": [
+      "Restringidos",
+      "Preservados"
+    ],
+    "itens": [
+      {
+        "titulo": "Origem da restrição",
+        "valores": [
+          "Sentença ou lei",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Exemplos",
+        "valores": [
+          "Liberdade de locomoção",
+          "Integridade, defesa, assistência, contato familiar"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque só se restringe o que a sentença ou a lei atinge.",
+  "alternativas": {
+    "A": "Correta. Assegurados todos os direitos não atingidos pela sentença ou pela lei.",
+    "B": "Errada. A condenação não suspende todos os direitos.",
+    "C": "Errada. Os direitos não dependem de autorização discricionária do diretor.",
+    "D": "Errada. Não só direitos listados na sentença.",
+    "E": "Errada. Não se proíbe contato familiar ou defesa."
+  },
+  "exemplo": "O preso mantém direito à assistência jurídica e à visita.",
+  "dicaProva": "Só perde o que a sentença ou lei tirou."
+},
+
+"autoral:8:5.7.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A direção de estabelecimento prisional s",
+  "gabarito": "A",
+  "ideiaCentral": "A assistência ao preso é dever do Estado (LEP, art. 10).",
+  "aprofundada": "O art. 10 da Lei nº 7.210/1984 estabelece que a assistência ao preso e ao internado é dever do Estado, objetivando prevenir o crime e orientar o retorno à convivência em sociedade. A LEP disciplina a assistência material, à saúde, jurídica, educacional, social e religiosa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Assistência (art. 10 e seguintes)",
+    "itens": [
+      "Material",
+      "À saúde",
+      "Jurídica",
+      "Educacional, social e religiosa"
+    ]
+  },
+  "porQueGabarito": "Porque a assistência não é facultativa nem depende da família.",
+  "alternativas": {
+    "A": "Correta. É dever do Estado, para prevenir o crime e orientar o retorno ao convívio social.",
+    "B": "Errada. Não é benefício de quem cumpriu metade da pena.",
+    "C": "Errada. Não se limita à alimentação.",
+    "D": "Errada. Não depende exclusivamente da família.",
+    "E": "Errada. A LEP não proíbe a assistência."
+  },
+  "exemplo": "Atendimento médico e aulas na unidade prisional.",
+  "dicaProva": "Assistência: dever do Estado."
+},
+
+"autoral:8:5.7.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao analisar se determinado crime é hedio",
+  "gabarito": "A",
+  "ideiaCentral": "O rol dos crimes hediondos é legal (Lei nº 8.072/1990, art. 1º), e o juiz não o amplia pela gravidade concreta.",
+  "aprofundada": "A Lei nº 8.072/1990 enumera os crimes hediondos em seu art. 1º, devendo ser aplicada a redação vigente. A gravidade concreta ou a repercussão social não autorizam o juiz a ampliar o rol em prejuízo do acusado, por força do princípio da legalidade penal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes hediondos",
+    "colunas": [
+      "Definição",
+      "Ampliação"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem define",
+        "valores": [
+          "A lei, em rol taxativo",
+          "O juiz, por gravidade concreta"
+        ]
+      },
+      {
+        "titulo": "Admissível?",
+        "valores": [
+          "Sim",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a classificação depende do rol legal.",
+  "alternativas": {
+    "A": "Correta. Incorreta a afirmação; depende do rol legal da Lei nº 8.072/1990.",
+    "B": "Errada. Nenhum crime grave vira hediondo por decisão judicial.",
+    "C": "Errada. A repercussão social não amplia o rol.",
+    "D": "Errada. A lei contém crimes hediondos.",
+    "E": "Errada. A violência não torna hediondo qualquer crime."
+  },
+  "exemplo": "Roubo comum, ainda que grave, não é hediondo por decisão do juiz.",
+  "dicaProva": "Hediondo: só o que a lei lista."
+},
+
+"autoral:8:5.7.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A defesa analisa os efeitos legais da cl",
+  "gabarito": "A",
+  "ideiaCentral": "Os crimes hediondos são insuscetíveis de anistia, graça e indulto e inafiançáveis (Lei nº 8.072/1990, art. 2º).",
+  "aprofundada": "O art. 2º da Lei nº 8.072/1990 dispõe que os crimes hediondos e equiparados são insuscetíveis de anistia, graça e indulto e inafiançáveis, em consonância com o art. 5º, XLIII, da CF. A inafiançabilidade não equivale à prisão preventiva obrigatória nem elimina a defesa, os recursos ou a individualização da pena.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Efeitos da hediondez",
+    "colunas": [
+      "Tem",
+      "Não tem"
+    ],
+    "itens": [
+      {
+        "titulo": "Anistia, graça e indulto",
+        "valores": [
+          "Vedados",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Fiança",
+        "valores": [
+          "Vedada",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Prisão perpétua ou fim da individualização",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 2º traz essas consequências.",
+  "alternativas": {
+    "A": "Correta. Insuscetíveis de anistia, graça e indulto, e inafiançáveis.",
+    "B": "Errada. Inafiançabilidade não gera preventiva obrigatória.",
+    "C": "Errada. Não afasta defesa nem recursos.",
+    "D": "Errada. Não há prisão perpétua.",
+    "E": "Errada. A individualização da pena continua."
+  },
+  "exemplo": "O indulto natalino não alcança crime hediondo.",
+  "dicaProva": "Hediondo: sem anistia, graça, indulto e fiança."
+},
+
+"autoral:8:5.7.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um investigado é preso em flagrante por ",
+  "gabarito": "A",
+  "ideiaCentral": "A inafiançabilidade impede a fiança, mas a manutenção da prisão depende da análise judicial dos requisitos cautelares.",
+  "aprofundada": "A inafiançabilidade significa que não se concede fiança, mas não cria prisão cautelar automática. O juiz deve controlar o flagrante e verificar os requisitos da prisão preventiva e as hipóteses legais de liberdade provisória sem fiança. A presunção de inocência continua aplicável.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Flagrante de crime hediondo",
+    "itens": [
+      "Prisão em flagrante",
+      "Controle judicial (audiência de custódia)",
+      "Análise dos requisitos da preventiva",
+      "Mantém a prisão ou concede liberdade provisória sem fiança"
+    ]
+  },
+  "porQueGabarito": "Porque a vedação de fiança não elimina a análise judicial da custódia.",
+  "alternativas": {
+    "A": "Correta. A inafiançabilidade veda a fiança, mas a prisão depende da análise judicial.",
+    "B": "Errada. Nem todo hediondo exige prisão até o julgamento final.",
+    "C": "Errada. O flagrante não vira condenação definitiva.",
+    "D": "Errada. Há controle judicial e audiência de custódia.",
+    "E": "Errada. A autoridade policial não decide definitivamente sobre a liberdade."
+  },
+  "exemplo": "O juiz concede liberdade provisória sem fiança por falta de requisitos da preventiva.",
+  "dicaProva": "Inafiançável: sem fiança, mas com análise judicial."
+},
+
+"autoral:8:5.7.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma empresa omite operação tributável em",
+  "gabarito": "A",
+  "ideiaCentral": "Não há crime material contra a ordem tributária antes do lançamento definitivo do tributo (Súmula Vinculante 24).",
+  "aprofundada": "A Súmula Vinculante 24 estabelece que não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/1990, antes do lançamento definitivo do tributo. A regra não deve ser generalizada indistintamente às figuras do art. 2º, que têm natureza formal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes tributários",
+    "colunas": [
+      "Art. 1º (material)",
+      "Art. 2º (formal)"
+    ],
+    "itens": [
+      {
+        "titulo": "Exige lançamento definitivo?",
+        "valores": [
+          "Sim (SV 24)",
+          "Não necessariamente"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Omitir informação para reduzir tributo",
+          "Deixar de recolher tributo descontado e não repassado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a denúncia foi oferecida antes da constituição definitiva do crédito.",
+  "alternativas": {
+    "A": "Correta. Não se tipifica o crime material antes do lançamento definitivo.",
+    "B": "Errada. Erro formal sem tributo devido não consuma o crime.",
+    "C": "Errada. O lançamento definitivo vale para o art. 1º, e não para o art. 2º.",
+    "D": "Errada. A confissão não dispensa o lançamento.",
+    "E": "Errada. A constituição do crédito não extingue a punibilidade."
+  },
+  "exemplo": "A denúncia só pode vir após o término do processo administrativo fiscal.",
+  "dicaProva": "SV 24: lançamento definitivo antes da denúncia (art. 1º)."
+},
+
+"autoral:8:5.7.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para suprimir tributo, o responsável omi",
+  "gabarito": "A",
+  "ideiaCentral": "Omitir informação ou prestar declaração falsa ao Fisco para reduzir tributo é crime do art. 1º, I, da Lei nº 8.137/1990.",
+  "aprofundada": "O art. 1º, I, descreve omitir informação ou prestar declaração falsa às autoridades fazendárias com a finalidade de suprimir ou reduzir tributo ou contribuição social. É preciso demonstrar os elementos do tipo e, para a figura material, observar a constituição definitiva do crédito.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 1º, I, Lei nº 8.137/1990",
+    "itens": [
+      "Omissão ou declaração falsa",
+      "Dirigida às autoridades fazendárias",
+      "Finalidade de suprimir ou reduzir tributo",
+      "Crédito tributário constituído definitivamente"
+    ]
+  },
+  "porQueGabarito": "Porque o tipo exige a omissão com finalidade tributária.",
+  "alternativas": {
+    "A": "Correta. Pune omitir informação ou prestar declaração falsa para suprimir ou reduzir tributo.",
+    "B": "Errada. Nem toda omissão documental é crime tributário.",
+    "C": "Errada. O tipo não exige violência.",
+    "D": "Errada. Não exige apropriação de dinheiro de terceiros.",
+    "E": "Errada. O art. 1º não pune apenas a dívida não paga."
+  },
+  "exemplo": "Empresa que omite receitas na declaração para pagar menos imposto.",
+  "dicaProva": "Art. 1º: fraude ou omissão para reduzir tributo."
+},
+
+"autoral:8:5.7.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um contribuinte deixa de recolher, no pr",
+  "gabarito": "A",
+  "ideiaCentral": "Deixar de recolher tributo descontado ou cobrado de terceiro é crime do art. 2º, II, da Lei nº 8.137/1990.",
+  "aprofundada": "O art. 2º, II, prevê deixar de recolher, no prazo legal, valor de tributo ou contribuição social descontado ou cobrado, na qualidade de sujeito passivo de obrigação, que deveria recolher aos cofres públicos. A classificação depende dos elementos concretos e não se confunde automaticamente com o art. 1º.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Artigos 1º e 2º",
+    "colunas": [
+      "Art. 1º, I",
+      "Art. 2º, II"
+    ],
+    "itens": [
+      {
+        "titulo": "Conduta",
+        "valores": [
+          "Omitir ou falsear informação",
+          "Não recolher tributo descontado ou cobrado"
+        ]
+      },
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Material",
+          "Formal"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o contribuinte descontou do terceiro e não repassou aos cofres públicos.",
+  "alternativas": {
+    "A": "Correta. Art. 2º, II.",
+    "B": "Errada. Nem toda falta de recolhimento é omissão de declaração.",
+    "C": "Errada. O peculato exige funcionário público.",
+    "D": "Errada. O tributo pode ser objeto de ilícito penal.",
+    "E": "Errada. A exigência de lançamento não é idêntica nos arts. 1º e 2º."
+  },
+  "exemplo": "Empresa que desconta contribuição do empregado e não a recolhe.",
+  "dicaProva": "Art. 2º, II: descontou e não repassou."
+},
+
+"autoral:8:5.7.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação criminal, a autoridade p",
+  "gabarito": "A",
+  "ideiaCentral": "A interceptação telefônica depende de ordem do juiz competente, sob segredo de justiça (Lei nº 9.296/1996, art. 1º).",
+  "aprofundada": "O art. 1º da Lei nº 9.296/1996 exige ordem do juiz competente da ação principal para a interceptação de comunicações telefônicas, para prova em investigação criminal e em instrução processual penal, sob segredo de justiça. A urgência não substitui a reserva de jurisdição.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Autoridades e interceptação",
+    "colunas": [
+      "Juiz",
+      "Delegado ou MP"
+    ],
+    "itens": [
+      {
+        "titulo": "Autoriza?",
+        "valores": [
+          "Sim, ordem judicial",
+          "Não; podem requerer"
+        ]
+      },
+      {
+        "titulo": "Segredo de justiça",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição reserva ao juiz a ordem de interceptação.",
+  "alternativas": {
+    "A": "Correta. Ordem do juiz competente, sob segredo de justiça.",
+    "B": "Errada. O delegado não autoriza por conta própria.",
+    "C": "Errada. O consentimento de interlocutor não dispensa a decisão judicial.",
+    "D": "Errada. A autorização posterior não convalida.",
+    "E": "Errada. O MP não autoriza sem apreciação judicial."
+  },
+  "exemplo": "Delegado requer, mas só o juiz autoriza a escuta.",
+  "dicaProva": "Interceptação: ordem judicial."
+},
+
+"autoral:8:5.7.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O juiz analisa pedido de interceptação p",
+  "gabarito": "A",
+  "ideiaCentral": "A interceptação é vedada quando o fato for punido no máximo com detenção ou a prova puder ser feita por outros meios (Lei nº 9.296/1996, art. 2º).",
+  "aprofundada": "O art. 2º da Lei nº 9.296/1996 veda a interceptação quando não houver indícios razoáveis da autoria ou participação em infração penal, quando a prova puder ser feita por outros meios disponíveis e quando o fato investigado constituir infração penal punida, no máximo, com pena de detenção. Os requisitos são cumulativamente relevantes.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Vedações do art. 2º",
+    "colunas": [
+      "Quando não pode",
+      "Observação"
+    ],
+    "itens": [
+      {
+        "titulo": "Sem indícios razoáveis",
+        "valores": [
+          "Vedada",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Prova por outros meios",
+        "valores": [
+          "Vedada",
+          "Subsidiariedade"
+        ]
+      },
+      {
+        "titulo": "Pena máxima de detenção",
+        "valores": [
+          "Vedada",
+          "Só cabe se houver reclusão"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o crime é punido só com detenção, e há outros meios de prova.",
+  "alternativas": {
+    "A": "Correta. Não deve ser autorizada.",
+    "B": "Errada. Não é autorizada sempre que o crime estiver em investigação.",
+    "C": "Errada. A pena de detenção não basta, nem a urgência.",
+    "D": "Errada. A autoridade policial não dispensa indícios.",
+    "E": "Errada. Não se limita a infrações administrativas."
+  },
+  "exemplo": "Injúria simples com detenção: interceptação não cabe.",
+  "dicaProva": "Interceptação: ultima ratio e reclusão."
+},
+
+"autoral:8:5.7.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante uma conversa telefônica, um dos ",
+  "gabarito": "A",
+  "ideiaCentral": "A gravação feita por um dos interlocutores não se confunde automaticamente com a interceptação.",
+  "aprofundada": "A Lei nº 9.296/1996 disciplina a interceptação de comunicações por terceiro, sem o conhecimento dos interlocutores, mediante ordem judicial e requisitos legais. A gravação por um dos próprios interlocutores não é interceptação, e sua admissibilidade depende das circunstâncias e das normas aplicáveis.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Interceptação e gravação",
+    "colunas": [
+      "Interceptação telefônica",
+      "Gravação por interlocutor"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem capta",
+        "valores": [
+          "Terceiro",
+          "Um dos próprios interlocutores"
+        ]
+      },
+      {
+        "titulo": "Ordem judicial",
+        "valores": [
+          "Exigida",
+          "Não exigida por esta lei"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque na gravação feita por interlocutor ninguém de fora capta a conversa.",
+  "alternativas": {
+    "A": "Correta. A interceptação pressupõe captação por terceiro; a gravação por interlocutor é situação distinta.",
+    "B": "Errada. Nem toda gravação é interceptação.",
+    "C": "Errada. A gravação por interlocutor não é automaticamente ilícita.",
+    "D": "Errada. Particulares não interceptam sem ordem judicial.",
+    "E": "Errada. O tipo de telefone não é o critério."
+  },
+  "exemplo": "A vítima de extorsão grava a própria ligação do extorsionista.",
+  "dicaProva": "Interceptação: terceiro. Gravação: interlocutor."
+},
+
+"autoral:8:5.7.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Na direção de veículo automotor, um moto",
+  "gabarito": "A",
+  "ideiaCentral": "Homicídio culposo na direção de veículo automotor é crime do art. 302 do CTB.",
+  "aprofundada": "O art. 302 do CTB tipifica praticar homicídio culposo na direção de veículo automotor. A morte não transforma automaticamente a conduta em dolosa: o dolo eventual depende de prova de que o agente assumiu o risco. O art. 303 trata da lesão corporal culposa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes de trânsito",
+    "colunas": [
+      "Art. 302",
+      "Art. 303",
+      "Art. 306"
+    ],
+    "itens": [
+      {
+        "titulo": "Conduta",
+        "valores": [
+          "Homicídio culposo",
+          "Lesão corporal culposa",
+          "Conduzir com capacidade psicomotora alterada"
+        ]
+      },
+      {
+        "titulo": "Resultado",
+        "valores": [
+          "Morte",
+          "Lesão",
+          "Não exige acidente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque houve morte por imprudência, sem intenção de matar.",
+  "alternativas": {
+    "A": "Correta. Homicídio culposo na direção de veículo automotor, art. 302 do CTB.",
+    "B": "Errada. Não há dolo automático em acidente fatal.",
+    "C": "Errada. O art. 303 não se aplica quando há morte.",
+    "D": "Errada. A omissão de socorro não é o único crime possível.",
+    "E": "Errada. O art. 306 exige capacidade psicomotora alterada."
+  },
+  "exemplo": "Atropelamento fatal por avanço de sinal vermelho.",
+  "dicaProva": "302: morte culposa. 303: lesão culposa."
+},
+
+"autoral:8:5.7.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um motorista conduz veículo com capacida",
+  "gabarito": "A",
+  "ideiaCentral": "Conduzir com capacidade psicomotora alterada pela influência de álcool configura o crime do art. 306 do CTB.",
+  "aprofundada": "O art. 306 do CTB pune conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência. A alteração pode ser constatada pelos meios previstos na lei, sem exigir acidente ou vítima.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Embriaguez ao volante",
+    "itens": [
+      "Condução de veículo automotor",
+      "Influência de álcool ou substância psicoativa",
+      "Capacidade psicomotora alterada",
+      "Constatação pelos meios legais (art. 306)"
+    ]
+  },
+  "porQueGabarito": "Porque o crime existe independentemente de acidente ou vítima.",
+  "alternativas": {
+    "A": "Correta. Crime do art. 306 do CTB.",
+    "B": "Errada. O CTB prevê crime de embriaguez ao volante.",
+    "C": "Errada. O homicídio culposo exige morte.",
+    "D": "Errada. A lesão culposa exige vítima lesionada.",
+    "E": "Errada. A omissão de socorro exige acidente e deixar de prestar socorro."
+  },
+  "exemplo": "Motorista parado em blitz com bafômetro acima do limite legal.",
+  "dicaProva": "306: perigo, mesmo sem acidente."
+},
+
+"autoral:8:5.7.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa mantém, sem autorização e em ",
+  "gabarito": "A",
+  "ideiaCentral": "A posse irregular de arma de fogo de uso permitido em residência ou local de trabalho é crime do art. 12 da Lei nº 10.826/2003.",
+  "aprofundada": "O art. 12 da Lei nº 10.826/2003 trata da posse irregular de arma de fogo de uso permitido, ou de acessório ou munição, no interior da residência ou dependência desta, ou, ainda no seu local de trabalho, desde que seja o titular ou o responsável legal do estabelecimento. O porte fora desses locais configura figura distinta (art. 14).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Posse e porte",
+    "colunas": [
+      "Posse (art. 12)",
+      "Porte (art. 14)"
+    ],
+    "itens": [
+      {
+        "titulo": "Local",
+        "valores": [
+          "Residência, dependência ou local de trabalho próprio",
+          "Fora da residência ou local de trabalho"
+        ]
+      },
+      {
+        "titulo": "Arma",
+        "valores": [
+          "Uso permitido, sem autorização",
+          "Uso permitido, sem autorização"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a arma permitida estava dentro da residência, sem a autorização legal.",
+  "alternativas": {
+    "A": "Correta. Art. 12, posse irregular de arma de uso permitido.",
+    "B": "Errada. Posse em casa não é porte.",
+    "C": "Errada. O art. 16 trata de arma de uso restrito ou proibido.",
+    "D": "Errada. A posse irregular é típica e exige registro.",
+    "E": "Errada. O CTB não se aplica ao caso."
+  },
+  "exemplo": "Arma guardada em casa com registro vencido ou sem registro.",
+  "dicaProva": "Em casa: posse (art. 12). Na rua: porte (art. 14)."
+},
+
+"autoral:8:5.7.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um condutor, por negligência ao manobrar",
+  "gabarito": "A",
+  "ideiaCentral": "Lesão corporal culposa na direção de veículo automotor é crime do art. 303 do CTB.",
+  "aprofundada": "O art. 303 do CTB tipifica praticar lesão corporal culposa na direção de veículo automotor. Sem a morte da vítima, não se aplica o art. 302, e os arts. 304, 306 e 308 exigem circunstâncias distintas, como omissão de socorro, embriaguez ou disputa não autorizada.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crimes de trânsito",
+    "colunas": [
+      "Art. 302",
+      "Art. 303",
+      "Art. 304",
+      "Art. 308"
+    ],
+    "itens": [
+      {
+        "titulo": "Tipo",
+        "valores": [
+          "Homicídio culposo",
+          "Lesão culposa",
+          "Omissão de socorro",
+          "Participação em racha"
+        ]
+      },
+      {
+        "titulo": "Exige",
+        "valores": [
+          "Morte",
+          "Lesão corporal",
+          "Deixar de prestar socorro",
+          "Disputa não autorizada"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a negligência na manobra causou apenas lesões, sem morte.",
+  "alternativas": {
+    "A": "Correta. Lesão corporal culposa, art. 303.",
+    "B": "Errada. O art. 302 exige morte.",
+    "C": "Errada. O art. 306 exige capacidade alterada por álcool ou substância.",
+    "D": "Errada. O art. 304 exige omissão de socorro.",
+    "E": "Errada. O art. 308 exige disputa ou competição."
+  },
+  "exemplo": "Manobra imprudente que fere um ciclista.",
+  "dicaProva": "Sem morte: 303."
+},
+
+"autoral:8:5.7.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Sem autorização e fora de sua residência",
+  "gabarito": "A",
+  "ideiaCentral": "Portar ou transportar arma de uso permitido fora da residência, sem autorização, é crime do art. 14 da Lei nº 10.826/2003.",
+  "aprofundada": "O art. 14 da Lei nº 10.826/2003 tipifica portar, deter, adquirir, fornecer, receber, ter em depósito, transportar, ceder, emprestar, remeter, empregar, manter sob guarda ou ocultar arma de fogo, acessório ou munição de uso permitido, sem autorização e em desacordo com determinação legal ou regulamentar. A posse do art. 12 se limita aos locais ali indicados, e o art. 16 trata das armas de uso restrito.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Estatuto do Desarmamento",
+    "colunas": [
+      "Art. 12",
+      "Art. 14",
+      "Art. 16"
+    ],
+    "itens": [
+      {
+        "titulo": "Objeto",
+        "valores": [
+          "Arma de uso permitido (posse)",
+          "Arma de uso permitido (porte)",
+          "Arma de uso restrito ou proibido"
+        ]
+      },
+      {
+        "titulo": "Local",
+        "valores": [
+          "Residência, dependência ou local de trabalho próprio",
+          "Fora desses locais",
+          "Qualquer local"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o transporte ocorreu fora da residência, com arma de uso permitido e sem autorização.",
+  "alternativas": {
+    "A": "Correta. Art. 14, que tipifica portar ou transportar arma de uso permitido sem autorização.",
+    "B": "Errada. Posse e porte não são idênticos.",
+    "C": "Errada. O art. 16 trata de arma de uso restrito ou proibido.",
+    "D": "Errada. O § único do art. 12 não trata exclusivamente de transporte público.",
+    "E": "Errada. Não se trata de subtração."
+  },
+  "exemplo": "Homem com revólver no carro, sem porte, na via pública.",
+  "dicaProva": "Em casa: posse (12). Fora: porte (14)."
+},
+
+"autoral:8:5.7.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa é flagrada mantendo arma de f",
+  "gabarito": "A",
+  "ideiaCentral": "A arma de uso restrito sem autorização atrai o art. 16 da Lei nº 10.826/2003.",
+  "aprofundada": "O art. 16 da Lei nº 10.826/2003 prevê condutas relacionadas a arma de fogo, acessório ou munição de uso restrito ou proibido, além de outras hipóteses específicas. O disparo não é requisito para os verbos de posse ou porte, e a classificação do artefato e os fatos devem ser verificados.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Uso permitido e uso restrito",
+    "colunas": [
+      "Uso permitido",
+      "Uso restrito ou proibido"
+    ],
+    "itens": [
+      {
+        "titulo": "Artigo da posse ou porte",
+        "valores": [
+          "12 e 14",
+          "16"
+        ]
+      },
+      {
+        "titulo": "Exige disparo?",
+        "valores": [
+          "Não",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a arma é de uso restrito, o que desloca a análise para o art. 16.",
+  "alternativas": {
+    "A": "Correta. Art. 16, observada a classificação legal da arma.",
+    "B": "Errada. O art. 12 trata de arma de uso permitido.",
+    "C": "Errada. O art. 14 trata de arma de uso permitido.",
+    "D": "Errada. Não há roubo apenas pela posse.",
+    "E": "Errada. O disparo não é elemento da posse ou do porte."
+  },
+  "exemplo": "Fuzil mantido em casa sem autorização.",
+  "dicaProva": "Uso restrito: art. 16."
+},
+
+"autoral:8:5.7.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma mulher sofre violência praticada por",
+  "gabarito": "A",
+  "ideiaCentral": "A Lei Maria da Penha alcança a relação íntima de afeto, independentemente de coabitação (Lei nº 11.340/2006, art. 5º, III).",
+  "aprofundada": "O art. 5º, III, da Lei nº 11.340/2006 inclui, entre as hipóteses de violência doméstica e familiar, qualquer relação íntima de afeto em que o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação. A proteção não se limita ao casamento nem exige dependência econômica.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Âmbito da Lei Maria da Penha",
+    "colunas": [
+      "Unidade doméstica",
+      "Família",
+      "Relação íntima de afeto"
+    ],
+    "itens": [
+      {
+        "titulo": "Critério",
+        "valores": [
+          "Convívio permanente, com ou sem vínculo familiar",
+          "Indivíduos que são ou se consideram aparentados",
+          "Convive ou conviveu com a ofendida, independentemente de coabitação"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Moradores da mesma casa",
+          "Pais, filhos, irmãos",
+          "Ex-companheiro ou namorado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei não exige que agressor e vítima morem juntos no momento do fato.",
+  "alternativas": {
+    "A": "Correta. O art. 5º abrange relação íntima de afeto, independentemente de coabitação.",
+    "B": "Errada. A lei não exige coabitação atual.",
+    "C": "Errada. Não se limita a cônjuges formalmente casados.",
+    "D": "Errada. Não exige dependência econômica.",
+    "E": "Errada. A lei abrange violência psicológica e patrimonial."
+  },
+  "exemplo": "Ex-namorado que ameaça a ex-companheira após o fim do namoro.",
+  "dicaProva": "Maria da Penha: relação íntima, com ou sem coabitação."
+},
+
+"autoral:8:5.7.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após notícia de violência doméstica, o j",
+  "gabarito": "A",
+  "ideiaCentral": "O afastamento do lar e a proibição de aproximação são medidas protetivas de urgência (Lei nº 11.340/2006, art. 22).",
+  "aprofundada": "O art. 22 da Lei nº 11.340/2006 prevê medidas protetivas de urgência que obrigam o agressor, incluindo o afastamento do lar e a proibição de aproximação e contato com a ofendida. Têm finalidade de prevenir o risco e proteger, não são penas definitivas e podem ser adotadas sem condenação final, observados os requisitos legais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Medida protetiva",
+    "itens": [
+      "Notícia de violência doméstica",
+      "Avaliação judicial do risco",
+      "Afastamento do lar, proibição de aproximação e de contato (art. 22)",
+      "Proteção imediata da ofendida"
+    ]
+  },
+  "porQueGabarito": "Porque são medidas de proteção, e não penas definitivas.",
+  "alternativas": {
+    "A": "Correta. Medidas protetivas de urgência do art. 22.",
+    "B": "Errada. Não são penas definitivas aplicadas pela polícia.",
+    "C": "Errada. Não dependem de condenação transitada em julgado.",
+    "D": "Errada. Não são vedadas quando não há lesão física.",
+    "E": "Errada. Têm finalidade de proteção da vítima."
+  },
+  "exemplo": "O juiz proíbe o agressor de se aproximar a menos de 200 metros da vítima.",
+  "dicaProva": "Medida protetiva: urgência, sem esperar a condenação."
+},
+
+"autoral:8:5.7.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa é encontrada com pequena quan",
+  "gabarito": "A",
+  "ideiaCentral": "Para distinguir uso e tráfico, o juiz considera natureza e quantidade da substância, local, circunstâncias e antecedentes (Lei nº 11.343/2006, art. 28, § 2º).",
+  "aprofundada": "O art. 28, § 2º, da Lei nº 11.343/2006 manda considerar, para determinar se a droga se destinava a consumo pessoal, a natureza e a quantidade da substância apreendida, o local e as condições em que se desenvolveu a ação, as circunstâncias sociais e pessoais, bem como a conduta e os antecedentes do agente. A quantidade isolada não define automaticamente o uso ou o tráfico.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Critérios do art. 28, § 2º",
+    "colunas": [
+      "Objetivos",
+      "Subjetivos"
+    ],
+    "itens": [
+      {
+        "titulo": "Substância",
+        "valores": [
+          "Natureza e quantidade",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Ação",
+        "valores": [
+          "Local e condições",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Agente",
+        "valores": [
+          "—",
+          "Circunstâncias sociais e pessoais, conduta e antecedentes"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei manda avaliar o conjunto, e não apenas a quantidade.",
+  "alternativas": {
+    "A": "Correta. Natureza e quantidade, local e condições, circunstâncias sociais e pessoais, conduta e antecedentes.",
+    "B": "Errada. A quantidade, sozinha, não define uso ou tráfico.",
+    "C": "Errada. A ausência de venda não é prova conclusiva de atipicidade.",
+    "D": "Errada. O local, sozinho, não presume o tráfico.",
+    "E": "Errada. A confissão não é requisito."
+  },
+  "exemplo": "Pequena quantidade, sem balança nem anotações, tende a indicar uso pessoal.",
+  "dicaProva": "Art. 28, § 2º: conjunto de critérios."
+},
+
+"autoral:8:5.7.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Sem autorização ou em desacordo com dete",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 33 da Lei nº 11.343/2006 reúne vários núcleos, como transportar, trazer consigo, guardar, vender e fornecer.",
+  "aprofundada": "O art. 33 contém vários núcleos típicos, como importar, exportar, remeter, preparar, produzir, fabricar, adquirir, vender, expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, prescrever, ministrar, entregar a consumo ou fornecer drogas, ainda que gratuitamente, sem autorização ou em desacordo com determinação legal. Não é indispensável venda com pagamento, e a destinação deve ser provada.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Tráfico (art. 33)",
+    "itens": [
+      "Droga sem autorização ou em desacordo legal",
+      "Um dos núcleos do tipo (transportar, guardar, vender, fornecer)",
+      "Destinação a terceiros",
+      "Crime de ação múltipla"
+    ]
+  },
+  "porQueGabarito": "Porque basta um dos verbos do tipo, e o transporte destinado a terceiros já se enquadra.",
+  "alternativas": {
+    "A": "Correta. O dispositivo reúne diversos verbos, entre eles transportar e fornecer.",
+    "B": "Errada. O tráfico não exige venda consumada e pagamento.",
+    "C": "Errada. O tipo não se limita à importação.",
+    "D": "Errada. A posse para consumo pessoal é tratada pelo art. 28.",
+    "E": "Errada. O art. 33 não exige associação de quatro pessoas."
+  },
+  "exemplo": "Transportar drogas no carro para entregar a terceiros.",
+  "dicaProva": "Art. 33: muitos verbos, um só crime."
+},
+
+"autoral:8:5.7.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Duas pessoas mantêm vínculo estável e pe",
+  "gabarito": "A",
+  "ideiaCentral": "A associação para o tráfico exige duas ou mais pessoas associadas de forma estável (Lei nº 11.343/2006, art. 35).",
+  "aprofundada": "O art. 35 da Lei nº 11.343/2006 tipifica associarem-se duas ou mais pessoas para praticar, reiteradamente ou não, os crimes previstos nos arts. 33, caput e § 1º, e 34. A configuração exige vínculo associativo e finalidade específica, e não simples concurso ocasional. A organização criminosa tem requisitos próprios, na Lei nº 12.850/2013.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Associação para o tráfico e outros",
+    "colunas": [
+      "Art. 35 (Lei de Drogas)",
+      "Art. 288 (CP)",
+      "Lei nº 12.850/2013"
+    ],
+    "itens": [
+      {
+        "titulo": "Número de pessoas",
+        "valores": [
+          "Duas ou mais",
+          "Três ou mais",
+          "Quatro ou mais"
+        ]
+      },
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Tráfico de drogas",
+          "Cometer crimes",
+          "Obter vantagem mediante infrações penais com pena máxima superior a 4 anos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque duas pessoas estáveis e permanentes para traficar configuram o art. 35.",
+  "alternativas": {
+    "A": "Correta. Associação para o tráfico, que exige duas ou mais pessoas.",
+    "B": "Errada. A organização criminosa exige quatro ou mais pessoas, e não é automática.",
+    "C": "Errada. Há permanência e estabilidade, afastando o mero concurso eventual.",
+    "D": "Errada. Tráfico privilegiado não decorre da pluralidade de pessoas.",
+    "E": "Errada. A lei especial prevalece sobre o art. 288."
+  },
+  "exemplo": "Dois sócios que mantêm um esquema permanente de venda de drogas.",
+  "dicaProva": "Art. 35: duas ou mais pessoas, estável."
+},
+
+"autoral:8:5.7.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma investigação aponta grupo de cinco p",
+  "gabarito": "A",
+  "ideiaCentral": "A organização criminosa exige quatro ou mais pessoas, estrutura ordenada e divisão de tarefas (Lei nº 12.850/2013, art. 1º, § 1º).",
+  "aprofundada": "O art. 1º, § 1º, da Lei nº 12.850/2013 define organização criminosa como a associação de quatro ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com o objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a quatro anos, ou que sejam de caráter transnacional.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Organização criminosa",
+    "itens": [
+      "Quatro ou mais pessoas",
+      "Estrutura ordenada e divisão de tarefas",
+      "Fim de obter vantagem de qualquer natureza",
+      "Infrações com pena máxima superior a 4 anos ou transnacionais"
+    ]
+  },
+  "porQueGabarito": "Porque a definição legal exige o número mínimo, a estrutura e o limite de pena.",
+  "alternativas": {
+    "A": "Correta. Quatro ou mais pessoas e finalidade de vantagem mediante infrações de pena máxima acima de quatro anos ou transnacionais.",
+    "B": "Errada. Não basta a prática conjunta de um crime.",
+    "C": "Errada. Não se exige condenação definitiva de todos.",
+    "D": "Errada. Armas e pluralidade de estados não são requisitos.",
+    "E": "Errada. Não se limita a crimes hediondos."
+  },
+  "exemplo": "Grupo de cinco, com chefe, financiador e executores, voltado para roubos.",
+  "dicaProva": "Organização: 4+, estrutura, divisão, pena acima de 4 anos."
+},
+
+"autoral:8:5.7.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação de organização criminosa",
+  "gabarito": "A",
+  "ideiaCentral": "A colaboração premiada deve ser voluntária e efetiva, e os benefícios dependem dos resultados do art. 4º e de controle judicial.",
+  "aprofundada": "O art. 4º da Lei nº 12.850/2013 prevê que o juiz poderá conceder o perdão judicial, reduzir em até dois terços a pena privativa de liberdade ou substituí-la por restritiva de direitos, para quem colabore efetiva e voluntariamente, com resultados como a identificação de coautores, a revelação da estrutura da organização, a prevenção de infrações ou a recuperação do produto do crime. O benefício não é automático, e o acordo se submete a controle judicial.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Colaboração premiada",
+    "colunas": [
+      "Requisitos",
+      "Resultados possíveis"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Voluntária e efetiva",
+          "Identificação de coautores, estrutura, prevenção, recuperação do produto"
+        ]
+      },
+      {
+        "titulo": "Benefício",
+        "valores": [
+          "Perdão, redução ou substituição da pena",
+          "Dependente de apreciação judicial"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a mera assinatura não garante benefício, que depende de resultado e de controle judicial.",
+  "alternativas": {
+    "A": "Correta. Voluntária e efetiva, com benefícios dependentes dos resultados e da apreciação judicial.",
+    "B": "Errada. A assinatura não garante perdão judicial automático.",
+    "C": "Errada. O delegado não concede sozinho benefícios penais.",
+    "D": "Errada. Não dispensa a corroboração.",
+    "E": "Errada. O colaborador continua respondendo pelos crimes, com possibilidade de benefícios."
+  },
+  "exemplo": "O delator revela a estrutura do grupo e recupera valores, e o juiz reduz sua pena.",
+  "dicaProva": "Colaboração: benefício não é automático."
+},
+
+"autoral:8:5.7.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para investigar organização criminosa, a",
+  "gabarito": "A",
+  "ideiaCentral": "A ação controlada e a infiltração exigem os requisitos e controles da Lei nº 12.850/2013.",
+  "aprofundada": "A Lei nº 12.850/2013 disciplina os meios especiais de obtenção de prova, como a ação controlada (art. 8º) e a infiltração de agentes (arts. 10 e seguintes). Cada uma tem pressupostos, comunicação ou autorização e controle próprios. O sigilo não elimina os limites legais, os direitos fundamentais e a documentação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Meios especiais de prova",
+    "colunas": [
+      "Ação controlada",
+      "Infiltração de agentes"
+    ],
+    "itens": [
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "Art. 8º",
+          "Arts. 10 e seguintes"
+        ]
+      },
+      {
+        "titulo": "Controle",
+        "valores": [
+          "Comunicação ao juiz",
+          "Autorização judicial, com requisitos"
+        ]
+      },
+      {
+        "titulo": "Limites",
+        "valores": [
+          "Legalidade e documentação",
+          "Sem autorização para praticar qualquer delito"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei exige requisitos e controles específicos para cada técnica.",
+  "alternativas": {
+    "A": "Correta. Depende da observância dos requisitos e controles da lei para cada técnica.",
+    "B": "Errada. Não é livre nem dispensa o controle judicial.",
+    "C": "Errada. Não é autorizada automaticamente pelo inquérito.",
+    "D": "Errada. O infiltrado não pode praticar qualquer delito.",
+    "E": "Errada. Não substitui o dever de documentar."
+  },
+  "exemplo": "A polícia retarda a prisão de integrantes do grupo para identificar toda a estrutura, com comunicação ao juiz.",
+  "dicaProva": "Meios especiais: sigilosos, mas controlados."
+},
+
+"autoral:8:5.7.10#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente público pratica ato funcional ",
+  "gabarito": "A",
+  "ideiaCentral": "A divergência de interpretação ou de avaliação de fatos e provas, por si só, não configura abuso de autoridade (Lei nº 13.869/2019, art. 1º, §§ 1º e 2º).",
+  "aprofundada": "O art. 1º, § 1º, da Lei nº 13.869/2019 exige finalidade específica: prejudicar outrem, beneficiar a si mesmo ou a terceiro, ou agir por mero capricho ou satisfação pessoal. O § 2º dispõe que a divergência na interpretação da lei ou na avaliação de fatos e provas não configura abuso por si só. Ilegalidade administrativa não gera crime automaticamente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Abuso de autoridade",
+    "colunas": [
+      "Configura",
+      "Não configura"
+    ],
+    "itens": [
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Prejudicar, beneficiar a si ou a terceiro, capricho ou satisfação pessoal",
+          "Erro de interpretação, sem finalidade específica"
+        ]
+      },
+      {
+        "titulo": "Divergência interpretativa",
+        "valores": [
+          "—",
+          "Não basta (art. 1º, § 2º)"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque falta a finalidade específica exigida pela lei.",
+  "alternativas": {
+    "A": "Correta. A divergência, por si só, não configura abuso; exige finalidade específica.",
+    "B": "Errada. Nem toda ilegalidade administrativa é crime.",
+    "C": "Errada. A finalidade específica é exigida de qualquer agente.",
+    "D": "Errada. O crime não exige prejuízo financeiro.",
+    "E": "Errada. Não há responsabilidade objetiva."
+  },
+  "exemplo": "Servidor que interpreta a norma de forma equivocada, sem intenção de prejudicar ninguém.",
+  "dicaProva": "Abuso de autoridade: dolo específico."
+},
+
+"autoral:8:5.7.10#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um servidor efetivo, no exercício de sua",
+  "gabarito": "A",
+  "ideiaCentral": "Qualquer agente público, servidor ou não, pode ser sujeito ativo do abuso de autoridade (Lei nº 13.869/2019, art. 2º).",
+  "aprofundada": "O art. 2º da Lei nº 13.869/2019 define como sujeito ativo qualquer agente público, servidor ou não, da Administração direta, indireta ou fundacional, de qualquer dos Poderes, abrangendo as categorias ali previstas. A tipificação ainda depende do tipo penal específico e da finalidade exigida pelo art. 1º.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Sujeito ativo",
+    "itens": [
+      "Agente público, servidor ou não",
+      "Administração direta, indireta ou fundacional",
+      "Qualquer Poder ou esfera",
+      "Tipo específico e finalidade do art. 1º"
+    ]
+  },
+  "porQueGabarito": "Porque a lei abrange todo agente público no exercício das funções.",
+  "alternativas": {
+    "A": "Correta. Qualquer agente público, servidor ou não, nos termos do art. 2º.",
+    "B": "Errada. Não só o delegado pode praticar.",
+    "C": "Errada. Não se limita a agentes eleitos.",
+    "D": "Errada. O crime exige exercício funcional.",
+    "E": "Errada. O particular sem vínculo não é sempre equiparado."
+  },
+  "exemplo": "Policial, juiz, promotor e servidor administrativo podem, em tese, ser sujeitos ativos.",
+  "dicaProva": "Sujeito ativo: agente público, em sentido amplo."
+},
+
+"autoral:8:5.7.10#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O mesmo fato atribuído a agente público ",
+  "gabarito": "A",
+  "ideiaCentral": "As responsabilidades civil e administrativa são independentes da criminal (Lei nº 13.869/2019, art. 6º).",
+  "aprofundada": "O art. 6º da Lei nº 13.869/2019 prevê a independência das responsabilidades civil e administrativa em relação à criminal, sem excluir as regras legais sobre os efeitos da decisão penal, como as hipóteses do art. 7º. Cada esfera tem pressupostos e consequências próprios.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Esferas de responsabilidade",
+    "colunas": [
+      "Penal",
+      "Civil",
+      "Administrativa"
+    ],
+    "itens": [
+      {
+        "titulo": "Consequência",
+        "valores": [
+          "Pena",
+          "Reparação do dano",
+          "Sanção funcional"
+        ]
+      },
+      {
+        "titulo": "Relação",
+        "valores": [
+          "Independente",
+          "Independente, com exceções legais",
+          "Independente, com exceções legais"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o mesmo fato pode gerar apuração em mais de uma esfera.",
+  "alternativas": {
+    "A": "Correta. São independentes da criminal, sem prejuízo das hipóteses legais de repercussão da decisão penal.",
+    "B": "Errada. A absolvição penal nem sempre impede a apuração administrativa.",
+    "C": "Errada. A responsabilização administrativa não substitui o processo penal.",
+    "D": "Errada. A condenação criminal não elimina a obrigação de reparar.",
+    "E": "Errada. As esferas não exigem a mesma sanção e procedimento."
+  },
+  "exemplo": "O servidor pode ser demitido, condenado e obrigado a indenizar pelo mesmo ato.",
+  "dicaProva": "Três esferas, três análises."
+},
+
+"autoral:8:5.7.11#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante investigação, a equipe recolhe v",
+  "gabarito": "A",
+  "ideiaCentral": "A cadeia de custódia foi incorporada ao CPP pela Lei nº 13.964/2019 (arts. 158-A a 158-F).",
+  "aprofundada": "A Lei nº 13.964/2019 (Pacote Anticrime) inseriu no CPP a disciplina da cadeia de custódia, especialmente nos arts. 158-A a 158-F. O objetivo é documentar a trajetória do vestígio e rastrear a posse e o manuseio, o que não substitui a perícia nem sana a obtenção ilícita.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cadeia de custódia",
+    "itens": [
+      "Reconhecimento e isolamento",
+      "Coleta e acondicionamento",
+      "Transporte e recebimento",
+      "Registro cronológico de posse e manuseio"
+    ]
+  },
+  "porQueGabarito": "Porque o registro das etapas documenta a história do vestígio.",
+  "alternativas": {
+    "A": "Correta. Documentar a história cronológica do vestígio e rastrear posse e manuseio.",
+    "B": "Errada. Não substitui a prova pericial.",
+    "C": "Errada. Não torna lícito vestígio obtido com violação de direitos.",
+    "D": "Errada. Não dispensa registro na entrega ao laboratório.",
+    "E": "Errada. Não permite manipulação sem controle."
+  },
+  "exemplo": "Cada transferência do vestígio é anotada e lacrada.",
+  "dicaProva": "Cadeia de custódia: Pacote Anticrime."
+},
+
+"autoral:8:5.7.11#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação, o juiz pretende substit",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 3º-A do CPP estabelece a estrutura acusatória e veda a iniciativa do juiz na investigação.",
+  "aprofundada": "O art. 3º-A do CPP, incluído pela Lei nº 13.964/2019, estabelece a estrutura acusatória do processo penal e veda a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação. A aplicação deve observar a interpretação constitucional e jurisprudencial vigente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Sistemas processuais",
+    "colunas": [
+      "Acusatório",
+      "Inquisitivo"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem acusa",
+        "valores": [
+          "Órgão distinto do juiz",
+          "O próprio juiz"
+        ]
+      },
+      {
+        "titulo": "Iniciativa do juiz na investigação",
+        "valores": [
+          "Vedada",
+          "Permitida"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o juiz não pode conduzir a apuração nem suprir a acusação.",
+  "alternativas": {
+    "A": "Correta. Estrutura acusatória, vedada a iniciativa do juiz na investigação.",
+    "B": "Errada. O juiz não preside o inquérito nem formula acusação.",
+    "C": "Errada. A polícia não condena.",
+    "D": "Errada. A iniciativa probatória do juiz não é ilimitada na investigação.",
+    "E": "Errada. O MP participa da ação penal pública."
+  },
+  "exemplo": "O juiz não pode determinar de ofício diligências investigativas.",
+  "dicaProva": "Art. 3º-A: acusatório."
+},
+
+"autoral:8:5.7.11#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O juiz decreta prisão preventiva e, com ",
+  "gabarito": "A",
+  "ideiaCentral": "A prisão preventiva deve ser revista a cada 90 dias, por decisão fundamentada (CPP, art. 316, parágrafo único).",
+  "aprofundada": "A Lei nº 13.964/2019 acrescentou o parágrafo único ao art. 316 do CPP, prevendo que, decretada a prisão preventiva, o órgão emissor da decisão deve revisar a necessidade de sua manutenção a cada 90 dias, mediante decisão fundamentada, de ofício, sob pena de tornar a prisão ilegal. A revisão não substitui os requisitos de decretação.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Revisão da preventiva",
+    "itens": [
+      "Prisão preventiva decretada",
+      "A cada 90 dias",
+      "Decisão fundamentada, de ofício",
+      "Sem revisão, a prisão torna-se ilegal"
+    ]
+  },
+  "porQueGabarito": "Porque a lei impõe a revisão periódica da necessidade cautelar.",
+  "alternativas": {
+    "A": "Correta. Revisão a cada 90 dias, por decisão fundamentada, de ofício.",
+    "B": "Errada. Não se torna definitiva após 90 dias.",
+    "C": "Errada. A revisão não cabe só à autoridade policial.",
+    "D": "Errada. A preventiva pode ser revogada.",
+    "E": "Errada. O prazo não substitui os requisitos dos arts. 312 e 313."
+  },
+  "exemplo": "O juiz reexamina a preventiva a cada três meses e fundamenta a manutenção.",
+  "dicaProva": "Preventiva: revisão a cada 90 dias."
+},
+
+"autoral:8:5.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei estadual posterior pretende crim",
+  "gabarito": "A",
+  "ideiaCentral": "Lei posterior não pode criar crime ou pena para fato anterior (CF, art. 5º, XXXIX; CP, art. 1º).",
+  "aprofundada": "A Constituição, no art. 5º, XXXIX, e o art. 1º do CP proíbem crime e pena sem lei anterior. Uma lei posterior não pode criar retroativamente infração ou sanção mais gravosa. Trata-se de garantia fundamental do direito penal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Anterioridade penal",
+    "itens": [
+      "Conduta praticada",
+      "Lei posterior a tipifica",
+      "Não retroage",
+      "Sem crime sem lei anterior"
+    ]
+  },
+  "porQueGabarito": "Porque a lei posterior mais gravosa não alcança o fato anterior.",
+  "alternativas": {
+    "A": "Correta. Violação da legalidade e da anterioridade penal.",
+    "B": "Errada. O art. 6º do CP trata do lugar do crime.",
+    "C": "Errada. A insignificância não impede toda criminalização.",
+    "D": "Errada. A representação não é necessária em qualquer crime.",
+    "E": "Errada. O art. 157 do CPP trata das provas ilícitas."
+  },
+  "exemplo": "Lei que crie crime hoje não pode punir o fato de ontem.",
+  "dicaProva": "Sem lei anterior, sem crime."
+},
+
+"autoral:8:5.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um tipo previsto em lei penal especial n",
+  "gabarito": "A",
+  "ideiaCentral": "As regras gerais do CP aplicam-se aos fatos incriminados por lei especial, salvo disposição diversa (CP, art. 12).",
+  "aprofundada": "O art. 12 do CP determina a aplicação das regras gerais do Código aos fatos incriminados por lei especial, se esta não dispuser de modo diverso. A especialidade não afasta as garantias constitucionais nem autoriza analogia prejudicial para criar crime ou agravar pena.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Código Penal e lei especial",
+    "colunas": [
+      "Parte geral do CP",
+      "Lei especial"
+    ],
+    "itens": [
+      {
+        "titulo": "Aplicação",
+        "valores": [
+          "Subsidiária, se compatível",
+          "Prevalece no que dispuser diversamente"
+        ]
+      },
+      {
+        "titulo": "Limite",
+        "valores": [
+          "Garantias constitucionais",
+          "Garantias constitucionais"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei especial não disciplinou a regra, e o art. 12 manda aplicar a parte geral.",
+  "alternativas": {
+    "A": "Correta. Aplicar as normas gerais do CP quando compatíveis.",
+    "B": "Errada. O CP não é afastado sempre.",
+    "C": "Errada. Não se cria agravante por analogia.",
+    "D": "Errada. A especialidade não revoga garantias constitucionais.",
+    "E": "Errada. Norma administrativa não substitui a lei especial."
+  },
+  "exemplo": "A lei de drogas usa as regras gerais de tentativa e concurso do CP quando não dispõe de outro modo.",
+  "dicaProva": "Art. 12: lei especial, parte geral do CP."
+},
+
+"autoral:8:5.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após o fato, entra em vigor lei que deix",
+  "gabarito": "A",
+  "ideiaCentral": "A lei que deixa de considerar o fato crime faz cessar a execução e os efeitos penais (CP, art. 2º, caput).",
+  "aprofundada": "O art. 2º, caput, do CP prevê que ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória. A abolitio criminis alcança os fatos anteriores, inclusive com trânsito em julgado.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Abolitio criminis",
+    "itens": [
+      "Fato praticado",
+      "Lei nova deixa de considerá-lo crime",
+      "Cessam execução e efeitos penais",
+      "Alcança condenados, mesmo com trânsito em julgado"
+    ]
+  },
+  "porQueGabarito": "Porque a lei posterior que descriminaliza retroage.",
+  "alternativas": {
+    "A": "Correta. Cessar a execução e os efeitos penais da condenação.",
+    "B": "Errada. A lei vigente ao tempo do julgamento não mantém a condenação.",
+    "C": "Errada. Não depende da denúncia.",
+    "D": "Errada. Não há substituição por cautelar.",
+    "E": "Errada. Não depende da concordância da vítima."
+  },
+  "exemplo": "A conduta deixa de ser crime e o condenado é libertado.",
+  "dicaProva": "Abolitio: cessa tudo."
+},
+
+"autoral:8:5.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao analisar fato atribuído a investigado",
+  "gabarito": "A",
+  "ideiaCentral": "A análise do crime envolve fato típico, ilicitude e culpabilidade (conceito analítico).",
+  "aprofundada": "A análise do crime exige verificar o fato típico e, em seguida, a ilicitude e a culpabilidade, sem prejuízo das construções doutrinárias adotadas. Conduta, resultado quando exigido, nexo causal e tipicidade são elementos do fato típico, e uma justificante pode excluir a ilicitude.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Conceito analítico de crime",
+    "itens": [
+      "Fato típico (conduta, resultado, nexo, tipicidade)",
+      "Ilicitude (ausência de justificantes)",
+      "Culpabilidade",
+      "Crime configurado"
+    ]
+  },
+  "porQueGabarito": "Porque o método descrito percorre os elementos do conceito analítico.",
+  "alternativas": {
+    "A": "Correta. Elementos do conceito analítico de crime.",
+    "B": "Errada. A dosimetria vem depois da existência do crime.",
+    "C": "Errada. A competência territorial é matéria distinta.",
+    "D": "Errada. O concurso formal não é o método descrito.",
+    "E": "Errada. A execução penal é posterior à sentença."
+  },
+  "exemplo": "O estudante verifica se há conduta, tipicidade e se existe legítima defesa.",
+  "dicaProva": "Crime = fato típico + ilícito + culpável."
+},
+
+"autoral:8:5.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em crime material, uma pessoa pratica co",
+  "gabarito": "A",
+  "ideiaCentral": "A causa superveniente relativamente independente que, por si só, produz o resultado exclui a imputação dele (CP, art. 13, § 1º).",
+  "aprofundada": "O art. 13, § 1º, do CP estabelece que a causa superveniente relativamente independente que, por si só, produziu o resultado exclui a imputação desse resultado, mas os fatos anteriores permanecem imputáveis a quem os praticou. A análise não apaga automaticamente toda conduta precedente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Causa superveniente",
+    "itens": [
+      "Conduta do agente",
+      "Causa superveniente relativamente independente",
+      "Produz o resultado por si só",
+      "Exclui a imputação do resultado, mantendo os fatos anteriores"
+    ]
+  },
+  "porQueGabarito": "Porque o resultado decorreu exclusivamente de causa superveniente.",
+  "alternativas": {
+    "A": "Correta. A causa superveniente pode excluir a imputação, permanecendo imputáveis os fatos anteriores.",
+    "B": "Errada. Nem todo antecedente temporal é causa suficiente.",
+    "C": "Errada. Não elimina a responsabilidade pelos atos anteriores.",
+    "D": "Errada. Não transforma automaticamente em tentativa.",
+    "E": "Errada. O resultado não é sempre imputado ao primeiro agente."
+  },
+  "exemplo": "A vítima ferida morre em incêndio do hospital: responde pela lesão.",
+  "dicaProva": "Superveniente que produz sozinha: exclui o resultado."
+},
+
+"autoral:8:5.7.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em contexto de violência doméstica, o ag",
+  "gabarito": "A",
+  "ideiaCentral": "A ameaça contra o filho para atingir e controlar a mulher caracteriza a violência vicária (Lei nº 11.340/2006, art. 7º).",
+  "aprofundada": "A Lei Maria da Penha trata, em seu art. 7º, das formas de violência doméstica e familiar contra a mulher, e a violência vicária é a praticada contra pessoas ligadas à mulher, como filhos, para atingi-la. O caso não descreve ato patrimonial ou sexual e não exige lesão corporal para que a ameaça seja analisada.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Formas de violência (art. 7º)",
+    "colunas": [
+      "Física",
+      "Psicológica",
+      "Sexual",
+      "Patrimonial",
+      "Vicária"
+    ],
+    "itens": [
+      {
+        "titulo": "Núcleo",
+        "valores": [
+          "Ofensa à integridade ou à saúde corporal",
+          "Dano emocional, ameaça, controle",
+          "Constranger à relação sexual não desejada",
+          "Retenção ou destruição de bens e recursos",
+          "Violência contra pessoas ligadas à mulher para atingi-la"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Soco ou empurrão",
+          "Humilhação, perseguição, ameaça",
+          "Estupro conjugal",
+          "Destruição de documentos ou bens",
+          "Ameaçar o filho para controlar a mulher"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a ameaça ao filho tem o objetivo de intimidar e controlar a mulher.",
+  "alternativas": {
+    "A": "Correta. Violência vicária.",
+    "B": "Errada. Não há ato patrimonial.",
+    "C": "Errada. Não há conduta sexual.",
+    "D": "Errada. A ameaça pode caracterizar outras formas além da física.",
+    "E": "Errada. A ausência de lesão não afasta a análise."
+  },
+  "exemplo": "O agressor ameaça machucar a criança se a mulher o denunciar.",
+  "dicaProva": "Vicária: atinge outra pessoa para atingir a mulher."
+},
+
+"autoral:8:5.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um resultado não foi diretamente desejad",
+  "gabarito": "A",
+  "ideiaCentral": "O crime culposo exige violação do dever de cuidado e previsão legal da forma culposa (CP, art. 18, II e parágrafo único).",
+  "aprofundada": "O art. 18, II, do CP define o crime culposo como aquele em que o agente deu causa ao resultado por imprudência, negligência ou imperícia. O parágrafo único determina que, salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente. O resultado isolado não gera responsabilidade objetiva.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Crime doloso e culposo",
+    "colunas": [
+      "Doloso",
+      "Culposo"
+    ],
+    "itens": [
+      {
+        "titulo": "Elemento subjetivo",
+        "valores": [
+          "Querer o resultado ou assumir o risco",
+          "Violação do dever de cuidado (imprudência, negligência ou imperícia)"
+        ]
+      },
+      {
+        "titulo": "Punição",
+        "valores": [
+          "Regra",
+          "Só se prevista expressamente em lei"
+        ]
+      },
+      {
+        "titulo": "Responsabilidade objetiva",
+        "valores": [
+          "Não admitida",
+          "Não admitida"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a modalidade culposa exige a violação do dever de cuidado e previsão legal.",
+  "alternativas": {
+    "A": "Correta. Violação do dever de cuidado e previsão legal da forma culposa.",
+    "B": "Errada. O resultado, sozinho, não basta.",
+    "C": "Errada. Nem todo resultado previsível é dolo eventual.",
+    "D": "Errada. O direito penal não adota responsabilidade objetiva.",
+    "E": "Errada. A forma culposa não se presume do tipo doloso."
+  },
+  "exemplo": "Motorista que invade o sinal vermelho por imprudência e causa lesão, se o tipo prevê forma culposa.",
+  "dicaProva": "Culpa: dever de cuidado violado + previsão legal."
+},
+
+"autoral:8:5.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei penal especial contém tipo própr",
+  "gabarito": "A",
+  "ideiaCentral": "As regras gerais do CP aplicam-se às leis especiais, salvo disposição em contrário (CP, art. 12).",
+  "aprofundada": "O art. 12 do CP prevê a aplicação das regras gerais do Código aos fatos incriminados por lei especial, se esta não dispuser de modo diverso. A compatibilidade deve ser examinada, e não se admite analogia prejudicial para criar crime ou agravar a sanção. A Constituição incide sobre toda a legislação especial.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Lei especial e CP",
+    "colunas": [
+      "Aplica-se",
+      "Não se admite"
+    ],
+    "itens": [
+      {
+        "titulo": "Parte geral do CP",
+        "valores": [
+          "Quando compatível e não afastada",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Analogia",
+        "valores": [
+          "—",
+          "Para criar crime ou agravar pena"
+        ]
+      },
+      {
+        "titulo": "Constituição",
+        "valores": [
+          "Incide sempre",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei especial não disciplinou o concurso de pessoas, e o art. 12 manda aplicar a parte geral.",
+  "alternativas": {
+    "A": "Correta. Recorrer às normas gerais do CP quando compatíveis, art. 12.",
+    "B": "Errada. A lei especial não revoga integralmente a parte geral.",
+    "C": "Errada. Não se cria regra por analogia contra o acusado.",
+    "D": "Errada. Não se aplica automaticamente a norma mais gravosa de outra lei.",
+    "E": "Errada. A Constituição incide sobre crimes da legislação especial."
+  },
+  "exemplo": "A lei de drogas usa o concurso de pessoas do CP quando silencia.",
+  "dicaProva": "Art. 12: lacuna da lei especial, parte geral do CP."
+},
+
+"autoral:8:5.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em investigação, os fatos indicam possív",
+  "gabarito": "A",
+  "ideiaCentral": "Os crimes de tráfico e associação para o tráfico estão na Lei nº 11.343/2006 (Lei de Drogas).",
+  "aprofundada": "A Lei nº 11.343/2006 contém os tipos penais de tráfico (art. 33) e de associação para o tráfico (art. 35), além de regras próprias sobre drogas. As demais leis citadas tratam de execução penal, trânsito, interceptação telefônica e abuso de autoridade, entre outros temas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Legislação penal especial",
+    "colunas": [
+      "Lei nº 11.343/2006",
+      "Lei nº 9.503/1997",
+      "Lei nº 7.210/1984",
+      "Lei nº 9.296/1996",
+      "Lei nº 13.869/2019"
+    ],
+    "itens": [
+      {
+        "titulo": "Tema",
+        "valores": [
+          "Drogas",
+          "Trânsito (CTB)",
+          "Execução penal (LEP)",
+          "Interceptação telefônica",
+          "Abuso de autoridade"
+        ]
+      },
+      {
+        "titulo": "Exemplo de matéria",
+        "valores": [
+          "Tráfico e associação para o tráfico",
+          "Embriaguez ao volante",
+          "Direitos e deveres do preso",
+          "Quebra de sigilo das comunicações",
+          "Prisão ou busca ilegal por agente público"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lei de drogas contém os tipos de tráfico e de associação para o tráfico.",
+  "alternativas": {
+    "A": "Correta. Lei nº 11.343/2006.",
+    "B": "Errada. A Lei nº 9.503 trata de trânsito.",
+    "C": "Errada. A LEP trata da execução penal, e não tipifica infrações de usuários.",
+    "D": "Errada. A Lei nº 9.296 trata de interceptação telefônica.",
+    "E": "Errada. A Lei nº 13.869 trata de abuso de autoridade."
+  },
+  "exemplo": "Tráfico e associação para o tráfico: arts. 33 e 35 da Lei de Drogas.",
+  "dicaProva": "Cada tema tem sua lei: drogas, trânsito, execução, interceptação, abuso."
+},
+
+"autoral:8:5.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Antes de resolver questão sobre uma lei ",
+  "gabarito": "A",
+  "ideiaCentral": "Ao estudar uma lei especial, deve-se conferir a redação vigente e as alterações aplicáveis à data relevante.",
+  "aprofundada": "A aplicação penal depende da lei vigente ao tempo do fato e das regras de retroatividade benéfica e irretroatividade gravosa (CF, art. 5º, XL; CP, art. 2º). Para estudar ou resolver um caso, é preciso consultar a redação atual e identificar a vigência das alterações pertinentes, sem aplicar automaticamente alterações mais gravosas posteriores ao fato.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Atualização de lei",
+    "itens": [
+      "Identificar a lei do edital",
+      "Conferir a redação consolidada vigente",
+      "Verificar as alterações e a data relevante",
+      "Aplicar a legalidade temporal"
+    ]
+  },
+  "porQueGabarito": "Porque a lei pode ter sido alterada e a vigência temporal importa.",
+  "alternativas": {
+    "A": "Correta. Conferir a redação consolidada vigente e as alterações aplicáveis à data relevante.",
+    "B": "Errada. Não se usa sempre a versão mais antiga.",
+    "C": "Errada. Alteração mais gravosa posterior ao fato não se aplica automaticamente.",
+    "D": "Errada. Resumo doutrinário não substitui o texto legal.",
+    "E": "Errada. Não se deve presumir que a lei não foi alterada."
+  },
+  "exemplo": "A Lei nº 14.230/2021 alterou a Lei de Improbidade, e o candidato deve estudar pela redação atual.",
+  "dicaProva": "Sempre confira a redação vigente."
 }
 };
