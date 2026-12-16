@@ -4,7 +4,15 @@
    Depende de smart-schedule.js (regras) e das funções globais do aplicativo. */
 
 const SMART_DIAS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
-let smartCatalogCache=null,smartAulaIndex=null,smartTagIndex=null,smartNotice="";
+let smartCatalogCache=null,smartAulaIndex=null,smartTagIndex=null,smartNotice="",smartPerfTab="PCMG";
+
+function smartPerfSetTab(nome){
+  if(!["Tudo","PCMG","PC-RJ"].includes(nome))return;
+  smartPerfTab=nome;
+  openStudyHistory();
+  const alvo=document.getElementById("smartDesempenho");
+  if(alvo)alvo.scrollIntoView({block:"start"});
+}
 
 function smartRepo(){
   return PCMGSmart.criarRepositorio({
@@ -42,8 +50,14 @@ function smartResolveAttempt(evento,entrada){
   if(codigo&&evento.subjectIndex>=0&&smartAula(`${evento.subjectIndex}:${codigo[1]}`))aulaId=`${evento.subjectIndex}:${codigo[1]}`;
   if(!aulaId&&numero)aulaId=smartTagAula(numero);
   const aula=aulaId?smartAula(aulaId):null;
+  let concurso="PCMG";
+  if(/^other-/.test(id)){
+    concurso="Outros concursos";
+    const rj=id.match(/^other-2-(\d+)$/);
+    if(rj){concurso="PC-RJ";questaoId=`pcrj-2022-t1-q${String(rj[1]).padStart(3,"0")}`}
+  }
   return {
-    questaoId,aulaId,
+    questaoId,aulaId,concurso,
     disciplina:evento.subjectName,
     tema:aula?aula.title:evento.topic,
     respostaDada:entrada&&typeof entrada.chosen==="string"?entrada.chosen:null,
@@ -194,6 +208,7 @@ function renderSmartView(repo,cronograma,hoje){
     <div class="row"><button type="button" onclick="smartAskRedo()">Refazer cronograma</button></div><div id="smartRedoBox"></div>
   </section>
   ${smartListHtml("Hoje",visao.hoje,"Nada agendado para hoje.",hojeTexto)}
+  ${typeof rjExtraCardHtml==="function"?rjExtraCardHtml():""}
   ${smartListHtml("Atrasados",visao.atrasados,"Nenhum item atrasado.",hojeTexto)}
   ${smartListHtml("Próximos 7 dias",visao.proximos,"Nada agendado para os próximos 7 dias.",hojeTexto)}`;
   window.scrollTo(0,0);
@@ -231,24 +246,30 @@ function smartAskRedo(){
 function smartPerformanceHtml(){
   try{
     const repo=smartRepo();smartEnsureMigrated(repo);
-    const tentativas=repo.tentativas(),resumo=PCMGSmart.desempenho(tentativas,repo.aulas(),new Date()),erradas=PCMGSmart.questoesErradas(tentativas);
+    const todas=repo.tentativas(),tentativas=PCMGSmart.filtrarConcurso(todas,smartPerfTab),resumo=PCMGSmart.desempenho(tentativas,repo.aulas(),new Date()),erradas=PCMGSmart.questoesErradas(tentativas);
+    const abas=["Tudo","PCMG","PC-RJ"].map(nome=>`<button type="button" role="tab" class="smart-tab${nome===smartPerfTab?" ativa":""}" aria-selected="${nome===smartPerfTab}" onclick="smartPerfSetTab('${nome}')">${nome}</button>`).join("");
     const porcentagem=valor=>valor===null?"—":`${Math.round(valor*100)}%`;
     const barra=linha=>`<span class="smart-bar" aria-hidden="true"><span style="width:${linha.taxa===null?0:Math.round(linha.taxa*100)}%"></span></span>`;
     const disciplinas=resumo.porDisciplina.map(l=>`<tr><td>${escapeAcademyHtml(l.nome)}</td><td>${l.acertos}/${l.total}</td><td>${barra(l)} ${porcentagem(l.taxa)}</td></tr>`).join("");
     const temas=resumo.porTema.slice(0,12).map(l=>`<tr><td>${escapeAcademyHtml(l.nome)}</td><td>${l.acertos}/${l.total}</td><td>${barra(l)} ${porcentagem(l.taxa)}</td></tr>`).join("");
     const semanas=resumo.semanas.map(s=>`<li><span>Semana de ${smartDate(s.inicio,{day:"2-digit",month:"2-digit"})}</span>${barra(s)}<span>${s.total?`${s.acertos}/${s.total} (${porcentagem(s.taxa)})`:"sem questões"}</span></li>`).join("");
     const refazeis=erradas.filter(t=>/^pcmg2025-\d+$/.test(t.questaoId)).length;
+    const refazeisRj=erradas.filter(t=>/^pcrj-/.test(t.questaoId)).length;
+    const botoesRefazer=`${smartPerfTab!=="PC-RJ"?`<button class="p" type="button" onclick="smartRedoWrong()" ${refazeis?"":"disabled"}>Refazer erradas (PCMG)</button>`:""}${smartPerfTab!=="PCMG"?`<button class="p" type="button" onclick="rjRefazerErradas()" ${refazeisRj?"":"disabled"}>Refazer erradas (PC-RJ)</button>`:""}`;
+    const explicacaoErradas=`Mostra a última tentativa de cada questão: se você acertou depois, ela sai da lista. ${smartPerfTab!=="PC-RJ"?(refazeis?`${refazeis} da prova PCMG podem ser refeitas aqui; as demais (exercícios autorais) são refeitas abrindo a aula. `:"Nenhuma da prova PCMG para refazer aqui. "):""}${smartPerfTab!=="PCMG"?(refazeisRj?`${refazeisRj} da PC-RJ podem ser refeitas aqui.`:"Nenhuma da PC-RJ para refazer."):""}`;
     const lista=erradas.slice(0,20).map(t=>{
       const aula=t.aulaId?smartAula(t.aulaId):null;
-      return `<li class="box"><b>${escapeAcademyHtml(t.disciplina||"Outros")}</b> · ${escapeAcademyHtml(t.tema||"")}<br><span class="mut">${new Date(t.data).toLocaleDateString("pt-BR")}${t.respostaDada?` · você marcou ${escapeAcademyHtml(t.respostaDada)}`:""}</span>${aula?` <button type="button" onclick="openPlanTopic(${aula.subjectIndex},'${aula.code}')">Abrir aula</button>`:""}</li>`;
+      return `<li class="box"><span class="smart-concurso">${escapeAcademyHtml(PCMGSmart.concursoDe(t))}</span> <b>${escapeAcademyHtml(t.disciplina||"Outros")}</b> · ${escapeAcademyHtml(t.tema||"")}<br><span class="mut">${new Date(t.data).toLocaleDateString("pt-BR")}${t.respostaDada?` · você marcou ${escapeAcademyHtml(t.respostaDada)}`:""}</span>${aula?` <button type="button" onclick="openPlanTopic(${aula.subjectIndex},'${aula.code}')">Abrir aula</button>`:""}</li>`;
     }).join("");
     return `<section class="card" id="smartDesempenho"><h2>Visão geral dos seus dados</h2>
-      <div class="history-summary-grid"><div class="history-stat"><b>${resumo.total}</b><span>questões respondidas</span></div><div class="history-stat"><b>${porcentagem(resumo.taxa)}</b><span>de acerto geral</span></div><div class="history-stat"><b>${resumo.aulasConcluidas}</b><span>aulas concluídas</span></div><div class="history-stat"><b>${erradas.length}</b><span>questões erradas</span></div></div>
+      <div class="smart-tabs" role="tablist" aria-label="Filtrar por concurso">${abas}</div>
+      <p class="mut">${smartPerfTab==="Tudo"?"Todas as respostas, de todos os concursos. Questões anuladas não entram no cálculo.":smartPerfTab==="PCMG"?"Somente a prova e os estudos da PCMG (padrão).":"Somente questões da Polícia Civil do RJ, sem misturar com a PCMG."}</p>
+      <div class="history-summary-grid"><div class="history-stat"><b>${resumo.total}</b><span>questões respondidas</span></div><div class="history-stat"><b>${porcentagem(resumo.taxa)}</b><span>de acerto geral</span></div><div class="history-stat"><b>${smartPerfTab==="PC-RJ"?"—":resumo.aulasConcluidas}</b><span>aulas concluídas</span></div><div class="history-stat"><b>${erradas.length}</b><span>questões erradas</span></div></div>
       ${resumo.total?`<h3>Por disciplina</h3><div class="oc-scroll"><table class="oc-table"><thead><tr><th scope="col">Disciplina</th><th scope="col">Acertos</th><th scope="col">Taxa</th></tr></thead><tbody>${disciplinas}</tbody></table></div>
       <h3>Por tema (do menor para o maior acerto)</h3><div class="oc-scroll"><table class="oc-table"><thead><tr><th scope="col">Tema</th><th scope="col">Acertos</th><th scope="col">Taxa</th></tr></thead><tbody>${temas}</tbody></table></div>
       <h3>Evolução por semana</h3><ul class="smart-semanas">${semanas}</ul>`:`<p class="mut">Responda questões em aulas, treinos ou simulados e os resultados aparecem aqui.</p>`}
       <h3>Questões erradas</h3>
-      ${erradas.length?`<p class="mut">Mostra a última tentativa de cada questão: se você acertou depois, ela sai da lista. ${refazeis?`${refazeis} delas são da prova PCMG e podem ser refeitas aqui; as demais (exercícios autorais) são refeitas abrindo a aula.`:"Nenhuma é da prova PCMG, então refaça abrindo a aula de cada uma."}</p><div class="row"><button class="p" type="button" onclick="smartRedoWrong()" ${refazeis?"":"disabled"}>Refazer erradas</button></div><ul class="smart-list">${lista}</ul>`:`<p class="mut">Nenhuma questão errada pendente.</p>`}
+      ${erradas.length?`<p class="mut">${explicacaoErradas}</p><div class="row">${botoesRefazer}</div><ul class="smart-list">${lista}</ul>`:`<p class="mut">Nenhuma questão errada pendente.</p>`}
     </section>`;
   }catch(erro){return ""}
 }

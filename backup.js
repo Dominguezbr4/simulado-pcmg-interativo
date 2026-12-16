@@ -12,7 +12,7 @@ const MAX_RESPOSTAS=10000;
 const CHAVE_PERFIS="pcmg_profiles_v1";
 const PERFIS=["p1","p2","p3","p4"];
 const NOMES_PADRAO=["Felipe","Caio","Amanda","Bianca"];
-const BASES=["pcmg_study_history_v1","pcmg_academy_progress_v1","pcmg_plan_done_v1","pcmg_plan_settings_v1","pcmg_sim_v1","pcmg_practice_original_v1","pcmg_other_exams_answers_v1","cronogramas","cronogramaAtivoId","tentativas","aulas"];
+const BASES=["pcmg_study_history_v1","pcmg_academy_progress_v1","pcmg_plan_done_v1","pcmg_plan_settings_v1","pcmg_sim_v1","pcmg_practice_original_v1","pcmg_other_exams_answers_v1","cronogramas","cronogramaAtivoId","tentativas","aulas","pcrj_revisoes_v1","pcrj_treino_extra_v1"];
 
 function lerConfig(armazenamento){
   try{
@@ -62,7 +62,8 @@ function limparCronograma(c){
 function limparTentativa(t){
   if(!ehObjeto(t)||typeof t.id!=="string"||!/^[^<>"'`\\]{1,200}$/.test(t.id)||typeof t.data!=="string"||Number.isNaN(Date.parse(t.data)))return null;
   return {id:String(t.id).slice(0,200),questaoId:String(t.questaoId||"").slice(0,160),aulaId:aulaSegura(t.aulaId)?t.aulaId:null,disciplina:String(t.disciplina||"").slice(0,120),tema:String(t.tema||"").slice(0,240),
-    respostaDada:typeof t.respostaDada==="string"?t.respostaDada.slice(0,2):null,correta:t.correta===true,data:t.data,tempoSeg:Number.isFinite(t.tempoSeg)?t.tempoSeg:null};
+    respostaDada:typeof t.respostaDada==="string"?t.respostaDada.slice(0,2):null,correta:t.correta===true,data:t.data,tempoSeg:Number.isFinite(t.tempoSeg)?t.tempoSeg:null,
+    ...(typeof t.concurso==="string"&&t.concurso?{concurso:t.concurso.slice(0,30)}:{}),...(t.anulada===true?{anulada:true}:{})};
 }
 
 function uniaoPorId(destino,origem,campo="id"){
@@ -112,6 +113,13 @@ function mesclar(base,existente,novo){
       const atuais=Array.isArray(a)?a:[],validos=b.map(limparCronograma).filter(Boolean);
       const todos=uniaoPorId(atuais,validos);
       return {valor:texto(todos),alterado:todos.length!==atuais.length,adicionadas:todos.length-atuais.length};
+    }
+    case "pcrj_revisoes_v1":{
+      if(!Array.isArray(b))return {valor:existente,alterado:false};
+      const validas=b.filter(r=>ehObjeto(r)&&typeof r.questaoId==="string"&&/^pcrj-[\w-]{1,40}$/.test(r.questaoId)&&dataSegura(r.due)).map(r=>({questaoId:r.questaoId,due:r.due,criadoEm:typeof r.criadoEm==="string"?r.criadoEm.slice(0,40):""}));
+      const atuais=Array.isArray(a)?a:[],vistos=new Set(atuais.map(r=>`${r.questaoId}|${r.due}`)),todas=atuais.slice();
+      for(const r of validas)if(!vistos.has(`${r.questaoId}|${r.due}`)){vistos.add(`${r.questaoId}|${r.due}`);todas.push(r)}
+      return {valor:texto(todas),alterado:todas.length!==atuais.length,adicionadas:todas.length-atuais.length};
     }
     case "cronogramaAtivoId":
       return typeof a==="string"&&a?{valor:existente,alterado:false}:(idSeguro(b)?{valor:texto(b),alterado:true,adicionadas:1}:{valor:existente,alterado:false});

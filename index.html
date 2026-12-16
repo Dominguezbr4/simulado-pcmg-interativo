@@ -276,6 +276,22 @@ p{margin:.65em 0}
 #smartForm fieldset{margin:14px 0;border:1px solid var(--bd);border-radius:12px;padding:10px 14px}
 #smartForm .row label{display:inline-flex;align-items:center;gap:6px}
 .smart-bar{display:inline-block;width:64px;height:8px;border-radius:99px;background:var(--bd);vertical-align:middle;overflow:hidden}
+.rj-etiqueta{position:sticky;top:0;z-index:5;margin:10px 0 6px;padding:10px 14px;border-radius:10px;background:var(--ac);color:var(--acf);font-weight:700;letter-spacing:.01em}
+.rj-aviso{margin:6px 0 12px;padding:8px 12px;border-left:4px solid var(--mk);background:color-mix(in srgb,var(--mk) 10%,var(--card));border-radius:0 8px 8px 0;font-size:.9rem}
+.rj-enunciado{line-height:1.65}
+.rj-apoio{margin:0 0 12px;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--bg)}
+.rj-apoio summary{cursor:pointer;font-weight:700}
+.rj-grade{display:flex;flex-wrap:wrap;gap:6px}
+.rj-n{min-width:2.6em;padding:8px 6px}
+.rj-n.ok{border-color:var(--ok);background:var(--okb)}
+.rj-n.er{border-color:var(--er);background:var(--erb)}
+.rj-n.an{opacity:.55;text-decoration:line-through}
+.rj-agendar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+.rj-ia{color:var(--mut);font-size:.85rem;border-top:1px dashed var(--bd);padding-top:8px}
+.smart-tabs{display:flex;gap:6px;margin:8px 0}
+.smart-tab{padding:8px 16px;border-radius:99px;border:1px solid var(--bd);background:var(--card);font-weight:650;cursor:pointer}
+.smart-tab.ativa{background:var(--ac);color:var(--acf);border-color:var(--ac)}
+.smart-concurso{display:inline-block;padding:1px 8px;border:1px solid var(--bd);border-radius:99px;font-size:.72rem;font-weight:700;color:var(--mut)}
 .backup-arquivo{position:relative;display:inline-flex;align-items:center;padding:10px 16px;border:1px solid var(--bd);border-radius:10px;background:var(--card);cursor:pointer;font-weight:650}
 .backup-arquivo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .backup-arquivo:focus-within{outline:3px solid var(--ac);outline-offset:2px}
@@ -1637,7 +1653,7 @@ p{margin:.65em 0}
           "label": "Evolução e Constituição",
           "question": "Ao estudar a evolução histórica do inquérito, um candidato afirma que a investigação preliminar contemporânea deve ser interpretada sem considerar direitos fundamentais, pois suas raízes são inquisitivas. A afirmação é:",
           "options": [
-            "incorreta, pois a investigação atual se submete à Constituição de 1988 e às garantias fundamentais, ainda que mantenha natureza pré-processual.",
+            "incorreta, pois a investigação atual se submete �� Constituição de 1988 e às garantias fundamentais, ainda que mantenha natureza pré-processual.",
             "correta, porque o caráter inquisitivo afasta integralmente a incidência do art. 5º da Constituição.",
             "correta, pois os direitos fundamentais só se aplicam depois do oferecimento da denúncia.",
             "incorreta apenas quando o investigado está preso, sendo irrelevante nos demais casos.",
@@ -6927,7 +6943,7 @@ p{margin:.65em 0}
           "label": "Identidade e diagnóstico",
           "question": "Uma avaliação médico-legal considera orientação sexual ou identidade de gênero como prova automática de transtorno mental. Essa conclusão é inadequada porque:",
           "options": [
-            "características de identidade ou orientação, por si sós, não demonstram transtorno mental nem incapacidade; a avaliação deve ser individual e baseada em critérios clínicos.",
+            "características de identidade ou orientação, por si sós, não demonstram transtorno mental nem incapacidade; a avaliação deve ser individual e baseada em critérios cl��nicos.",
             "toda identidade de gênero constitui doença mental nos termos do art. 26 do CP.",
             "orientação sexual determina automaticamente inimputabilidade.",
             "o diagnóstico pode ser presumido pela aparência da pessoa.",
@@ -15894,15 +15910,17 @@ p{margin:.65em 0}
 <script src="./curriculum-topics.js"></script>
 <script src="./study-modules.js"></script>
 <script src="./profiles.js"></script>
-<script src="./part-1.js"></script>
-<script src="./part-2.js"></script>
-<script src="./part-3.js"></script>
-<script src="./part-4.js"></script>
-<script src="./render.js"></script>
+<script src="./official-commentary/part-1.js"></script>
+<script src="./official-commentary/part-2.js"></script>
+<script src="./official-commentary/part-3.js"></script>
+<script src="./official-commentary/part-4.js"></script>
+<script src="./official-commentary/render.js"></script>
 <script src="./smart-schedule.js"></script>
 <script src="./backup.js"></script>
 <script src="./smart-schedule-ui.js"></script>
 <script src="./backup-ui.js"></script>
+<script src="./pcrj-dados.js"></script>
+<script src="./pcrj-ui.js"></script>
 <script>
 const K="EBBDCCABEBCBAEDBDBDDBBBBCDBDCAABCDAEECDBBACDEAEACEDEEACCCBCACDACEBEECA";
 const S=[[1,10,"Língua Portuguesa"],[11,16,"Raciocínio Lógico-Matemático"],[17,24,"Informática Básica"],[25,30,"Lei Orgânica da PCMG"],[31,36,"Direito Administrativo"],[37,42,"Direito Constitucional"],[43,47,"Direito Penal"],[48,52,"Direito Processual Penal"],[53,56,"Legislação Penal Extravagante"],[57,60,"Direitos Humanos"],[61,65,"Medicina Legal"],[66,70,"Criminologia"]];
@@ -20246,9 +20264,10 @@ function openOtherExams(){
   try{const saved=JSON.parse(localStorage.getItem(profileStorageKey(OTHER_ANSWERS_KEY))||"{}");otherAnswers=saved&&typeof saved==="object"&&!Array.isArray(saved)?saved:{}}
   catch(e){otherAnswers={};otherSaveWarning="Não foi possível carregar as respostas salvas neste navegador."}
   $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button></div><h1>Questões de outros concursos — Investigador</h1>
-  <div class="card"><p>Acesse questões dos cadernos oficiais da FGV da PCPI — Oficial Investigador, PCAM — Investigador e PCERJ — Investigador Policial. Esta seleção inclui somente provas para cargos de Investigador e fica separada da prova PCMG e dos exercícios autorais. A lista é uma seleção inicial: os cadernos completos também podem ser abertos.</p>
+  ${typeof rjCardHtml==="function"?rjCardHtml():""}
+  <div class="card"><p>Acesse questões dos cadernos oficiais da FGV da PCPI — Oficial Investigador e PCAM — Investigador${typeof PCRJ_QUESTOES==="undefined"?" e PCERJ — Investigador Policial":" (a Polícia Civil do RJ tem um cartão próprio acima)"}. Esta seleção inclui somente provas para cargos de Investigador e fica separada da prova PCMG e dos exercícios autorais. A lista é uma seleção inicial: os cadernos completos também podem ser abertos.</p>
   <p class="mut">O edital e a legislação institucional de cada estado são diferentes. As questões refletem a data da prova; confira a lei atualizada e o edital aplicável. A correção comentada está disponível somente nas questões com gabarito definitivo conferido; as demais ainda exigem consulta ao gabarito oficial.</p>
-  <div class="row"><label>Concurso <select id="otherExam" onchange="changeOtherExam()">${OTHER_EXAMS.map((e,i)=>`<option value="${i}">${e.name}</option>`).join("")}</select></label>
+  <div class="row"><label>Concurso <select id="otherExam" onchange="changeOtherExam()">${OTHER_EXAMS.map((e,i)=>({e,i})).filter(({i})=>!(typeof PCRJ_QUESTOES!=="undefined"&&i===2)).map(({e,i})=>`<option value="${i}">${e.name}</option>`).join("")}</select></label>
   <label>Matéria <select id="otherSubject" onchange="refreshOtherQuestions()"></select></label>
   <label>Questão <select id="otherQuestion" onchange="showOtherQuestion()"></select></label></div>
   <p class="mut">Se o PDF da FGV não abrir dentro do app, use o link para o caderno ou escolha no aparelho o PDF correspondente que você já possui. O arquivo escolhido fica no navegador e precisa ser selecionado novamente ao voltar.</p>
@@ -21246,6 +21265,10 @@ const FGV_TAG_QUESTIONS={
 function glossaryOfficialQuestions(subject,code){
   return FGV_TAG_QUESTIONS[`${subject}:${code}`]||[]
 }
+function alternarOutrosConcursos(caixa){
+  const secao=caixa.closest("section");
+  if(secao)secao.querySelectorAll("[data-outro-concurso]").forEach(cartao=>{cartao.hidden=!caixa.checked});
+}
 function officialQuestionItem(question){
   if(question.exam!=="pcmg2025"||typeof Q==="undefined")return null;
   const item=Q[question.number-1];
@@ -21264,7 +21287,7 @@ function glossaryOfficialQuestionsHtml(subject,topic){
   const refs=Array.isArray(topic.officialQuestionRefs)?new Set(topic.officialQuestionRefs.map(ref=>`${ref.exam}:${ref.number}`)):null;
   const questions=codes.flatMap(code=>glossaryOfficialQuestions(subject,code).map((question,index)=>({code,index,question}))).filter(({question})=>!refs||refs.has(`${question.exam}:${question.number}`));
   if(!questions.length)return `<section class="card"><h3>Questões oficiais · FGV</h3><p class="mut">Ainda não há questão oficial conferida para esta tag. Quando disponíveis, exercícios autorais aparecem abaixo.</p></section>`;
-  return `<section class="card"><h3>Questões oficiais · FGV</h3><p class="mut">Abra o caderno indicado, localize a questão e marque aqui a alternativa do mesmo tipo de prova. A correção usa o gabarito cadastrado no aplicativo; confira o gabarito definitivo no link. Questões antigas podem refletir a legislação vigente na data da prova.</p>${questions.map(({code,index,question},cardIndex)=>{
+  return `<section class="card"><h3>Questões oficiais · FGV</h3><p class="mut">Abra o caderno indicado, localize a questão e marque aqui a alternativa do mesmo tipo de prova. A correção usa o gabarito cadastrado no aplicativo; confira o gabarito definitivo no link. Questões antigas podem refletir a legislação vigente na data da prova.</p>${questions.some(({question})=>question.exam!=="pcmg2025")?`<label class="mut"><input type="checkbox" onchange="alternarOutrosConcursos(this)"> Incluir questões de outros concursos (FGV)</label>`:""}${questions.map(({code,index,question},cardIndex)=>{
     const exam=FGV_TAG_EXAMS[question.exam],paper=exam.paper+(question.page?`#page=${question.page}`:""),item=officialQuestionItem(question);
     const links=`<div class="row"><a href="${paper}" target="_blank" rel="noopener noreferrer">Abrir questão no caderno oficial</a><a href="${exam.key}" target="_blank" rel="noopener noreferrer">Consultar gabarito oficial</a></div>`;
     const statement=item?`<div class="fgv-statement"><p>${item[0]}</p></div>`:"";
@@ -21274,7 +21297,7 @@ function glossaryOfficialQuestionsHtml(subject,topic){
     const neutralBody=question.neutral
       ?`<p class="mut">Questão anulada pela banca: disponível para estudo, sem correção por alternativa nem registro de acerto ou erro.</p>${item?Array.from(L,(letter,option)=>`<div class="opt"><b>(${letter})</b><span>${item[option+1]}</span></div>`).join(""):""}${officialCommentaryDetails(question,"")}`
       :"";
-    return `<article class="box" id="fgvTagExercise-${cardIndex}"><b>${escapeAcademyHtml(exam.name)} · questão ${question.number}</b>${links}${statement}${question.neutral?neutralBody:`${answerControls}<div id="fgvTagFeedback-${cardIndex}" aria-live="polite"></div>`}</article>`
+    return `<article class="box" id="fgvTagExercise-${cardIndex}"${question.exam!=="pcmg2025"?` hidden data-outro-concurso="1"`:""}><b>${escapeAcademyHtml(exam.name)} · questão ${question.number}</b>${links}${statement}${question.neutral?neutralBody:`${answerControls}<div id="fgvTagFeedback-${cardIndex}" aria-live="polite"></div>`}</article>`
   }).join("")}</section>`
 }
 function answerGlossaryOfficialQuestion(subject,code,index,selected,cardIndex=index){

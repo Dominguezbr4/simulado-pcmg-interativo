@@ -237,7 +237,16 @@ function refazerCronograma(repo,parametros,catalogo,pesos,hoje){
 
 function taxa(acertos,total){return total?acertos/total:null}
 
-function desempenho(tentativas,aulas,hoje){
+function concursoDe(tentativa){return tentativa.concurso||"PCMG"}
+
+function filtrarConcurso(tentativas,aba){
+  const validas=tentativas.filter(t=>t.anulada!==true);
+  if(!aba||aba==="Tudo")return validas;
+  return validas.filter(t=>concursoDe(t)===aba);
+}
+
+function desempenho(tentativasBrutas,aulas,hoje){
+  const tentativas=tentativasBrutas.filter(t=>t.anulada!==true);
   const grupo=(chave)=>{
     const mapa=new Map();
     for(const t of tentativas){
@@ -268,7 +277,7 @@ function desempenho(tentativas,aulas,hoje){
 
 function questoesErradas(tentativas){
   const ultima=new Map();
-  tentativas.forEach((t,i)=>{
+  tentativas.filter(t=>t.anulada!==true).forEach((t,i)=>{
     const atual=ultima.get(t.questaoId);
     if(!atual||t.data>atual.t.data||(t.data===atual.t.data&&i>atual.i))ultima.set(t.questaoId,{t,i});
   });
@@ -293,6 +302,6 @@ return {
   ymd,fromYmd,addDays,diffDays,
   criarRepositorio,datasDeRevisao,criarCronograma,refazerCronograma,
   atualizarStatus,visoes,concluirAula,desfazerConclusao,marcarItem,
-  registrarTentativa,adaptar,desempenho,questoesErradas,migrar
+  registrarTentativa,adaptar,desempenho,questoesErradas,migrar,filtrarConcurso,concursoDe
 };
 });
