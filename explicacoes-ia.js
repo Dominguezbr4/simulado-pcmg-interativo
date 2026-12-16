@@ -22638,5 +22638,1451 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "A Lei nº 14.230/2021 alterou a Lei de Improbidade, e o candidato deve estudar pela redação atual.",
   "dicaProva": "Sempre confira a redação vigente."
+},
+
+"autoral:1:2.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Considere a proposição: “Se o laudo foi ",
+  "gabarito": "A",
+  "ideiaCentral": "A condicional p → q é equivalente a ¬p ∨ q.",
+  "aprofundada": "A proposição condicional \"se p, então q\" só é falsa quando p é verdadeira e q é falsa. Por isso, ela equivale a \"não p ou q\": ou o antecedente é falso, ou o consequente é verdadeiro. A recíproca (q → p) e a negação (p e não q) não são equivalentes à original.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Condicional e suas relações",
+    "colunas": [
+      "Forma",
+      "Relação com p → q"
+    ],
+    "itens": [
+      {
+        "titulo": "¬p ∨ q",
+        "valores": [
+          "Equivalente"
+        ]
+      },
+      {
+        "titulo": "¬q → ¬p (contrapositiva)",
+        "valores": [
+          "Equivalente"
+        ]
+      },
+      {
+        "titulo": "q → p (recíproca)",
+        "valores": [
+          "Não equivalente"
+        ]
+      },
+      {
+        "titulo": "p ∧ ¬q",
+        "valores": [
+          "É a negação"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque \"o laudo não foi assinado ou o documento foi juntado\" é a forma disjuntiva da condicional.",
+  "alternativas": {
+    "A": "Correta. ¬p ∨ q é equivalente a p → q.",
+    "B": "Errada. \"Assinado e não juntado\" é a negação da condicional.",
+    "C": "Errada. É a recíproca, que não é equivalente.",
+    "D": "Errada. \"Não assinado e juntado\" não equivale à condicional.",
+    "E": "Errada. A bicondicional é mais forte que a condicional."
+  },
+  "exemplo": "\"Se choveu, a rua está molhada\" equivale a \"não choveu ou a rua está molhada\".",
+  "dicaProva": "p → q ≡ ¬p ∨ q ≡ ¬q → ¬p."
+},
+
+"autoral:1:2.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A frase “Todos os depoimentos foram regi",
+  "gabarito": "A",
+  "ideiaCentral": "A negação de \"todos A são B\" é \"existe ao menos um A que não é B\".",
+  "aprofundada": "Para negar uma afirmação universal, basta um contraexemplo. Logo, a negação de \"todos os depoimentos foram registrados\" é \"pelo menos um depoimento não foi registrado\". Não é preciso que nenhum tenha sido registrado, e \"todos não foram registrados\" é uma afirmação mais forte que a negação.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Negação de quantificadores",
+    "colunas": [
+      "Afirmação",
+      "Negação"
+    ],
+    "itens": [
+      {
+        "titulo": "Todo A é B",
+        "valores": [
+          "Algum A não é B"
+        ]
+      },
+      {
+        "titulo": "Algum A é B",
+        "valores": [
+          "Nenhum A é B"
+        ]
+      },
+      {
+        "titulo": "Nenhum A é B",
+        "valores": [
+          "Algum A é B"
+        ]
+      },
+      {
+        "titulo": "Algum A não é B",
+        "valores": [
+          "Todo A é B"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque um único depoimento não registrado já derruba a afirmação de que todos o foram.",
+  "alternativas": {
+    "A": "Correta. Pelo menos um não foi registrado.",
+    "B": "Errada. \"Nenhum foi registrado\" é mais forte que a negação.",
+    "C": "Errada. \"Todos não foram registrados\" equivale a \"nenhum foi registrado\".",
+    "D": "Errada. \"Pelo menos um foi registrado\" é compatível com a afirmação original.",
+    "E": "Errada. É contraditória."
+  },
+  "exemplo": "Se um depoimento ficou sem registro, a frase \"todos foram registrados\" é falsa.",
+  "dicaProva": "Negou \"todo\"? Use \"existe um que não\"."
+},
+
+"autoral:1:2.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma regra permite que um servidor protoc",
+  "gabarito": "A",
+  "ideiaCentral": "A disjunção inclusiva é verdadeira se pelo menos uma das proposições for verdadeira.",
+  "aprofundada": "Na lógica proposicional usual, p ∨ q é verdadeira quando ao menos uma das proposições é verdadeira, inclusive quando ambas são. A exclusividade (\"ou... ou\") precisa ser indicada à parte, com o ou exclusivo. A disjunção só é falsa quando as duas são falsas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Disjunção",
+    "colunas": [
+      "Inclusiva (∨)",
+      "Exclusiva (⊕)"
+    ],
+    "itens": [
+      {
+        "titulo": "Só p verdadeira",
+        "valores": [
+          "V",
+          "V"
+        ]
+      },
+      {
+        "titulo": "Só q verdadeira",
+        "valores": [
+          "V",
+          "V"
+        ]
+      },
+      {
+        "titulo": "p e q verdadeiras",
+        "valores": [
+          "V",
+          "F"
+        ]
+      },
+      {
+        "titulo": "p e q falsas",
+        "valores": [
+          "F",
+          "F"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o conectivo \"ou\" usual admite que as duas formas sejam usadas.",
+  "alternativas": {
+    "A": "Correta. Ao menos uma das formas, inclusive ambas.",
+    "B": "Errada. \"Exatamente uma\" é o ou exclusivo.",
+    "C": "Errada. Com nenhuma, a disjunção é falsa.",
+    "D": "Errada. \"As duas necessariamente\" é a conjunção.",
+    "E": "Errada. Só a presencial, sem a eletrônica, é apenas um caso entre os verdadeiros."
+  },
+  "exemplo": "Quem protocola pela plataforma e também presencialmente continua cumprindo a regra.",
+  "dicaProva": "Ou inclusivo: só falha quando as duas forem falsas."
+},
+
+"autoral:1:2.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma turma, 18 candidatos estudam Dire",
+  "gabarito": "A",
+  "ideiaCentral": "|A ∪ B| = |A| + |B| − |A ∩ B|.",
+  "aprofundada": "Quem estuda as duas matérias entra nas contagens de ambos os conjuntos, ou seja, é contado duas vezes na soma simples. A inclusão-exclusão corrige isso subtraindo a interseção: 18 + 14 − 6 = 26 candidatos estudam pelo menos uma matéria.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Soma dos conjuntos: 18 + 14 = 32",
+      "Interseção contada em duplicidade: 6",
+      "Subtrai a interseção: 32 − 6",
+      "União: 26 candidatos"
+    ]
+  },
+  "porQueGabarito": "Porque os 6 que estudam ambas foram contados duas vezes.",
+  "alternativas": {
+    "A": "Correta. 26.",
+    "B": "Errada. 32 desconta a interseção.",
+    "C": "Errada. 18 é só quem estuda Direito Penal.",
+    "D": "Errada. 14 é só quem estuda Processo Penal.",
+    "E": "Errada. 38 soma 18 + 14 + 6."
+  },
+  "exemplo": "Ao somar listas de presença de duas turmas, quem frequenta as duas aparece duas vezes.",
+  "dicaProva": "União = A + B − interseção."
+},
+
+"autoral:1:2.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em um grupo de 40 pessoas, 23 pertencem ",
+  "gabarito": "A",
+  "ideiaCentral": "O complemento de A em um universo U tem |U| − |A| elementos.",
+  "aprofundada": "O complemento de A reúne os elementos do universo que não pertencem a A. Em um grupo de 40 pessoas, com 23 em A, não pertencem a A 40 − 23 = 17 pessoas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Complemento",
+    "itens": [
+      "Universo: 40 pessoas",
+      "Pertencem a A: 23",
+      "Não pertencem: 40 − 23",
+      "Resultado: 17"
+    ]
+  },
+  "porQueGabarito": "Porque o complemento é o que sobra do universo depois de retirar A.",
+  "alternativas": {
+    "A": "Correta. 17.",
+    "B": "Errada. 23 é o número dos que pertencem a A.",
+    "C": "Errada. 40 é o universo inteiro.",
+    "D": "Errada. 63 soma em vez de subtrair.",
+    "E": "Errada. Zero ignoraria os que estão fora de A."
+  },
+  "exemplo": "Em 40 candidatos, 23 aprovados: 17 não foram aprovados.",
+  "dicaProva": "Complemento = total − conjunto."
+},
+
+"autoral:1:2.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em um universo de 50 candidatos, 28 estu",
+  "gabarito": "A",
+  "ideiaCentral": "A interseção se obtém por |A ∩ B| = |A| + |B| − |A ∪ B|.",
+  "aprofundada": "Primeiro, calcula-se quantos estudam pelo menos uma matéria: 50 − 8 = 42. Depois, aplica-se a inclusão-exclusão: |A ∩ B| = 28 + 20 − 42 = 6. Os 6 estudam as duas matérias.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Total 50, sem nenhuma matéria: 8",
+      "Pelo menos uma: 50 − 8 = 42",
+      "Soma dos conjuntos: 28 + 20 = 48",
+      "Interseção: 48 − 42 = 6"
+    ]
+  },
+  "porQueGabarito": "Porque a soma excede a união em exatamente a interseção.",
+  "alternativas": {
+    "A": "Correta. 6.",
+    "B": "Errada. 8 é o número dos que não estudam nenhuma.",
+    "C": "Errada. 14 não decorre da fórmula.",
+    "D": "Errada. 20 é só Raciocínio Lógico.",
+    "E": "Errada. 42 é a união."
+  },
+  "exemplo": "A soma das duas listas passa do total de quem estuda, e o excesso é quem estuda as duas.",
+  "dicaProva": "Excesso da soma sobre a união = interseção."
+},
+
+"autoral:1:2.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um equipamento custa R$ 800. Primeiro re",
+  "gabarito": "A",
+  "ideiaCentral": "Descontos e acréscimos sucessivos incidem sobre bases diferentes.",
+  "aprofundada": "Após o desconto de 10%, o preço passa a 800 × 0,90 = R$ 720. O acréscimo de 10% incide sobre esse valor reduzido: 720 × 1,10 = R$ 792. Como as bases são diferentes, um desconto de 10% seguido de acréscimo de 10% não retorna ao preço original.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Preço",
+    "itens": [
+      "Preço inicial: R$ 800",
+      "Desconto de 10%: 800 × 0,90 = R$ 720",
+      "Acréscimo de 10%: 720 × 1,10",
+      "Preço final: R$ 792"
+    ]
+  },
+  "porQueGabarito": "Porque o acréscimo foi aplicado sobre R$ 720, e não sobre R$ 800.",
+  "alternativas": {
+    "A": "Correta. R$ 792.",
+    "B": "Errada. R$ 800 desconsidera que as bases são diferentes.",
+    "C": "Errada. R$ 880 só acrescenta, sem o desconto prévio.",
+    "D": "Errada. R$ 720 ignora o acréscimo.",
+    "E": "Errada. R$ 808 aplica o acréscimo ao valor errado."
+  },
+  "exemplo": "−10% e depois +10% equivalem a ×0,9 ×1,1 = ×0,99, ou seja, −1%.",
+  "dicaProva": "Percentuais sucessivos: multiplique os fatores."
+},
+
+"autoral:1:2.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um capital de R$ 2.000 é aplicado a juro",
+  "gabarito": "A",
+  "ideiaCentral": "Juros simples: J = C · i · t, e M = C + J.",
+  "aprofundada": "Os juros simples incidem sempre sobre o capital inicial: J = 2.000 × 0,02 × 5 = R$ 200. O montante é M = C + J = 2.000 + 200 = R$ 2.200. A alternativa de R$ 2.204,04 corresponde a juros compostos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Juros simples e compostos",
+    "colunas": [
+      "Simples",
+      "Compostos"
+    ],
+    "itens": [
+      {
+        "titulo": "Base de cálculo",
+        "valores": [
+          "Capital inicial",
+          "Montante do período anterior"
+        ]
+      },
+      {
+        "titulo": "Fórmula",
+        "valores": [
+          "M = C(1 + i·t)",
+          "M = C(1 + i)^t"
+        ]
+      },
+      {
+        "titulo": "Resultado aqui",
+        "valores": [
+          "R$ 2.200",
+          "R$ 2.208,16"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os juros mensais incidem sempre sobre R$ 2.000.",
+  "alternativas": {
+    "A": "Correta. R$ 2.200.",
+    "B": "Errada. R$ 2.100 usaria metade do período.",
+    "C": "Errada. R$ 2.204,04 não decorre da fórmula de juros simples.",
+    "D": "Errada. R$ 2.500 aplicaria 5% ao mês.",
+    "E": "Errada. R$ 2.020 aplicaria um único mês."
+  },
+  "exemplo": "2% ao mês sobre R$ 2.000 rendem R$ 40 por mês; em 5 meses, R$ 200.",
+  "dicaProva": "Simples: juro fixo sobre o capital inicial."
+},
+
+"autoral:1:2.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Quatro equipes, trabalhando no mesmo rit",
+  "gabarito": "A",
+  "ideiaCentral": "Grandezas diretamente proporcionais: dobrar uma dobra a outra.",
+  "aprofundada": "Com o mesmo ritmo, o número de documentos analisados é diretamente proporcional ao de equipes. Se 4 equipes analisam 120, cada equipe analisa 30; logo, 5 equipes analisam 150. Equivale a 120 × 5/4.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Regra de três direta",
+    "itens": [
+      "4 equipes → 120 documentos",
+      "1 equipe → 120 ÷ 4 = 30",
+      "5 equipes → 30 × 5",
+      "150 documentos"
+    ]
+  },
+  "porQueGabarito": "Porque mais equipes, no mesmo período, analisam proporcionalmente mais documentos.",
+  "alternativas": {
+    "A": "Correta. 150.",
+    "B": "Errada. 125 soma 5 em vez de multiplicar a proporção.",
+    "C": "Errada. 96 reduz em vez de aumentar.",
+    "D": "Errada. 240 duplicaria o resultado.",
+    "E": "Errada. 600 multiplica por 5 diretamente."
+  },
+  "exemplo": "Cada equipe analisa 30 documentos no período.",
+  "dicaProva": "Direta: mais equipes, mais documentos."
+},
+
+"autoral:1:2.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Seis servidores concluem uma tarefa em 1",
+  "gabarito": "A",
+  "ideiaCentral": "Grandezas inversamente proporcionais: o produto é constante.",
+  "aprofundada": "Mais servidores concluem a mesma tarefa em menos tempo. O trabalho total é constante: 6 × 15 = 90 servidor-dias. Com 10 servidores, d = 90 ÷ 10 = 9 dias.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Regra de três inversa",
+    "itens": [
+      "6 servidores × 15 dias = 90 servidor-dias",
+      "Trabalho total constante",
+      "10 × d = 90",
+      "d = 9 dias"
+    ]
+  },
+  "porQueGabarito": "Porque servidores e tempo variam em sentido contrário.",
+  "alternativas": {
+    "A": "Correta. 9 dias.",
+    "B": "Errada. 12 dias reduziria só parcialmente.",
+    "C": "Errada. 15 dias ignoraria o aumento de servidores.",
+    "D": "Errada. 20 dias aumentaria o tempo.",
+    "E": "Errada. 25 dias aumentaria mais ainda."
+  },
+  "exemplo": "Quanto mais pessoas na tarefa, menos dias para concluí-la.",
+  "dicaProva": "Inversa: o produto das grandezas é constante."
+},
+
+"autoral:1:2.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para uma distância fixa, um veículo perc",
+  "gabarito": "A",
+  "ideiaCentral": "Para distância fixa, velocidade e tempo são inversamente proporcionais.",
+  "aprofundada": "A distância é 60 × 4 = 240 km. A 80 km/h, o tempo é 240 ÷ 80 = 3 horas. Como a velocidade aumentou, o tempo diminui, e não aumenta nem fica igual.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Distância: 60 km/h × 4 h = 240 km",
+      "Nova velocidade: 80 km/h",
+      "Tempo: 240 ÷ 80",
+      "3 horas"
+    ]
+  },
+  "porQueGabarito": "Porque velocidade e tempo se relacionam de modo inverso para distância fixa.",
+  "alternativas": {
+    "A": "Correta. 3 horas.",
+    "B": "Errada. 5 h 20 min aplicaria proporcionalidade direta.",
+    "C": "Errada. O tempo depende da velocidade.",
+    "D": "Errada. 2 horas reduz 50%, mas a velocidade subiu 33%.",
+    "E": "Errada. 6 horas aumentaria o tempo."
+  },
+  "exemplo": "Mais rápido, chega mais cedo.",
+  "dicaProva": "d = v · t."
+},
+
+"autoral:1:2.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um percurso de 2,35 km corresponde a qua",
+  "gabarito": "A",
+  "ideiaCentral": "1 km = 1.000 m.",
+  "aprofundada": "Para converter quilômetros em metros, multiplica-se por 1.000. Assim, 2,35 km = 2,35 × 1.000 = 2.350 m.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Conversão",
+    "itens": [
+      "2,35 km",
+      "Multiplicar por 1.000",
+      "2,35 × 1.000",
+      "2.350 m"
+    ]
+  },
+  "porQueGabarito": "Porque km para m é multiplicar por mil.",
+  "alternativas": {
+    "A": "Correta. 2.350 m.",
+    "B": "Errada. 235 m divide por 10.",
+    "C": "Errada. 23.500 m multiplica por 10.000.",
+    "D": "Errada. 2.035 m erra a posição das casas decimais.",
+    "E": "Errada. 0,235 m divide por 10."
+  },
+  "exemplo": "2,35 km é um pouco mais que dois quilômetros e meio.",
+  "dicaProva": "km → m: ×1.000."
+},
+
+"autoral:1:2.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma sala retangular mede 8 m de comprime",
+  "gabarito": "A",
+  "ideiaCentral": "Área do retângulo = comprimento × largura, em m².",
+  "aprofundada": "A área é 8 × 5 = 40 m². A unidade é quadrada porque se multiplicam duas medidas de comprimento. O perímetro, por sua vez, seria 26 m (2 × (8 + 5)).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Área e perímetro do retângulo",
+    "colunas": [
+      "Área",
+      "Perímetro"
+    ],
+    "itens": [
+      {
+        "titulo": "Fórmula",
+        "valores": [
+          "c × l",
+          "2 × (c + l)"
+        ]
+      },
+      {
+        "titulo": "Aqui",
+        "valores": [
+          "8 × 5 = 40 m²",
+          "2 × 13 = 26 m"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a área é o produto das duas dimensões.",
+  "alternativas": {
+    "A": "Correta. 40 m².",
+    "B": "Errada. 26 m² confunde com o perímetro e usa a unidade errada.",
+    "C": "Errada. 13 soma as dimensões.",
+    "D": "Errada. 40 m usa a unidade errada.",
+    "E": "Errada. 80 m² dobra a área."
+  },
+  "exemplo": "Piso de uma sala 8 m × 5 m.",
+  "dicaProva": "Área: multiplica. Perímetro: contorna."
+},
+
+"autoral:1:2.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um reservatório contém 1,5 m³ de água. C",
+  "gabarito": "A",
+  "ideiaCentral": "1 m³ = 1.000 litros.",
+  "aprofundada": "Para converter metros cúbicos em litros, multiplica-se por 1.000. Assim, 1,5 m³ = 1,5 × 1.000 = 1.500 litros.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Conversão",
+    "itens": [
+      "1,5 m³",
+      "1 m³ = 1.000 litros",
+      "1,5 × 1.000",
+      "1.500 litros"
+    ]
+  },
+  "porQueGabarito": "Porque o enunciado dá a equivalência de 1 m³ com 1.000 litros.",
+  "alternativas": {
+    "A": "Correta. 1.500 litros.",
+    "B": "Errada. 150 litros divide por 10.",
+    "C": "Errada. 15.000 litros multiplica por 10.000.",
+    "D": "Errada. 1.050 litros erra a conversão.",
+    "E": "Errada. 0,0015 litro divide por 1.000."
+  },
+  "exemplo": "Uma caixa-d'água de 1,5 m³ guarda 1.500 litros.",
+  "dicaProva": "m³ → litros: ×1.000."
+},
+
+"autoral:1:2.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Três entrevistas, de Ana, Bruno e Caio, ",
+  "gabarito": "A",
+  "ideiaCentral": "Condições de ordem formam uma cadeia: Ana < Bruno < Caio.",
+  "aprofundada": "As condições são Ana antes de Bruno e Caio depois de Bruno. Combinando, Ana < Bruno < Caio. A única ordem compatível é Ana, Bruno e Caio.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ordenação",
+    "itens": [
+      "Ana antes de Bruno",
+      "Caio depois de Bruno",
+      "Cadeia: Ana, Bruno, Caio",
+      "Única ordem possível"
+    ]
+  },
+  "porQueGabarito": "Porque as duas condições encadeadas fixam a posição dos três.",
+  "alternativas": {
+    "A": "Correta. Ana, Bruno, Caio.",
+    "B": "Errada. Bruno antes de Ana viola a primeira condição.",
+    "C": "Errada. Caio primeiro viola a segunda condição.",
+    "D": "Errada. Caio antes de Bruno viola a segunda condição.",
+    "E": "Errada. Bruno antes de Ana viola a primeira condição."
+  },
+  "exemplo": "Se A < B e B < C, então A < B < C.",
+  "dicaProva": "Encadeie as desigualdades."
+},
+
+"autoral:1:2.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Três equipes ocuparão, uma em cada sala,",
+  "gabarito": "A",
+  "ideiaCentral": "Em associação, elimine possibilidades e preencha o que sobra.",
+  "aprofundada": "Beta fica na sala 3. Alfa não pode ficar na sala 1, nem na 3 (ocupada por Beta), então fica na sala 2. Resta a sala 1 para a Gama.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Eliminação",
+    "itens": [
+      "Beta na sala 3",
+      "Alfa fora da sala 1 e da 3: sala 2",
+      "Sobra a sala 1",
+      "Gama na sala 1"
+    ]
+  },
+  "porQueGabarito": "Porque cada equipe ocupa uma sala diferente, e a eliminação fecha o caso.",
+  "alternativas": {
+    "A": "Correta. Na sala 1.",
+    "B": "Errada. A sala 2 é de Alfa.",
+    "C": "Errada. A sala 3 é de Beta.",
+    "D": "Errada. É possível determinar.",
+    "E": "Errada. Gama não fica com Beta."
+  },
+  "exemplo": "Três pessoas, três cadeiras e duas restrições bastam para fechar tudo.",
+  "dicaProva": "Elimine e sobra a resposta."
+},
+
+"autoral:1:2.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Sabe-se que: todo relatório revisado foi",
+  "gabarito": "A",
+  "ideiaCentral": "Silogismo: o que vale para o conjunto vale para o elemento.",
+  "aprofundada": "Todo relatório revisado foi assinado, e nenhum documento assinado está pendente. O relatório específico foi revisado: portanto foi assinado e, por consequência, não está pendente. Nada se afirma sobre a recíproca.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Silogismo",
+    "itens": [
+      "Relatório revisado",
+      "Todo revisado foi assinado",
+      "Nenhum assinado está pendente",
+      "Relatório assinado e não pendente"
+    ]
+  },
+  "porQueGabarito": "Porque as duas premissas se encadeiam e atingem o relatório revisado.",
+  "alternativas": {
+    "A": "Correta. Foi assinado e não está pendente.",
+    "B": "Errada. Contradiz a premissa de que foi revisado.",
+    "C": "Errada. A recíproca não decorre das premissas.",
+    "D": "Errada. Contradiz a segunda premissa.",
+    "E": "Errada. Contradiz a primeira premissa."
+  },
+  "exemplo": "Todo A é B, nenhum B é C, logo nenhum A é C.",
+  "dicaProva": "Encadeie as premissas e cuidado com a recíproca."
+},
+
+"autoral:1:2.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A sequência de códigos numéricos é 3, 6,",
+  "gabarito": "A",
+  "ideiaCentral": "Progressão geométrica de razão 2.",
+  "aprofundada": "Cada termo é o dobro do anterior: 3 × 2 = 6, 6 × 2 = 12, 12 × 2 = 24. O próximo termo é 24 × 2 = 48.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Sequência",
+    "itens": [
+      "3 → 6 (×2)",
+      "6 → 12 (×2)",
+      "12 → 24 (×2)",
+      "24 → 48 (×2)"
+    ]
+  },
+  "porQueGabarito": "Porque a razão constante é 2.",
+  "alternativas": {
+    "A": "Correta. 48.",
+    "B": "Errada. 36 soma 12 em vez de multiplicar por 2.",
+    "C": "Errada. 30 soma 6.",
+    "D": "Errada. 27 não segue a regra.",
+    "E": "Errada. 72 multiplica por 3."
+  },
+  "exemplo": "Dobra, dobra, dobra: 3, 6, 12, 24, 48.",
+  "dicaProva": "Razão constante: multiplique."
+},
+
+"autoral:1:2.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma agente está voltada para o norte. El",
+  "gabarito": "A",
+  "ideiaCentral": "Rotações de 90° à direita e à esquerda: acompanhe passo a passo.",
+  "aprofundada": "Partindo do norte, 90° à direita leva ao leste. Depois, 180° à esquerda leva ao oeste. Por fim, 90° à direita a partir do oeste leva ao norte. A agente termina voltada para o norte.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Direções",
+    "itens": [
+      "Norte",
+      "90° à direita: leste",
+      "180° à esquerda: oeste",
+      "90° à direita: norte"
+    ]
+  },
+  "porQueGabarito": "Porque a rotação total é +90° − 180° + 90° = 0°.",
+  "alternativas": {
+    "A": "Correta. Para o norte.",
+    "B": "Errada. Sul seria 180°.",
+    "C": "Errada. Leste seria 90° à direita.",
+    "D": "Errada. Oeste seria 90° à esquerda.",
+    "E": "Errada. É possível determinar."
+  },
+  "exemplo": "Rotação total: +90° −180° +90° = 0°, e volta ao norte.",
+  "dicaProva": "Some as rotações com sinais."
+},
+
+"autoral:1:2.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "“Perito” está relacionado a “laudo” da m",
+  "gabarito": "A",
+  "ideiaCentral": "Analogia: função e produto próprio do ofício.",
+  "aprofundada": "A relação é entre um profissional e o documento que ele produz. O perito elabora o laudo; o escrivão lavra termos e registros formais dos atos processuais. As demais alternativas são produtos de outros agentes.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Profissional e produto",
+    "colunas": [
+      "Perito",
+      "Escrivão"
+    ],
+    "itens": [
+      {
+        "titulo": "Produz",
+        "valores": [
+          "Laudo",
+          "Termo ou registro de ato processual"
+        ]
+      },
+      {
+        "titulo": "Outros agentes",
+        "valores": [
+          "Juiz: sentença",
+          "Juiz: mandado de prisão"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a analogia liga a função ao documento que ela produz.",
+  "alternativas": {
+    "A": "Correta. Termo ou registro formal de ato processual.",
+    "B": "Errada. A sentença é do juiz.",
+    "C": "Errada. O exame de corpo de delito é do perito.",
+    "D": "Errada. O mandado de prisão é do juiz.",
+    "E": "Errada. O parecer médico é do médico."
+  },
+  "exemplo": "Perito: laudo. Escrivão: termos e certidões.",
+  "dicaProva": "Analogia: mesma relação, mesma natureza."
+},
+
+"autoral:1:2.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma unidade registrou 40, 50 e 60 ocorrê",
+  "gabarito": "A",
+  "ideiaCentral": "Variação percentual = (valor final − valor inicial) ÷ valor inicial.",
+  "aprofundada": "O aumento foi de 50 − 40 = 10 ocorrências. A base do cálculo é o valor inicial (40): 10 ÷ 40 = 0,25 = 25%. Dividir pelo valor final (50) daria 20%, o que seria erro.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Valor inicial: 40; valor final: 50",
+      "Aumento: 50 − 40 = 10",
+      "Taxa: 10 ÷ 40",
+      "25%"
+    ]
+  },
+  "porQueGabarito": "Porque o percentual é calculado sobre a base inicial.",
+  "alternativas": {
+    "A": "Correta. 25%.",
+    "B": "Errada. 10% é o aumento absoluto, e não a taxa.",
+    "C": "Errada. 20% usaria o valor final como base.",
+    "D": "Errada. 50% usaria o valor final como aumento.",
+    "E": "Errada. 125% é a razão entre 50 e 40 com erro de interpretação."
+  },
+  "exemplo": "De 40 para 50, o aumento é de um quarto da base: 25%.",
+  "dicaProva": "Taxa de variação: divida pela base inicial."
+},
+
+"autoral:1:2.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O gráfico de atendimentos diários inform",
+  "gabarito": "A",
+  "ideiaCentral": "A média aritmética é a soma dos valores dividida pela quantidade.",
+  "aprofundada": "A soma dos atendimentos é 12 + 16 + 20 + 12 = 60. Divide-se por 4 dias: 60 ÷ 4 = 15 atendimentos por dia.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Média",
+    "itens": [
+      "Soma: 12 + 16 + 20 + 12 = 60",
+      "Quantidade de dias: 4",
+      "Média: 60 ÷ 4",
+      "15 atendimentos por dia"
+    ]
+  },
+  "porQueGabarito": "Porque a média divide o total pelo número de observações.",
+  "alternativas": {
+    "A": "Correta. 15.",
+    "B": "Errada. 12 é um dos valores (a moda).",
+    "C": "Errada. 16 é um dos valores.",
+    "D": "Errada. 20 é o maior valor.",
+    "E": "Errada. 60 é a soma, e não a média."
+  },
+  "exemplo": "Média de 12, 16, 20 e 12 é 15.",
+  "dicaProva": "Média: soma ÷ quantidade."
+},
+
+"autoral:1:2.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma equipe examina 18 registros por hora",
+  "gabarito": "A",
+  "ideiaCentral": "Produção constante: quantidade = taxa × tempo.",
+  "aprofundada": "Mantido o ritmo de 18 registros por hora, em 7 horas a equipe examina 18 × 7 = 126 registros.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Ritmo: 18 registros por hora",
+      "Tempo: 7 horas",
+      "18 × 7",
+      "126 registros"
+    ]
+  },
+  "porQueGabarito": "Porque o ritmo constante permite multiplicar a taxa pelo tempo.",
+  "alternativas": {
+    "A": "Correta. 126.",
+    "B": "Errada. 108 corresponde a 6 horas.",
+    "C": "Errada. 25 soma 18 + 7.",
+    "D": "Errada. 112 não decorre da multiplicação.",
+    "E": "Errada. 144 corresponde a 8 horas."
+  },
+  "exemplo": "18 por hora em 7 horas: 126.",
+  "dicaProva": "Taxa × tempo."
+},
+
+"autoral:1:2.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um pátio retangular mede 12 m por 7 m. Q",
+  "gabarito": "A",
+  "ideiaCentral": "Perímetro do retângulo = 2 × (comprimento + largura).",
+  "aprofundada": "O perímetro é a soma dos lados: 2 × (12 + 7) = 2 × 19 = 38 m. O produto 12 × 7 = 84 é a área, em m².",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Perímetro e área",
+    "colunas": [
+      "Perímetro",
+      "Área"
+    ],
+    "itens": [
+      {
+        "titulo": "Fórmula",
+        "valores": [
+          "2 × (c + l)",
+          "c × l"
+        ]
+      },
+      {
+        "titulo": "Aqui",
+        "valores": [
+          "38 m",
+          "84 m²"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o perímetro soma os quatro lados.",
+  "alternativas": {
+    "A": "Correta. 38 m.",
+    "B": "Errada. 84 m² é a área e a unidade está errada.",
+    "C": "Errada. 19 é só a soma de dois lados.",
+    "D": "Errada. 42 não decorre da fórmula.",
+    "E": "Errada. 24 dobra apenas o comprimento."
+  },
+  "exemplo": "Cerca em volta de um pátio 12 m × 7 m: 38 m.",
+  "dicaProva": "Perímetro: contorno. Área: superfície."
+},
+
+"autoral:1:2.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em uma tabela numérica, cada valor da se",
+  "gabarito": "A",
+  "ideiaCentral": "Cada valor da segunda linha é o da primeira acrescido de 2.",
+  "aprofundada": "A regra soma 2 a cada valor da primeira linha: 4 → 6, 7 → 9 e 10 → 12. O terceiro valor da segunda linha é, portanto, 12.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tabela",
+    "colunas": [
+      "Primeira linha",
+      "Segunda linha (+2)"
+    ],
+    "itens": [
+      {
+        "titulo": "1º valor",
+        "valores": [
+          "4",
+          "6"
+        ]
+      },
+      {
+        "titulo": "2º valor",
+        "valores": [
+          "7",
+          "9"
+        ]
+      },
+      {
+        "titulo": "3º valor",
+        "valores": [
+          "10",
+          "12"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o terceiro valor da primeira linha é 10 e 10 + 2 = 12.",
+  "alternativas": {
+    "A": "Correta. 12.",
+    "B": "Errada. 10 é o valor da primeira linha.",
+    "C": "Errada. 14 soma 4.",
+    "D": "Errada. 16 soma 6.",
+    "E": "Errada. 8 subtrai 2."
+  },
+  "exemplo": "4, 7 e 10 viram 6, 9 e 12.",
+  "dicaProva": "Aplique a regra a cada posição."
+},
+
+"autoral:1:2.10#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um código é formado por dois algarismos ",
+  "gabarito": "A",
+  "ideiaCentral": "Princípio multiplicativo: 4 × 3 para duas escolhas sem repetição.",
+  "aprofundada": "Há 4 opções para o primeiro algarismo. Como não pode repetir, restam 3 para o segundo. O total é 4 × 3 = 12 códigos. Aqui a ordem importa (12 e 21 são códigos diferentes).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Contagem",
+    "itens": [
+      "1º algarismo: 4 opções",
+      "2º algarismo, sem repetir: 3 opções",
+      "4 × 3",
+      "12 códigos"
+    ]
+  },
+  "porQueGabarito": "Porque a ordem importa e não há repetição.",
+  "alternativas": {
+    "A": "Correta. 12.",
+    "B": "Errada. 8 soma 4 + 4.",
+    "C": "Errada. 16 permitiria repetição.",
+    "D": "Errada. 6 seria combinação (ordem não importa).",
+    "E": "Errada. 4 desconsidera o segundo algarismo."
+  },
+  "exemplo": "Arranjo de 4 tomados 2 a 2: 4 × 3.",
+  "dicaProva": "Ordem importa: arranjo."
+},
+
+"autoral:1:2.10#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma urna contém 3 fichas vermelhas e 2 a",
+  "gabarito": "A",
+  "ideiaCentral": "Probabilidade = casos favoráveis ÷ casos possíveis.",
+  "aprofundada": "A urna tem 3 fichas vermelhas e 2 azuis, ou seja, 5 fichas igualmente prováveis. A probabilidade de ser vermelha é 3/5 (60%).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Probabilidade",
+    "itens": [
+      "Casos favoráveis: 3 vermelhas",
+      "Casos possíveis: 5 fichas",
+      "P = 3 ÷ 5",
+      "3/5"
+    ]
+  },
+  "porQueGabarito": "Porque são 3 favoráveis em 5 possíveis.",
+  "alternativas": {
+    "A": "Correta. 3/5.",
+    "B": "Errada. 2/5 é a probabilidade de azul.",
+    "C": "Errada. 1/2 ignora as quantidades.",
+    "D": "Errada. 3/2 é maior que 1.",
+    "E": "Errada. 2/3 compara azuis com vermelhas."
+  },
+  "exemplo": "3 em 5 fichas são vermelhas.",
+  "dicaProva": "P = favoráveis ÷ possíveis."
+},
+
+"autoral:1:2.10#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "De um grupo de 5 investigadores, serão e",
+  "gabarito": "A",
+  "ideiaCentral": "Combinação: a ordem não importa, C(n, p) = n! ÷ (p!(n−p)!).",
+  "aprofundada": "Escolher 2 entre 5 sem distinguir a ordem é C(5,2) = (5 × 4) ÷ 2 = 10 equipes. Se a ordem importasse, seriam 20 arranjos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Arranjo e combinação",
+    "colunas": [
+      "Arranjo A(5,2)",
+      "Combinação C(5,2)"
+    ],
+    "itens": [
+      {
+        "titulo": "Ordem importa?",
+        "valores": [
+          "Sim",
+          "Não"
+        ]
+      },
+      {
+        "titulo": "Valor",
+        "valores": [
+          "20",
+          "10"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque \"sem distinção de cargos ou ordem\" indica combinação.",
+  "alternativas": {
+    "A": "Correta. 10.",
+    "B": "Errada. 20 é o arranjo.",
+    "C": "Errada. 25 permitiria repetição.",
+    "D": "Errada. 5 não conta as duplas.",
+    "E": "Errada. 15 não decorre da fórmula."
+  },
+  "exemplo": "Maria e João formam a mesma equipe que João e Maria.",
+  "dicaProva": "Sem ordem: combinação."
+},
+
+"autoral:1:2.11#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Dois ângulos internos de um triângulo me",
+  "gabarito": "A",
+  "ideiaCentral": "A soma dos ângulos internos de um triângulo é 180°.",
+  "aprofundada": "O terceiro ângulo é 180° − 48° − 67° = 65°.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Soma dos ângulos internos: 180°",
+      "Dois ângulos conhecidos: 48° + 67° = 115°",
+      "180° − 115°",
+      "65°"
+    ]
+  },
+  "porQueGabarito": "Porque a soma dos três ângulos é 180°.",
+  "alternativas": {
+    "A": "Correta. 65°.",
+    "B": "Errada. 55° erra a subtração.",
+    "C": "Errada. 75° erra a subtração.",
+    "D": "Errada. 115° é a soma dos dois ângulos.",
+    "E": "Errada. 245° ultrapassa 180°."
+  },
+  "exemplo": "48° + 67° = 115°, e faltam 65° para 180°.",
+  "dicaProva": "Triângulo: 180°."
+},
+
+"autoral:1:2.11#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um terreno retangular mede 9 m por 6 m. ",
+  "gabarito": "A",
+  "ideiaCentral": "Área = c × l; perímetro = 2 × (c + l).",
+  "aprofundada": "Para 9 m × 6 m, a área é 9 × 6 = 54 m² e o perímetro é 2 × (9 + 6) = 30 m. A ordem importa: a pergunta pede primeiro a área, depois o perímetro.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Terreno 9 m × 6 m",
+    "colunas": [
+      "Área",
+      "Perímetro"
+    ],
+    "itens": [
+      {
+        "titulo": "Fórmula",
+        "valores": [
+          "c × l",
+          "2 × (c + l)"
+        ]
+      },
+      {
+        "titulo": "Valor",
+        "valores": [
+          "54 m²",
+          "30 m"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os valores são 54 m² e 30 m, na ordem pedida.",
+  "alternativas": {
+    "A": "Correta. 54 m² e 30 m.",
+    "B": "Errada. Inverte área e perímetro.",
+    "C": "Errada. 15 m² não decorre da fórmula.",
+    "D": "Errada. 15 m não é o perímetro.",
+    "E": "Errada. 27 m² não decorre da fórmula."
+  },
+  "exemplo": "Gramado 9 × 6: 54 m². Cerca ao redor: 30 m.",
+  "dicaProva": "Área e perímetro: não confunda."
+},
+
+"autoral:1:2.11#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Dois ângulos são complementares. Se um d",
+  "gabarito": "A",
+  "ideiaCentral": "Ângulos complementares somam 90°.",
+  "aprofundada": "Se dois ângulos são complementares, a soma é 90°. O outro ângulo mede 90° − 34° = 56°. Os suplementares é que somam 180°.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Complementares e suplementares",
+    "colunas": [
+      "Complementares",
+      "Suplementares"
+    ],
+    "itens": [
+      {
+        "titulo": "Soma",
+        "valores": [
+          "90°",
+          "180°"
+        ]
+      },
+      {
+        "titulo": "Com 34°",
+        "valores": [
+          "56°",
+          "146°"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o complemento de 34° é 56°.",
+  "alternativas": {
+    "A": "Correta. 56°.",
+    "B": "Errada. 146° é o suplemento.",
+    "C": "Errada. 66° erra a subtração.",
+    "D": "Errada. 34° repete o ângulo.",
+    "E": "Errada. 90° é a soma."
+  },
+  "exemplo": "34° + 56° = 90°.",
+  "dicaProva": "Complementar: 90°. Suplementar: 180°."
+},
+
+"autoral:1:2.12#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Os tempos de atendimento, em minutos, fo",
+  "gabarito": "A",
+  "ideiaCentral": "A média é a soma dos valores dividida pela quantidade.",
+  "aprofundada": "Soma: 4 + 6 + 8 + 10 = 28. Quantidade: 4. Média: 28 ÷ 4 = 7 minutos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Média",
+    "itens": [
+      "Soma: 28",
+      "Quantidade: 4",
+      "28 ÷ 4",
+      "7 minutos"
+    ]
+  },
+  "porQueGabarito": "Porque a média resume o conjunto pelo ponto de equilíbrio.",
+  "alternativas": {
+    "A": "Correta. 7 minutos.",
+    "B": "Errada. 6 minutos é um dos valores.",
+    "C": "Errada. 8 minutos é um dos valores.",
+    "D": "Errada. 28 minutos é a soma.",
+    "E": "Errada. 4 minutos é o menor valor."
+  },
+  "exemplo": "4, 6, 8 e 10 têm média 7.",
+  "dicaProva": "Média: soma ÷ quantidade."
+},
+
+"autoral:1:2.12#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Considere os valores ordenados 2, 4, 7, ",
+  "gabarito": "A",
+  "ideiaCentral": "A mediana é o valor central da lista ordenada.",
+  "aprofundada": "Com cinco valores ordenados (2, 4, 7, 9, 12), a mediana é o terceiro: 7. Com número par de valores, seria a média dos dois centrais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Medidas de posição",
+    "colunas": [
+      "Média",
+      "Mediana"
+    ],
+    "itens": [
+      {
+        "titulo": "Definição",
+        "valores": [
+          "Soma ÷ quantidade",
+          "Valor central da lista ordenada"
+        ]
+      },
+      {
+        "titulo": "Aqui",
+        "valores": [
+          "6,8",
+          "7"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o valor central da lista ordenada é 7.",
+  "alternativas": {
+    "A": "Correta. 7.",
+    "B": "Errada. 4 é o segundo valor.",
+    "C": "Errada. 6,8 é a média.",
+    "D": "Errada. 9 é o quarto valor.",
+    "E": "Errada. 12 é o maior valor."
+  },
+  "exemplo": "Ordenou? Pegue o do meio.",
+  "dicaProva": "Mediana: ordene e ache o centro."
+},
+
+"autoral:1:2.12#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Considere a população de valores 2, 4 e ",
+  "gabarito": "A",
+  "ideiaCentral": "O desvio padrão populacional é a raiz quadrada da variância populacional.",
+  "aprofundada": "A média é (2 + 4 + 6) ÷ 3 = 4. Os desvios ao quadrado são 4, 0 e 4, somando 8. A variância populacional é 8 ÷ 3. O desvio padrão é √(8/3).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Média: 4",
+      "Desvios ao quadrado: 4, 0, 4 (soma 8)",
+      "Variância populacional: 8 ÷ 3",
+      "Desvio padrão: √(8/3)"
+    ]
+  },
+  "porQueGabarito": "Porque a variância é dividida por n (população), e o desvio é a raiz dela.",
+  "alternativas": {
+    "A": "Correta. √(8/3).",
+    "B": "Errada. 4 é a média.",
+    "C": "Errada. 2 não decorre do cálculo.",
+    "D": "Errada. 8/3 é a variância, sem a raiz.",
+    "E": "Errada. √8 divide a soma por 1, e não por 3."
+  },
+  "exemplo": "População: divida por n. Amostra: divida por n − 1.",
+  "dicaProva": "Desvio padrão = √variância."
+},
+
+"autoral:1:2.13#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "No plano cartesiano, qual é a distância ",
+  "gabarito": "A",
+  "ideiaCentral": "Distância entre dois pontos: √[(x₂−x₁)² + (y₂−y₁)²].",
+  "aprofundada": "Entre A(1, 2) e B(4, 6): Δx = 3 e Δy = 4. A distância é √(9 + 16) = √25 = 5 unidades. É o teorema de Pitágoras.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Cálculo",
+    "itens": [
+      "Δx = 4 − 1 = 3",
+      "Δy = 6 − 2 = 4",
+      "√(3² + 4²) = √25",
+      "5 unidades"
+    ]
+  },
+  "porQueGabarito": "Porque os catetos medem 3 e 4, e a hipotenusa é 5.",
+  "alternativas": {
+    "A": "Correta. 5 unidades.",
+    "B": "Errada. 7 soma os catetos.",
+    "C": "Errada. 4 é só Δy.",
+    "D": "Errada. 25 é o quadrado da distância.",
+    "E": "Errada. √7 não decorre da fórmula."
+  },
+  "exemplo": "Triângulo 3-4-5.",
+  "dicaProva": "Distância = hipotenusa."
+},
+
+"autoral:1:2.13#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O ponto P(−3, 5) está localizado em qual",
+  "gabarito": "A",
+  "ideiaCentral": "O 2º quadrante tem x negativo e y positivo.",
+  "aprofundada": "O ponto P(−3, 5) tem abscissa negativa e ordenada positiva, portanto está no segundo quadrante. Não está sobre nenhum eixo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quadrantes",
+    "colunas": [
+      "1º",
+      "2º",
+      "3º",
+      "4º"
+    ],
+    "itens": [
+      {
+        "titulo": "Sinal de x",
+        "valores": [
+          "+",
+          "−",
+          "−",
+          "+"
+        ]
+      },
+      {
+        "titulo": "Sinal de y",
+        "valores": [
+          "+",
+          "+",
+          "−",
+          "−"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque (−, +) é o segundo quadrante.",
+  "alternativas": {
+    "A": "Correta. Segundo quadrante.",
+    "B": "Errada. O primeiro é (+, +).",
+    "C": "Errada. O terceiro é (−, −).",
+    "D": "Errada. O quarto é (+, −).",
+    "E": "Errada. Não está sobre o eixo das ordenadas, pois x ≠ 0."
+  },
+  "exemplo": "x negativo, y positivo: canto superior esquerdo.",
+  "dicaProva": "Quadrantes: sentido anti-horário a partir de (+, +)."
+},
+
+"autoral:1:2.13#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Qual é o ponto médio do segmento cujas e",
+  "gabarito": "A",
+  "ideiaCentral": "O ponto médio é a média das coordenadas.",
+  "aprofundada": "O ponto médio de A(2, 4) e B(8, 10) é ((2 + 8) ÷ 2, (4 + 10) ÷ 2) = (5, 7).",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ponto médio",
+    "itens": [
+      "x: (2 + 8) ÷ 2 = 5",
+      "y: (4 + 10) ÷ 2 = 7",
+      "Ponto médio M",
+      "(5, 7)"
+    ]
+  },
+  "porQueGabarito": "Porque o ponto médio usa a média de cada coordenada.",
+  "alternativas": {
+    "A": "Correta. (5, 7).",
+    "B": "Errada. (10, 14) é a soma, sem dividir.",
+    "C": "Errada. (6, 6) não decorre da fórmula.",
+    "D": "Errada. (3, 5) é a metade da diferença.",
+    "E": "Errada. (4, 8) não decorre da fórmula."
+  },
+  "exemplo": "Metade do caminho entre A e B.",
+  "dicaProva": "Ponto médio: média das coordenadas."
+},
+
+"autoral:1:2.14#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Três pastas — azul, verde e vermelha — c",
+  "gabarito": "A",
+  "ideiaCentral": "Problemas de associação se resolvem por eliminação.",
+  "aprofundada": "A fotografia está na pasta verde. O relatório não está na azul; como a verde já tem a fotografia, o relatório está na vermelha. Resta o mapa na pasta azul.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Eliminação",
+    "itens": [
+      "Fotografia na verde",
+      "Relatório fora da azul e da verde: vermelha",
+      "Sobra o mapa",
+      "Pasta azul: mapa"
+    ]
+  },
+  "porQueGabarito": "Porque cada item e cada pasta são únicos.",
+  "alternativas": {
+    "A": "Correta. O mapa.",
+    "B": "Errada. A fotografia está na verde.",
+    "C": "Errada. O relatório não está na azul.",
+    "D": "Errada. É possível determinar.",
+    "E": "Errada. Cada pasta contém um item."
+  },
+  "exemplo": "Preencha o que é fixo e elimine o resto.",
+  "dicaProva": "Associação: elimine e sobra."
+},
+
+"autoral:1:2.14#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Considere: “Se o sistema está ativo, ent",
+  "gabarito": "A",
+  "ideiaCentral": "Modus tollens: de p → q e ¬q, conclui-se ¬p.",
+  "aprofundada": "A estrutura é \"se o sistema está ativo, então o alerta foi enviado\" e \"o alerta não foi enviado\". Por modus tollens (negação do consequente), conclui-se que o sistema não está ativo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Regras de inferência",
+    "colunas": [
+      "Modus ponens",
+      "Modus tollens"
+    ],
+    "itens": [
+      {
+        "titulo": "Premissas",
+        "valores": [
+          "p → q e p",
+          "p → q e ¬q"
+        ]
+      },
+      {
+        "titulo": "Conclusão",
+        "valores": [
+          "q",
+          "¬p"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a negação do consequente leva à negação do antecedente.",
+  "alternativas": {
+    "A": "Correta. O sistema não está ativo.",
+    "B": "Errada. Contradiz a conclusão válida.",
+    "C": "Errada. Contradiz a segunda premissa.",
+    "D": "Errada. Contradição.",
+    "E": "Errada. Há relação lógica entre as premissas."
+  },
+  "exemplo": "Se choveu, o chão está molhado; o chão não está molhado, logo não choveu.",
+  "dicaProva": "p → q e ¬q: ¬p."
+},
+
+"autoral:1:2.14#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma sequência segue o padrão 2, 5, 11, 2",
+  "gabarito": "A",
+  "ideiaCentral": "Sequência recursiva: an+1 = 2·an + 1.",
+  "aprofundada": "A regra dobra o termo e soma 1: 2 → 5, 5 → 11, 11 → 23. Então 23 → 2 × 23 + 1 = 47.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Aplicação da regra",
+    "itens": [
+      "2 × 2 + 1 = 5",
+      "5 × 2 + 1 = 11",
+      "11 × 2 + 1 = 23",
+      "23 × 2 + 1 = 47"
+    ]
+  },
+  "porQueGabarito": "Porque a regra recursiva é aplicada ao último termo conhecido.",
+  "alternativas": {
+    "A": "Correta. 47.",
+    "B": "Errada. 46 esquece de somar 1.",
+    "C": "Errada. 45 erra o cálculo.",
+    "D": "Errada. 48 dobra 24.",
+    "E": "Errada. 49 soma 3 em vez de 1."
+  },
+  "exemplo": "Cada termo é o dobro do anterior mais um.",
+  "dicaProva": "Termo seguinte: dobro + 1."
+},
+
+"autoral:1:2.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma tabela apresenta 18 ocorrências de f",
+  "gabarito": "A",
+  "ideiaCentral": "O total é a soma das frequências da tabela.",
+  "aprofundada": "Somando as frequências: 18 + 12 + 10 = 40 ocorrências. Cada categoria é distinta, e a tabela as separa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Tabela de ocorrências",
+    "colunas": [
+      "Furto",
+      "Roubo",
+      "Dano",
+      "Total"
+    ],
+    "itens": [
+      {
+        "titulo": "Ocorrências",
+        "valores": [
+          "18",
+          "12",
+          "10",
+          "40"
+        ]
+      },
+      {
+        "titulo": "Soma acumulada",
+        "valores": [
+          "18",
+          "30",
+          "40",
+          "40"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o total é a soma das três categorias.",
+  "alternativas": {
+    "A": "Correta. 40.",
+    "B": "Errada. 30 omite uma categoria.",
+    "C": "Errada. 38 soma incorretamente.",
+    "D": "Errada. 42 soma incorretamente.",
+    "E": "Errada. 2160 multiplica os valores."
+  },
+  "exemplo": "18 + 12 = 30 e 30 + 10 = 40.",
+  "dicaProva": "Total: some as frequências."
+},
+
+"autoral:1:2.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma equipe percorreu 3/4 de uma rota pel",
+  "gabarito": "A",
+  "ideiaCentral": "A soma de frações exige denominador comum.",
+  "aprofundada": "Com mínimo múltiplo comum 20, 3/4 = 15/20 e 2/5 = 8/20. Somando, 23/20 = 1 + 3/20. Como a soma é maior que 1, as duas frações, somadas, ultrapassam o valor de uma rota inteira; trata-se de um resultado matemático válido para a soma pedida, ainda que o contexto seja idealizado.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Soma de frações",
+    "itens": [
+      "MMC de 4 e 5: 20",
+      "3/4 = 15/20 e 2/5 = 8/20",
+      "Soma: 15/20 + 8/20",
+      "Resultado: 23/20"
+    ]
+  },
+  "porQueGabarito": "Porque 15/20 + 8/20 = 23/20.",
+  "alternativas": {
+    "A": "Correta. 23/20.",
+    "B": "Errada. 5/9 soma numeradores e denominadores.",
+    "C": "Errada. 6/20 não decorre da soma.",
+    "D": "Errada. 1/20 é a diferença entre 3/4 e 2/5 escrita incorretamente.",
+    "E": "Errada. 7/10 não é a soma."
+  },
+  "exemplo": "3/4 + 2/5 passa de 1, então a soma das partes é maior que o inteiro.",
+  "dicaProva": "Frações: MMC antes de somar."
 }
 };
