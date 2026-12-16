@@ -156,7 +156,8 @@ function rjResponder(letra){
   const correta=letra===q.gabarito;
   try{
     const repo=smartRepo();smartEnsureMigrated(repo);
-    PCMGSmart.registrarTentativa(repo,{id:`rj-${q.id}-${Date.now()}`,concurso:"PC-RJ",questaoId:q.id,aulaId:null,disciplina:q.materia,tema:q.tema,respostaDada:letra,correta,data:new Date().toISOString(),tempoSeg:Math.max(0,Math.round((Date.now()-rjMostradaEm)/1000))});
+    const tentativa={id:`rj-${q.id}-${Date.now()}`,concurso:"PC-RJ",questaoId:q.id,exerciseId:q.id,source:"Banco oficial PC-RJ",subjectIndex:-1,aulaId:null,disciplina:q.materia,tema:q.tema,respostaDada:letra,correta,data:new Date().toISOString(),tempoSeg:Math.max(0,Math.round((Date.now()-rjMostradaEm)/1000))};
+    if(PCMGSmart.registrarTentativa(repo,tentativa))PCMGSmart.agendarRevisaoQuestao(repo,tentativa,new Date());
   }catch(erro){}
   rjGravar(RJ_REVISOES,rjLer(RJ_REVISOES).filter(r=>r.questaoId!==q.id));
   document.querySelectorAll("#rjAlternativas button.opt").forEach(botao=>{
@@ -165,7 +166,7 @@ function rjResponder(letra){
     else if(botao.dataset.letra===letra)botao.classList.add("bad");
   });
   $("rjFeedback").innerHTML=`<div class="box ex ${correta?"ok":"er"}"><b>${correta?"Você acertou":"Você errou"}</b> · Gabarito oficial: ${q.gabarito} · Sua resposta: ${letra}
-    ${correta?"":`<div class="rj-agendar"><span>Refazer esta questão em:</span><button type="button" onclick="rjAgendar(1)">1 dia</button><button type="button" onclick="rjAgendar(3)">3 dias</button><button type="button" onclick="rjAgendar(7)">7 dias</button><span id="rjAgendado" class="mut" role="status"></span></div>`}
+    ${correta?"":`<p class="mut">A próxima revisão foi programada automaticamente no plano de estudos, se houver cronograma ativo.</p>`}
     ${rjComentarioHtml(q,letra)}</div>`;
   $("rjFeedback").scrollIntoView({block:"start"});
 }
