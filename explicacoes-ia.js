@@ -11687,5 +11687,2790 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "A PM patrulha as ruas; a Polícia Civil investiga o crime ocorrido.",
   "dicaProva": "PM = ostensiva; PC = judiciária."
+},
+
+"autoral:4:1.1.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma questão contrapõe atuação administra",
+  "gabarito": "A",
+  "ideiaCentral": "A Administração Pública é a atuação de órgãos e entidades estatais voltada às finalidades públicas, sob regime jurídico próprio.",
+  "aprofundada": "A Administração Pública compreende a atuação administrativa do Estado por seus órgãos e entidades. O art. 37 da CF submete a Administração direta e indireta aos princípios ali previstos, e o Decreto-Lei nº 200/1967, art. 4º, organiza a Administração Federal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Administração e atividade privada",
+    "colunas": [
+      "Administração Pública",
+      "Atividade empresarial privada"
+    ],
+    "itens": [
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Interesse público",
+          "Lucro e interesse particular"
+        ]
+      },
+      {
+        "titulo": "Regime",
+        "valores": [
+          "Princípios do art. 37",
+          "Direito privado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o critério é a atuação estatal voltada à finalidade pública, e não a natureza da atividade.",
+  "alternativas": {
+    "A": "Correta. Atuação estatal voltada à finalidade pública, sob o regime aplicável.",
+    "B": "Errada. Atividade de pessoa física não é Administração.",
+    "C": "Errada. Não se limita aos tribunais.",
+    "D": "Errada. Empresa privada subsidiada não é Administração.",
+    "E": "Errada. Decisão de cidadão não é atuação administrativa."
+  },
+  "exemplo": "Uma secretaria que emite alvarás exerce atuação administrativa.",
+  "dicaProva": "Administração = atuação estatal para fins públicos."
+},
+
+"autoral:4:1.1.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma secretaria estadual executa política",
+  "gabarito": "A",
+  "ideiaCentral": "A execução de políticas e serviços por secretaria estadual é função administrativa.",
+  "aprofundada": "A execução de políticas e serviços é atividade própria da Administração Pública. Os órgãos administrativos observam os princípios do art. 37 da Constituição, sem exercer função legislativa ou jurisdicional típicas.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Funções do Estado",
+    "colunas": [
+      "Administrativa",
+      "Legislativa",
+      "Jurisdicional"
+    ],
+    "itens": [
+      {
+        "titulo": "Típica de",
+        "valores": [
+          "Executivo",
+          "Legislativo",
+          "Judiciário"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Executar política pública",
+          "Editar leis",
+          "Julgar processos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a secretaria executa política pública, e isso é função administrativa.",
+  "alternativas": {
+    "A": "Correta. Função administrativa por órgão da Administração.",
+    "B": "Errada. Não é atividade jurisdicional típica.",
+    "C": "Errada. Não é função legislativa.",
+    "D": "Errada. Não é atividade privada.",
+    "E": "Errada. Não é controle externo pelo cidadão."
+  },
+  "exemplo": "A secretaria de saúde que organiza vacinação exerce função administrativa.",
+  "dicaProva": "Executar política = administrar."
+},
+
+"autoral:4:1.1.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente público alega que, por atuar e",
+  "gabarito": "A",
+  "ideiaCentral": "Os princípios do art. 37 vinculam a Administração, e conhecimento técnico não os afasta.",
+  "aprofundada": "O art. 37, caput, vincula a Administração direta e indireta aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência, sem afastamento por especialidade técnica.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 37, caput",
+    "itens": [
+      "Legalidade",
+      "Impessoalidade",
+      "Moralidade",
+      "Publicidade",
+      "Eficiência"
+    ]
+  },
+  "porQueGabarito": "Porque a área técnica não exclui o dever de observar os princípios.",
+  "alternativas": {
+    "A": "Correta. A alegação é incorreta; a atuação segue os princípios do art. 37.",
+    "B": "Errada. Conhecimento especializado não afasta os princípios.",
+    "C": "Errada. A Administração indireta também se submete.",
+    "D": "Errada. Valem também fora de contratações.",
+    "E": "Errada. A falta de publicação não afasta os princípios."
+  },
+  "exemplo": "Um engenheiro público não pode escolher fornecedor sem critérios objetivos.",
+  "dicaProva": "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência."
+},
+
+"autoral:4:1.1.1.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade escolhe fornecedor por pr",
+  "gabarito": "A",
+  "ideiaCentral": "A escolha por preferência pessoal fere a impessoalidade (art. 37, caput).",
+  "aprofundada": "A escolha baseada em preferência pessoal contraria a impessoalidade. A Administração deve atuar para finalidade pública, sem favorecimento, aplicando critérios objetivos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Impessoalidade",
+    "itens": [
+      "Critérios objetivos disponíveis",
+      "Escolha por preferência pessoal",
+      "Favorecimento",
+      "Violação da impessoalidade"
+    ]
+  },
+  "porQueGabarito": "Porque o favorecimento pessoal contraria o dever de tratar todos sem privilégios.",
+  "alternativas": {
+    "A": "Correta. Impessoalidade.",
+    "B": "Errada. Continuidade trata da não interrupção do serviço.",
+    "C": "Errada. Autotutela é o poder de rever os próprios atos.",
+    "D": "Errada. Presunção de legitimidade é atributo do ato.",
+    "E": "Errada. Especialidade se relaciona à criação das entidades."
+  },
+  "exemplo": "Contratar a empresa de um amigo sem licitação ou critério viola a impessoalidade.",
+  "dicaProva": "Sem favorecimento = impessoalidade."
+},
+
+"autoral:4:1.1.1.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente pratica ato sem identificar au",
+  "gabarito": "A",
+  "ideiaCentral": "A Administração só pode agir com autorização normativa e dentro da competência (legalidade).",
+  "aprofundada": "A Administração submete-se à legalidade do art. 37, caput: deve atuar com fundamento e dentro da competência normativa. Ao particular é lícito fazer o que a lei não proíbe; à Administração, só o que a lei autoriza.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Legalidade",
+    "colunas": [
+      "Particular",
+      "Administração"
+    ],
+    "itens": [
+      {
+        "titulo": "Pode fazer",
+        "valores": [
+          "O que a lei não proíbe",
+          "O que a lei autoriza"
+        ]
+      },
+      {
+        "titulo": "Base da ação",
+        "valores": [
+          "Autonomia da vontade",
+          "Competência e autorização normativa"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o agente aplicou ao Estado a lógica do particular.",
+  "alternativas": {
+    "A": "Correta. Legalidade administrativa.",
+    "B": "Errada. Publicidade não trata exclusivamente de sigilo.",
+    "C": "Errada. Eficiência não dispensa previsão legal.",
+    "D": "Errada. Impessoalidade não permite arbitrariedade.",
+    "E": "Errada. Moralidade não substitui todas as normas."
+  },
+  "exemplo": "O servidor não pode criar uma taxa por portaria sem lei.",
+  "dicaProva": "Particular: pode tudo que a lei não proíbe. Administração: só o que a lei permite."
+},
+
+"autoral:4:1.1.1.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um órgão divulga os atos oficiais, mas m",
+  "gabarito": "A",
+  "ideiaCentral": "Publicidade e eficiência são princípios distintos, e ambos devem ser observados.",
+  "aprofundada": "O art. 37, caput, prevê publicidade e eficiência como princípios distintos. A divulgação do ato não justifica morosidade sem razão, e a eficiência não afasta os deveres de transparência.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Publicidade e eficiência",
+    "colunas": [
+      "Publicidade",
+      "Eficiência"
+    ],
+    "itens": [
+      {
+        "titulo": "Exige",
+        "valores": [
+          "Divulgação e transparência",
+          "Boa gestão e rapidez útil"
+        ]
+      },
+      {
+        "titulo": "Não justifica",
+        "valores": [
+          "Ocultar sem fundamento",
+          "Demora sem razão"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque um princípio não substitui o outro.",
+  "alternativas": {
+    "A": "Correta. Distintos, e ambos devem ser observados.",
+    "B": "Errada. A publicidade não elimina a eficiência.",
+    "C": "Errada. A eficiência não autoriza ocultar atos.",
+    "D": "Errada. A demora não é sempre lícita.",
+    "E": "Errada. Os princípios se aplicam também a procedimentos."
+  },
+  "exemplo": "Publicar o edital, mas demorar meses sem motivo, ainda viola a eficiência.",
+  "dicaProva": "Publicar não basta; é preciso ser eficiente."
+},
+
+"autoral:4:1.1.1.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma secretaria integra a estrutura inter",
+  "gabarito": "A",
+  "ideiaCentral": "A secretaria é órgão sem personalidade jurídica e integra a Administração direta.",
+  "aprofundada": "Órgãos como secretarias integram a estrutura dos entes federativos e compõem a Administração direta. O Decreto-Lei nº 200/1967, art. 4º, distingue Administração direta e indireta no âmbito federal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Administração direta e indireta",
+    "colunas": [
+      "Direta",
+      "Indireta"
+    ],
+    "itens": [
+      {
+        "titulo": "Personalidade jurídica",
+        "valores": [
+          "Do próprio ente político",
+          "Própria"
+        ]
+      },
+      {
+        "titulo": "Exemplos",
+        "valores": [
+          "Secretarias e ministérios",
+          "Autarquias, fundações, empresas estatais"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque órgão não tem personalidade própria; ele integra o ente político.",
+  "alternativas": {
+    "A": "Correta. Administração direta.",
+    "B": "Errada. Autarquia tem personalidade própria.",
+    "C": "Errada. Empresa pública tem personalidade de direito privado.",
+    "D": "Errada. A secretaria não é fundação privada.",
+    "E": "Errada. Não é concessionária."
+  },
+  "exemplo": "O Ministério da Saúde integra a Administração direta da União.",
+  "dicaProva": "Órgão = direta. Pessoa jurídica própria = indireta."
+},
+
+"autoral:4:1.1.1.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A lei autoriza a criação de uma autarqui",
+  "gabarito": "A",
+  "ideiaCentral": "A autarquia tem personalidade jurídica própria; o órgão integra o ente político.",
+  "aprofundada": "A Administração indireta é composta por entidades com personalidade jurídica própria. Órgãos da Administração direta não têm personalidade distinta do ente que integram. A organização geral consta do art. 4º do Decreto-Lei nº 200/1967.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Descentralização",
+    "itens": [
+      "Lei autoriza ou cria a entidade",
+      "Entidade com personalidade própria",
+      "Atividade administrativa descentralizada",
+      "Controle público permanece"
+    ]
+  },
+  "porQueGabarito": "Porque a descentralização cria pessoa jurídica própria, e o órgão apenas desconcentra.",
+  "alternativas": {
+    "A": "Correta. A autarquia tem personalidade própria; o órgão integra o ente político.",
+    "B": "Errada. A autarquia se submete a controle público.",
+    "C": "Errada. O órgão não tem personalidade distinta do Estado.",
+    "D": "Errada. Autarquia não é empresa privada.",
+    "E": "Errada. A descentralização não elimina a finalidade pública."
+  },
+  "exemplo": "O INSS é autarquia; um departamento do ministério é apenas órgão.",
+  "dicaProva": "Autarquia: pessoa jurídica. Órgão: sem personalidade."
+},
+
+"autoral:4:1.1.1.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Poder Executivo pretende criar uma emp",
+  "gabarito": "A",
+  "ideiaCentral": "A criação de empresa pública exige lei específica autorizando (art. 37, XIX).",
+  "aprofundada": "O art. 37, XIX, exige lei específica para autorizar a instituição de empresa pública, sociedade de economia mista e fundação. A autarquia é criada diretamente por lei específica.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Criação (art. 37, XIX)",
+    "colunas": [
+      "Autarquia",
+      "Empresa pública, economia mista e fundação"
+    ],
+    "itens": [
+      {
+        "titulo": "Como nasce",
+        "valores": [
+          "Criada por lei específica",
+          "Lei específica autoriza a instituição"
+        ]
+      },
+      {
+        "titulo": "Exige",
+        "valores": [
+          "Lei específica",
+          "Lei específica e registro"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 37, XIX, exige lei específica para autorizar a empresa pública.",
+  "alternativas": {
+    "A": "Correta. Art. 37, XIX.",
+    "B": "Errada. O caput não autoriza automaticamente criar qualquer entidade.",
+    "C": "Errada. O art. 173 não dispensa lei.",
+    "D": "Errada. O Código Civil não cria empresas públicas.",
+    "E": "Errada. O art. 5º, XXXV, trata do acesso à Justiça."
+  },
+  "exemplo": "A Casa da Moeda foi autorizada por lei específica.",
+  "dicaProva": "Empresa pública: lei autoriza."
+},
+
+"autoral:4:1.1.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa investida em cargo público ex",
+  "gabarito": "A",
+  "ideiaCentral": "Quem exerce atribuições estatais é agente público, sob o regime do respectivo vínculo.",
+  "aprofundada": "Agente público é expressão ampla para quem exerce função pública, em vínculo e regime que variam conforme a categoria. A Constituição, arts. 37, 39 e 41, disciplina aspectos do serviço público e dos servidores.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Agente público",
+    "itens": [
+      "Exerce atribuições estatais",
+      "Vínculo e regime variam",
+      "Pode ser servidor, empregado ou outro",
+      "Submete-se ao regime do vínculo"
+    ]
+  },
+  "porQueGabarito": "Porque o exercício de atribuições estatais torna a pessoa agente público.",
+  "alternativas": {
+    "A": "Correta. Agente público, no regime do vínculo correspondente.",
+    "B": "Errada. Nem sempre é empregada de empresa privada.",
+    "C": "Errada. Nem todo agente é político.",
+    "D": "Errada. Não é particular sem deveres funcionais.",
+    "E": "Errada. Não é necessariamente servidora federal."
+  },
+  "exemplo": "Um servidor municipal também é agente público.",
+  "dicaProva": "Agente público = gênero; servidor = espécie."
+},
+
+"autoral:4:1.1.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma servidora estatutária e um empregado",
+  "gabarito": "A",
+  "ideiaCentral": "Servidor estatutário e empregado celetista podem ser agentes públicos com regimes distintos.",
+  "aprofundada": "A expressão agente público abrange categorias distintas. O vínculo estatutário e o emprego público têm regimes próprios, e a incidência de normas deve ser verificada conforme a entidade e o cargo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Regimes",
+    "colunas": [
+      "Estatutário",
+      "Celetista"
+    ],
+    "itens": [
+      {
+        "titulo": "Vínculo",
+        "valores": [
+          "Cargo, regido por estatuto",
+          "Emprego, regido pela CLT"
+        ]
+      },
+      {
+        "titulo": "É agente público?",
+        "valores": [
+          "Sim",
+          "Sim"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque ambos são agentes públicos, mas os regimes não são idênticos.",
+  "alternativas": {
+    "A": "Correta. Ambos podem ser agentes públicos, com regimes não idênticos.",
+    "B": "Errada. O celetista também pode ser agente público.",
+    "C": "Errada. Empregado público não é necessariamente agente político.",
+    "D": "Errada. O empregador estatal não iguala os contratos.",
+    "E": "Errada. O regime não depende só do nome do cargo."
+  },
+  "exemplo": "Servidor da União é estatutário (Lei nº 8.112); empregado de estatal é celetista.",
+  "dicaProva": "Agente público: gênero. Regime: depende do vínculo."
+},
+
+"autoral:4:1.1.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa temporariamente designada par",
+  "gabarito": "A",
+  "ideiaCentral": "O agente temporário também é agente público; o vínculo não se limita a cargo efetivo.",
+  "aprofundada": "Agente público é gênero que abrange diferentes formas de exercício de função estatal. O regime do temporário deve ser identificado na norma aplicável, sem confundir vínculo com cargo efetivo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Agente temporário",
+    "itens": [
+      "Designação temporária para função pública",
+      "Não ocupa cargo efetivo",
+      "Continua sendo agente público",
+      "Regime definido pela norma aplicável"
+    ]
+  },
+  "porQueGabarito": "Porque o conceito de agente público é amplo.",
+  "alternativas": {
+    "A": "Correta. A afirmação é incorreta; o vínculo não se limita a cargo efetivo.",
+    "B": "Errada. Não só o estável exerce função pública.",
+    "C": "Errada. O prazo determinado não afasta a condição.",
+    "D": "Errada. A condição não depende de remuneração.",
+    "E": "Errada. Agentes temporários também se submetem a princípios públicos."
+  },
+  "exemplo": "O professor temporário de rede pública é agente público.",
+  "dicaProva": "Cargo efetivo não é requisito do conceito."
+},
+
+"autoral:4:1.1.2.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Qual definição melhor descreve agente pú",
+  "gabarito": "A",
+  "ideiaCentral": "Agente público, em sentido amplo, é quem exerce função pública, ainda que temporariamente.",
+  "aprofundada": "Agente público é gênero que alcança diferentes pessoas que exercem função pública; cargo efetivo é apenas uma das formas de vínculo. A Lei nº 8.112/1990, art. 2º, define servidor público para o regime federal, sem restringir o conceito amplo.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Conceito amplo e estrito",
+    "colunas": [
+      "Agente público (amplo)",
+      "Servidor (federal)"
+    ],
+    "itens": [
+      {
+        "titulo": "Abrange",
+        "valores": [
+          "Todo exercente de função pública",
+          "Pessoa legalmente investida em cargo público"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "Doutrina e CF",
+          "Lei nº 8.112, art. 2º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a definição ampla alcança vínculos temporários ou sem cargo efetivo.",
+  "alternativas": {
+    "A": "Correta. Quem exerce função pública, inclusive temporária.",
+    "B": "Errada. Não é só o servidor estável nomeado.",
+    "C": "Errada. Não é apenas autoridade eleita.",
+    "D": "Errada. Empregado de privada contratante não é automaticamente agente.",
+    "E": "Errada. Não é exclusivo das Forças Armadas."
+  },
+  "exemplo": "Mesários e jurados exercem função pública transitória.",
+  "dicaProva": "Agente público ≠ só servidor efetivo."
+},
+
+"autoral:4:1.1.2.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa exerce função pública por con",
+  "gabarito": "A",
+  "ideiaCentral": "O contratado temporário pode ser agente público, e seu regime depende da lei específica.",
+  "aprofundada": "O conceito amplo de agente público não se limita a titulares de cargo efetivo. O vínculo temporário deve observar a lei que o instituiu e os princípios constitucionais aplicáveis.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Contratação temporária",
+    "itens": [
+      "Necessidade temporária (art. 37, IX)",
+      "Lei específica define o regime",
+      "Pessoa exerce função pública",
+      "Agente público sem cargo efetivo"
+    ]
+  },
+  "porQueGabarito": "Porque a falta de estabilidade não afasta a condição de agente público.",
+  "alternativas": {
+    "A": "Correta. Pode ser agente público; os direitos dependem da legislação específica.",
+    "B": "Errada. Estabilidade não é requisito.",
+    "C": "Errada. Não é necessariamente agente político eleito.",
+    "D": "Errada. Não se aplica automaticamente o regime privado.",
+    "E": "Errada. A contratação não afasta o art. 37."
+  },
+  "exemplo": "Contratar médicos temporários para uma epidemia, conforme lei específica.",
+  "dicaProva": "Temporário: agente público com regime próprio."
+},
+
+"autoral:4:1.1.2.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma questão afirma que todos os agentes ",
+  "gabarito": "A",
+  "ideiaCentral": "A Lei nº 8.112/1990 rege servidores civis federais, e não todos os agentes públicos.",
+  "aprofundada": "O art. 1º da Lei nº 8.112/1990 disciplina o regime dos servidores civis da União, autarquias e fundações públicas federais. Não se aplica automaticamente a servidores estaduais ou municipais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Alcance da Lei nº 8.112/1990",
+    "colunas": [
+      "Aplica-se",
+      "Não se aplica"
+    ],
+    "itens": [
+      {
+        "titulo": "A quem",
+        "valores": [
+          "Servidores civis da União, autarquias e fundações federais",
+          "Servidores estaduais e municipais, salvo lei local"
+        ]
+      },
+      {
+        "titulo": "Outros agentes",
+        "valores": [
+          "—",
+          "Têm regimes próprios"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque cada ente tem seu próprio regime jurídico.",
+  "alternativas": {
+    "A": "Correta. Rege servidores civis federais; os demais têm regimes próprios.",
+    "B": "Errada. Não vale para qualquer ente federativo.",
+    "C": "Errada. Não rege empregados privados.",
+    "D": "Errada. Nem todos os agentes públicos são estatutários federais.",
+    "E": "Errada. A Constituição não proíbe regimes distintos."
+  },
+  "exemplo": "Servidor da PCMG segue o estatuto estadual, e não a Lei nº 8.112.",
+  "dicaProva": "8.112 = servidores civis federais."
+},
+
+"autoral:4:1.1.2.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma questão classifica pessoas que exerc",
+  "gabarito": "A",
+  "ideiaCentral": "A classificação dos agentes considera função, vínculo, regime e forma de investidura.",
+  "aprofundada": "As classificações doutrinárias de agentes públicos podem considerar função, vínculo e regime. A Constituição, arts. 37, 39 e 41, disciplina categorias e aspectos do serviço público, e é preciso explicitar o critério usado.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Critérios de classificação",
+    "colunas": [
+      "Critério",
+      "O que observa"
+    ],
+    "itens": [
+      {
+        "titulo": "Função",
+        "valores": [
+          "Atribuições exercidas"
+        ]
+      },
+      {
+        "titulo": "Vínculo",
+        "valores": [
+          "Estatutário, celetista, temporário"
+        ]
+      },
+      {
+        "titulo": "Regime",
+        "valores": [
+          "Normas aplicáveis"
+        ]
+      },
+      {
+        "titulo": "Investidura",
+        "valores": [
+          "Forma de ingresso"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a classificação depende do critério adotado, e não só de remuneração ou nacionalidade.",
+  "alternativas": {
+    "A": "Correta. Função, vínculo, regime jurídico e forma de investidura.",
+    "B": "Errada. A remuneração não é o critério.",
+    "C": "Errada. Nem todos têm estabilidade.",
+    "D": "Errada. O local físico não define a categoria.",
+    "E": "Errada. Nacionalidade não é o critério."
+  },
+  "exemplo": "Agente político, servidor e particular em colaboração diferem por função e vínculo.",
+  "dicaProva": "Explique o critério antes de classificar."
+},
+
+"autoral:4:1.1.2.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um empregado de empresa estatal exerce a",
+  "gabarito": "A",
+  "ideiaCentral": "O empregado de empresa estatal é agente público, com vínculo normalmente empregatício.",
+  "aprofundada": "Empregados de entidades estatais podem ser agentes públicos, ainda que submetidos a vínculo trabalhista. A natureza do vínculo não deve ser confundida com a classificação ampla da pessoa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Empregado estatal",
+    "itens": [
+      "Trabalha para entidade da Administração indireta",
+      "Vínculo trabalhista (CLT)",
+      "Exerce atividade estatal",
+      "Agente público, mas não estatutário"
+    ]
+  },
+  "porQueGabarito": "Porque o vínculo celetista não retira a condição de agente público.",
+  "alternativas": {
+    "A": "Correta. Agente público, com vínculo normalmente empregatício.",
+    "B": "Errada. Não é particular sem relação com a Administração.",
+    "C": "Errada. Não é agente político eleito.",
+    "D": "Errada. Não é servidor estatutário federal em qualquer hipótese.",
+    "E": "Errada. Não é concessionário automaticamente."
+  },
+  "exemplo": "Empregado dos Correios ou do Banco do Brasil, que contratam por concurso.",
+  "dicaProva": "CLT não elimina a condição de agente público."
+},
+
+"autoral:4:1.1.2.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa privada é convocada ou delega",
+  "gabarito": "A",
+  "ideiaCentral": "O particular em colaboração temporária pode ser agente público durante a função, sem cargo efetivo.",
+  "aprofundada": "A classificação ampla pode incluir particulares que exercem função pública em colaboração temporária, sem convertê-los em titulares de cargo efetivo. O regime depende da hipótese legal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Particular em colaboração",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Ser agente público durante a função",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Adquirir estabilidade",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      },
+      {
+        "titulo": "Ganhar cargo efetivo sem concurso",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a colaboração é temporária e não cria cargo efetivo.",
+  "alternativas": {
+    "A": "Correta. Pode integrar a categoria ampla durante o exercício da função.",
+    "B": "Errada. Não se torna servidora estável.",
+    "C": "Errada. Não vira agente político eleito.",
+    "D": "Errada. Não fica dispensada de deveres da função.",
+    "E": "Errada. Não adquire cargo efetivo sem concurso."
+  },
+  "exemplo": "O jurado do tribunal do júri colabora com a função pública por tempo determinado.",
+  "dicaProva": "Colaborador temporário: agente público sem cargo."
+},
+
+"autoral:4:1.1.2.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um candidato compara cargo público, empr",
+  "gabarito": "A",
+  "ideiaCentral": "Cargo e emprego são vínculos com regimes próprios; função designa atribuições.",
+  "aprofundada": "O art. 37, II e IX, da CF trata de concurso e contratação temporária; o art. 3º da Lei nº 8.112/1990 define cargo no regime federal. Cargo, emprego e função não são sinônimos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Cargo, emprego e função",
+    "colunas": [
+      "Cargo",
+      "Emprego",
+      "Função"
+    ],
+    "itens": [
+      {
+        "titulo": "Regime",
+        "valores": [
+          "Estatutário",
+          "Celetista",
+          "Atribuições exercidas"
+        ]
+      },
+      {
+        "titulo": "Exige cargo efetivo?",
+        "valores": [
+          "É o próprio cargo",
+          "Não",
+          "Não necessariamente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os termos têm significados e regimes distintos.",
+  "alternativas": {
+    "A": "Correta. Cargo e emprego têm regimes próprios; função designa atribuições.",
+    "B": "Errada. Não são sinônimos.",
+    "C": "Errada. Emprego público não é estatutário.",
+    "D": "Errada. Cargo público exige investidura.",
+    "E": "Errada. Função pública não é exclusiva de eleito."
+  },
+  "exemplo": "Cargo: Delegado. Emprego: escriturário de estatal. Função: chefia designada.",
+  "dicaProva": "Cargo ≠ emprego ≠ função."
+},
+
+"autoral:4:1.1.2.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Administração pretende prover cargo ef",
+  "gabarito": "A",
+  "ideiaCentral": "O ingresso em cargo efetivo exige concurso público (art. 37, II).",
+  "aprofundada": "O art. 37, II, estabelece o concurso como regra para investidura em cargo ou emprego público, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Investidura em cargo efetivo",
+    "itens": [
+      "Concurso público de provas ou títulos",
+      "Aprovação prévia",
+      "Nomeação",
+      "Cargo em comissão: exceção"
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição só ressalva os cargos em comissão.",
+  "alternativas": {
+    "A": "Correta. Art. 37, II.",
+    "B": "Errada. O inciso IX não permite temporário para qualquer cargo efetivo.",
+    "C": "Errada. A chefia não decide sozinha.",
+    "D": "Errada. O concurso vale para o setor público.",
+    "E": "Errada. A Constituição disciplina o ingresso."
+  },
+  "exemplo": "Cargo efetivo de investigador exige concurso.",
+  "dicaProva": "Efetivo = concurso. Comissão = livre nomeação."
+},
+
+"autoral:4:1.1.2.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um órgão contrata pessoal por prazo dete",
+  "gabarito": "A",
+  "ideiaCentral": "A contratação temporária está no art. 37, IX, e depende de lei.",
+  "aprofundada": "O art. 37, IX, admite contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público, nos casos estabelecidos em lei.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Contratação temporária",
+    "itens": [
+      "Necessidade temporária",
+      "Excepcional interesse público",
+      "Previsão em lei",
+      "Contratação por tempo determinado"
+    ]
+  },
+  "porQueGabarito": "Porque o inciso IX é o fundamento dessa contratação.",
+  "alternativas": {
+    "A": "Correta. Art. 37, IX, além da lei que disciplina a hipótese.",
+    "B": "Errada. O inciso II exige concurso.",
+    "C": "Errada. O art. 41 trata de estabilidade.",
+    "D": "Errada. O art. 173 trata da atividade econômica estatal.",
+    "E": "Errada. O art. 5º, XXII, trata do direito de propriedade."
+  },
+  "exemplo": "Contratar temporários para um censo, conforme lei.",
+  "dicaProva": "Art. 37, IX = temporário."
+},
+
+"autoral:4:1.1.2.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente deixa de cumprir dever funcion",
+  "gabarito": "A",
+  "ideiaCentral": "Direitos e deveres funcionais dependem do estatuto aplicável, e a descrição resumida não os esgota.",
+  "aprofundada": "Direitos e deveres funcionais dependem do estatuto aplicável e das atribuições legais. A Constituição, arts. 37 e 39, orienta o regime público; norma federal não se aplica automaticamente a vínculo estadual.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Verificação de deveres",
+    "itens": [
+      "Identificar o estatuto aplicável",
+      "Examinar atribuições legais",
+      "Verificar a validade da ordem",
+      "Concluir sobre o dever"
+    ]
+  },
+  "porQueGabarito": "Porque os deveres decorrem do estatuto e da lei, e não só da descrição resumida.",
+  "alternativas": {
+    "A": "Correta. Consultar o regime, as atribuições e a validade da ordem.",
+    "B": "Errada. A descrição resumida não esgota os deveres.",
+    "C": "Errada. A Lei nº 8.112 não se aplica automaticamente a estadual.",
+    "D": "Errada. Ordem ilegal não é válida.",
+    "E": "Errada. O dever funcional não é obrigação privada."
+  },
+  "exemplo": "O estatuto dos policiais civis lista deveres além da descrição do cargo.",
+  "dicaProva": "Estatuto + atribuições legais."
+},
+
+"autoral:4:1.1.2.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um servidor invoca direito funcional, ma",
+  "gabarito": "A",
+  "ideiaCentral": "Direitos e deveres funcionais devem ser examinados em conjunto.",
+  "aprofundada": "Direitos e deveres integram o vínculo funcional e devem ser interpretados segundo a lei aplicável, sem presumir que um afasta automaticamente o outro.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Direitos e deveres",
+    "colunas": [
+      "Direitos",
+      "Deveres"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Prerrogativas do vínculo",
+          "Obrigações funcionais"
+        ]
+      },
+      {
+        "titulo": "Relação",
+        "valores": [
+          "Coexistem",
+          "Coexistem"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque os dois integram o mesmo vínculo funcional.",
+  "alternativas": {
+    "A": "Correta. Examinar conjuntamente direito, requisitos e deveres.",
+    "B": "Errada. Direito não elimina deveres.",
+    "C": "Errada. A existência de deveres não nega direitos.",
+    "D": "Errada. A preferência pessoal não decide.",
+    "E": "Errada. Não se substitui o estatuto por regra privada."
+  },
+  "exemplo": "O servidor tem direito a férias, mas deve cumprir os requisitos legais.",
+  "dicaProva": "Direito e dever andam juntos."
+},
+
+"autoral:4:1.1.2.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um superior determina que o servidor pra",
+  "gabarito": "A",
+  "ideiaCentral": "A hierarquia não autoriza cumprir ordem manifestamente ilegal.",
+  "aprofundada": "A hierarquia não elimina a legalidade do art. 37 da CF. Os deveres funcionais devem ser aplicados conforme o estatuto, sem converter ordem manifestamente ilegal em autorização.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ordem manifestamente ilegal",
+    "itens": [
+      "Superior determina o ato",
+      "Ato é manifestamente ilegal",
+      "Hierarquia não afasta a legalidade",
+      "Servidor atua pelos canais funcionais"
+    ]
+  },
+  "porQueGabarito": "Porque a hierarquia não autoriza violar a lei.",
+  "alternativas": {
+    "A": "Correta. Não tratar a hierarquia como autorização e observar os canais funcionais.",
+    "B": "Errada. A hierarquia não afasta a responsabilidade.",
+    "C": "Errada. Omitir o registro agrava a situação.",
+    "D": "Errada. Nem toda ordem superior é válida.",
+    "E": "Errada. Não se transfere a decisão a particular."
+  },
+  "exemplo": "Ordem para fraudar um documento não deve ser cumprida.",
+  "dicaProva": "Hierarquia não afasta a legalidade."
+},
+
+"autoral:4:1.1.2.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma conduta funcional causa dano a terce",
+  "gabarito": "A",
+  "ideiaCentral": "As responsabilidades civil, administrativa e penal têm pressupostos e procedimentos próprios.",
+  "aprofundada": "Uma conduta funcional pode gerar responsabilidade civil, administrativa e penal, cada uma com seus pressupostos e procedimentos. O art. 37, § 6º, da CF disciplina a responsabilidade estatal perante terceiros e o regresso em caso de dolo ou culpa do agente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Esferas de responsabilidade",
+    "colunas": [
+      "Civil",
+      "Administrativa",
+      "Penal"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Reparar o dano",
+          "Infração disciplinar",
+          "Crime"
+        ]
+      },
+      {
+        "titulo": "Apuração",
+        "valores": [
+          "Ação civil ou regresso",
+          "Processo administrativo",
+          "Processo penal"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque as esferas são, em regra, independentes e têm pressupostos próprios.",
+  "alternativas": {
+    "A": "Correta. Nas três esferas, cada qual com seus pressupostos.",
+    "B": "Errada. A esfera penal não substitui as demais.",
+    "C": "Errada. Não é apenas administrativa.",
+    "D": "Errada. Não há sanção única aplicada pela chefia.",
+    "E": "Errada. As esferas exigem apuração do dano e do elemento subjetivo."
+  },
+  "exemplo": "O mesmo ato pode gerar indenização, demissão e condenação criminal.",
+  "dicaProva": "Três esferas, três análises."
+},
+
+"autoral:4:1.1.2.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Agente público, nessa qualidade, causa d",
+  "gabarito": "A",
+  "ideiaCentral": "O art. 37, § 6º, orienta a responsabilidade pelos danos causados por agentes, com direito de regresso.",
+  "aprofundada": "O art. 37, § 6º, prevê a responsabilidade das pessoas jurídicas de direito público e das prestadoras de serviço público pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Responsabilidade do Estado",
+    "itens": [
+      "Agente causa dano nessa qualidade",
+      "Estado responde perante a vítima",
+      "Direito de regresso",
+      "Contra o agente, em caso de dolo ou culpa"
+    ]
+  },
+  "porQueGabarito": "Porque o § 6º trata da responsabilidade estatal perante a vítima e do regresso.",
+  "alternativas": {
+    "A": "Correta. Art. 37, § 6º, sem prejuízo do regresso.",
+    "B": "Errada. O inciso II trata do concurso público.",
+    "C": "Errada. O art. 41 trata da estabilidade.",
+    "D": "Errada. O art. 5º, XXII, trata da propriedade.",
+    "E": "Errada. O art. 173 não elimina a responsabilidade estatal."
+  },
+  "exemplo": "Viatura que bate em carro particular: o Estado indeniza e pode cobrar do motorista culpado.",
+  "dicaProva": "Estado responde; regresso contra o agente com dolo ou culpa."
+},
+
+"autoral:4:1.1.2.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A inexistência de condenação penal defin",
+  "gabarito": "A",
+  "ideiaCentral": "A ausência de condenação penal não impede, como regra, a apuração administrativa.",
+  "aprofundada": "As esferas civil, administrativa e penal são, em regra, independentes, mas decisões penais podem produzir efeitos vinculantes em situações legalmente previstas. A análise depende do regime aplicável e dos fundamentos da decisão.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Independência das esferas",
+    "colunas": [
+      "Regra",
+      "Exceções"
+    ],
+    "itens": [
+      {
+        "titulo": "Apuração administrativa",
+        "valores": [
+          "Possível sem condenação penal",
+          "Decisão penal vincula em hipóteses legais"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Falta residual",
+          "Absolvição por negativa de autoria ou inexistência do fato"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque as esferas têm pressupostos próprios.",
+  "alternativas": {
+    "A": "Correta. Incorreta como regra geral; as esferas têm pressupostos próprios.",
+    "B": "Errada. A apuração administrativa não depende de condenação criminal.",
+    "C": "Errada. Não vale em qualquer hipótese de dano ao erário.",
+    "D": "Errada. A Administração não ignora qualquer decisão judicial.",
+    "E": "Errada. As responsabilidades civil e administrativa existem."
+  },
+  "exemplo": "Servidor absolvido por falta de provas ainda pode ter falta funcional apurada.",
+  "dicaProva": "Esferas independentes; exceções legais."
+},
+
+"autoral:4:1.1.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após as alterações da Lei nº 14.230/2021",
+  "gabarito": "A",
+  "ideiaCentral": "A improbidade exige conduta dolosa (Lei nº 8.429/1992, art. 1º, §§ 1º e 2º).",
+  "aprofundada": "O art. 1º, §§ 1º e 2º, da Lei nº 8.429/1992, na redação da Lei nº 14.230/2021, exige conduta dolosa tipificada. Mera voluntariedade ou erro sem dolo não basta.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Improbidade após a Lei nº 14.230/2021",
+    "itens": [
+      "Conduta tipificada em lei",
+      "Dolo do agente",
+      "Elementos dos arts. 9º, 10 ou 11",
+      "Erro culposo, sem dolo, não configura"
+    ]
+  },
+  "porQueGabarito": "Porque a culpa simples ou o erro sem dolo não bastam para a improbidade.",
+  "alternativas": {
+    "A": "Correta. A lei exige conduta dolosa.",
+    "B": "Errada. A culpa simples não basta.",
+    "C": "Errada. Há elemento subjetivo.",
+    "D": "Errada. Erro administrativo não é sempre enriquecimento ilícito.",
+    "E": "Errada. A Lei nº 14.230/2021 alterou a Lei de Improbidade."
+  },
+  "exemplo": "Um erro de cálculo sem intenção, por si só, não configura improbidade.",
+  "dicaProva": "Improbidade = dolo."
+},
+
+"autoral:4:1.1.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma questão descreve vantagem patrimonia",
+  "gabarito": "A",
+  "ideiaCentral": "Vantagem patrimonial ilícita pelo exercício da função é enriquecimento ilícito (art. 9º).",
+  "aprofundada": "O art. 9º da Lei nº 8.429/1992 trata dos atos de improbidade que importam enriquecimento ilícito. O enquadramento exige os elementos legais e o dolo, conforme o art. 1º.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Categorias de improbidade",
+    "itens": [
+      {
+        "rotulo": "Art. 9º",
+        "texto": "Enriquecimento ilícito"
+      },
+      {
+        "rotulo": "Art. 10",
+        "texto": "Prejuízo ao erário"
+      },
+      {
+        "rotulo": "Art. 11",
+        "texto": "Violação de princípios"
+      },
+      {
+        "rotulo": "Todos",
+        "texto": "Exigem dolo"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a vantagem patrimonial indevida do agente é a figura do art. 9º.",
+  "alternativas": {
+    "A": "Correta. Enriquecimento ilícito, art. 9º.",
+    "B": "Errada. O art. 10 trata de prejuízo ao erário.",
+    "C": "Errada. O art. 11 trata de violação de princípios.",
+    "D": "Errada. Não é infração de trânsito.",
+    "E": "Errada. Não há improbidade culposa nesses termos."
+  },
+  "exemplo": "Servidor que recebe propina para liberar um alvará.",
+  "dicaProva": "Art. 9º: enriquece. Art. 10: lesa o erário. Art. 11: fere princípios."
+},
+
+"autoral:4:1.1.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A acusação qualifica como improbidade qu",
+  "gabarito": "A",
+  "ideiaCentral": "A conduta precisa se enquadrar em tipo legal de improbidade, com os elementos exigidos, inclusive dolo.",
+  "aprofundada": "A Lei nº 8.429/1992 exige enquadramento em hipótese legal e os elementos subjetivos e objetivos previstos. Irregularidade ou violação ética, isoladamente, não configura automaticamente improbidade.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Enquadramento",
+    "itens": [
+      "Conduta imputada",
+      "Hipótese legal dos arts. 9º, 10 ou 11",
+      "Elementos objetivos e dolo",
+      "Improbidade configurada"
+    ]
+  },
+  "porQueGabarito": "Porque a acusação não indicou hipótese legal nem demonstrou os elementos.",
+  "alternativas": {
+    "A": "Correta. Necessidade de enquadrar a conduta em tipo legal e demonstrar os elementos, inclusive dolo.",
+    "B": "Errada. Nem toda ilegalidade é improbidade.",
+    "C": "Errada. A individualização é necessária, mas não é a exigência principal aqui.",
+    "D": "Errada. A legalidade sancionadora também importa, mas a opção A resume a falha.",
+    "E": "Errada. Não são todas as alternativas."
+  },
+  "exemplo": "Uma falha ética sem tipo legal não é, por si só, improbidade.",
+  "dicaProva": "Sem tipo e sem dolo, sem improbidade."
+},
+
+"autoral:4:1.1.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade interna revisa ato de sub",
+  "gabarito": "A",
+  "ideiaCentral": "Revisar ato de subordinado é poder hierárquico; apurar falta é disciplinar; limitar atividade privada é poder de polícia.",
+  "aprofundada": "A revisão interna decorre do poder hierárquico; a apuração e a sanção funcional se relacionam ao poder disciplinar; o condicionamento de atividade privada por interesse público é poder de polícia, conceituado no art. 78 do CTN.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Poderes administrativos",
+    "colunas": [
+      "Hierárquico",
+      "Disciplinar",
+      "De polícia"
+    ],
+    "itens": [
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Revisar ato de subordinado",
+          "Apurar falta funcional",
+          "Vigilância sanitária limita atividade"
+        ]
+      },
+      {
+        "titulo": "Alvo",
+        "valores": [
+          "Estrutura interna",
+          "Servidores e vínculo especial",
+          "Particulares em geral"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque cada exemplo corresponde a um poder diferente, na ordem apresentada.",
+  "alternativas": {
+    "A": "Correta. Hierárquico, disciplinar e de polícia.",
+    "B": "Errada. A ordem está invertida.",
+    "C": "Errada. A ordem está invertida.",
+    "D": "Errada. A ordem está invertida.",
+    "E": "Errada. Não é hierárquico nos três casos."
+  },
+  "exemplo": "Chefia revê ato, comissão apura falta, vigilância fecha o bar insalubre.",
+  "dicaProva": "Hierarquia (dentro), disciplina (servidor), polícia (particular)."
+},
+
+"autoral:4:1.1.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade invoca o interesse públic",
+  "gabarito": "A",
+  "ideiaCentral": "Os poderes administrativos são instrumentais e limitados por competência, legalidade, finalidade e controle.",
+  "aprofundada": "Poderes administrativos são instrumentos para cumprir competências e finalidades, e não privilégios ilimitados. A Administração permanece vinculada ao art. 37 da CF e aos limites legais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Limites dos poderes",
+    "itens": [
+      "Competência",
+      "Legalidade",
+      "Finalidade pública",
+      "Controle"
+    ]
+  },
+  "porQueGabarito": "Porque o interesse público não dispensa competência nem base legal.",
+  "alternativas": {
+    "A": "Correta. São instrumentais e limitados.",
+    "B": "Errada. O interesse público não os torna ilimitados.",
+    "C": "Errada. A hierarquia não cria competência sem lei.",
+    "D": "Errada. O poder de polícia não afasta a proporcionalidade.",
+    "E": "Errada. A discricionariedade não elimina a motivação em qualquer caso."
+  },
+  "exemplo": "A autoridade não pode agir fora da competência alegando interesse público.",
+  "dicaProva": "Poder = instrumento, e não privilégio."
+},
+
+"autoral:4:1.1.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao analisar medida administrativa, o can",
+  "gabarito": "A",
+  "ideiaCentral": "A lei pode vincular certos aspectos e deixar margem de escolha em outros; a discricionariedade também tem limites.",
+  "aprofundada": "A extensão da vinculação ou da margem de escolha depende da norma. Mesmo quando discricionário, o ato deve respeitar competência, finalidade, legalidade e controle.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Vinculação e discricionariedade",
+    "colunas": [
+      "Ato vinculado",
+      "Ato discricionário"
+    ],
+    "itens": [
+      {
+        "titulo": "Margem de escolha",
+        "valores": [
+          "Nenhuma",
+          "Dentro da lei"
+        ]
+      },
+      {
+        "titulo": "Controle",
+        "valores": [
+          "Pleno",
+          "Também controlável nos limites da legalidade"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque nem todo poder é discricionário, e a discricionariedade não é ilimitada.",
+  "alternativas": {
+    "A": "Correta. A lei pode vincular certos aspectos e deixar margem em outros.",
+    "B": "Errada. Os poderes não são sempre discricionários.",
+    "C": "Errada. A discricionariedade não autoriza escolha fora da lei.",
+    "D": "Errada. Atos vinculados são controláveis.",
+    "E": "Errada. Não é exclusiva do Judiciário."
+  },
+  "exemplo": "A licença exige o cumprimento dos requisitos; a autorização envolve juízo de conveniência.",
+  "dicaProva": "Discricionário ≠ arbitrário."
+},
+
+"autoral:4:1.1.4.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma chefia distribui tarefas e revisa at",
+  "gabarito": "A",
+  "ideiaCentral": "O poder hierárquico organiza a estrutura interna e permite revisão dentro da competência legal.",
+  "aprofundada": "O poder hierárquico organiza a estrutura interna, distribui funções, permite ordens e revisão nos limites legais. A Lei nº 9.784/1999, arts. 11 a 15, disciplina competência, delegação e avocação no âmbito federal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Poder hierárquico",
+    "itens": [
+      "Chefia distribui tarefas",
+      "Dá ordens e fiscaliza",
+      "Revisa atos do subordinado",
+      "Dentro dos limites legais"
+    ]
+  },
+  "porQueGabarito": "Porque a organização interna e a revisão de atos são traços do poder hierárquico.",
+  "alternativas": {
+    "A": "Correta. Poder hierárquico.",
+    "B": "Errada. O poder de polícia atua sobre particulares.",
+    "C": "Errada. O disciplinar trata de apuração e sanção, não só de organização.",
+    "D": "Errada. O regulamentar trata de detalhar a lei.",
+    "E": "Errada. O poder jurisdicional é do Judiciário."
+  },
+  "exemplo": "O diretor revê a decisão de um chefe de seção.",
+  "dicaProva": "Hierarquia = estrutura interna."
+},
+
+"autoral:4:1.1.4.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma secretaria tenta revisar decisão aut",
+  "gabarito": "A",
+  "ideiaCentral": "Hierarquia interna não se confunde com controle finalístico sobre entidade descentralizada.",
+  "aprofundada": "O poder hierárquico opera na estrutura interna hierarquizada. O controle finalístico sobre entidade descentralizada depende de previsão legal e não equivale à subordinação hierárquica.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Hierarquia e controle",
+    "colunas": [
+      "Hierarquia",
+      "Controle finalístico"
+    ],
+    "itens": [
+      {
+        "titulo": "Onde ocorre",
+        "valores": [
+          "Dentro do mesmo órgão ou pessoa",
+          "Entre ente e entidade descentralizada"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "Estrutura interna",
+          "Previsão legal"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a autarquia tem personalidade própria e não é subordinada hierarquicamente.",
+  "alternativas": {
+    "A": "Correta. Não se confunde.",
+    "B": "Errada. Entidades indiretas não estão subordinadas hierarquicamente a qualquer secretaria.",
+    "C": "Errada. A autonomia não elimina qualquer controle.",
+    "D": "Errada. A hierarquia não alcança qualquer pessoa jurídica pública.",
+    "E": "Errada. A Administração direta tem hierarquia."
+  },
+  "exemplo": "A secretaria supervisiona a autarquia nos termos da lei, mas não anula seus atos como chefe.",
+  "dicaProva": "Autarquia: controle, e não hierarquia."
+},
+
+"autoral:4:1.1.4.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade delega atribuição a subor",
+  "gabarito": "A",
+  "ideiaCentral": "Delegação e avocação dependem de competência e dos limites normativos.",
+  "aprofundada": "Delegação e avocação são instrumentos sujeitos a limites legais; a Lei nº 9.784/1999, arts. 11 a 15, disciplina essas figuras no âmbito federal. Não se presume delegabilidade irrestrita.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Delegação",
+    "itens": [
+      "Atribuição delegável",
+      "Observância da lei",
+      "Competência indelegável permanece com o titular",
+      "Delegação além dos limites é inválida"
+    ]
+  },
+  "porQueGabarito": "Porque a lei proíbe delegar certas competências.",
+  "alternativas": {
+    "A": "Correta. Inválida nessa extensão.",
+    "B": "Errada. Nem toda atribuição pode ser delegada.",
+    "C": "Errada. Urgência não supera a proibição legal.",
+    "D": "Errada. A delegação não é obrigatória.",
+    "E": "Errada. A hierarquia não elimina a competência."
+  },
+  "exemplo": "A edição de ato normativo não pode ser delegada, em regra.",
+  "dicaProva": "Delegação tem limites legais."
+},
+
+"autoral:4:1.1.4.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um órgão apura possível falta funcional ",
+  "gabarito": "A",
+  "ideiaCentral": "O poder disciplinar apura infrações e aplica sanções, com procedimento regular.",
+  "aprofundada": "O poder disciplinar permite apurar infrações e aplicar sanções a servidores e a particulares sujeitos a vínculo especial, com base legal e devido processo. O art. 5º, LV, da CF assegura defesa em processo administrativo.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Poder disciplinar",
+    "itens": [
+      "Falta funcional",
+      "Procedimento regular",
+      "Defesa assegurada",
+      "Sanção prevista no estatuto"
+    ]
+  },
+  "porQueGabarito": "Porque a apuração e a sanção de falta funcional são traços do poder disciplinar.",
+  "alternativas": {
+    "A": "Correta. Poder disciplinar.",
+    "B": "Errada. O regulamentar detalha a lei.",
+    "C": "Errada. Poder de polícia não é sobre servidores.",
+    "D": "Errada. Poder jurisdicional é do Judiciário.",
+    "E": "Errada. O hierárquico não é exclusivamente sem finalidade sancionadora."
+  },
+  "exemplo": "Processo administrativo disciplinar que termina em suspensão.",
+  "dicaProva": "Disciplinar: apura e pune servidores."
+},
+
+"autoral:4:1.1.4.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Administração pretende sancionar cidad",
+  "gabarito": "A",
+  "ideiaCentral": "O poder disciplinar depende de vínculo funcional ou especial; restrições gerais envolvem poder de polícia.",
+  "aprofundada": "O poder disciplinar incide sobre servidores e particulares ligados à Administração por vínculo especial, nos limites legais. O poder de polícia tem campo distinto (CTN, art. 78).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Disciplinar e polícia",
+    "colunas": [
+      "Disciplinar",
+      "De polícia"
+    ],
+    "itens": [
+      {
+        "titulo": "Alcance",
+        "valores": [
+          "Servidores e vínculo especial",
+          "Particulares em geral"
+        ]
+      },
+      {
+        "titulo": "Fundamento",
+        "valores": [
+          "Vínculo jurídico",
+          "Interesse público e lei"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o cidadão comum, sem vínculo, não está sujeito ao poder disciplinar.",
+  "alternativas": {
+    "A": "Correta. O poder disciplinar depende de vínculo; restrições gerais envolvem poder de polícia.",
+    "B": "Errada. Não alcança qualquer pessoa.",
+    "C": "Errada. A Administração não aplica pena criminal.",
+    "D": "Errada. O poder hierárquico não sanciona qualquer cidadão.",
+    "E": "Errada. O vínculo é relevante."
+  },
+  "exemplo": "Estudante de escola pública está sob vínculo especial; o cidadão comum, não.",
+  "dicaProva": "Disciplinar exige vínculo."
+},
+
+"autoral:4:1.1.4.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma sanção disciplinar é aplicada sem op",
+  "gabarito": "A",
+  "ideiaCentral": "A sanção disciplinar exige contraditório e ampla defesa (art. 5º, LV).",
+  "aprofundada": "O art. 5º, LV, garante contraditório e ampla defesa em processo administrativo. O poder disciplinar não elimina o devido processo nem a previsão legal da sanção.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Devido processo",
+    "itens": [
+      "Sanção aplicada sem defesa",
+      "Violação do art. 5º, LV",
+      "Contraditório e ampla defesa",
+      "Nulidade da sanção"
+    ]
+  },
+  "porQueGabarito": "Porque a sanção foi aplicada sem oportunidade de defesa.",
+  "alternativas": {
+    "A": "Correta. Contraditório e ampla defesa, art. 5º, LV.",
+    "B": "Errada. Associação é o inciso XVII.",
+    "C": "Errada. Propriedade é o inciso XXII.",
+    "D": "Errada. Anterioridade é matéria tributária.",
+    "E": "Errada. Imunidade parlamentar não se aplica."
+  },
+  "exemplo": "O servidor tem direito de se defender antes de ser punido.",
+  "dicaProva": "Art. 5º, LV: defesa também no processo administrativo."
+},
+
+"autoral:4:1.1.4.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O chefe do Poder Executivo edita decreto",
+  "gabarito": "A",
+  "ideiaCentral": "O poder regulamentar viabiliza a fiel execução da lei (art. 84, IV).",
+  "aprofundada": "O poder regulamentar permite detalhar a execução da lei. Para o Presidente da República, a atribuição consta do art. 84, IV, da CF. O regulamento não pode contrariar nem substituir a lei.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Poder regulamentar",
+    "itens": [
+      "Existe uma lei",
+      "Decreto detalha a execução",
+      "Sem criar obrigação nova",
+      "Fiel execução da lei"
+    ]
+  },
+  "porQueGabarito": "Porque o decreto detalha a lei sem inovar.",
+  "alternativas": {
+    "A": "Correta. Poder regulamentar.",
+    "B": "Errada. O disciplinar não detalha leis.",
+    "C": "Errada. Poder de polícia judiciária não se aplica.",
+    "D": "Errada. O poder jurisdicional é do Judiciário.",
+    "E": "Errada. O Executivo não tem hierarquia sobre o Legislativo."
+  },
+  "exemplo": "Decreto que regulamenta o procedimento previsto em lei.",
+  "dicaProva": "Regulamento executa a lei, e não a substitui."
+},
+
+"autoral:4:1.1.4.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um decreto cria infração e sanção sem pr",
+  "gabarito": "A",
+  "ideiaCentral": "O regulamento não pode criar infração nem sanção sem lei.",
+  "aprofundada": "O art. 84, IV, atribui a regulamentação para a fiel execução das leis. O poder regulamentar não autoriza criar obrigação ou sanção sem base legal, sob pena de violar a legalidade e a hierarquia normativa.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Regulamento e lei",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Detalhar execução",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Criar infração e sanção",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      },
+      {
+        "titulo": "Contrariar a lei",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o decreto excedeu a função de execução.",
+  "alternativas": {
+    "A": "Correta. Excede a função de execução e viola a legalidade.",
+    "B": "Errada. O poder regulamentar não cria qualquer sanção.",
+    "C": "Errada. A publicação não substitui a lei.",
+    "D": "Errada. O decreto não altera a Constituição.",
+    "E": "Errada. A assinatura do chefe não torna a sanção válida."
+  },
+  "exemplo": "Uma multa só pode ser criada por lei, e não por decreto.",
+  "dicaProva": "Sanção só por lei."
+},
+
+"autoral:4:1.1.4.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei prevê um procedimento e o regula",
+  "gabarito": "A",
+  "ideiaCentral": "O regulamento pode detalhar procedimentos, desde que dentro da lei e da competência.",
+  "aprofundada": "O regulamento pode detalhar a execução da lei dentro dos limites legais. O art. 84, IV, da CF consagra essa função para o Executivo federal, e a competência correspondente depende da Constituição e da legislação do ente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Regulamento válido",
+    "itens": [
+      "Lei prevê o procedimento",
+      "Regulamento detalha formulários e etapas",
+      "Sem alterar requisitos legais",
+      "Compatível com a função regulamentar"
+    ]
+  },
+  "porQueGabarito": "Porque detalhar a execução é a função própria do regulamento.",
+  "alternativas": {
+    "A": "Correta. Compatível, desde que dentro da lei e da competência.",
+    "B": "Errada. Regulamentos podem detalhar procedimentos.",
+    "C": "Errada. Regulamento não revoga lei.",
+    "D": "Errada. Atos administrativos podem organizar a execução.",
+    "E": "Errada. Regulamento não pode contrariar a lei."
+  },
+  "exemplo": "A lei exige um cadastro; o decreto define o formulário.",
+  "dicaProva": "Detalhar sim; contrariar não."
+},
+
+"autoral:4:1.1.4.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A vigilância sanitária condiciona o func",
+  "gabarito": "A",
+  "ideiaCentral": "O poder de polícia limita direitos em razão do interesse público (CTN, art. 78).",
+  "aprofundada": "O art. 78 do CTN define o poder de polícia como a atividade administrativa que limita ou disciplina direito, interesse ou liberdade em razão do interesse público, nos termos legais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Poder de polícia",
+    "itens": [
+      "Estabelecimento privado",
+      "Normas de saúde e segurança",
+      "Limitação da atividade",
+      "Interesse público (CTN, art. 78)"
+    ]
+  },
+  "porQueGabarito": "Porque o condicionamento de atividade privada por interesse público é poder de polícia.",
+  "alternativas": {
+    "A": "Correta. Poder de polícia, CTN, art. 78.",
+    "B": "Errada. Não há hierarquia sobre o proprietário privado.",
+    "C": "Errada. O disciplinar não se aplica a qualquer cidadão.",
+    "D": "Errada. Não é poder regulamentar do Judiciário.",
+    "E": "Errada. Não é tutela sobre empresa privada."
+  },
+  "exemplo": "Alvará e fiscalização sanitária são exercício de poder de polícia.",
+  "dicaProva": "Polícia limita o particular por interesse público."
+},
+
+"autoral:4:1.1.4.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um fiscal interdita estabelecimento sem ",
+  "gabarito": "A",
+  "ideiaCentral": "O poder de polícia respeita competência, legalidade, finalidade e proporcionalidade.",
+  "aprofundada": "O art. 78 do CTN delimita o poder de polícia, e a atuação administrativa permanece submetida à legalidade e aos princípios do art. 37 da CF. O interesse público não legitima abuso.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Limites do poder de polícia",
+    "colunas": [
+      "Respeita",
+      "Não admite"
+    ],
+    "itens": [
+      {
+        "titulo": "Competência e lei",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Proporcionalidade",
+        "valores": [
+          "Sim",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Abuso",
+        "valores": [
+          "—",
+          "Nunca"
+        ]
+      },
+      {
+        "titulo": "Controle judicial",
+        "valores": [
+          "Permanece",
+          "—"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a interdição sem competência, base normativa e proporção é abusiva.",
+  "alternativas": {
+    "A": "Correta. Deve respeitar competência, legalidade, finalidade e limites.",
+    "B": "Errada. Medida fiscal não é sempre discricionária.",
+    "C": "Errada. O poder de polícia não elimina o controle judicial.",
+    "D": "Errada. Restringir direito exige lei.",
+    "E": "Errada. A proporcionalidade se aplica."
+  },
+  "exemplo": "Interditar um comércio sem motivo é abuso de poder.",
+  "dicaProva": "Polícia com limites."
+},
+
+"autoral:4:1.1.4.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma sanção é aplicada a servidor por des",
+  "gabarito": "A",
+  "ideiaCentral": "Sanção a servidor é poder disciplinar; condicionar atividade de comércio é poder de polícia.",
+  "aprofundada": "A sanção por infração funcional decorre do poder disciplinar, enquanto o condicionamento de atividade privada por interesse coletivo corresponde ao poder de polícia, conforme o art. 78 do CTN.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Distinção",
+    "colunas": [
+      "Primeira medida",
+      "Segunda medida"
+    ],
+    "itens": [
+      {
+        "titulo": "Situação",
+        "valores": [
+          "Sanção a servidor",
+          "Horário do comércio"
+        ]
+      },
+      {
+        "titulo": "Poder",
+        "valores": [
+          "Disciplinar",
+          "De polícia"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o servidor está sob vínculo funcional e o comércio, sob regulação de atividade privada.",
+  "alternativas": {
+    "A": "Correta. Disciplinar e de polícia.",
+    "B": "Errada. Não são hierárquico e regulamentar.",
+    "C": "Errada. Não são regulamentar e jurisdicional.",
+    "D": "Errada. A ordem está invertida.",
+    "E": "Errada. Não é hierárquico em ambos."
+  },
+  "exemplo": "Servidor punido: disciplinar. Comércio com horário limitado: polícia.",
+  "dicaProva": "Servidor = disciplinar. Particular = polícia."
+},
+
+"autoral:4:1.1.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade concede licença por decis",
+  "gabarito": "A",
+  "ideiaCentral": "Ato administrativo é manifestação jurídica; fato administrativo é operação material.",
+  "aprofundada": "Ato administrativo é manifestação jurídica que produz efeitos; fato administrativo é acontecimento ou operação material da Administração. A Lei nº 9.784/1999, art. 2º, oferece referência de princípios para a atuação administrativa federal.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ato e fato administrativo",
+    "colunas": [
+      "Ato",
+      "Fato"
+    ],
+    "itens": [
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Manifestação jurídica",
+          "Operação material"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Licença",
+          "Execução da obra"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a licença produz efeitos jurídicos, e a obra é execução material.",
+  "alternativas": {
+    "A": "Correta. Licença é ato; obra é fato ou operação material.",
+    "B": "Errada. Não são atos normativos gerais.",
+    "C": "Errada. A classificação está invertida.",
+    "D": "Errada. Não são contratos privados.",
+    "E": "Errada. A classificação está invertida."
+  },
+  "exemplo": "Conceder alvará é ato; pintar o prédio público é fato administrativo.",
+  "dicaProva": "Ato = vontade jurídica. Fato = operação material."
+},
+
+"autoral:4:1.1.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente realiza operação física de man",
+  "gabarito": "A",
+  "ideiaCentral": "Manutenção física de prédio é fato ou operação material administrativa.",
+  "aprofundada": "A operação física é atividade material; o ato administrativo, em sentido próprio, contém manifestação jurídica capaz de produzir efeitos. A distinção é central no estudo dos atos e fatos administrativos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Classificação",
+    "itens": [
+      "Agente realiza manutenção física",
+      "Sem decisão que constitua ou reconheça situação jurídica",
+      "Atividade material",
+      "Fato administrativo"
+    ]
+  },
+  "porQueGabarito": "Porque não há manifestação jurídica, apenas execução material.",
+  "alternativas": {
+    "A": "Correta. Fato ou operação material administrativa.",
+    "B": "Errada. Não é ato declaratório.",
+    "C": "Errada. Não é ato normativo.",
+    "D": "Errada. Não é contrato bilateral.",
+    "E": "Errada. Não é ato jurisdicional."
+  },
+  "exemplo": "Limpar a repartição pública é fato administrativo.",
+  "dicaProva": "Sem efeito jurídico próprio = fato."
+},
+
+"autoral:4:1.1.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um documento assinado por autoridade não",
+  "gabarito": "A",
+  "ideiaCentral": "Para classificar como ato administrativo, verifica-se se há manifestação jurídica com efeitos próprios.",
+  "aprofundada": "A classificação depende do conteúdo e dos efeitos: a manifestação jurídica pode configurar ato administrativo, enquanto o simples registro de operação pode apenas documentar um fato material.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Documento assinado",
+    "colunas": [
+      "Ato administrativo",
+      "Registro de fato"
+    ],
+    "itens": [
+      {
+        "titulo": "Conteúdo",
+        "valores": [
+          "Manifestação jurídica",
+          "Descrição de operação material"
+        ]
+      },
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Cria, modifica ou extingue situação",
+          "Nenhum efeito jurídico próprio"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a assinatura, isoladamente, não define a natureza do documento.",
+  "alternativas": {
+    "A": "Correta. Verificar se há manifestação jurídica com efeitos próprios ou apenas registro.",
+    "B": "Errada. Nem toda assinatura constitui ato válido.",
+    "C": "Errada. Nem todo registro é contrato.",
+    "D": "Errada. O conteúdo importa, e não só a forma.",
+    "E": "Errada. Não é classificado automaticamente como regulamento."
+  },
+  "exemplo": "Um relatório de obra apenas registra o que foi feito.",
+  "dicaProva": "Conteúdo e efeitos, e não a assinatura."
+},
+
+"autoral:4:1.1.5.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade competente concede autori",
+  "gabarito": "A",
+  "ideiaCentral": "Ato administrativo é manifestação da Administração, sob regime público, para produzir efeitos jurídicos.",
+  "aprofundada": "Ato administrativo é a manifestação jurídica da Administração, ou de quem exerça função administrativa, capaz de produzir efeitos. A Lei nº 9.784/1999, art. 50, prevê hipóteses de motivação dos atos administrativos no âmbito federal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Conceito de ato administrativo",
+    "itens": [
+      "Agente competente",
+      "Manifestação sob regime público",
+      "Produz efeitos jurídicos",
+      "Sujeita-se à motivação (art. 50)"
+    ]
+  },
+  "porQueGabarito": "Porque a autorização altera a situação jurídica do interessado.",
+  "alternativas": {
+    "A": "Correta. Manifestação da Administração sob regime público, para produzir efeitos.",
+    "B": "Errada. Operação física sem decisão é fato.",
+    "C": "Errada. Acordo entre particulares não é ato administrativo.",
+    "D": "Errada. Atividade legislativa é do Legislativo.",
+    "E": "Errada. Sentença é ato jurisdicional."
+  },
+  "exemplo": "Autorização para evento é ato administrativo.",
+  "dicaProva": "Ato = vontade jurídica do Estado."
+},
+
+"autoral:4:1.1.5.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um candidato afirma que todo ato adminis",
+  "gabarito": "A",
+  "ideiaCentral": "Atos administrativos podem ser unilaterais; contratos pressupõem acordo de vontades.",
+  "aprofundada": "Atos administrativos podem ser unilaterais e produzir efeitos jurídicos; contratos administrativos decorrem de acordo de vontades e têm disciplina própria.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Ato e contrato",
+    "colunas": [
+      "Ato administrativo",
+      "Contrato administrativo"
+    ],
+    "itens": [
+      {
+        "titulo": "Vontade",
+        "valores": [
+          "Pode ser unilateral",
+          "Acordo de vontades"
+        ]
+      },
+      {
+        "titulo": "Regime",
+        "valores": [
+          "Direito administrativo",
+          "Direito administrativo e lei de contratos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o ato não exige acordo.",
+  "alternativas": {
+    "A": "Correta. Incorreta; atos podem ser unilaterais.",
+    "B": "Errada. Ato e contrato não são sinônimos.",
+    "C": "Errada. Não vale só para atos vinculados.",
+    "D": "Errada. A Administração celebra contratos.",
+    "E": "Errada. Assinatura do servidor não muda isso."
+  },
+  "exemplo": "A multa é ato unilateral; o contrato de obra é bilateral.",
+  "dicaProva": "Ato: unilateral. Contrato: bilateral."
+},
+
+"autoral:4:1.1.5.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um ato administrativo é impugnado por fa",
+  "gabarito": "A",
+  "ideiaCentral": "A motivação em atos federais tem referência no art. 50 da Lei nº 9.784/1999.",
+  "aprofundada": "O art. 50 da Lei nº 9.784/1999 enumera os atos que devem ser motivados no processo administrativo federal. Para outros entes, deve-se consultar a legislação local correspondente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Motivação",
+    "itens": [
+      "Ato exige exposição dos fundamentos",
+      "Falta de motivação",
+      "Art. 50 da Lei nº 9.784/1999",
+      "Vício do ato"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 50 trata dos atos que devem ser motivados.",
+  "alternativas": {
+    "A": "Correta. Art. 50 da Lei nº 9.784/1999.",
+    "B": "Errada. O art. 4º do CP trata do tempo do crime.",
+    "C": "Errada. O art. 78 do CTN define poder de polícia.",
+    "D": "Errada. O art. 121 do CC trata da condição.",
+    "E": "Errada. O art. 5º da Lei nº 8.429 trata de reparação."
+  },
+  "exemplo": "A negativa de recurso sem explicar as razões fere o art. 50.",
+  "dicaProva": "Art. 50 = motivação."
+},
+
+"autoral:4:1.1.5.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade sem atribuição legal prat",
+  "gabarito": "A",
+  "ideiaCentral": "A falta de atribuição legal vicia a competência.",
+  "aprofundada": "Competência é o poder legal atribuído ao agente para praticar o ato. A falta de atribuição vicia esse elemento, ainda que objeto e finalidade sejam lícitos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Elementos do ato",
+    "itens": [
+      "Competência",
+      "Finalidade",
+      "Forma",
+      "Motivo",
+      "Objeto"
+    ]
+  },
+  "porQueGabarito": "Porque a autoridade não tinha atribuição legal.",
+  "alternativas": {
+    "A": "Correta. Competência.",
+    "B": "Errada. O objeto era permitido.",
+    "C": "Errada. A finalidade era pública.",
+    "D": "Errada. O motivo não é o ponto.",
+    "E": "Errada. A forma não é o ponto."
+  },
+  "exemplo": "Um fiscal municipal que multa em matéria estadual age sem competência.",
+  "dicaProva": "CO-FI-FOR-MO-OB."
+},
+
+"autoral:4:1.1.5.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma licença é formalmente concedida pela",
+  "gabarito": "A",
+  "ideiaCentral": "Usar a licença para perseguir alguém vicia a finalidade (desvio de finalidade).",
+  "aprofundada": "A finalidade do ato deve corresponder ao interesse público definido pela norma. O uso do poder para perseguição configura desvio de finalidade, ainda que outros elementos pareçam regulares.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Desvio de finalidade",
+    "itens": [
+      "Ato formalmente regular",
+      "Autoridade competente",
+      "Uso para fim privado ou perseguição",
+      "Vício de finalidade"
+    ]
+  },
+  "porQueGabarito": "Porque o ato foi usado com objetivo diverso do interesse público.",
+  "alternativas": {
+    "A": "Correta. Finalidade, por desvio.",
+    "B": "Errada. A competência existe.",
+    "C": "Errada. A forma não é o vício.",
+    "D": "Errada. O objeto pode ser possível.",
+    "E": "Errada. O vício está no objetivo real, e não só no motivo."
+  },
+  "exemplo": "Cassar a licença de um desafeto sem motivo legítimo.",
+  "dicaProva": "Desvio de finalidade = abuso de poder."
+},
+
+"autoral:4:1.1.5.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um ato é praticado com base em fato que ",
+  "gabarito": "A",
+  "ideiaCentral": "O motivo são os pressupostos de fato e de direito do ato.",
+  "aprofundada": "Motivo corresponde aos pressupostos de fato e de direito que fundamentam o ato. Se o fato indicado não ocorreu, pode haver vício no motivo; a motivação deve expor as razões quando exigida (Lei nº 9.784/1999, art. 50).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Motivo e motivação",
+    "colunas": [
+      "Motivo",
+      "Motivação"
+    ],
+    "itens": [
+      {
+        "titulo": "O que é",
+        "valores": [
+          "Pressupostos de fato e de direito",
+          "Exposição escrita das razões"
+        ]
+      },
+      {
+        "titulo": "Vício",
+        "valores": [
+          "Fato inexistente",
+          "Falta ou insuficiência de fundamentos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o ato se baseou em fato que não ocorreu.",
+  "alternativas": {
+    "A": "Correta. Motivo.",
+    "B": "Errada. Competência não é o ponto.",
+    "C": "Errada. A forma escrita não é o vício.",
+    "D": "Errada. A finalidade se liga ao fim, e não ao fato.",
+    "E": "Errada. O objeto não é o ponto."
+  },
+  "exemplo": "Multar por obra inexistente tem motivo falso.",
+  "dicaProva": "Motivo = fato e direito."
+},
+
+"autoral:4:1.1.5.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um ato administrativo é presumido válido",
+  "gabarito": "A",
+  "ideiaCentral": "A presunção de legitimidade é relativa e admite prova em contrário.",
+  "aprofundada": "A presunção de legitimidade e veracidade é relativa, não impede contestação nem controle. A Administração permanece vinculada ao art. 37 da CF e às regras de motivação aplicáveis.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Presunção de legitimidade",
+    "itens": [
+      "Ato é presumido válido",
+      "Interessado prova a ilegalidade",
+      "Presunção cai",
+      "Ato submetido a controle"
+    ]
+  },
+  "porQueGabarito": "Porque a presunção é relativa.",
+  "alternativas": {
+    "A": "Correta. Relativa; o ato pode ser controlado.",
+    "B": "Errada. Não é absoluta.",
+    "C": "Errada. A Administração deve demonstrar fundamentos quando exigido.",
+    "D": "Errada. A presunção não valida ato ilegal.",
+    "E": "Errada. Não elimina o controle judicial."
+  },
+  "exemplo": "A multa presumida legítima pode ser anulada se provada a ilegalidade.",
+  "dicaProva": "Presunção relativa (juris tantum)."
+},
+
+"autoral:4:1.1.5.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um órgão afirma que todo ato administrat",
+  "gabarito": "A",
+  "ideiaCentral": "Autoexecutoriedade não está presente em todos os atos.",
+  "aprofundada": "Imperatividade impõe obrigações independentemente da concordância; autoexecutoriedade é atributo distinto e não existe em todos os atos. Sua incidência depende de previsão legal ou de situação admitida pelo ordenamento.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Atributos",
+    "colunas": [
+      "Imperatividade",
+      "Autoexecutoriedade"
+    ],
+    "itens": [
+      {
+        "titulo": "O que permite",
+        "valores": [
+          "Impor obrigação unilateralmente",
+          "Executar sem ordem judicial"
+        ]
+      },
+      {
+        "titulo": "Presente em",
+        "valores": [
+          "Atos que impõem obrigações",
+          "Só com previsão legal ou situação admitida"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque são atributos distintos.",
+  "alternativas": {
+    "A": "Correta. Incorreta; a autoexecutoriedade depende de previsão legal ou situação admitida.",
+    "B": "Errada. Os dois não são idênticos.",
+    "C": "Errada. A forma escrita não define o atributo.",
+    "D": "Errada. Atos podem, em certas hipóteses, ser executados diretamente.",
+    "E": "Errada. A discordância do administrado não muda isso."
+  },
+  "exemplo": "Apreensão de mercadoria estragada pode ser executada pelo fiscal imediatamente.",
+  "dicaProva": "Imperatividade ≠ autoexecutoriedade."
+},
+
+"autoral:4:1.1.5.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Administração determina unilateralment",
+  "gabarito": "A",
+  "ideiaCentral": "Imperatividade permite impor obrigações unilateralmente.",
+  "aprofundada": "Imperatividade é a possibilidade de impor obrigações unilateralmente quando o ato e a lei assim autorizam. Ela não se confunde com autoexecutoriedade.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Imperatividade",
+    "itens": [
+      "Administração decide unilateralmente",
+      "Dentro da competência legal",
+      "Obrigação imposta ao administrado",
+      "Independe de concordância"
+    ]
+  },
+  "porQueGabarito": "Porque a imposição sem concordância é imperatividade.",
+  "alternativas": {
+    "A": "Correta. Imperatividade.",
+    "B": "Errada. Tipicidade trata da forma prevista em lei.",
+    "C": "Errada. Autoexecutoriedade não existe em qualquer hipótese.",
+    "D": "Errada. Presunção de veracidade não impõe obrigações.",
+    "E": "Errada. Consensualidade é contrária à imposição."
+  },
+  "exemplo": "A ordem de demolição de obra irregular obriga independentemente da vontade do dono.",
+  "dicaProva": "Imperatividade = impor sem consentimento."
+},
+
+"autoral:4:1.1.5.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma licença dirigida a pessoa determinad",
+  "gabarito": "A",
+  "ideiaCentral": "A licença para pessoa determinada, com requisitos em lei, é ato individual e vinculado.",
+  "aprofundada": "Os atos podem ser classificados por critérios diferentes. Pelo destinatário, a licença descrita é individual; se a lei fixa os requisitos e não deixa margem de escolha, é vinculada.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Classificações da licença",
+    "colunas": [
+      "Critério",
+      "Classificação"
+    ],
+    "itens": [
+      {
+        "titulo": "Destinatário",
+        "valores": [
+          "Individual"
+        ]
+      },
+      {
+        "titulo": "Margem de escolha",
+        "valores": [
+          "Vinculada"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a licença tem destinatário determinado e requisitos definidos em lei.",
+  "alternativas": {
+    "A": "Correta. Individual e vinculada.",
+    "B": "Errada. Não é geral nem necessariamente discricionária.",
+    "C": "Errada. Não é interna e complexa em qualquer hipótese.",
+    "D": "Errada. Não é normativa e composta.",
+    "E": "Errada. Não é sempre revogável por conveniência."
+  },
+  "exemplo": "Quem cumpre os requisitos tem direito à licença; não há escolha da autoridade.",
+  "dicaProva": "Licença: individual e vinculada."
+},
+
+"autoral:4:1.1.5.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um ato cuja formação depende da manifest",
+  "gabarito": "A",
+  "ideiaCentral": "Ato complexo forma-se pela conjugação de vontades de órgãos distintos.",
+  "aprofundada": "Ato complexo forma-se pela conjugação de vontades de órgãos distintos; ato simples decorre de uma manifestação orgânica. A classificação por formação não determina, por si só, se o ato é vinculado ou discricionário.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Formação da vontade",
+    "colunas": [
+      "Simples",
+      "Complexo",
+      "Composto"
+    ],
+    "itens": [
+      {
+        "titulo": "Manifestações",
+        "valores": [
+          "Um órgão",
+          "Vários órgãos, formando um único ato",
+          "Duas vontades em um ato principal e um acessório"
+        ]
+      },
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Portaria de um só órgão",
+          "Nomeação por dois órgãos em conjunto",
+          "Ato principal que depende de visto"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque depende da manifestação conjunta de órgãos distintos.",
+  "alternativas": {
+    "A": "Correta. Complexo.",
+    "B": "Errada. Simples depende de um só órgão.",
+    "C": "Errada. Individual é critério de destinatário.",
+    "D": "Errada. Interno é critério de alcance.",
+    "E": "Errada. A formação não determina a vinculação."
+  },
+  "exemplo": "Nomeação feita em conjunto por dois órgãos.",
+  "dicaProva": "Complexo: vários órgãos, um ato."
+},
+
+"autoral:4:1.1.5.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um ato é dirigido a uma pessoa, produz e",
+  "gabarito": "A",
+  "ideiaCentral": "Um mesmo ato pode receber várias classificações, por critérios diferentes.",
+  "aprofundada": "As classificações usam critérios distintos, como destinatários, alcance, margem de escolha e formação, e um mesmo ato pode receber várias classificações simultaneamente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Critérios",
+    "colunas": [
+      "Critério",
+      "Resultado"
+    ],
+    "itens": [
+      {
+        "titulo": "Destinatário",
+        "valores": [
+          "Individual"
+        ]
+      },
+      {
+        "titulo": "Alcance",
+        "valores": [
+          "Externo"
+        ]
+      },
+      {
+        "titulo": "Margem de escolha",
+        "valores": [
+          "Vinculado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque cada critério analisa um aspecto diferente do ato.",
+  "alternativas": {
+    "A": "Correta. Sim; critérios diferentes podem coexistir.",
+    "B": "Errada. Não há classificação única universal.",
+    "C": "Errada. Não é apenas para ato normativo.",
+    "D": "Errada. Ato individual pode ser vinculado.",
+    "E": "Errada. O alcance externo não elimina as outras categorias."
+  },
+  "exemplo": "Uma licença é individual, externa e vinculada ao mesmo tempo.",
+  "dicaProva": "Cada critério dá uma classificação."
+},
+
+"autoral:4:1.1.5.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Administração constata ilegalidade em ",
+  "gabarito": "A",
+  "ideiaCentral": "Ato ilegal deve ser anulado pela Administração (autotutela).",
+  "aprofundada": "A Administração deve anular os atos ilegais, conforme o art. 53 da Lei nº 9.784/1999, no âmbito federal, e a Súmula 473 do STF. Revogação refere-se a ato válido que deixou de ser conveniente ou oportuno.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Anulação e revogação",
+    "colunas": [
+      "Anulação",
+      "Revogação"
+    ],
+    "itens": [
+      {
+        "titulo": "Motivo",
+        "valores": [
+          "Ilegalidade",
+          "Conveniência e oportunidade"
+        ]
+      },
+      {
+        "titulo": "Ato",
+        "valores": [
+          "Ilegal",
+          "Válido"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a ilegalidade leva à anulação.",
+  "alternativas": {
+    "A": "Correta. Anulação do ato ilegal.",
+    "B": "Errada. Revogação não se aplica ao ato ilegal.",
+    "C": "Errada. Convalidação não é obrigatória qualquer que seja o vício.",
+    "D": "Errada. A suspensão permanente sem motivação é ilegal.",
+    "E": "Errada. A Administração não faz revisão judicial."
+  },
+  "exemplo": "Servidor nomeado sem concurso: o ato é anulado.",
+  "dicaProva": "Anula ilegal; revoga inconveniente."
+},
+
+"autoral:4:1.1.5.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um ato é legal, mas deixou de ser conven",
+  "gabarito": "A",
+  "ideiaCentral": "Ato legal, mas inconveniente, pode ser revogado por conveniência e oportunidade.",
+  "aprofundada": "A revogação incide sobre ato válido por razões de mérito administrativo; a anulação, por ilegalidade. A distinção consta da Súmula 473 do STF e, no âmbito federal, da Lei nº 9.784/1999.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Revogação",
+    "itens": [
+      "Ato legal",
+      "Deixou de ser conveniente",
+      "Sem direito adquirido que impeça",
+      "Revogação respeitados os efeitos jurídicos"
+    ]
+  },
+  "porQueGabarito": "Porque não há ilegalidade, apenas mudança de conveniência.",
+  "alternativas": {
+    "A": "Correta. Revogação, respeitados competência e efeitos jurídicos.",
+    "B": "Errada. Não há ilegalidade a justificar a anulação.",
+    "C": "Errada. Cassação não é consequência automática.",
+    "D": "Errada. Não se convalida por vício de finalidade.",
+    "E": "Errada. A autoridade administrativa não anula judicialmente."
+  },
+  "exemplo": "Autorização de feira livre revogada por mudança de política urbana.",
+  "dicaProva": "Revoga: legal e inconveniente."
+},
+
+"autoral:4:1.1.5.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Administração federal pretende anular ",
+  "gabarito": "A",
+  "ideiaCentral": "Há prazo decadencial de cinco anos para anular ato favorável, salvo má-fé (Lei nº 9.784/1999, art. 54).",
+  "aprofundada": "O art. 54 da Lei nº 9.784/1999 prevê, no âmbito federal, decadência de cinco anos para anular atos favoráveis, salvo comprovada má-fé. Para estados e municípios, deve-se conferir a legislação própria.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Decadência administrativa",
+    "itens": [
+      "Ato favorável ao destinatário",
+      "Prazo de cinco anos",
+      "Salvo comprovada má-fé",
+      "Sem má-fé: perda do direito de anular"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 54 limita a autotutela pelo decurso do tempo.",
+  "alternativas": {
+    "A": "Correta. Prazo decadencial de cinco anos, ressalvada a má-fé.",
+    "B": "Errada. Nem todo ato pode ser anulado a qualquer tempo.",
+    "C": "Errada. Não se trata de prescrição penal.",
+    "D": "Errada. Não há revogação automática em um ano.",
+    "E": "Errada. A autotutela existe, mas tem prazo."
+  },
+  "exemplo": "Benefício concedido de boa-fé há mais de cinco anos não pode ser anulado, em regra.",
+  "dicaProva": "5 anos, salvo má-fé."
+},
+
+"autoral:4:1.1.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Estado delega a uma concessionária a o",
+  "gabarito": "A",
+  "ideiaCentral": "A prestação pode ser delegada, mas o poder concedente mantém regulação e fiscalização.",
+  "aprofundada": "O art. 175 da CF prevê a prestação direta ou delegada de serviços públicos; a Lei nº 8.987/1995 disciplina concessões e permissões, sem eliminar as atribuições do poder concedente.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Concessão",
+    "colunas": [
+      "Poder concedente",
+      "Concessionária"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Regula e fiscaliza",
+          "Executa o serviço"
+        ]
+      },
+      {
+        "titulo": "Titularidade",
+        "valores": [
+          "Mantém",
+          "Não recebe definitivamente"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a delegação não transfere a titularidade nem as funções de regulação.",
+  "alternativas": {
+    "A": "Correta. Delegada, mas com regulação e fiscalização do poder concedente.",
+    "B": "Errada. Não transfere definitivamente a titularidade.",
+    "C": "Errada. O Estado mantém responsabilidade regulatória.",
+    "D": "Errada. O serviço continua público.",
+    "E": "Errada. A concessionária não legisla."
+  },
+  "exemplo": "Empresa de ônibus concessionária atua sob fiscalização do município.",
+  "dicaProva": "Delega a execução, não a titularidade."
+},
+
+"autoral:4:1.1.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma empresa privada presta serviço públi",
+  "gabarito": "A",
+  "ideiaCentral": "A concessionária executa serviço público delegado, sob regime e controle de lei e contrato.",
+  "aprofundada": "A concessão delega a execução do serviço e não elimina sua natureza pública nem os deveres de regulação e fiscalização. A Lei nº 8.987/1995, art. 1º, disciplina o regime de concessões e permissões.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Execução delegada",
+    "itens": [
+      "Concessão por contrato",
+      "Empresa privada executa",
+      "Regime e controle de lei e contrato",
+      "Natureza pública do serviço preservada"
+    ]
+  },
+  "porQueGabarito": "Porque a delegação é da execução, e não da titularidade.",
+  "alternativas": {
+    "A": "Correta. Execução delegada sob regime e controle definidos em lei e contrato.",
+    "B": "Errada. Não transfere titularidade e função regulatória.",
+    "C": "Errada. Há dever de continuidade e fiscalização.",
+    "D": "Errada. Não depende de a empresa ser estatal.",
+    "E": "Errada. Os usuários têm direitos."
+  },
+  "exemplo": "A concessionária de energia presta serviço público.",
+  "dicaProva": "Concessão: execução privada, serviço público."
+},
+
+"autoral:4:1.1.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um usuário reclama que o serviço concedi",
+  "gabarito": "A",
+  "ideiaCentral": "O serviço concedido deve ser adequado: regular, contínuo e eficiente (Lei nº 8.987/1995, art. 6º).",
+  "aprofundada": "O art. 6º da Lei nº 8.987/1995 exige serviço adequado, com regularidade, continuidade, eficiência, segurança e atualidade, observadas as condições legais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Serviço adequado (art. 6º)",
+    "itens": [
+      "Regularidade",
+      "Continuidade",
+      "Eficiência",
+      "Segurança e atualidade"
+    ]
+  },
+  "porQueGabarito": "Porque o usuário reclama de irregularidade, e o art. 6º exige serviço adequado.",
+  "alternativas": {
+    "A": "Correta. Adequação e prestação regular, contínua e eficiente.",
+    "B": "Errada. A concessionária se submete a controle público.",
+    "C": "Errada. Não pode interromper sem observar a lei.",
+    "D": "Errada. Não há exclusividade a usuários escolhidos.",
+    "E": "Errada. O contrato não elimina deveres."
+  },
+  "exemplo": "Interrupções frequentes sem justificativa violam o dever de continuidade.",
+  "dicaProva": "Serviço adequado: regular, contínuo, eficiente, seguro, atual."
+},
+
+"autoral:4:1.1.6.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma atividade destinada a atender necess",
+  "gabarito": "A",
+  "ideiaCentral": "Serviço público é a atividade para atender necessidade coletiva, prestada diretamente ou por delegação (art. 175).",
+  "aprofundada": "O art. 175 da CF atribui ao poder público a prestação de serviços públicos, diretamente ou mediante concessão ou permissão, observada a lei.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Prestação do serviço público",
+    "colunas": [
+      "Direta",
+      "Delegada"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem presta",
+        "valores": [
+          "Estado",
+          "Concessionária ou permissionária"
+        ]
+      },
+      {
+        "titulo": "Base",
+        "valores": [
+          "Art. 175",
+          "Art. 175 e Lei nº 8.987/1995"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a atividade de interesse coletivo atribuída ao Estado é serviço público.",
+  "alternativas": {
+    "A": "Correta. Serviço público.",
+    "B": "Errada. Poder disciplinar não é o instituto.",
+    "C": "Errada. Não há atividade jurisdicional privada.",
+    "D": "Errada. Contrato estatutário não é o foco.",
+    "E": "Errada. Poder hierárquico entre particulares não existe."
+  },
+  "exemplo": "Distribuição de água é serviço público.",
+  "dicaProva": "Art. 175: direto ou delegado."
+},
+
+"autoral:4:1.1.6.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma concessionária executa serviço públi",
+  "gabarito": "A",
+  "ideiaCentral": "Prestação delegada não transfere automaticamente a titularidade estatal do serviço.",
+  "aprofundada": "A Lei nº 8.987/1995 disciplina a concessão como delegação da prestação; a titularidade e as competências públicas não se transferem automaticamente ao concessionário.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Titularidade e execução",
+    "colunas": [
+      "Titular",
+      "Concessionária"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem é",
+        "valores": [
+          "Poder público",
+          "Quem executa por conta e risco"
+        ]
+      },
+      {
+        "titulo": "Fiscalização",
+        "valores": [
+          "Mantém",
+          "Sujeita-se"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o concessionário executa, mas não adquire a titularidade.",
+  "alternativas": {
+    "A": "Correta. Delegação não significa transferência da titularidade.",
+    "B": "Errada. A concessionária não assume a titularidade constitucional.",
+    "C": "Errada. O serviço continua sujeito a normas públicas.",
+    "D": "Errada. A delegação não elimina a fiscalização.",
+    "E": "Errada. A empresa não altera livremente as condições legais."
+  },
+  "exemplo": "A concessionária de pedágio opera a rodovia, mas o Estado é o titular.",
+  "dicaProva": "Delegar execução ≠ transferir titularidade."
+},
+
+"autoral:4:1.1.6.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Estado presta diretamente um serviço p",
+  "gabarito": "A",
+  "ideiaCentral": "A prestação direta pelo Estado é compatível com o art. 175.",
+  "aprofundada": "O art. 175 da CF prevê que incumbe ao poder público prestar serviços diretamente ou sob regime de concessão ou permissão, na forma da lei.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Prestação direta",
+    "itens": [
+      "Estado presta por seus órgãos",
+      "Sem concessão a particular",
+      "Compatível com o art. 175",
+      "Princípios do art. 37 permanecem"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 175 admite prestação direta ou delegada.",
+  "alternativas": {
+    "A": "Correta. Compatível com o art. 175.",
+    "B": "Errada. Não é proibida.",
+    "C": "Errada. Não transforma o órgão em empresa privada.",
+    "D": "Errada. Não afasta o art. 37.",
+    "E": "Errada. Não elimina a titularidade estatal."
+  },
+  "exemplo": "Hospital público estadual presta serviço de saúde diretamente.",
+  "dicaProva": "Direto ou delegado."
+},
+
+"autoral:4:1.1.6.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma concessionária presta o serviço com ",
+  "gabarito": "A",
+  "ideiaCentral": "Interrupções frequentes e injustificadas violam o serviço adequado do art. 6º.",
+  "aprofundada": "O art. 6º da Lei nº 8.987/1995 define serviço adequado e inclui regularidade e continuidade, sem prejuízo das hipóteses legais de interrupção.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Serviço adequado",
+    "itens": [
+      "Interrupções frequentes sem justificativa",
+      "Art. 6º da Lei nº 8.987/1995",
+      "Regularidade e continuidade",
+      "Concessionária descumpre o dever"
+    ]
+  },
+  "porQueGabarito": "Porque o parâmetro aplicável é o conceito de serviço adequado.",
+  "alternativas": {
+    "A": "Correta. Serviço adequado do art. 6º, incluindo regularidade e continuidade.",
+    "B": "Errada. Não há liberdade irrestrita para interromper.",
+    "C": "Errada. Os deveres permanecem após o contrato.",
+    "D": "Errada. A empresa não revoga a lei.",
+    "E": "Errada. A continuidade se aplica às concessões."
+  },
+  "exemplo": "A concessionária de água não pode cortar o serviço sem hipótese legal.",
+  "dicaProva": "Art. 6º: serviço adequado."
+},
+
+"autoral:4:1.1.6.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Qual conjunto apresenta características ",
+  "gabarito": "A",
+  "ideiaCentral": "O serviço adequado tem regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade tarifária.",
+  "aprofundada": "O art. 6º, § 1º, da Lei nº 8.987/1995 enumera as características do serviço adequado: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Características do serviço adequado",
+    "itens": [
+      "Regularidade e continuidade",
+      "Eficiência e segurança",
+      "Atualidade e generalidade",
+      "Cortesia e modicidade das tarifas"
+    ]
+  },
+  "porQueGabarito": "Porque a alternativa A reproduz o rol do art. 6º, § 1º.",
+  "alternativas": {
+    "A": "Correta. Rol do art. 6º, § 1º.",
+    "B": "Errada. Descontinuidade e atendimento seletivo contrariam o serviço adequado.",
+    "C": "Errada. Não há gratuidade obrigatória nem ausência de fiscalização.",
+    "D": "Errada. O lucro não é o único critério.",
+    "E": "Errada. Discriminação entre usuários é vedada."
+  },
+  "exemplo": "Tarifa módica é característica legal, e não favor da concessionária.",
+  "dicaProva": "Rol do art. 6º, § 1º."
+},
+
+"autoral:4:1.1.6.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um usuário afirma que continuidade imped",
+  "gabarito": "A",
+  "ideiaCentral": "A continuidade admite interrupções apenas nas hipóteses legais.",
+  "aprofundada": "O art. 6º da Lei nº 8.987/1995 inclui a continuidade entre as características do serviço adequado, mas prevê hipóteses legais de interrupção, cujos requisitos devem ser observados.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Continuidade",
+    "colunas": [
+      "Regra",
+      "Exceção"
+    ],
+    "itens": [
+      {
+        "titulo": "Serviço",
+        "valores": [
+          "Contínuo",
+          "Interrupção só nas hipóteses legais"
+        ]
+      },
+      {
+        "titulo": "Condição",
+        "valores": [
+          "—",
+          "Requisitos legais, como aviso prévio"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a continuidade não é absoluta, mas a interrupção depende de hipótese legal.",
+  "alternativas": {
+    "A": "Correta. Há continuidade, com hipóteses legais específicas de interrupção.",
+    "B": "Errada. A continuidade é prevista para concessões.",
+    "C": "Errada. Interrupção sem aviso ou fundamento não é válida.",
+    "D": "Errada. A concessionária não decide livremente.",
+    "E": "Errada. O princípio não elimina o contrato."
+  },
+  "exemplo": "Corte por inadimplência exige aviso prévio e observância da lei.",
+  "dicaProva": "Continuidade com exceções legais."
+},
+
+"autoral:4:1.1.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Durante serviço público, agente estatal ",
+  "gabarito": "A",
+  "ideiaCentral": "Na responsabilidade objetiva, examinam-se dano e nexo causal com a atuação do agente nessa qualidade.",
+  "aprofundada": "O art. 37, § 6º, da CF prevê a responsabilidade das pessoas jurídicas de direito público e das prestadoras de serviço público pelos danos causados por agentes nessa qualidade. Examinam-se dano e nexo, sem prejuízo de excludentes.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Responsabilidade objetiva",
+    "itens": [
+      "Atuação do agente nessa qualidade",
+      "Dano",
+      "Nexo causal",
+      "Dever de indenizar, salvo excludentes"
+    ]
+  },
+  "porQueGabarito": "Porque a vítima não precisa provar culpa individual, como regra.",
+  "alternativas": {
+    "A": "Correta. Dano e nexo causal, sem exigir prova de culpa individual.",
+    "B": "Errada. Dolo do agente não é exigido nessa relação.",
+    "C": "Errada. Condenação criminal não é requisito.",
+    "D": "Errada. A intenção da vítima não importa.",
+    "E": "Errada. Culpa da Administração não é sempre necessária."
+  },
+  "exemplo": "Paciente lesionado em hospital público pode ser indenizado pelo Estado.",
+  "dicaProva": "Objetiva: dano + nexo."
+},
+
+"autoral:4:1.1.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Após indenizar a vítima, o Estado preten",
+  "gabarito": "A",
+  "ideiaCentral": "O regresso contra o agente exige dolo ou culpa.",
+  "aprofundada": "O art. 37, § 6º, assegura a ação regressiva contra o agente nos casos de dolo ou culpa. A responsabilidade perante a vítima e o regresso contra o agente são planos distintos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Dois planos",
+    "colunas": [
+      "Perante a vítima",
+      "Regresso contra o agente"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem responde",
+        "valores": [
+          "Pessoa jurídica",
+          "Agente responsável"
+        ]
+      },
+      {
+        "titulo": "Natureza",
+        "valores": [
+          "Objetiva",
+          "Subjetiva: dolo ou culpa"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o regresso depende do elemento subjetivo do agente.",
+  "alternativas": {
+    "A": "Correta. Dolo ou culpa do agente.",
+    "B": "Errada. O agente responde de forma subjetiva, com apuração.",
+    "C": "Errada. Improbidade não é exigida em qualquer caso.",
+    "D": "Errada. É preciso nexo causal.",
+    "E": "Errada. Dolo da vítima não é o requisito."
+  },
+  "exemplo": "O Estado paga a vítima e cobra do policial que agiu com dolo.",
+  "dicaProva": "Vítima: objetiva. Regresso: subjetiva."
+},
+
+"autoral:4:1.1.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A vítima demonstra dano, mas não há rela",
+  "gabarito": "A",
+  "ideiaCentral": "Sem nexo causal com a atuação do agente, não há responsabilidade objetiva.",
+  "aprofundada": "O art. 37, § 6º, não elimina a necessidade de nexo entre a atuação do agente nessa qualidade e o dano, e as causas excludentes também devem ser examinadas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Nexo causal",
+    "itens": [
+      "Dano existe",
+      "Atuação do agente nessa qualidade?",
+      "Sem nexo: sem responsabilidade objetiva",
+      "Examinar excludentes"
+    ]
+  },
+  "porQueGabarito": "Porque a existência do dano não basta.",
+  "alternativas": {
+    "A": "Correta. É preciso examinar o nexo e as excludentes.",
+    "B": "Errada. O Estado não responde por todo dano no território.",
+    "C": "Errada. O nexo é relevante.",
+    "D": "Errada. A vítima não precisa provar dolo em todos os casos.",
+    "E": "Errada. Não depende de condenação penal."
+  },
+  "exemplo": "Dano causado por servidor em momento de folga e sem relação com a função não gera responsabilidade do Estado.",
+  "dicaProva": "Dano sem nexo = sem dever de indenizar."
+},
+
+"autoral:4:1.1.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade invoca prerrogativas públ",
+  "gabarito": "A",
+  "ideiaCentral": "O regime jurídico administrativo combina prerrogativas e sujeições.",
+  "aprofundada": "O regime jurídico administrativo equilibra prerrogativas públicas e sujeições legais. A Administração continua vinculada aos princípios do art. 37 da CF e sujeita a controle.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Regime jurídico administrativo",
+    "colunas": [
+      "Prerrogativas",
+      "Sujeições"
+    ],
+    "itens": [
+      {
+        "titulo": "Exemplo",
+        "valores": [
+          "Presunção de legitimidade, imperatividade",
+          "Legalidade, motivação, controle"
+        ]
+      },
+      {
+        "titulo": "Finalidade",
+        "valores": [
+          "Atender ao interesse público",
+          "Proteger direitos e limitar o poder"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque prerrogativas não tornam a Administração imune à lei.",
+  "alternativas": {
+    "A": "Correta. Prerrogativas com sujeições, limites e controles.",
+    "B": "Errada. As prerrogativas não tornam a Administração imune à lei.",
+    "C": "Errada. O interesse público não elimina direitos fundamentais.",
+    "D": "Errada. O regime tem deveres.",
+    "E": "Errada. O controle é compatível com a atuação administrativa."
+  },
+  "exemplo": "A Administração pode impor obrigações, mas precisa de lei e está sujeita a controle.",
+  "dicaProva": "Prerrogativas + sujeições."
+},
+
+"autoral:4:1.1.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma medida restritiva é adequada ao obje",
+  "gabarito": "A",
+  "ideiaCentral": "A proporcionalidade limita medidas que impõem sacrifício maior que o necessário.",
+  "aprofundada": "As prerrogativas administrativas não autorizam medidas excessivas. A atuação deve observar a finalidade, a proporcionalidade e os princípios constitucionais do art. 37.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Proporcionalidade",
+    "itens": [
+      "Medida adequada ao fim público",
+      "Necessária?",
+      "Sacrifício excessivo ao particular",
+      "Medida desproporcional é inválida"
+    ]
+  },
+  "porQueGabarito": "Porque a medida impõe sacrifício muito superior ao necessário.",
+  "alternativas": {
+    "A": "Correta. Proporcionalidade, em conjunto com legalidade e finalidade.",
+    "B": "Errada. A supremacia do interesse público não é autorização ilimitada.",
+    "C": "Errada. Hierarquia não depende desse ponto.",
+    "D": "Errada. Não há presunção absoluta de legitimidade.",
+    "E": "Errada. Publicidade não substitui motivação."
+  },
+  "exemplo": "Interditar todo o prédio para corrigir uma irregularidade pequena seria desproporcional.",
+  "dicaProva": "Adequação, necessidade e proporcionalidade em sentido estrito."
+},
+
+"autoral:4:1.1.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um agente afirma que a presunção de legi",
+  "gabarito": "A",
+  "ideiaCentral": "A presunção de legitimidade é relativa e não impede o controle de legalidade.",
+  "aprofundada": "A presunção de legitimidade não é absoluta e não elimina o controle administrativo ou judicial. O regime jurídico administrativo conjuga poderes com sujeições e garantias.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Presunção de legitimidade",
+    "colunas": [
+      "O que faz",
+      "O que não faz"
+    ],
+    "itens": [
+      {
+        "titulo": "Efeito",
+        "valores": [
+          "Presume o ato válido até prova em contrário",
+          "Não o torna definitivo"
+        ]
+      },
+      {
+        "titulo": "Controle",
+        "valores": [
+          "Permanece",
+          "Não é afastado"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque nenhum ato administrativo é imune ao controle de legalidade.",
+  "alternativas": {
+    "A": "Correta. Incorreta; a presunção é relativa e o ato é controlável.",
+    "B": "Errada. Atos administrativos podem ser revistos.",
+    "C": "Errada. Não vale só para atos discricionários.",
+    "D": "Errada. Atos administrativos produzem efeitos.",
+    "E": "Errada. O interesse público não torna o ato imune."
+  },
+  "exemplo": "Um ato presumido legítimo pode ser anulado pelo Judiciário se for ilegal.",
+  "dicaProva": "Presunção relativa."
 }
 };
