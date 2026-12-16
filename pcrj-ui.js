@@ -49,7 +49,7 @@ function openRj(){
   const nomeStatus={valida:"Válida",anulada:"Anulada",alterada:"Alterada"};
   const opcao=(valor,atual,rotulo)=>`<option value="${escapeAcademyHtml(valor)}"${String(valor)===String(atual)?" selected":""}>${escapeAcademyHtml(rotulo)}</option>`;
   const devidas=rjDevidas(),aviso=rjMensagem;rjMensagem="";
-  $("app").innerHTML=`<div class="row"><button onclick="openOtherExams()">← Outros concursos</button><button onclick="home()">Início</button><button onclick="openStudyHistory()">Meu desempenho</button></div>
+  $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button><button onclick="openStudyHistory()">Meu desempenho</button></div>
   <h1>Polícia Civil RJ – Investigador</h1>
   <p class="rj-aviso" role="note">${RJ_AVISO}</p>
   ${aviso?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(aviso)}</p>`:""}
@@ -142,15 +142,10 @@ function rjRevelar(){
 }
 
 function rjComentarioHtml(q,escolhida){
-  const c=q.comentario;if(!c)return "";
-  const erradas=["A","B","C","D","E"].filter(l=>l!==q.gabarito&&c.erradas&&c.erradas[l]).map(l=>`<li class="${l===escolhida?"bad":""}"><b>${l}</b><div>${l===escolhida?`<span class="oc-badge">Sua resposta</span>`:""}${rjTxt(c.erradas[l])}</div></li>`).join("");
-  return `<div class="oc rj-comentario">
-    <section class="oc-block"><h4>Por que a ${q.gabarito} é a certa</h4><p>${rjTxt(c.certa)}</p></section>
-    <section class="oc-block"><h4>Por que cada uma das outras está errada</h4><ul class="oc-options">${erradas}</ul></section>
-    <section class="oc-block"><h4>Regra ou artigo</h4><p>${rjTxt(c.regra)}</p></section>
-    <p class="oc-tip"><b>Pegadinha da banca.</b> ${rjTxt(c.pegadinha)}</p>
-    ${c.macete?`<p class="oc-law"><b>Macete.</b> ${rjTxt(c.macete)}</p>`:""}
-    <p class="rj-ia">Comentário gerado por IA. O gabarito vem do PDF oficial (${escapeAcademyHtml(q.fonteGabarito)}). Prova: ${escapeAcademyHtml(q.fonte)}. Quando houver dúvida sobre artigo ou norma, confirme no texto da lei.</p>
+  if(!q.comentario)return "";
+  const {exp,gabarito}=explicacaoRJ(q);
+  return `<div class="oc rj-comentario">${explicacaoHtmlPadrao(exp,{gabarito,escolhida})}
+    <p class="rj-ia">O gabarito vem do PDF oficial (${escapeAcademyHtml(q.fonteGabarito)}). Prova: ${escapeAcademyHtml(q.fonte)}. Quando houver dúvida sobre artigo ou norma, confirme no texto da lei.</p>
   </div>`;
 }
 

@@ -146,7 +146,7 @@ function openSmartSchedule(forcarFormulario=false,refazendo=false){
 function renderSmartForm(anterior,refazendo){
   const padrao=new Date();padrao.setDate(padrao.getDate()+90);
   const data=anterior?.dataProva||dateValue(padrao),horas=anterior?.horasPorDia||2,dias=anterior?.diasDaSemana||[1,2,3,4,5,6],prioritarias=anterior?.disciplinas||[];
-  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button>${anterior?`<button onclick="openSmartSchedule()">Voltar ao cronograma</button>`:""}</div>
+  $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button>${anterior?`<button onclick="openSmartSchedule()">Voltar ao cronograma</button>`:""}</div>
   <h1>${refazendo?"Refazer cronograma":"Criar cronograma inteligente"}</h1>
   <form class="card" id="smartForm" onsubmit="submitSmartSchedule(event)" novalidate>
     <p>${refazendo?"Seu histórico de desempenho será mantido. As aulas já concluídas não voltam ao cronograma e as revisões pendentes são aproveitadas.":"O cronograma distribui as aulas do edital pelos dias que você escolher e agenda revisões depois de cada aula concluída. Ele é calculado por regras simples, sem inteligência artificial."}</p>
@@ -199,7 +199,7 @@ function renderSmartView(repo,cronograma,hoje){
   const restantes=PCMGSmart.diffDays(hojeTexto,cronograma.dataProva);
   const nomes=cronograma.disciplinas.map(i=>S[i]?S[i][2]:"").filter(Boolean);
   const aviso=smartNotice;smartNotice="";
-  $("app").innerHTML=`<div class="row"><button onclick="home()">← Início</button><button onclick="openStudyHistory()">Meu desempenho</button><button onclick="openPlanner(true)">Plano semanal clássico</button></div>
+  $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button><button onclick="openStudyHistory()">Meu desempenho</button><button onclick="openPlanner(true)">Plano semanal clássico</button></div>
   <h1>Cronograma inteligente</h1>
   ${aviso?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(aviso)}</p>`:""}
   <section class="card"><h2>${escapeAcademyHtml(cronograma.nome)}</h2>
@@ -259,7 +259,7 @@ function smartPerformanceHtml(){
     const explicacaoErradas=`Mostra a última tentativa de cada questão: se você acertou depois, ela sai da lista. ${smartPerfTab!=="PC-RJ"?(refazeis?`${refazeis} da prova PCMG podem ser refeitas aqui; as demais (exercícios autorais) são refeitas abrindo a aula. `:"Nenhuma da prova PCMG para refazer aqui. "):""}${smartPerfTab!=="PCMG"?(refazeisRj?`${refazeisRj} da PC-RJ podem ser refeitas aqui.`:"Nenhuma da PC-RJ para refazer."):""}`;
     const lista=erradas.slice(0,20).map(t=>{
       const aula=t.aulaId?smartAula(t.aulaId):null;
-      return `<li class="box"><span class="smart-concurso">${escapeAcademyHtml(PCMGSmart.concursoDe(t))}</span> <b>${escapeAcademyHtml(t.disciplina||"Outros")}</b> · ${escapeAcademyHtml(t.tema||"")}<br><span class="mut">${new Date(t.data).toLocaleDateString("pt-BR")}${t.respostaDada?` · você marcou ${escapeAcademyHtml(t.respostaDada)}`:""}</span>${aula?` <button type="button" onclick="openPlanTopic(${aula.subjectIndex},'${aula.code}')">Abrir aula</button>`:""}</li>`;
+      return `<li class="box"><span class="smart-concurso">${escapeAcademyHtml(PCMGSmart.concursoDe(t))}</span> <b>${escapeAcademyHtml(t.disciplina||"Outros")}</b> · ${escapeAcademyHtml(t.tema||"")}<br><span class="mut">${new Date(t.data).toLocaleDateString("pt-BR")}${t.respostaDada?` · você marcou ${escapeAcademyHtml(t.respostaDada)}`:""}</span>${smartAbrirAulaHtml(t,aula)}</li>`;
     }).join("");
     return `<section class="card" id="smartDesempenho"><h2>Visão geral dos seus dados</h2>
       <div class="smart-tabs" role="tablist" aria-label="Filtrar por concurso">${abas}</div>
@@ -272,6 +272,13 @@ function smartPerformanceHtml(){
       ${erradas.length?`<p class="mut">${explicacaoErradas}</p><div class="row">${botoesRefazer}</div><ul class="smart-list">${lista}</ul>`:`<p class="mut">Nenhuma questão errada pendente.</p>`}
     </section>`;
   }catch(erro){return ""}
+}
+
+function smartAbrirAulaHtml(tentativa,aula){
+  if(aula)return ` <button type="button" onclick="openPlanTopic(${aula.subjectIndex},'${aula.code}')">Abrir aula</button>`;
+  const indice=S.findIndex(linha=>linha[2]===tentativa.disciplina);
+  if(indice>=0&&typeof materiaTemAula==="function"&&materiaTemAula(indice))return ` <button type="button" onclick="openSubjectLessons(${indice})">Abrir aula</button>`;
+  return ` <span class="mut" role="status">Aula indisponível</span>`;
 }
 
 function smartRedoWrong(){

@@ -1,0 +1,24 @@
+ATUALIZACAO - Prova Policia MG, Revisao, resultado e explicacoes padronizadas
+
+Envie TODOS estes 12 arquivos para a raiz do repositorio do GitHub Pages,
+substituindo os que ja existem. Tres sao novos nesta rodada:
+explicacao.js, explicacoes-ia.js, explicacao-fontes.js.
+
+  index.html
+  smart-schedule.js
+  smart-schedule-ui.js
+  backup.js
+  pcrj-dados.js
+  pcrj-ui.js
+  nav.js
+  study-status.js
+  study-subjects-ui.js
+  explicacao.js            (novo)
+  explicacoes-ia.js        (novo - e aqui que entram os proximos lotes)
+  explicacao-fontes.js     (novo)
+
+Nao crie pastas e nao mexa na pasta official-commentary.
+Depois de enviar (Commit changes), espere cerca de 1 minuto e abra o site
+com atualizacao forcada (Ctrl+F5; no celular, feche e abra a aba).
+
+Seus dados ficam no navegador e nao sao apagados.
