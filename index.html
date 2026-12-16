@@ -19847,30 +19847,51 @@ function openReviewTopic(subject,code){
 }
 function studyReviewHtml(answers){
   const reviews=reviewSchedule(answers),due=reviews.filter(item=>item.dueNow),shown=(due.length?due:reviews).slice(0,8);
-  let questoes=[];
+  let agenda=[];
+  const hojeDate=new Date();
+  hojeDate.setHours(0,0,0,0);
+  const hoje=typeof PCMGSmart!=="undefined"?PCMGSmart.ymd(hojeDate):hojeDate.toISOString().slice(0,10);
+  const limiteDate=new Date(hojeDate);
+  limiteDate.setDate(limiteDate.getDate()+30);
+  const limite=typeof PCMGSmart!=="undefined"?PCMGSmart.ymd(limiteDate):limiteDate.toISOString().slice(0,10);
   try{
     if(typeof smartRepo==="function"&&typeof PCMGSmart!=="undefined"){
-      const cronograma=smartRepo().ativo(),hoje=PCMGSmart.ymd(new Date());
-      questoes=cronograma?cronograma.itens.filter(item=>(item.tipo==="revisao-questao"||item.tipo==="revisao-assunto")&&item.status!=="feito"&&item.data<=hoje):[];
+      const cronograma=smartRepo().ativo();
+      agenda=cronograma?cronograma.itens.filter(item=>(item.tipo==="revisao-questao"||item.tipo==="revisao-assunto")&&item.status!=="feito"&&item.data).sort((a,b)=>String(a.data).localeCompare(String(b.data))):[];
     }
   }catch(e){}
+  const atrasadas=agenda.filter(item=>item.data<hoje);
+  const hojeItens=agenda.filter(item=>item.data===hoje);
+  const proximas=agenda.filter(item=>item.data>hoje&&item.data<=limite);
+  const futuras=agenda.filter(item=>item.data>limite);
+  const fmt=data=>{const d=new Date(data+"T00:00:00");return Number.isNaN(d.getTime())?data:d.toLocaleDateString("pt-BR");};
+  const tituloItem=item=>item.tipo==="revisao-assunto"
+    ?(item.disciplina||"Matéria")+" · "+(item.tema||"Assunto")
+    :(item.disciplina||"Questão")+" · "+(item.tema||"Revisão de questão");
+  const detalheItem=item=>item.tipo==="revisao-assunto"
+    ?"Reforço crítico do assunto"
+    :"Revisão de questão · "+(item.concurso||"Banco")+(item.statusMateria==="critico"?" · matéria crítica":"");
+  const renderItem=(item,liberada)=>{
+    const acao=item.tipo==="revisao-assunto"&&Number.isInteger(item.subjectIndex)&&item.subjectIndex>=0
+      ?'<button onclick="materiaRevisarErros('+item.subjectIndex+')">Revisar erros da matéria</button>'
+      :'<button onclick="smartRedoScheduledQuestion(\''+escapeAcademyHtml(item.questaoId||"")+'\')">Refazer questão</button>';
+    const concluir='<button onclick="smartCompleteDailyItem(\''+escapeAcademyHtml(item.id||"")+'\',true)">Concluir revisão</button>';
+    return '<article class="box"><b>'+escapeAcademyHtml(tituloItem(item))+'</b><p class="mut">'+escapeAcademyHtml(detalheItem(item))+' · '+fmt(item.data)+'</p>'+(liberada?'<div class="row">'+acao+concluir+'</div>':'<p class="mut">Programada automaticamente. A revisão ficará disponível nesta fila na data indicada.</p>')+'</article>';
+  };
+  const blocoAgenda=agenda.length
+    ?'<h3>Agenda automática de questões</h3><p class="mut">Estas revisões são criadas conforme você responde às questões. A agenda mostra atrasadas, as de hoje e os próximos 30 dias; os itens futuros aparecem aqui antes de vencer.</p>'
+      +(atrasadas.length?'<h4>Em atraso · '+atrasadas.length+'</h4>'+atrasadas.map(item=>renderItem(item,true)).join(""):"")
+      +(hojeItens.length?'<h4>Para hoje · '+hojeItens.length+'</h4>'+hojeItens.map(item=>renderItem(item,true)).join(""):"")
+      +(proximas.length?'<h4>Próximos 30 dias · '+proximas.length+'</h4>'+proximas.map(item=>renderItem(item,false)).join(""):"")
+      +(futuras.length?'<p class="mut">'+futuras.length+' revisão(ões) adicional(is) já programada(s) para depois dos próximos 30 dias.</p>':"")
+    :'';
   const rows=shown.map(item=>{
     const topic=PCMG_EDITAL_TOPICS[item.subject].topics.find(entry=>entry.code===item.code);
     return '<article class="box"><b>'+escapeAcademyHtml(S[item.subject][2])+' · '+escapeAcademyHtml(item.code)+' '+escapeAcademyHtml(topic.title)+'</b><p class="mut">'+(item.dueNow?"Revisão disponível desde":"Próxima revisão em")+' '+item.due.toLocaleDateString("pt-BR")+' · treino considerado '+item.correct+'/'+item.total+' acertos</p><button onclick="openReviewTopic('+item.subject+',\''+escapeAcademyHtml(item.code)+'\')">Revisar esta tag</button></article>';
   }).join("");
-  const fila=questoes.map(item=>{
-    const assunto=item.tipo==="revisao-assunto";
-    const titulo=assunto?item.disciplina+' · '+item.tema:item.disciplina+' · '+(item.tema||"Questão");
-    const detalhe=assunto?"Reforço crítico do assunto":"Revisão de questão · "+(item.concurso||"Banco")+" · "+(item.statusMateria==="critico"?"matéria crítica":"prioridade de revisão");
-    const acao=assunto&&Number.isInteger(item.subjectIndex)&&item.subjectIndex>=0
-      ?'<button onclick="materiaRevisarErros('+item.subjectIndex+')">Revisar erros da matéria</button>'
-      :'<button onclick="smartRedoScheduledQuestion(\''+escapeAcademyHtml(item.questaoId||"")+'\')">Refazer questão</button>';
-    return '<article class="box"><b>'+escapeAcademyHtml(titulo)+'</b><p class="mut">'+detalhe+' · '+(item.data===PCMGSmart.ymd(new Date())?"Hoje":"Atrasada")+'</p><div class="row">'+acao+'<button onclick="smartCompleteDailyItem(\''+item.id+'\',true)">Concluir revisão</button></div></article>';
-  }).join("");
-  const blocoQuestoes=questoes.length?'<h3>Questões e assuntos prioritários</h3><p><b>'+questoes.length+'</b> revisão(ões) para hoje ou em atraso.</p>'+fila:"";
   const blocoTags=reviews.length?'<h3>Revisões de tópicos do glossário</h3><p><b>'+due.length+'</b> tópico(s) para revisar hoje ou em atraso'+(due.length>shown.length?' · mostrando '+shown.length:"")+'.</p>'+rows+'<p class="mut">Responda às três questões para atualizar o prazo. Repita primeiro sem consultar e confira a explicação após responder. Como as questões são as mesmas, alterne também com exercícios novos para não confundir reconhecimento com domínio.</p>':"";
-  if(!reviews.length&&!questoes.length)return '<div class="history-empty"><b>Sua fila começa com uma tag.</b><p>Abra um tópico do glossário e responda às três questões. A primeira revisão será sugerida para o dia seguinte.</p><button onclick="openGlossary()">Escolher uma tag</button></div>';
-  return blocoQuestoes+blocoTags;
+  if(!reviews.length&&!agenda.length)return '<div class="history-empty"><b>Sua fila ainda está vazia.</b><p>As revisões de questões serão adicionadas automaticamente conforme você responder. Para iniciar as revisões do glossário, abra um tópico e responda às três questões.</p><button onclick="openGlossary()">Escolher uma tag</button></div>';
+  return blocoAgenda+blocoTags;
 }
 function studyHistoryPlanHtml(){
   const priorities=studyHistoryPriorities(),trained=priorities.some(row=>row.answered),ordered=priorities.filter(row=>row.answered>0);
@@ -19899,7 +19920,7 @@ function openStudyHistory(){
   <div class="history-summary-grid"><div class="history-stat"><b>${evaluated.length}</b><span>questões avaliadas</span></div><div class="history-stat"><b>${correct}/${evaluated.length}</b><span>acertos acumulados</span></div><div class="history-stat"><b>${evaluated.length?Math.round(correct/evaluated.length*100):0}%</b><span>aproveitamento avaliável</span></div><div class="history-stat"><b>${history.sessions.length}</b><span>treinos registrados</span></div></div>
   ${typeof historicoMateriasHtml==="function"?historicoMateriasHtml():""}
   ${typeof smartPerformanceHtml==="function"?smartPerformanceHtml():""}
-  <section class="card"><h2>Revisões espaçadas · sua próxima ação</h2><p class="mut">A fila usa treinos completos das tags registrados neste navegador. Depois do primeiro treino, sugere revisão em 1 dia; acertos nas revisões devidas ampliam o intervalo para 3, 7, 14 e 30 dias. Um erro volta a sugerir 1 dia. São intervalos práticos, não uma fórmula comprovadamente ideal para todos.</p>${studyReviewHtml(history.answers)}</section>
+  <section class="card"><h2>Revisões espaçadas · sua próxima ação</h2><p class="mut">A agenda automática reúne revisões de questões geradas a partir das suas respostas, separando atrasadas, revisões de hoje e próximas datas. As revisões do glossário ficam em uma fila própria. Os prazos são critérios práticos de estudo e podem ser ajustados conforme seu desempenho.</p>${studyReviewHtml(history.answers)}</section>
   <section class="card"><h2>Como fixar melhor</h2><div class="history-flow"><div class="history-flow-step"><b>1 · Recorde</b><span class="mut">Antes de consultar, explique a regra com suas palavras ou responda à pergunta de revisão.</span></div><div class="history-flow-step"><b>2 · Pratique e corrija</b><span class="mut">Resolva sem consulta e confira o comentário, especialmente o motivo de cada erro.</span></div><div class="history-flow-step"><b>3 · Retorne depois</b><span class="mut">Use a fila para rever em dias diferentes; alterne assuntos já estudados e faça questões novas.</span></div></div><p class="mut">Pesquisas apoiam a prática de recuperação e a distribuição do estudo ao longo do tempo, mas os resultados variam conforme o conteúdo e o contexto. Leia a <a href="https://doi.org/10.1007/s10459-023-10274-3" target="_blank" rel="noopener noreferrer">revisão sistemática sobre recuperação e estudo distribuído</a> e a <a href="https://doi.org/10.1007/s10648-026-10225-5" target="_blank" rel="noopener noreferrer">meta-análise em salas de aula</a>.</p></section>
   <section class="card"><h2>Seu mapa de desempenho</h2><p class="mut">A barra representa acertos entre questões respondidas e avaliáveis. Brancas e questões anuladas não reduzem o percentual; a amostra aparece junto para dar contexto.</p>${studyHistoryDiagramHtml(priorities)}${history.bySubject.size?`<p class="history-disclaimer"><b>Prioridade sugerida:</b> ${escapeAcademyHtml(bestFocus)}. O plano combina seu aproveitamento com o peso da matéria no edital; com poucas respostas, trate como indicação inicial.</p>`:`<div class="history-empty"><b>Seu histórico começa no próximo exercício.</b><p>Responda questões do simulado, da Faculdade, do Glossário ou dos treinos. O app guarda acertos, erros e matéria apenas neste navegador.</p><button class="p" onclick="openSubjectLessons()">Começar uma aula</button></div>`}<details><summary>Ver desempenho detalhado por matéria</summary><div class="history-table-wrap"><table><thead><tr><th>Matéria e tópico a revisar</th><th>Acertos avaliáveis/total</th><th>Aproveitamento</th><th>Anuladas</th><th>Último treino</th></tr></thead><tbody>${table}</tbody></table></div></details></section>
   <section class="card"><h2>Plano visual · próximos 7 dias</h2><p class="mut">${evaluated.length?`Respostas registradas → diagnóstico por matéria → revisões distribuídas na semana. O foco recebe mais blocos; refaça erros antes de avançar.`:"Plano inicial pelo peso das matérias do edital. Ao responder exercícios, o diagnóstico passa a ajustar o foco automaticamente."}</p><div class="history-flow"><div class="history-flow-step"><b>1 · Pratique</b><span class="mut">${evaluated.length} questão(ões) avaliadas no histórico</span></div><div class="history-flow-step"><b>2 · Foque</b><span class="mut">${escapeAcademyHtml(bestFocus)}</span></div><div class="history-flow-step"><b>3 · Siga o roteiro</b><span class="mut">Uma sequência clara de estudo, exercícios e revisão</span></div></div>${studyHistoryPlanHtml()}</section>
