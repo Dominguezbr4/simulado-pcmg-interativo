@@ -205,7 +205,7 @@ function smartItemHtml(item,hojeTexto){
     const indice=item.subjectIndex,acao=Number.isInteger(indice)&&indice>=0&&indice<S.length
       ?'<button type="button" class="p" onclick="materiaRevisarErros('+indice+')">Revisar erros da matéria</button>'
       :'<button type="button" class="p" onclick="openStudyHistory()">Abrir desempenho</button>';
-    return '<li class="box smart-item smart-'+item.status+'"><div class="row"><span class="tag">Reforço de assunto · prioridade crítica</span><span class="tag smart-estado">'+estado+'</span><span class="sp"></span><span class="mut">'+escapeAcademyHtml(smartDate(item.data))+'</span></div><p><b>'+escapeAcademyHtml(item.disciplina)+' · '+escapeAcademyHtml(item.tema)+'</b><br><span class="mut">'+(item.questoesDistintas||3)+' questões diferentes erradas em até 7 dias</span></p><div class="row">'+acao+'<button type="button" onclick="smartToggleItem(\\''+item.id+'\\',true)">Marcar reforço como feito</button></div></li>';
+    return '<li class="box smart-item smart-'+item.status+'"><div class="row"><span class="tag">Reforço de assunto · prioridade crítica</span><span class="tag smart-estado">'+estado+'</span><span class="sp"></span><span class="mut">'+escapeAcademyHtml(smartDate(item.data))+'</span></div><p><b>'+escapeAcademyHtml(item.disciplina)+' · '+escapeAcademyHtml(item.tema)+'</b><br><span class="mut">'+(item.questoesDistintas||3)+' questões diferentes erradas em até 7 dias</span></p><div class="row">'+acao+'<button type="button" onclick="smartToggleItem(\''+item.id+'\',true)">Marcar reforço como feito</button></div></li>';
   }
   if(item.tipo==="revisao-questao"){
     const rotulo=`${item.statusMateria==="critico"?"Prioridade crítica · ":""}Revisão de questão · ${item.intervalo} dia(s)`;
