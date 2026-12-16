@@ -19847,12 +19847,30 @@ function openReviewTopic(subject,code){
 }
 function studyReviewHtml(answers){
   const reviews=reviewSchedule(answers),due=reviews.filter(item=>item.dueNow),shown=(due.length?due:reviews).slice(0,8);
-  if(!reviews.length)return `<div class="history-empty"><b>Sua fila começa com uma tag.</b><p>Abra um tópico do glossário e responda às três questões. A primeira revisão será sugerida para o dia seguinte.</p><button onclick="openGlossary()">Escolher uma tag</button></div>`;
+  let questoes=[];
+  try{
+    if(typeof smartRepo==="function"&&typeof PCMGSmart!=="undefined"){
+      const cronograma=smartRepo().ativo(),hoje=PCMGSmart.ymd(new Date());
+      questoes=cronograma?cronograma.itens.filter(item=>(item.tipo==="revisao-questao"||item.tipo==="revisao-assunto")&&item.status!=="feito"&&item.data<=hoje):[];
+    }
+  }catch(e){}
   const rows=shown.map(item=>{
     const topic=PCMG_EDITAL_TOPICS[item.subject].topics.find(entry=>entry.code===item.code);
-    return `<article class="box"><b>${escapeAcademyHtml(S[item.subject][2])} · ${escapeAcademyHtml(item.code)} ${escapeAcademyHtml(topic.title)}</b><p class="mut">${item.dueNow?"Revisão disponível desde":"Próxima revisão em"} ${item.due.toLocaleDateString("pt-BR")} · treino considerado ${item.correct}/${item.total} acertos</p><button onclick="openReviewTopic(${item.subject},'${escapeAcademyHtml(item.code)}')">Revisar esta tag</button></article>`
+    return '<article class="box"><b>'+escapeAcademyHtml(S[item.subject][2])+' · '+escapeAcademyHtml(item.code)+' '+escapeAcademyHtml(topic.title)+'</b><p class="mut">'+(item.dueNow?"Revisão disponível desde":"Próxima revisão em")+' '+item.due.toLocaleDateString("pt-BR")+' · treino considerado '+item.correct+'/'+item.total+' acertos</p><button onclick="openReviewTopic('+item.subject+',\\''+escapeAcademyHtml(item.code)+'\\')">Revisar esta tag</button></article>';
   }).join("");
-  return `<p><b>${due.length}</b> tópico(s) para revisar hoje ou em atraso${due.length>shown.length?` · mostrando ${shown.length}`:""}.</p>${rows}<p class="mut">Responda às três questões para atualizar o prazo. Repita primeiro sem consultar e confira a explicação após responder. Como as questões são as mesmas, alterne também com exercícios novos para não confundir reconhecimento com domínio.</p>`
+  const fila=questoes.map(item=>{
+    const assunto=item.tipo==="revisao-assunto";
+    const titulo=assunto?item.disciplina+' · '+item.tema:item.disciplina+' · '+(item.tema||"Questão");
+    const detalhe=assunto?"Reforço crítico do assunto":"Revisão de questão · "+(item.concurso||"Banco")+" · "+(item.statusMateria==="critico"?"matéria crítica":"prioridade de revisão");
+    const acao=assunto&&Number.isInteger(item.subjectIndex)&&item.subjectIndex>=0
+      ?'<button onclick="materiaRevisarErros('+item.subjectIndex+')">Revisar erros da matéria</button>'
+      :'<button onclick="smartRedoScheduledQuestion(\\''+escapeAcademyHtml(item.questaoId||"")+'\\')">Refazer questão</button>';
+    return '<article class="box"><b>'+escapeAcademyHtml(titulo)+'</b><p class="mut">'+detalhe+' · '+(item.data===PCMGSmart.ymd(new Date())?"Hoje":"Atrasada")+'</p><div class="row">'+acao+'<button onclick="smartToggleItem(\\''+item.id+'\\',true)">Concluir revisão</button></div></article>';
+  }).join("");
+  const blocoQuestoes=questoes.length?'<h3>Questões e assuntos prioritários</h3><p><b>'+questoes.length+'</b> revisão(ões) para hoje ou em atraso.</p>'+fila:"";
+  const blocoTags=reviews.length?'<h3>Revisões de tópicos do glossário</h3><p><b>'+due.length+'</b> tópico(s) para revisar hoje ou em atraso'+(due.length>shown.length?' · mostrando '+shown.length:"")+'.</p>'+rows+'<p class="mut">Responda às três questões para atualizar o prazo. Repita primeiro sem consultar e confira a explicação após responder. Como as questões são as mesmas, alterne também com exercícios novos para não confundir reconhecimento com domínio.</p>':"";
+  if(!reviews.length&&!questoes.length)return '<div class="history-empty"><b>Sua fila começa com uma tag.</b><p>Abra um tópico do glossário e responda às três questões. A primeira revisão será sugerida para o dia seguinte.</p><button onclick="openGlossary()">Escolher uma tag</button></div>';
+  return blocoQuestoes+blocoTags;
 }
 function studyHistoryPlanHtml(){
   const priorities=studyHistoryPriorities(),trained=priorities.some(row=>row.answered),ordered=priorities.filter(row=>row.answered>0);
