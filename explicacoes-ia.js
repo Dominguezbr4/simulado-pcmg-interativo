@@ -3229,7 +3229,7 @@ globalThis.PCMG_EXPLICACOES_IA={
     "B": "Errada. Grupos sociais não determinam o comportamento individual.",
     "C": "Errada. Pertencer ao grupo não prova que cada integrante praticou delito.",
     "D": "Errada. A dignidade humana não exige essa prática.",
-    "E": "Errada. Não se dispensam critérios legais de abordagem."
+    "E": "Errada. N��o se dispensam critérios legais de abordagem."
   },
   "exemplo": "Abordar pessoas só por serem de determinado bairro, sem nenhum fato concreto.",
   "dicaProva": "Fato concreto individualizado, sempre: não basta o pertencimento a um grupo."
@@ -10303,5 +10303,1389 @@ globalThis.PCMG_EXPLICACOES_IA={
   },
   "exemplo": "O agente que sabe do risco de violência a um preso deve agir para protegê-lo.",
   "dicaProva": "Custódia: dever de proteção reforçado."
+},
+
+"autoral:5:2.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei ordinária contraria regra expres",
+  "gabarito": "A",
+  "ideiaCentral": "A supremacia constitucional faz da Constituição o parâmetro de validade das demais normas.",
+  "aprofundada": "A Constituição ocupa o ápice do ordenamento e condiciona a validade das normas inferiores. Lei ordinária incompatível com ela pode ser submetida ao controle de constitucionalidade, e não prevalece só por ser posterior.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Supremacia constitucional",
+    "itens": [
+      "Constituição no topo do ordenamento",
+      "Parâmetro de validade das normas",
+      "Lei ordinária incompatível",
+      "Controle de constitucionalidade"
+    ]
+  },
+  "porQueGabarito": "Porque a supremacia da Constituição torna inválida a lei que a contraria.",
+  "alternativas": {
+    "A": "Correta. Posição suprema e parâmetro de validade.",
+    "B": "Errada. A Constituição não tem a hierarquia de lei federal comum, e conflito não se resolve pela data.",
+    "C": "Errada. A Constituição vincula também o Legislativo.",
+    "D": "Errada. Tem força normativa direta.",
+    "E": "Errada. Não pode ser afastada por lei ordinária."
+  },
+  "exemplo": "Uma lei que cria pena de morte em tempo de paz seria inválida por contrariar a Constituição.",
+  "dicaProva": "Constituição está acima da lei; lei contrária é inconstitucional."
+},
+
+"autoral:5:2.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Para alterar dispositivo constitucional,",
+  "gabarito": "A",
+  "ideiaCentral": "Constituição rígida exige procedimento de alteração mais solene que o das leis ordinárias.",
+  "aprofundada": "A Constituição de 1988 é rígida: a emenda exige o procedimento do art. 60, com quórum qualificado e dois turnos em cada Casa. Rigidez não significa imutabilidade, embora existam limites formais, circunstanciais e materiais ao poder de reforma.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Classificação quanto à alterabilidade",
+    "colunas": [
+      "Rígida",
+      "Flexível"
+    ],
+    "itens": [
+      {
+        "titulo": "Alteração",
+        "valores": [
+          "Procedimento mais rigoroso que o da lei",
+          "Mesmo procedimento da lei"
+        ]
+      },
+      {
+        "titulo": "CF/88",
+        "valores": [
+          "É esta",
+          "Não é"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a emenda exige procedimento mais solene que o da lei ordinária.",
+  "alternativas": {
+    "A": "Correta. Rígida.",
+    "B": "Errada. Flexível seria alterável por lei comum.",
+    "C": "Errada. Não é imutável; admite emendas.",
+    "D": "Errada. Não é costumeira.",
+    "E": "Errada. Não é semirrígida só por conter direitos fundamentais."
+  },
+  "exemplo": "Emenda: 3/5 dos membros, dois turnos em cada Casa; lei ordinária: maioria simples.",
+  "dicaProva": "Rígida ≠ imutável."
+},
+
+"autoral:5:2.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um gestor sustenta que determinado direi",
+  "gabarito": "A",
+  "ideiaCentral": "As normas constitucionais têm força normativa; algumas dependem de integração para plena aplicabilidade.",
+  "aprofundada": "A Constituição tem força normativa, e suas normas podem ter eficácia plena, contida ou limitada. O art. 5º, § 1º, determina a aplicação imediata das normas de direitos e garantias fundamentais, sem excluir a necessidade de regulamentação de certos aspectos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Eficácia das normas",
+    "colunas": [
+      "Plena",
+      "Contida",
+      "Limitada"
+    ],
+    "itens": [
+      {
+        "titulo": "Produz efeitos",
+        "valores": [
+          "Desde logo",
+          "Desde logo, mas pode ser restringida",
+          "Depende de lei para plena eficácia"
+        ]
+      },
+      {
+        "titulo": "Exige regulamentação",
+        "valores": [
+          "Não",
+          "Não, mas lei pode restringir",
+          "Sim, para plena aplicabilidade"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição não é mera recomendação política.",
+  "alternativas": {
+    "A": "Correta. Incorreta como regra geral: as normas têm força normativa.",
+    "B": "Errada. Não são meras recomendações.",
+    "C": "Errada. Não depende de regulamentação integral para produzir efeitos.",
+    "D": "Errada. O art. 5º tem aplicação imediata (§ 1º).",
+    "E": "Errada. Dever para o Estado não suspende a eficácia."
+  },
+  "exemplo": "A liberdade de manifestação do pensamento vale desde logo, sem lei regulamentadora.",
+  "dicaProva": "Direitos fundamentais: aplicação imediata (art. 5º, § 1º)."
+},
+
+"autoral:5:2.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em parecer sobre os fundamentos da Repúb",
+  "gabarito": "A",
+  "ideiaCentral": "Os fundamentos da República estão no art. 1º da CF.",
+  "aprofundada": "O art. 1º enumera os fundamentos da República: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. Os objetivos fundamentais estão no art. 3º, e os princípios das relações internacionais, no art. 4º.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Artigos iniciais da CF",
+    "itens": [
+      {
+        "rotulo": "Art. 1º",
+        "texto": "Fundamentos da República"
+      },
+      {
+        "rotulo": "Art. 2º",
+        "texto": "Poderes da União"
+      },
+      {
+        "rotulo": "Art. 3º",
+        "texto": "Objetivos fundamentais"
+      },
+      {
+        "rotulo": "Art. 4º",
+        "texto": "Princípios das relações internacionais"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque soberania, cidadania, dignidade, valores sociais do trabalho e pluralismo são do art. 1º.",
+  "alternativas": {
+    "A": "Correta. Art. 1º.",
+    "B": "Errada. O art. 2º trata dos Poderes.",
+    "C": "Errada. O art. 3º trata dos objetivos fundamentais, e não dos Poderes.",
+    "D": "Errada. O art. 4º trata das relações internacionais.",
+    "E": "Errada. O art. 5º trata de direitos e deveres individuais e coletivos."
+  },
+  "exemplo": "Mnemônico SO-CI-DI-VA-PLU: soberania, cidadania, dignidade, valores sociais, pluralismo.",
+  "dicaProva": "Art. 1º = fundamentos; art. 3º = objetivos."
+},
+
+"autoral:5:2.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma autoridade afirma que o Poder Execut",
+  "gabarito": "A",
+  "ideiaCentral": "Os Poderes da União são Legislativo, Executivo e Judiciário, independentes e harmônicos (art. 2º).",
+  "aprofundada": "O art. 2º estabelece os três Poderes como independentes e harmônicos entre si. A separação não impede controles recíprocos previstos na Constituição, mas não permite que um Poder assuma definitivamente a função típica de outro por decisão unilateral.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Separação de Poderes",
+    "itens": [
+      "Legislativo, Executivo e Judiciário",
+      "Independentes e harmônicos",
+      "Controles recíprocos previstos na Constituição",
+      "Sem concentração unilateral de funções"
+    ]
+  },
+  "porQueGabarito": "Porque o Executivo não pode assumir de forma definitiva a função de julgar.",
+  "alternativas": {
+    "A": "Correta. Independentes e harmônicos entre si, art. 2º.",
+    "B": "Errada. Os dois não estão subordinados ao Judiciário.",
+    "C": "Errada. Os Poderes não são esses.",
+    "D": "Errada. A independência não vale apenas no estado de defesa.",
+    "E": "Errada. Os Poderes não são hierárquicos nem um extingue os outros."
+  },
+  "exemplo": "O Executivo veta leis, o Legislativo fiscaliza e o Judiciário controla: freios e contrapesos.",
+  "dicaProva": "Art. 2º: independentes e harmônicos."
+},
+
+"autoral:5:2.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma política pública busca reduzir desig",
+  "gabarito": "A",
+  "ideiaCentral": "Reduzir desigualdades e promover o bem de todos são objetivos fundamentais (art. 3º).",
+  "aprofundada": "O art. 3º inclui, entre os objetivos fundamentais, construir uma sociedade livre, justa e solidária, garantir o desenvolvimento nacional, erradicar a pobreza, reduzir desigualdades sociais e regionais e promover o bem de todos sem preconceitos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 3º",
+    "itens": [
+      "Sociedade livre, justa e solidária",
+      "Desenvolvimento nacional",
+      "Erradicar pobreza e reduzir desigualdades",
+      "Promover o bem de todos sem preconceitos"
+    ]
+  },
+  "porQueGabarito": "Porque a redução de desigualdades é objetivo fundamental, previsto no art. 3º.",
+  "alternativas": {
+    "A": "Correta. Art. 3º.",
+    "B": "Errada. O art. 1º traz fundamentos, e não só do Estado.",
+    "C": "Errada. O art. 2º trata dos Poderes.",
+    "D": "Errada. O art. 4º trata das relações internacionais.",
+    "E": "Errada. O art. 5º trata de direitos individuais e coletivos, e não só políticos."
+  },
+  "exemplo": "Programas de transferência de renda se relacionam ao objetivo de reduzir desigualdades.",
+  "dicaProva": "Art. 3º = objetivos (construir, garantir, erradicar, promover)."
+},
+
+"autoral:5:2.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um órgão público nega a aplicação de gar",
+  "gabarito": "A",
+  "ideiaCentral": "As normas de direitos e garantias fundamentais têm aplicação imediata (art. 5º, § 1º).",
+  "aprofundada": "O art. 5º, § 1º, determina a aplicação imediata das normas definidoras dos direitos e garantias fundamentais. Alguns direitos podem exigir disciplina legal para aspectos específicos, mas não se pode negar genericamente a eficácia constitucional.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Aplicação imediata",
+    "itens": [
+      "Direito fundamental na Constituição",
+      "Art. 5º, § 1º",
+      "Aplicação imediata",
+      "Não se nega eficácia por falta de regulamentação genérica"
+    ]
+  },
+  "porQueGabarito": "Porque o § 1º impede condicionar o direito fundamental a lei regulamentadora como regra.",
+  "alternativas": {
+    "A": "Correta. Têm aplicação imediata.",
+    "B": "Errada. Não exigem lei complementar para produzir efeitos.",
+    "C": "Errada. Vale para todos os direitos e garantias fundamentais, e não só os políticos.",
+    "D": "Errada. Vinculam todos os Poderes.",
+    "E": "Errada. A Administração não pode suspender direitos por decisão interna."
+  },
+  "exemplo": "A Administração não pode negar o habeas data alegando falta de lei.",
+  "dicaProva": "Art. 5º, § 1º = aplicação imediata."
+},
+
+"autoral:5:2.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Tratado internacional sobre direitos hum",
+  "gabarito": "A",
+  "ideiaCentral": "Tratado de direitos humanos aprovado por 3/5, em dois turnos, em cada Casa, equivale a emenda (art. 5º, § 3º).",
+  "aprofundada": "O art. 5º, § 3º, atribui equivalência às emendas constitucionais aos tratados e convenções sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Tratados de direitos humanos",
+    "itens": [
+      "Aprovação na Câmara: 2 turnos, 3/5",
+      "Aprovação no Senado: 2 turnos, 3/5",
+      "Tratado de direitos humanos",
+      "Equivalência a emenda constitucional"
+    ]
+  },
+  "porQueGabarito": "Porque o quórum e o rito descritos são os do § 3º.",
+  "alternativas": {
+    "A": "Correta. Equivalente às emendas constitucionais.",
+    "B": "Errada. Não é lei ordinária federal.",
+    "C": "Errada. Não é decreto regulamentar.",
+    "D": "Errada. Não é lei estadual.",
+    "E": "Errada. Tem posição diferenciada."
+  },
+  "exemplo": "A Convenção de Nova York sobre pessoas com deficiência foi incorporada com status de emenda.",
+  "dicaProva": "3/5 + dois turnos + duas Casas = equivalência a emenda."
+},
+
+"autoral:5:2.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma proposta de emenda pretende abolir o",
+  "gabarito": "A",
+  "ideiaCentral": "O voto direto, secreto, universal e periódico é cláusula pétrea (art. 60, § 4º, II).",
+  "aprofundada": "O art. 60, § 4º, II, veda a deliberação de proposta de emenda tendente a abolir o voto direto, secreto, universal e periódico. É limite material ao poder de reforma, sem tornar toda a Constituição imutável.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Cláusulas pétreas (art. 60, § 4º)",
+    "itens": [
+      {
+        "rotulo": "I",
+        "texto": "Forma federativa de Estado"
+      },
+      {
+        "rotulo": "II",
+        "texto": "Voto direto, secreto, universal e periódico"
+      },
+      {
+        "rotulo": "III",
+        "texto": "Separação dos Poderes"
+      },
+      {
+        "rotulo": "IV",
+        "texto": "Direitos e garantias individuais"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o voto com essas características é cláusula pétrea.",
+  "alternativas": {
+    "A": "Correta. Protegido como cláusula pétrea.",
+    "B": "Errada. Não protege qualquer regra administrativa.",
+    "C": "Errada. Não se limita a normas que não possam ser emendadas por decisão judicial.",
+    "D": "Errada. Os direitos políticos estão protegidos no inciso II.",
+    "E": "Errada. Não é só a forma republicana, e o inciso II é aplicável."
+  },
+  "exemplo": "Uma PEC que extinga o voto secreto seria inadmissível.",
+  "dicaProva": "Cláusulas pétreas: Fe-Vo-Se-Di (federação, voto, separação, direitos)."
+},
+
+"autoral:5:2.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Administração cria, por regulamento, o",
+  "gabarito": "A",
+  "ideiaCentral": "A legalidade e a igualdade (art. 5º, caput e II) são violadas por obrigação sem lei e discriminação arbitrária.",
+  "aprofundada": "O art. 5º, caput, garante igualdade perante a lei, e o inciso II estabelece que ninguém será obrigado a fazer ou deixar de fazer algo senão em virtude de lei. Regulamento não cria obrigação primária sem base legal, nem justifica discriminação arbitrária.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Legalidade e igualdade",
+    "colunas": [
+      "Legalidade (art. 5º, II)",
+      "Igualdade (art. 5º, caput)"
+    ],
+    "itens": [
+      {
+        "titulo": "Garantia",
+        "valores": [
+          "Só a lei obriga",
+          "Igualdade perante a lei"
+        ]
+      },
+      {
+        "titulo": "Violação",
+        "valores": [
+          "Regulamento cria obrigação sem lei",
+          "Discriminação sem critério justificável"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o regulamento criou obrigação sem lei e tratou desigualmente sem justificativa.",
+  "alternativas": {
+    "A": "Correta. Legalidade e igualdade, art. 5º, caput e II.",
+    "B": "Errada. Não se trata só do direito de propriedade.",
+    "C": "Errada. Não há tributo envolvido.",
+    "D": "Errada. O inciso LXI trata da prisão, e não só do habeas corpus.",
+    "E": "Errada. O caso não trata de inviolabilidade domiciliar."
+  },
+  "exemplo": "A Administração não pode criar multa por portaria sem previsão legal.",
+  "dicaProva": "Obrigação só por lei."
+},
+
+"autoral:5:2.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Policiais ingressam em residência sem co",
+  "gabarito": "A",
+  "ideiaCentral": "A casa é asilo inviolável; as exceções estão no art. 5º, XI.",
+  "aprofundada": "Sem consentimento do morador, o ingresso depende de flagrante delito, desastre, prestação de socorro ou, durante o dia, determinação judicial. Investigação ou suspeita genérica não são exceções autônomas.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Entrada em domicílio sem consentimento",
+    "itens": [
+      "Flagrante delito",
+      "Desastre",
+      "Prestar socorro",
+      "Durante o dia, ordem judicial"
+    ]
+  },
+  "porQueGabarito": "Porque a entrada sem essas hipóteses viola a inviolabilidade do domicílio.",
+  "alternativas": {
+    "A": "Correta. Inviolável, salvo as hipóteses do art. 5º, XI.",
+    "B": "Errada. Inquérito não autoriza o ingresso a qualquer hora.",
+    "C": "Errada. A suspeita genérica não substitui mandado nem flagrante.",
+    "D": "Errada. Protege também o morador, e não só o proprietário.",
+    "E": "Errada. O sigilo da investigação não cria hipótese de ingresso."
+  },
+  "exemplo": "Mandado judicial só vale de dia; à noite, só flagrante, desastre ou socorro.",
+  "dicaProva": "Noite: sem mandado. Dia: com mandado."
+},
+
+"autoral:5:2.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em interrogatório policial, o investigad",
+  "gabarito": "A",
+  "ideiaCentral": "O silêncio é direito e não pode ser tratado como confissão (art. 5º, LXIII).",
+  "aprofundada": "O art. 5º, LXIII, assegura ao preso o direito de permanecer calado e a assistência de advogado e de família. A garantia contra a autoincriminação impede tratar o silêncio como confissão ou presunção de culpa.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Direito ao silêncio",
+    "itens": [
+      "Investigado é interrogado",
+      "Opta por permanecer calado",
+      "Silêncio não é confissão",
+      "Garantia contra a autoincriminação"
+    ]
+  },
+  "porQueGabarito": "Porque advertir que o silêncio será usado como confissão viola o direito de não se autoincriminar.",
+  "alternativas": {
+    "A": "Correta. Direito de permanecer calado e de não se autoincriminar.",
+    "B": "Errada. Reunião é o inciso XVI.",
+    "C": "Errada. Propriedade intelectual é o inciso XXVII.",
+    "D": "Errada. Juiz natural não é o ponto.",
+    "E": "Errada. Associação é o inciso XVII."
+  },
+  "exemplo": "O réu que fica calado não pode ter o silêncio interpretado contra ele.",
+  "dicaProva": "Silêncio ≠ confissão."
+},
+
+"autoral:5:2.5#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um grupo pretende realizar reunião pacíf",
+  "gabarito": "A",
+  "ideiaCentral": "A reunião pacífica independe de autorização, mas exige prévio aviso (art. 5º, XVI).",
+  "aprofundada": "O art. 5º, XVI, assegura a reunião pacífica, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustre outra reunião anteriormente convocada para o mesmo local e haja prévio aviso à autoridade competente.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Direito de reunião",
+    "itens": [
+      "Pacífica, sem armas",
+      "Local aberto ao público",
+      "Prévio aviso à autoridade",
+      "Sem necessidade de autorização"
+    ]
+  },
+  "porQueGabarito": "Porque a Constituição dispensa autorização, mas exige aviso.",
+  "alternativas": {
+    "A": "Correta. Independe de autorização, mas exige prévio aviso.",
+    "B": "Errada. Não depende de licença discricionária.",
+    "C": "Errada. Não é proibida em local aberto.",
+    "D": "Errada. O aviso não pode ser dispensado por autorização policial.",
+    "E": "Errada. Não exige associação registrada."
+  },
+  "exemplo": "Uma passeata: avisa-se à autoridade, mas não se pede permissão.",
+  "dicaProva": "Reunião: aviso sim, autorização não."
+},
+
+"autoral:5:2.5#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma associação civil é criada para fins ",
+  "gabarito": "A",
+  "ideiaCentral": "Ninguém pode ser compelido a associar-se ou a permanecer associado (art. 5º, XX).",
+  "aprofundada": "O art. 5º, XX, garante que ninguém seja compelido a associar-se ou a permanecer associado. A criação de associações independe de autorização, e a dissolução compulsória exige decisão judicial (incisos XVIII e XIX).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Associação",
+    "colunas": [
+      "Regra",
+      "Exceção"
+    ],
+    "itens": [
+      {
+        "titulo": "Criação",
+        "valores": [
+          "Independe de autorização",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Filiação",
+        "valores": [
+          "Livre; ninguém é compelido",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Dissolução compulsória",
+        "valores": [
+          "—",
+          "Só por decisão judicial"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a filiação é livre, e o Estado não pode obrigar.",
+  "alternativas": {
+    "A": "Correta. Ninguém poderá ser compelido a associar-se ou permanecer associado.",
+    "B": "Errada. A criação independe de autorização.",
+    "C": "Errada. A finalidade social não torna a filiação obrigatória.",
+    "D": "Errada. A dissolução exige decisão judicial.",
+    "E": "Errada. A liberdade vale para entidades civis."
+  },
+  "exemplo": "Ninguém é obrigado a se filiar a uma associação para trabalhar.",
+  "dicaProva": "Associação: criação livre, filiação livre."
+},
+
+"autoral:5:2.5#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma associação legalmente constituída pr",
+  "gabarito": "A",
+  "ideiaCentral": "Entidades associativas representam filiados quando expressamente autorizadas (art. 5º, XXI).",
+  "aprofundada": "O art. 5º, XXI, prevê que as entidades associativas, quando expressamente autorizadas, têm legitimidade para representar seus filiados judicial ou extrajudicialmente. Não se presume a autorização individual para essa representação ordinária.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Representação de filiados",
+    "itens": [
+      "Associação legalmente constituída",
+      "Autorização expressa",
+      "Legitimidade para representar filiados",
+      "Judicial ou extrajudicialmente"
+    ]
+  },
+  "porQueGabarito": "Porque a representação exige autorização expressa dos filiados.",
+  "alternativas": {
+    "A": "Correta. Podem representar filiados quando expressamente autorizadas.",
+    "B": "Errada. Não representa automaticamente qualquer pessoa que participou de evento.",
+    "C": "Errada. A diretoria não substitui a autorização.",
+    "D": "Errada. A representação não é vedada em todos os casos.",
+    "E": "Errada. Não são só os sindicatos."
+  },
+  "exemplo": "A associação de moradores só representa os filiados que a autorizaram.",
+  "dicaProva": "Art. 5º, XXI = autorização expressa."
+},
+
+"autoral:5:2.6#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma questão de concurso pede os direitos",
+  "gabarito": "A",
+  "ideiaCentral": "Os direitos sociais do art. 6º incluem educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e à infância e assistência aos desamparados.",
+  "aprofundada": "O art. 6º enumera os direitos sociais. As demais opções correspondem a direitos individuais (propriedade, herança, reunião), políticos (nacionalidade, sufrágio), fundamentos da República (art. 1º) ou garantias processuais (art. 5º).",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Grupos de direitos",
+    "colunas": [
+      "Exemplos"
+    ],
+    "itens": [
+      {
+        "titulo": "Sociais (art. 6º)",
+        "valores": [
+          "Educação, saúde, trabalho, moradia..."
+        ]
+      },
+      {
+        "titulo": "Individuais (art. 5º)",
+        "valores": [
+          "Propriedade, herança, reunião, associação"
+        ]
+      },
+      {
+        "titulo": "Políticos (arts. 14 a 17)",
+        "valores": [
+          "Nacionalidade, sufrágio, partidos"
+        ]
+      },
+      {
+        "titulo": "Fundamentos (art. 1º)",
+        "valores": [
+          "Soberania, cidadania, dignidade, pluralismo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a lista da alternativa A é a do caput do art. 6º.",
+  "alternativas": {
+    "A": "Correta. Lista dos direitos sociais do art. 6º.",
+    "B": "Errada. São direitos individuais.",
+    "C": "Errada. São direitos políticos e de nacionalidade.",
+    "D": "Errada. São fundamentos da República.",
+    "E": "Errada. São garantias processuais."
+  },
+  "exemplo": "Moradia e transporte entraram no art. 6º por emendas constitucionais.",
+  "dicaProva": "Art. 6º = direitos sociais."
+},
+
+"autoral:5:2.6#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma trabalhadora urbana pleiteia proteçã",
+  "gabarito": "A",
+  "ideiaCentral": "Duração normal do trabalho: oito horas diárias e quarenta e quatro semanais (art. 7º, XIII).",
+  "aprofundada": "O art. 7º, XIII, fixa a duração normal do trabalho não superior a oito horas diárias e quarenta e quatro semanais, facultada a compensação de horários e a redução da jornada mediante acordo ou convenção coletiva.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Jornada normal",
+    "colunas": [
+      "Limite"
+    ],
+    "itens": [
+      {
+        "titulo": "Diário",
+        "valores": [
+          "8 horas"
+        ]
+      },
+      {
+        "titulo": "Semanal",
+        "valores": [
+          "44 horas"
+        ]
+      },
+      {
+        "titulo": "Compensação ou redução",
+        "valores": [
+          "Por acordo ou convenção coletiva"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 7º, XIII, fixa 8 horas diárias e 44 semanais.",
+  "alternativas": {
+    "A": "Correta. 8 diárias e 44 semanais, com compensação e redução por acordo ou convenção.",
+    "B": "Errada. O limite não é de dez horas diárias.",
+    "C": "Errada. A jornada de seis horas não vale para todo emprego.",
+    "D": "Errada. O limite semanal não é de quarenta horas.",
+    "E": "Errada. Há limite constitucional."
+  },
+  "exemplo": "Compensação de horas por banco de horas depende de acordo ou convenção.",
+  "dicaProva": "8 / 44."
+},
+
+"autoral:5:2.6#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Servidores públicos civis deliberam sobr",
+  "gabarito": "A",
+  "ideiaCentral": "O direito de greve dos servidores será exercido nos termos e limites definidos em lei específica (art. 37, VII).",
+  "aprofundada": "O art. 37, VII, assegura o direito de greve dos servidores públicos civis nos termos e limites definidos em lei específica. A norma não o proíbe genericamente nem o torna ilimitado.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Greve de servidores",
+    "itens": [
+      "Servidores civis",
+      "Direito de greve (art. 37, VII)",
+      "Termos e limites de lei específica",
+      "Não é proibido nem ilimitado"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 37, VII, remete aos termos e limites definidos em lei específica.",
+  "alternativas": {
+    "A": "Correta. Nos termos e limites de lei específica.",
+    "B": "Errada. Não é proibido a todos os servidores civis.",
+    "C": "Errada. Não é sem limites.",
+    "D": "Errada. Não depende de autorização judicial prévia a cada paralisação.",
+    "E": "Errada. Não é exclusivo de empregados privados."
+  },
+  "exemplo": "Servidores públicos podem fazer greve, mas dentro de limites legais.",
+  "dicaProva": "Servidor: greve existe, mas é regulada."
+},
+
+"autoral:5:2.7#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao estudar o Estado brasileiro, um candi",
+  "gabarito": "A",
+  "ideiaCentral": "A República Federativa do Brasil é a união indissolúvel de Estados, Municípios e Distrito Federal (art. 1º).",
+  "aprofundada": "O art. 1º define a República Federativa do Brasil como união indissolúvel dos Estados, Municípios e Distrito Federal. A forma federativa é incompatível com o direito de secessão, e a Constituição reconhece autonomia aos entes.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Federação brasileira",
+    "itens": [
+      "União",
+      "Estados",
+      "Distrito Federal",
+      "Municípios"
+    ]
+  },
+  "porQueGabarito": "Porque a união é indissolúvel e abrange esses entes.",
+  "alternativas": {
+    "A": "Correta. União indissolúvel dos Estados, Municípios e Distrito Federal.",
+    "B": "Errada. Não é união dissolúvel de províncias.",
+    "C": "Errada. Não é Estado unitário.",
+    "D": "Errada. Não é confederação com direito de secessão.",
+    "E": "Errada. Não é monarquia parlamentar."
+  },
+  "exemplo": "Nenhum Estado pode se separar do Brasil.",
+  "dicaProva": "Federação indissolúvel: sem secessão."
+},
+
+"autoral:5:2.7#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um Estado-membro pretende celebrar trata",
+  "gabarito": "A",
+  "ideiaCentral": "Soberania é da República; Estados têm autonomia, e não podem firmar tratado em nome próprio.",
+  "aprofundada": "A República Federativa do Brasil é soberana no plano internacional. Estados, Municípios e Distrito Federal têm autonomia nos limites constitucionais. A união é indissolúvel (art. 1º), sem direito de secessão.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Soberania e autonomia",
+    "colunas": [
+      "Soberania",
+      "Autonomia"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem tem",
+        "valores": [
+          "República Federativa do Brasil",
+          "Estados, DF e Municípios"
+        ]
+      },
+      {
+        "titulo": "Plano",
+        "valores": [
+          "Internacional",
+          "Interno, nos limites constitucionais"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o Estado-membro tem autonomia, mas não soberania.",
+  "alternativas": {
+    "A": "Correta. Incompatível com a Federação.",
+    "B": "Errada. O Estado-membro não é soberano.",
+    "C": "Errada. A Assembleia Legislativa não altera isso.",
+    "D": "Errada. Autonomia não inclui secessão.",
+    "E": "Errada. Soberania não é compartilhada entre União e Estados."
+  },
+  "exemplo": "Quem celebra tratados é a República, representada pela União.",
+  "dicaProva": "Soberania: Brasil. Autonomia: entes."
+},
+
+"autoral:5:2.7#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma lei municipal contraria a Constituiç",
+  "gabarito": "A",
+  "ideiaCentral": "O Município integra a Federação e está submetido à Constituição (arts. 1º e 18).",
+  "aprofundada": "Os arts. 1º e 18 incluem os Municípios na organização político-administrativa federativa, com autonomia dentro das competências constitucionais. A legislação municipal deve respeitar a Constituição Federal.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Município na Federação",
+    "itens": [
+      "Entes da Federação: União, Estados, DF e Municípios",
+      "Autonomia dentro das competências",
+      "Submissão à Constituição",
+      "Lei municipal inconstitucional pode ser invalidada"
+    ]
+  },
+  "porQueGabarito": "Porque o Município é ente federativo e se submete à Constituição.",
+  "alternativas": {
+    "A": "Correta. O argumento é incorreto; o Município integra a organização político-administrativa.",
+    "B": "Errada. A Federação não é só União e Estados.",
+    "C": "Errada. Municípios não são órgãos subordinados aos Estados.",
+    "D": "Errada. Não depende de a lei ser penal.",
+    "E": "Errada. A Constituição vincula todos os entes."
+  },
+  "exemplo": "Lei municipal que viola a CF pode ser questionada no controle de constitucionalidade.",
+  "dicaProva": "Município é ente federativo autônomo."
+},
+
+"autoral:5:2.7.1#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Constituição distribui competências en",
+  "gabarito": "A",
+  "ideiaCentral": "Estado federal: união indissolúvel e entes autônomos.",
+  "aprofundada": "A Constituição distribui competências entre União, Estados, DF e Municípios, reconhece autonomia e veda a secessão. Isso caracteriza o Estado federal (arts. 1º e 18). Diferentemente da confederação, não há direito de retirada, e autonomia não equivale a soberania.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Federação e confederação",
+    "colunas": [
+      "Federação",
+      "Confederação"
+    ],
+    "itens": [
+      {
+        "titulo": "Secessão",
+        "valores": [
+          "Não",
+          "Sim"
+        ]
+      },
+      {
+        "titulo": "Entes",
+        "valores": [
+          "Autônomos",
+          "Soberanos"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o modelo combina unidade soberana e autonomia dos entes.",
+  "alternativas": {
+    "A": "Correta. Estado federal.",
+    "B": "Errada. Confederação teria soberania plena e direito de retirada.",
+    "C": "Errada. Estado unitário descentralizado não tem autonomia política dos entes.",
+    "D": "Errada. A unidade estatal não depende de chefe hereditário.",
+    "E": "Errada. Não é Estado regional."
+  },
+  "exemplo": "O Brasil é federação; já a União Europeia lembra uma confederação.",
+  "dicaProva": "Federação: autonomia sem secessão."
+},
+
+"autoral:5:2.7.1#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em representação internacional, um Estad",
+  "gabarito": "A",
+  "ideiaCentral": "A soberania é da República Federativa do Brasil; os entes têm autonomia interna.",
+  "aprofundada": "Soberania é atributo da República Federativa do Brasil, enquanto os entes possuem autonomia política, administrativa e financeira conforme a Constituição. O art. 1º consagra a união indissolúvel.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Soberania e autonomia",
+    "itens": [
+      "Representação internacional",
+      "Soberania: República Federativa do Brasil",
+      "Entes: autonomia interna",
+      "Estado-membro não atua como sujeito soberano"
+    ]
+  },
+  "porQueGabarito": "Porque o Estado-membro não é soberano.",
+  "alternativas": {
+    "A": "Correta. À República Federativa do Brasil.",
+    "B": "Errada. Estados não celebram tratados nem se retiram.",
+    "C": "Errada. Municípios têm autonomia, e não soberania.",
+    "D": "Errada. Soberania não pertence a cada ente.",
+    "E": "Errada. Não pertence exclusivamente ao Congresso."
+  },
+  "exemplo": "Estados podem legislar sobre o que lhes cabe, mas não têm política externa própria.",
+  "dicaProva": "Soberania: uma só; autonomia: vários entes."
+},
+
+"autoral:5:2.7.1#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um Município organiza serviços locais e ",
+  "gabarito": "A",
+  "ideiaCentral": "A autonomia municipal decorre do art. 18 da CF, exercida dentro das competências constitucionais.",
+  "aprofundada": "O art. 18 reconhece autonomia aos Municípios como entes da organização político-administrativa. Essa autonomia é exercida dentro das competências constitucionais e não se confunde com soberania ou secessão.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Autonomia municipal",
+    "itens": [
+      "Art. 18 da CF",
+      "Reconhece o Município como ente autônomo",
+      "Competências próprias",
+      "Respeito à Constituição"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 18 reconhece a autonomia dos Municípios.",
+  "alternativas": {
+    "A": "Correta. Autonomia municipal, art. 18.",
+    "B": "Errada. Município não tem soberania internacional.",
+    "C": "Errada. Não é delegação precária revogável por decreto.",
+    "D": "Errada. Não tem direito de secessão.",
+    "E": "Errada. Não há subordinação hierárquica ao Judiciário estadual."
+  },
+  "exemplo": "O Município legisla sobre assuntos de interesse local.",
+  "dicaProva": "Art. 18: autonomia dos entes."
+},
+
+"autoral:5:2.7.2#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em teoria geral do Estado, um pesquisado",
+  "gabarito": "A",
+  "ideiaCentral": "Elementos clássicos do Estado: povo, território e soberania.",
+  "aprofundada": "Na formulação clássica, o Estado é associado a povo (população politicamente organizada), território (espaço) e poder soberano. Governo e Constituição são relevantes para sua organização, mas não substituem esses elementos fundamentais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Elementos do Estado",
+    "itens": [
+      "Povo",
+      "Território",
+      "Soberania",
+      "Estado"
+    ]
+  },
+  "porQueGabarito": "Porque povo, território e soberania correspondem a população politicamente organizada, espaço territorial e poder soberano.",
+  "alternativas": {
+    "A": "Correta. Povo, território e soberania.",
+    "B": "Errada. Governo, cidadania e município não são os elementos clássicos.",
+    "C": "Errada. Governo e federação não correspondem à ordem pedida.",
+    "D": "Errada. Nação, município e autonomia não são os elementos clássicos.",
+    "E": "Errada. Administração e Constituição não são elementos do Estado."
+  },
+  "exemplo": "Sem território, sem povo ou sem soberania, não há Estado no sentido clássico.",
+  "dicaProva": "Povo + território + soberania."
+},
+
+"autoral:5:2.7.2#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em relatório demográfico, são contadas t",
+  "gabarito": "A",
+  "ideiaCentral": "População é o conjunto de residentes; povo é o conjunto ligado ao Estado pela nacionalidade.",
+  "aprofundada": "População é categoria demográfica que abrange as pessoas presentes ou residentes no território. Povo é conceito jurídico-político ligado ao vínculo de nacionalidade. Residência não torna alguém automaticamente nacional.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "População e povo",
+    "colunas": [
+      "População",
+      "Povo"
+    ],
+    "itens": [
+      {
+        "titulo": "Conceito",
+        "valores": [
+          "Demográfico",
+          "Jurídico-político"
+        ]
+      },
+      {
+        "titulo": "Inclui estrangeiros residentes?",
+        "valores": [
+          "Sim",
+          "Não, depende da nacionalidade"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o relatório conta todos os residentes, inclusive estrangeiros.",
+  "alternativas": {
+    "A": "Correta. População, enquanto povo se liga à nacionalidade.",
+    "B": "Errada. Nem todo residente é nacional.",
+    "C": "Errada. Soberania não é contagem de pessoas.",
+    "D": "Errada. Território é o espaço, e não vínculos de cidadania.",
+    "E": "Errada. Residentes não exercem todos poder político."
+  },
+  "exemplo": "O censo conta a população; o povo vota e se liga ao Estado pela nacionalidade.",
+  "dicaProva": "População ≥ povo."
+},
+
+"autoral:5:2.7.2#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um Estado exerce autoridade suprema dent",
+  "gabarito": "A",
+  "ideiaCentral": "Soberania é o poder supremo no plano interno e a independência no plano externo.",
+  "aprofundada": "Soberania designa o poder supremo do Estado internamente e a independência nas relações externas, dentro dos limites do direito. No Brasil ela pertence à República Federativa; Estados e Municípios têm autonomia, e não soberania.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Soberania e autonomia",
+    "colunas": [
+      "Soberania",
+      "Autonomia"
+    ],
+    "itens": [
+      {
+        "titulo": "Quem exerce",
+        "valores": [
+          "República Federativa do Brasil",
+          "Estados, DF e Municípios"
+        ]
+      },
+      {
+        "titulo": "Alcance",
+        "valores": [
+          "Supremacia interna e independência externa",
+          "Governo próprio nos limites da Constituição"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque a autoridade suprema e a independência externa descrevem a soberania.",
+  "alternativas": {
+    "A": "Correta. Soberania, sem eliminar a autonomia dos entes federados.",
+    "B": "Errada. A autonomia municipal não permite contrariar a CF.",
+    "C": "Errada. A população não é o espaço geográfico.",
+    "D": "Errada. Cidadania não é o poder soberano de cada residente.",
+    "E": "Errada. A monarquia não é obrigatória em federações."
+  },
+  "exemplo": "O Brasil é soberano; seus Estados são apenas autônomos.",
+  "dicaProva": "Soberania é do Estado; autonomia é dos entes."
+},
+
+"autoral:5:2.7.3#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma política estatal prioriza redução da",
+  "gabarito": "A",
+  "ideiaCentral": "Reduzir desigualdades e promover o bem de todos são objetivos fundamentais do art. 3º.",
+  "aprofundada": "O art. 3º estabelece objetivos fundamentais, entre eles reduzir desigualdades sociais e regionais e promover o bem de todos sem preconceitos. As políticas públicas devem se orientar por eles e respeitar os demais limites constitucionais.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Finalidades estatais",
+    "itens": [
+      "Política de redução de desigualdades",
+      "Promoção do bem de todos",
+      "Objetivos do art. 3º",
+      "Respeito aos limites constitucionais"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 3º traz esses objetivos fundamentais.",
+  "alternativas": {
+    "A": "Correta. Objetivos fundamentais, art. 3º.",
+    "B": "Errada. O poder constituinte derivado não permite suspender direitos por decreto.",
+    "C": "Errada. Municípios não têm competência para relações internacionais.",
+    "D": "Errada. Estados-membros não são soberanos.",
+    "E": "Errada. Não é finalidade limitar o desenvolvimento humano."
+  },
+  "exemplo": "Programas de inclusão regional atendem ao art. 3º.",
+  "dicaProva": "Art. 3º: construir, garantir, erradicar, reduzir, promover."
+},
+
+"autoral:5:2.7.3#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Ao formular política econômica, o Estado",
+  "gabarito": "A",
+  "ideiaCentral": "A ordem econômica é fundada na valorização do trabalho humano e na livre iniciativa (CF, art. 170).",
+  "aprofundada": "O art. 170 estabelece que a ordem econômica é fundada na valorização do trabalho humano e na livre iniciativa e tem por fim assegurar a todos existência digna, conforme os ditames da justiça social, observados seus princípios.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Ordem econômica",
+    "itens": [
+      "Art. 170 da CF",
+      "Valorização do trabalho humano",
+      "Livre iniciativa",
+      "Existência digna, conforme a justiça social"
+    ]
+  },
+  "porQueGabarito": "Porque essa é a redação do caput do art. 170.",
+  "alternativas": {
+    "A": "Correta. Art. 170.",
+    "B": "Errada. O art. 2º trata dos Poderes.",
+    "C": "Errada. O art. 5º não trata da política monetária.",
+    "D": "Errada. O art. 144 trata da segurança pública.",
+    "E": "Errada. O art. 18 trata da organização político-administrativa, e os direitos sociais estão no art. 6º."
+  },
+  "exemplo": "Livre concorrência e defesa do consumidor também são princípios do art. 170.",
+  "dicaProva": "Art. 170 = ordem econômica."
+},
+
+"autoral:5:2.7.3#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um gestor invoca o interesse coletivo pa",
+  "gabarito": "A",
+  "ideiaCentral": "O interesse coletivo não autoriza suprimir direitos fundamentais fora dos limites constitucionais.",
+  "aprofundada": "A atuação estatal deve buscar objetivos constitucionais, mas permanece vinculada aos direitos e garantias fundamentais e à dignidade da pessoa humana (arts. 1º, III, 3º e 5º). O interesse público não é autorização genérica para discriminar ou suprimir direitos.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Interesse público e direitos",
+    "colunas": [
+      "Pode",
+      "Não pode"
+    ],
+    "itens": [
+      {
+        "titulo": "Perseguir objetivos públicos",
+        "valores": [
+          "Sim, respeitando a dignidade e a igualdade",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Suprimir direitos de minorias sem base legal",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      },
+      {
+        "titulo": "Escapar do controle judicial",
+        "valores": [
+          "—",
+          "Não"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o interesse coletivo não afasta direitos fundamentais sem base constitucional.",
+  "alternativas": {
+    "A": "Correta. Não autoriza afastar direitos fundamentais fora dos limites constitucionais.",
+    "B": "Errada. A conveniência não basta para suspender direitos.",
+    "C": "Errada. O interesse público não prevalece sempre sobre a dignidade.",
+    "D": "Errada. Discriminação não é autorizada por atingir a maioria.",
+    "E": "Errada. Os atos estatais continuam sujeitos a controle judicial."
+  },
+  "exemplo": "Nenhum gestor pode retirar direitos de uma minoria só por conveniência.",
+  "dicaProva": "Interesse público ≠ carta branca contra direitos."
+},
+
+"autoral:5:2.7.4#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A Constituição enumera os entes que comp",
+  "gabarito": "A",
+  "ideiaCentral": "Os entes da Federação são União, Estados, Distrito Federal e Municípios, todos autônomos (art. 18).",
+  "aprofundada": "O art. 18 estabelece que a organização político-administrativa compreende União, Estados, Distrito Federal e Municípios, todos autônomos nos termos da Constituição. Autonomia não significa soberania nem subordinação hierárquica geral.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Art. 18",
+    "itens": [
+      "União",
+      "Estados",
+      "Distrito Federal",
+      "Municípios"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 18 enumera esses quatro entes.",
+  "alternativas": {
+    "A": "Correta. União, Estados, DF e Municípios, todos autônomos.",
+    "B": "Errada. Municípios fazem parte, e territórios não são soberanos.",
+    "C": "Errada. Regiões metropolitanas e autarquias não são entes federativos.",
+    "D": "Errada. Não há subordinação hierárquica entre eles.",
+    "E": "Errada. Não há províncias com direito de secessão."
+  },
+  "exemplo": "Territórios federais, se existirem, integram a União.",
+  "dicaProva": "Art. 18: União, Estados, DF, Municípios."
+},
+
+"autoral:5:2.7.4#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A União edita normas gerais sobre matéri",
+  "gabarito": "A",
+  "ideiaCentral": "Na competência concorrente, a União edita normas gerais e Estados e DF as suplementam (art. 24).",
+  "aprofundada": "O art. 24 prevê a competência legislativa concorrente da União, Estados e Distrito Federal. À União cabe estabelecer normas gerais, e Estados e DF podem suplementá-las. Na ausência de norma federal geral, exercem competência plena para atender às suas peculiaridades.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Competência concorrente",
+    "colunas": [
+      "União",
+      "Estados e DF"
+    ],
+    "itens": [
+      {
+        "titulo": "Papel",
+        "valores": [
+          "Normas gerais",
+          "Suplementar e atender peculiaridades"
+        ]
+      },
+      {
+        "titulo": "Sem norma geral federal",
+        "valores": [
+          "—",
+          "Competência plena"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 24 permite que Estados e DF suplementem as normas gerais.",
+  "alternativas": {
+    "A": "Correta. Podem suplementar a legislação federal, respeitadas as normas gerais.",
+    "B": "Errada. Estados podem legislar em matéria concorrente.",
+    "C": "Errada. Municípios não revogam normas gerais federais por lei local.",
+    "D": "Errada. A competência concorrente não torna os entes soberanos.",
+    "E": "Errada. A União não fica impedida de editar normas gerais."
+  },
+  "exemplo": "A União edita norma geral de proteção ao consumidor e o Estado a adapta à sua realidade.",
+  "dicaProva": "Concorrente: União geral, Estados suplementam."
+},
+
+"autoral:5:2.7.4#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Um Município edita norma sobre serviço e",
+  "gabarito": "A",
+  "ideiaCentral": "O Município legisla sobre interesse local e suplementa a legislação federal e estadual no que couber (art. 30, I e II).",
+  "aprofundada": "O art. 30, I e II, atribui aos Municípios competência para legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber. Essa competência deve respeitar as normas superiores e a repartição constitucional.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Competências",
+    "colunas": [
+      "Art. 30",
+      "Outros"
+    ],
+    "itens": [
+      {
+        "titulo": "Interesse local",
+        "valores": [
+          "Município legisla",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Legislação federal e estadual",
+        "valores": [
+          "Suplementa, no que couber",
+          "—"
+        ]
+      },
+      {
+        "titulo": "Política externa",
+        "valores": [
+          "—",
+          "União, art. 21"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 30, I e II, é a base da competência municipal.",
+  "alternativas": {
+    "A": "Correta. Art. 30, I e II.",
+    "B": "Errada. O art. 24 não atribui aos Municípios competência concorrente em todas as matérias.",
+    "C": "Errada. O art. 21 trata da União, e não da política externa dos Municípios.",
+    "D": "Errada. O art. 18 não autoriza contrariar a Constituição.",
+    "E": "Errada. O art. 22 trata das competências privativas da União."
+  },
+  "exemplo": "Horário de funcionamento do comércio local é tema de interesse local.",
+  "dicaProva": "Art. 30: interesse local e suplementar."
+},
+
+"autoral:5:2.8#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "O Ministério Público recebe notícia de v",
+  "gabarito": "A",
+  "ideiaCentral": "O Ministério Público defende a ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis (art. 127).",
+  "aprofundada": "O art. 127 define o Ministério Público como instituição permanente e essencial à função jurisdicional do Estado. A representação judicial dos entes cabe à advocacia pública.",
+  "diagrama": {
+    "tipo": "linha",
+    "titulo": "Funções essenciais à Justiça",
+    "itens": [
+      {
+        "rotulo": "Ministério Público",
+        "texto": "Ordem jurídica, regime democrático, interesses sociais e individuais indisponíveis"
+      },
+      {
+        "rotulo": "Advocacia pública",
+        "texto": "Representa e assessora os entes"
+      },
+      {
+        "rotulo": "Defensoria Pública",
+        "texto": "Defende os necessitados"
+      },
+      {
+        "rotulo": "Advocacia",
+        "texto": "Indispensável à administração da justiça"
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 127 enumera essas incumbências.",
+  "alternativas": {
+    "A": "Correta. Ordem jurídica, regime democrático e interesses sociais e individuais indisponíveis.",
+    "B": "Errada. Não defende só interesses patrimoniais da União.",
+    "C": "Errada. A representação judicial dos entes não é do MP.",
+    "D": "Errada. Não faz defesa criminal privada.",
+    "E": "Errada. Não administra tribunais."
+  },
+  "exemplo": "O MP propõe ação civil pública para defender interesses coletivos.",
+  "dicaProva": "MP: fiscal da lei e defensor de interesses indisponíveis."
+},
+
+"autoral:5:2.8#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A União precisa ser representada judicia",
+  "gabarito": "A",
+  "ideiaCentral": "A Advocacia-Geral da União representa a União e assessora o Executivo federal (art. 131).",
+  "aprofundada": "O art. 131 atribui à AGU a representação judicial e extrajudicial da União e as atividades de consultoria e assessoramento jurídico do Poder Executivo, nos termos constitucionais.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Quem representa quem",
+    "colunas": [
+      "Instituição",
+      "Função"
+    ],
+    "itens": [
+      {
+        "titulo": "AGU",
+        "valores": [
+          "Representa e assessora a União"
+        ]
+      },
+      {
+        "titulo": "MPF",
+        "valores": [
+          "Defende a ordem jurídica"
+        ]
+      },
+      {
+        "titulo": "DPU",
+        "valores": [
+          "Defende necessitados"
+        ]
+      },
+      {
+        "titulo": "TCU",
+        "valores": [
+          "Controle externo"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque o art. 131 é a base constitucional da AGU.",
+  "alternativas": {
+    "A": "Correta. Advocacia-Geral da União.",
+    "B": "Errada. O MPF não representa o Executivo.",
+    "C": "Errada. A DPU não representa todos os órgãos estatais.",
+    "D": "Errada. O STF não exerce essa função.",
+    "E": "Errada. O TCU não é órgão de consultoria jurídica."
+  },
+  "exemplo": "A AGU defende a União em juízo e opina sobre minutas de atos do Executivo.",
+  "dicaProva": "Art. 131 = AGU."
+},
+
+"autoral:5:2.8#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Uma pessoa sem recursos necessita de ori",
+  "gabarito": "A",
+  "ideiaCentral": "A Defensoria Pública orienta e defende, de forma integral e gratuita, os necessitados (arts. 5º, LXXIV, e 134).",
+  "aprofundada": "O art. 134 define a Defensoria Pública como instituição permanente essencial à função jurisdicional, incumbida da orientação jurídica, da promoção dos direitos humanos e da defesa integral e gratuita dos necessitados. O art. 5º, LXXIV, prevê assistência jurídica integral e gratuita a quem comprovar insuficiência de recursos.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Assistência jurídica",
+    "itens": [
+      "Pessoa sem recursos",
+      "Art. 5º, LXXIV: assistência integral e gratuita",
+      "Art. 134: Defensoria Pública",
+      "Orientação e defesa dos necessitados"
+    ]
+  },
+  "porQueGabarito": "Porque a Defensoria é a instituição encarregada da assistência jurídica gratuita.",
+  "alternativas": {
+    "A": "Correta. Defensoria Pública.",
+    "B": "Errada. O MP não representa individualmente todo acusado.",
+    "C": "Errada. A AGU atua pela União.",
+    "D": "Errada. O Tribunal de Justiça não atua como advogado da parte.",
+    "E": "Errada. A polícia judiciária investiga, e não defende partes."
+  },
+  "exemplo": "Quem não pode pagar advogado procura a Defensoria.",
+  "dicaProva": "Necessitados: Defensoria."
+},
+
+"autoral:5:2.9#1":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Diante de grave e iminente instabilidade",
+  "gabarito": "A",
+  "ideiaCentral": "O estado de defesa está no art. 136 e tem pressupostos, limites e controle do Congresso.",
+  "aprofundada": "O estado de defesa é disciplinado pelo art. 136 e pode ser decretado pelo Presidente, para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social. Há limites temporais e controle pelo Congresso.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Estado de defesa",
+    "itens": [
+      "Ameaça à ordem pública ou à paz social",
+      "Locais restritos e determinados",
+      "Decreto do Presidente (art. 136)",
+      "Controle do Congresso Nacional"
+    ]
+  },
+  "porQueGabarito": "Porque o art. 136 disciplina o estado de defesa com limites e controle.",
+  "alternativas": {
+    "A": "Correta. Art. 136, com pressupostos, limites temporais e controle do Congresso.",
+    "B": "Errada. O art. 5º não permite suspender direitos sem controle.",
+    "C": "Errada. A polícia estadual não decreta estado de defesa.",
+    "D": "Errada. O art. 34 trata da intervenção federal nos Estados.",
+    "E": "Errada. O art. 142 não permite substituir o Presidente."
+  },
+  "exemplo": "Uma calamidade grave em uma região pode justificar estado de defesa naquela área.",
+  "dicaProva": "Defesa: art. 136; sítio: art. 137."
+},
+
+"autoral:5:2.9#2":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "A União considera intervir em Estado par",
+  "gabarito": "A",
+  "ideiaCentral": "A intervenção federal é excepcional, nas hipóteses taxativas do art. 34, com o procedimento dos arts. 36 e seguintes.",
+  "aprofundada": "A intervenção federal é medida excepcional e só cabe nas hipóteses taxativas do art. 34, observados procedimento, autoridades provocadoras e controles dos arts. 36 e seguintes. Divergência política ou conveniência administrativa não bastam.",
+  "diagrama": {
+    "tipo": "fluxo",
+    "titulo": "Intervenção federal",
+    "itens": [
+      "Hipótese taxativa do art. 34",
+      "Provocação e procedimento (arts. 36 e ss.)",
+      "Decreto de intervenção",
+      "Medida excepcional e temporária"
+    ]
+  },
+  "porQueGabarito": "Porque a intervenção só ocorre nas hipóteses e no rito da Constituição.",
+  "alternativas": {
+    "A": "Correta. Excepcional, com hipótese do art. 34 e rito dos arts. 36 e seguintes.",
+    "B": "Errada. Ministro não decreta intervenção por conveniência.",
+    "C": "Errada. Não é supervisão ordinária dos Estados.",
+    "D": "Errada. Não autoriza dissolver o Estado.",
+    "E": "Errada. Divergência política não é hipótese."
+  },
+  "exemplo": "A regra é a autonomia dos Estados; a intervenção é a exceção.",
+  "dicaProva": "Intervenção: exceção, hipóteses do art. 34."
+},
+
+"autoral:5:2.9#3":{
+  "geradaPorIA": true,
+  "enunciadoInicio": "Em parecer sobre os órgãos de segurança ",
+  "gabarito": "A",
+  "ideiaCentral": "A polícia ostensiva e a preservação da ordem pública cabem às Polícias Militares (art. 144, § 5º).",
+  "aprofundada": "O art. 144, § 5º, atribui às Polícias Militares a polícia ostensiva e a preservação da ordem pública. O § 4º atribui às Polícias Civis, dirigidas por delegados de carreira, as funções de polícia judiciária e de apuração de infrações penais, ressalvadas competências.",
+  "diagrama": {
+    "tipo": "comparativo",
+    "titulo": "Polícias estaduais",
+    "colunas": [
+      "Polícia Militar",
+      "Polícia Civil"
+    ],
+    "itens": [
+      {
+        "titulo": "Função",
+        "valores": [
+          "Polícia ostensiva e preservação da ordem pública",
+          "Polícia judiciária e apuração de infrações penais"
+        ]
+      },
+      {
+        "titulo": "Dispositivo",
+        "valores": [
+          "Art. 144, § 5º",
+          "Art. 144, § 4º"
+        ]
+      }
+    ]
+  },
+  "porQueGabarito": "Porque as funções descritas na afirmação são das Polícias Militares.",
+  "alternativas": {
+    "A": "Correta. Polícias Militares; às Civis cabem polícia judiciária e apuração de infrações.",
+    "B": "Errada. As Polícias Civis não têm essa exclusividade.",
+    "C": "Errada. As Guardas Municipais não substituem todos os órgãos.",
+    "D": "Errada. O MP não faz policiamento ostensivo.",
+    "E": "Errada. As Forças Armadas não atuam em todas as atividades ordinárias."
+  },
+  "exemplo": "A PM patrulha as ruas; a Polícia Civil investiga o crime ocorrido.",
+  "dicaProva": "PM = ostensiva; PC = judiciária."
 }
 };
