@@ -51,7 +51,7 @@ function smartResolveAttempt(evento,entrada){
   if(!aulaId&&numero)aulaId=smartTagAula(numero);
   const aula=aulaId?smartAula(aulaId):null;
   let concurso="Questões geradas";
-  if(/^pcmg2025-\d+$/.test(questaoId))concurso="PCMG/FGV";
+  if(/^pcmg2025-\d+$/.test(questaoId))concurso="PCMG";
   if(/^other-/.test(id)){
     concurso="Outros concursos";
     const rj=id.match(/^other-2-(\d+)$/);
@@ -87,7 +87,11 @@ function smartResyncProfile(perfil){
       if(!evento||evento.answered===false||evento.neutral||existentes.has(evento.id))continue;
       try{novas.push({id:evento.id,...smartResolveAttempt(evento,null)})}catch(erro){}
     }
-    if(novas.length)repo.salvarTentativas([...repo.tentativas(),...novas].slice(-10000));
+    if(novas.length){
+      repo.salvarTentativas([...repo.tentativas(),...novas].slice(-10000));
+      const hoje=new Date();
+      for(const tentativa of novas)PCMGSmart.agendarRevisaoQuestao(repo,tentativa,hoje);
+    }
     const progresso=JSON.parse(localStorage.getItem(chave("pcmg_academy_progress_v1"))||"{}");
     const porChave=new Map(smartCatalog().map(aula=>[academyTopicKey(aula.subjectIndex,aula.code),aula.aulaId]));
     const aulas=repo.aulas();let mudou=false;
@@ -188,7 +192,8 @@ function smartItemHtml(item,hojeTexto){
   if(item.tipo==="revisao-questao"){
     const rotulo=`Revisão de questão · ${item.intervalo} dias`;
     const nome=item.numero?`Questão ${item.numero}`:"Questão do banco";
-    const acoes=[item.status==="feito"?`<button type="button" onclick="smartToggleItem('${item.id}',false)">Reabrir revisão</button>`:`<button type="button" class="p" onclick="smartRedoScheduledQuestion('${item.questaoId}')">Refazer questão</button>`];
+    const podeAbrir=/^pcmg2025-\d+$/.test(item.questaoId||"")||/^pcrj-/.test(item.questaoId||"");
+    const acoes=[item.status==="feito"?`<button type="button" onclick="smartToggleItem('${item.id}',false)">Reabrir revisão</button>`:`<button type="button" class="p" onclick="smartRedoScheduledQuestion('${item.questaoId}')">${podeAbrir?"Refazer questão":"Ver registro no histórico"}</button>`];
     return `<li class="box smart-item smart-${item.status}"><div class="row"><span class="tag">${rotulo}</span><span class="tag smart-estado">${estado}</span><span class="sp"></span><span class="mut">${escapeAcademyHtml(smartDate(item.data))}</span></div><p><b>${nome} · ${escapeAcademyHtml(item.disciplina||"Outros")}</b><br><span class="mut">${escapeAcademyHtml(item.tema||item.source||"Questão do aplicativo")} · ${escapeAcademyHtml(item.concurso||"Outros")} · ${item.acertosSeguidos||0} acerto(s) consecutivo(s)</span></p><div class="row">${acoes.join("")}</div></li>`;
   }
   const aula=smartAula(item.aulaId);
