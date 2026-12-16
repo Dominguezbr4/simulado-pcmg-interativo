@@ -57,7 +57,7 @@ function smartResolveAttempt(evento,entrada){
     const rj=id.match(/^other-2-(\d+)$/);
     if(rj){concurso="PC-RJ";questaoId=`pcrj-2022-t1-q${String(rj[1]).padStart(3,"0")}`}
   }
-  if(concurso==="Questões geradas")questaoId=`app:${Number.isInteger(evento.subjectIndex)?evento.subjectIndex:-1}:${id}`;
+  if(concurso==="Questões geradas")questaoId=`app:${Number.isInteger(evento.subjectIndex)?evento.subjectIndex:-1}:${encodeURIComponent(`${id}|${String(evento.topic||"")}`)}`;
   return {
     questaoId,exerciseId:id,subjectIndex:evento.subjectIndex,source:evento.source||"Questões do aplicativo",
     aulaId,concurso,disciplina:evento.subjectName,
