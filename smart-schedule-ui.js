@@ -331,6 +331,8 @@ function smartRedoScheduledQuestion(questaoId){
     save();exam();return;
   }
   if(/^pcrj-/.test(id)&&typeof rjAbrir==="function"){rjAbrir(id);return}
+  const lei=id.match(/^app:(?:3|7):lei-seca-(\d+)%7C/);
+  if(lei&&typeof leiSecaRedoQuestion==="function"){leiSecaRedoQuestion(Number(lei[1]));return}
   // Para exercícios de outros módulos, abre o histórico preservado do perfil.
   openStudyHistory();
 }

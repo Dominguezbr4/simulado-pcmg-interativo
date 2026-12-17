@@ -19904,6 +19904,24 @@ function studyHistoryDiagramHtml(priorities){
     return `<div class="history-subject-row"><div class="history-subject-head"><b>${escapeAcademyHtml(row.name)}</b><span>${row.evaluatedCorrect}/${row.evaluated} · ${percent}%</span></div><div class="history-meter ${tone}" role="meter" aria-label="Aproveitamento em ${escapeAcademyHtml(row.name)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}" aria-valuetext="${percent}% em ${row.evaluated} questões avaliáveis"><span style="width:${percent}%"></span></div><p class="mut">${row.evaluated<5?"Amostra inicial: pratique mais para confirmar a tendência.":percent<70?"Prioridade de revisão sugerida.":"Desempenho consistente; mantenha revisões espaçadas."}</p></div>`
   }).join("")}</div>`
 }
+function leiSecaHistoryHtml(answers){
+  const fonte="Lei Seca Interativa — prática guiada",registros=answers.filter(item=>item.source===fonte&&/^lei-seca-\d+$/.test(item.exerciseId||""));
+  const porQuestao=new Map();
+  registros.forEach(item=>{const indice=Number(item.exerciseId.slice("lei-seca-".length));if(!Number.isInteger(indice)||indice<0||indice>=LS.length)return;if(!porQuestao.has(indice))porQuestao.set(indice,[]);porQuestao.get(indice).push(item)});
+  let agendadas=[];
+  try{const cronograma=typeof smartRepo==="function"?smartRepo().ativo():null;agendadas=cronograma?cronograma.itens.filter(item=>item.tipo==="revisao-questao"&&item.status!=="feito"&&item.status!=="cancelado"):[]}catch(e){}
+  const respondidas=porQuestao.size,totalTentativas=registros.length,acertos=registros.filter(item=>item.correct).length;
+  const linhas=LS.map((q,indice)=>{
+    const tentativas=(porQuestao.get(indice)||[]).sort((a,b)=>a.answeredAt-b.answeredAt),ultima=tentativas[tentativas.length-1];
+    const agendada=agendadas.filter(item=>item.exerciseId===`lei-seca-${indice}`).sort((a,b)=>String(a.data).localeCompare(String(b.data))).pop();
+    const situacao=!ultima?"Ainda não respondida":ultima.correct?"Última tentativa: correta":"Última tentativa: incorreta";
+    const quando=ultima?new Date(ultima.answeredAt).toLocaleString("pt-BR",{dateStyle:"short",timeStyle:"short"}):"—";
+    const revisao=agendada?`<p class="mut">Revisão prevista: ${escapeAcademyHtml(agendada.data)}${agendada.statusMateria==="critico"?" · matéria crítica":""}</p>`:"";
+    return `<details class="box"><summary><b>${indice+1}. ${escapeAcademyHtml(q.art)}</b> · ${tentativas.length} tentativa(s) <span class="tag ${ultima?(ultima.correct?"ok":"er"):""}">${situacao}</span></summary><p>${escapeAcademyHtml(q.text.replace("___","_____"))}</p><p class="mut">Gabarito: <b>${escapeAcademyHtml(LS_GUIDED[indice].correct||q.answers[0])}</b> · Data da última tentativa: ${quando}</p>${revisao}<div class="row"><button type="button" onclick="leiSecaRedoQuestion(${indice})">Refazer esta questão</button></div></details>`
+  }).join("");
+  return `<section class="card" id="leiSecaHistorico"><h2>Lei Seca Interativa · histórico das 21 questões</h2><div class="history-summary-grid"><div class="history-stat"><b>${respondidas}/21</b><span>questões já respondidas</span></div><div class="history-stat"><b>${totalTentativas}</b><span>tentativas registradas</span></div><div class="history-stat"><b>${acertos}</b><span>respostas corretas</span></div><div class="history-stat"><b>${totalTentativas?Math.round(acertos/totalTentativas*100):0}%</b><span>acerto nas tentativas</span></div></div><p class="mut">O histórico é separado por perfil e permanece salvo neste navegador. Cada nova tentativa é acrescentada ao registro; não apaga as anteriores. As revisões agendadas também aparecem na agenda automática abaixo.</p>${linhas}</section>`
+}
+
 function openStudyHistory(){
   const history=studyHistoryStats(),priorities=studyHistoryPriorities(),evaluated=history.answers.filter(item=>item.answered&&!item.neutral),correct=evaluated.filter(item=>item.correct).length,weak=priorities.filter(row=>row.evaluated>0).sort((a,b)=>a.rate-b.rate||b.weight-a.weight)[0];
   const bestFocus=weak?`${weak.name} (${weak.evaluatedCorrect}/${weak.evaluated}, ${Math.round(weak.rate*100)}%)`:"ainda não há respostas suficientes";
@@ -19915,6 +19933,7 @@ function openStudyHistory(){
   $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button><button onclick="openProfileSelector()">Trocar perfil</button></div><h1>Meu histórico de estudos</h1><p>Perfil: <b>${escapeAcademyHtml(studyProfiles.current().name)}</b></p><p class="mut">Resultados deste perfil, registrados neste navegador e neste aparelho; eles não são enviados nem sincronizados.</p>${studyHistoryWarning?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(studyHistoryWarning)}</p>`:""}
   <div class="history-summary-grid"><div class="history-stat"><b>${evaluated.length}</b><span>questões avaliadas</span></div><div class="history-stat"><b>${correct}/${evaluated.length}</b><span>acertos acumulados</span></div><div class="history-stat"><b>${evaluated.length?Math.round(correct/evaluated.length*100):0}%</b><span>aproveitamento avaliável</span></div><div class="history-stat"><b>${history.sessions.length}</b><span>treinos registrados</span></div></div>
   ${typeof historicoMateriasHtml==="function"?historicoMateriasHtml():""}
+  ${typeof leiSecaHistoryHtml==="function"?leiSecaHistoryHtml(history.answers):""}
   ${typeof smartPerformanceHtml==="function"?smartPerformanceHtml():""}
   <section class="card"><h2>Revisões espaçadas · agenda e próxima ação</h2><p class="mut">A agenda automática acompanha as questões respondidas em todos os bancos integrados ao sistema. Erros antecipam a revisão; acertos ampliam gradualmente os intervalos. Matérias críticas recebem reforço no dia seguinte. As revisões do glossário aparecem em uma seção separada.</p>${studyReviewHtml(history.answers)}</section>
   <section class="card"><h2>Como fixar melhor</h2><div class="history-flow"><div class="history-flow-step"><b>1 · Recorde</b><span class="mut">Antes de consultar, explique a regra com suas palavras ou responda à pergunta de revisão.</span></div><div class="history-flow-step"><b>2 · Pratique e corrija</b><span class="mut">Resolva sem consulta e confira o comentário, especialmente o motivo de cada erro.</span></div><div class="history-flow-step"><b>3 · Retorne depois</b><span class="mut">Use a fila para rever em dias diferentes; alterne assuntos já estudados e faça questões novas.</span></div></div><p class="mut">Pesquisas apoiam a prática de recuperação e a distribuição do estudo ao longo do tempo, mas os resultados variam conforme o conteúdo e o contexto. Leia a <a href="https://doi.org/10.1007/s10459-023-10274-3" target="_blank" rel="noopener noreferrer">revisão sistemática sobre recuperação e estudo distribuído</a> e a <a href="https://doi.org/10.1007/s10648-026-10225-5" target="_blank" rel="noopener noreferrer">meta-análise em salas de aula</a>.</p></section>
@@ -20718,6 +20737,11 @@ function originalPracticeResult(){
   $("app").innerHTML=`<div class="row"><button onclick="openOriginalPractice()">← Treinos</button><button onclick="returnFromOriginalPractice()">Voltar à página anterior</button></div>
   <h1>Correção dos exercícios autorais</h1><div class="card"><div class="big">${correct}/${practiceState.ids.length}</div><p>${practiceState.ids.length-correct-blank} erro(s) · ${blank} em branco</p><p class="mut">Resultado de treino parcial, não representa aprovação nem usa gabarito oficial da FGV.</p>  <p class="mut" aria-live="polite">${practiceSaveWarning}</p><button onclick="openStudyHistory()">Ver meu histórico e plano</button></div>${glossaryUI(practiceState.ids.map(id=>S[PRACTICE_BANK[id].subject][2]))}${review}`;
   window.scrollTo(0,0)
+}
+function leiSecaRedoQuestion(indice){
+  if(!Number.isInteger(indice)||indice<0||indice>=LS.length)return;
+  lsOrder=[indice];lsChoiceOrder=LS.map(()=>practiceShuffle([0,1,2]));
+  lsState=Array(LS.length).fill(null);leiSecaSessionId=newStudySessionId();leiSecaUI()
 }
 function startLeiSeca(){
   lsOrder=practiceShuffle(Array.from({length:LS.length},(_,i)=>i));
