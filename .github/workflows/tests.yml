@@ -1,0 +1,27 @@
+name: Test application
+
+on:
+  push:
+    branches:
+      - main
+      - "feature/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run test suite
+        run: node --test smart-schedule.test.js tests/academy-topic-practice.test.js tests/home-study-plan.test.js tests/legal-sources.test.js tests/lei-seca-guided.test.js tests/profiles.test.js tests/study-lessons.test.js tests/study-review.test.js
