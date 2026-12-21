@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const path = require("node:path");
-const S = require(path.join(__dirname, "..", "smart-schedule.js"));
+const S = require(path.join(__dirname, "smart-schedule.js"));
 
 const HOJE = new Date(2026, 11, 15);
 const TODOS_OS_DIAS = [0, 1, 2, 3, 4, 5, 6];
