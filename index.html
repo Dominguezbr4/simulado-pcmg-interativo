@@ -20316,6 +20316,23 @@ function regenerateStudyPlan(){
   if(hours&&settings.hours)hours.value=String(settings.hours);
   generateStudyPlan();
 }
+function studyDueReviewCount(dateKey){
+  const ids=new Set();let count=0;
+  try{
+    if(typeof smartRepo==="function"&&typeof PCMGSmart!=="undefined"){
+      const active=smartRepo().ativo();
+      (active?.itens||[]).forEach(item=>{
+        if(["revisao-questao","revisao-assunto","revisao"].includes(item.tipo)&&item.status!=="feito"&&item.status!=="cancelado"&&item.status!=="concluido"&&/^\d{4}-\d{2}-\d{2}$/.test(item.data||"")&&item.data<=dateKey&&!ids.has(item.id)){ids.add(item.id);count++}
+      });
+    }
+  }catch(e){}
+  try{
+    if(typeof reviewSchedule==="function"&&typeof loadStudyHistory==="function"){
+      reviewSchedule(loadStudyHistory().answers).filter(item=>item.dueNow&&dateValue(item.due)<=dateKey).forEach(item=>{const key="tag:"+item.subject+":"+item.code;if(!ids.has(key)){ids.add(key);count++}});
+    }
+  }catch(e){}
+  return count;
+}
 function generateStudyPlan(){
   const message=$("planMessage"),start=new Date();start.setHours(0,0,0,0);
   const examValue=$("examDate").value,exam=examValue?dateFromValue(examValue):null,hours=Number($("studyHours").value);
@@ -20349,9 +20366,13 @@ function generateStudyPlan(){
       task="Simulado parcial de 25 questões (cerca de 1h25) + correção ativa e registro dos erros.";
       previousFull=false
     }else{
-      const first=choose([]),second=choose([first]),firstIndex=S.findIndex(row=>row[2]===first),secondIndex=S.findIndex(row=>row[2]===second),firstTopic=nextPlanTopic(firstIndex,topicCursors,academyProgress),secondTopic=nextPlanTopic(secondIndex,topicCursors,academyProgress),totalMinutes=Math.round(hours*60),review=Math.min(30,Math.round(totalMinutes*.15)),practice=Math.round(totalMinutes*.2),block=Math.max(15,Math.floor((totalMinutes-review-practice)/2));
+      const first=choose([]),second=choose([first]),firstIndex=S.findIndex(row=>row[2]===first),secondIndex=S.findIndex(row=>row[2]===second),firstTopic=nextPlanTopic(firstIndex,topicCursors,academyProgress),secondTopic=nextPlanTopic(secondIndex,topicCursors,academyProgress),totalMinutes=Math.round(hours*60),practice=Math.round(totalMinutes*.2);
+      const revisoesPendentes=studyDueReviewCount(key);
+      const review=Math.min(Math.round(totalMinutes*.25),revisoesPendentes?Math.min(60,Math.max(30,revisoesPendentes*5)):30);
+      const block=Math.max(15,Math.floor((totalMinutes-review-practice)/2));
       const method=phase==="Base e cobertura"?"estudo ativo e resumo":phase==="Consolidação"?"revisão ativa e questões":"lei seca, flashcards e revisão de erros";
-      task=`Bloco 1: ${first} (${block} min, ${method}); bloco 2: ${second} (${block} min, ${method}); revisão espaçada (${review} min); questões e correção (${practice} min).`;
+      const revisaoLabel=revisoesPendentes?"revisões pendentes de Meu desempenho/histórico ("+revisoesPendentes+" itens)":"revisão espaçada";
+      task="Bloco 1: "+first+" ("+block+" min, "+method+"); bloco 2: "+second+" ("+block+" min, "+method+"); "+revisaoLabel+" ("+review+" min); questões e correção ("+practice+" min).";
       taskTopics=[{subjectIndex:firstIndex,topic:firstTopic},{subjectIndex:secondIndex,topic:secondTopic}].filter(item=>item.topic)
     }
     planDates.push(key);(weeks[week]||(weeks[week]=[])).push({key,date,phase,task,topics:taskTopics,done:!!done[key]})
