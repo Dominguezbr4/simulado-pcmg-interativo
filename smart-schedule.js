@@ -242,7 +242,7 @@ function agendarRevisaoQuestao(repo,tentativa,hoje){
   for(let i=historico.length-1;i>=0&&historico[i].correta===true;i--)acertosSeguidos++;
   const intervalos=[3,7,15,30,45,60],status=tentativa.statusMateria||"atencao";
   const intervalo=tentativa.correta===false?1:(status==="critico"?1:(acertosSeguidos<=intervalos.length?intervalos[Math.max(0,acertosSeguidos-1)]:30));
-  const alvo=addDays(base,intervalo),limite=addDays(fromYmd(cronograma.dataProva),-1);
+  const alvo=addDays(base,intervalo);
   const dataObj=alvo<=limite
     ?(diaDisponivel(alvo,limite,cronograma.diasDaSemana,1)||diaDisponivel(alvo,addDays(base,1),cronograma.diasDaSemana,-1))
     :diaDisponivel(limite,addDays(base,1),cronograma.diasDaSemana,-1);
