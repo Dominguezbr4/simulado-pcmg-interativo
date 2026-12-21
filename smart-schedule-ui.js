@@ -31,7 +31,22 @@ function smartCatalog(){
   return smartCatalogCache;
 }
 function smartAula(aulaId){smartCatalog();return smartAulaIndex.get(aulaId)||null}
-function smartPesos(){return S.map(linha=>linha[1]-linha[0]+1)}
+function smartPesos(){
+  const base=S.map(linha=>linha[1]-linha[0]+1),repo=smartRepo(),tentativas=repo.tentativas();
+  const porMateria=new Map();
+  for(const t of tentativas){
+    if(!Number.isInteger(t.subjectIndex)||t.subjectIndex<0||t.subjectIndex>=base.length||t.anulada===true||typeof t.correta!=="boolean")continue;
+    if(!porMateria.has(t.subjectIndex))porMateria.set(t.subjectIndex,[]);
+    porMateria.get(t.subjectIndex).push(t);
+  }
+  return base.map((peso,i)=>{
+    const lista=porMateria.get(i)||[];
+    if(lista.length<5)return peso;
+    const taxa=lista.filter(t=>t.correta).length/lista.length;
+    const reforco=taxa<0.7?1+Math.min(0.6,(0.7-taxa)*1.5):taxa<0.8?1.08:1;
+    return peso*reforco;
+  });
+}
 function smartTagAula(numero){
   if(!smartTagIndex){
     smartTagIndex=new Map();
@@ -167,15 +182,14 @@ function openSmartSchedule(forcarFormulario=false,refazendo=false){
 
 function renderSmartForm(anterior,refazendo){
   const padrao=new Date();padrao.setDate(padrao.getDate()+90);
-  const data=anterior?.dataProva||dateValue(padrao),horas=anterior?.horasPorDia||2,dias=anterior?.diasDaSemana||[1,2,3,4,5,6],prioritarias=anterior?.disciplinas||[];
+  const data=anterior?.dataProva||dateValue(padrao),horasSemana=anterior?.horasPorDiaSemana||Array(7).fill(anterior?.horasPorDia||2),dias=anterior?.diasDaSemana||[0,1,2,3,4,5,6],prioritarias=anterior?.disciplinas||[];
   $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button>${anterior?`<button onclick="openSmartSchedule()">Voltar ao cronograma</button>`:""}</div>
   <h1>${refazendo?"Refazer cronograma":"Criar cronograma inteligente"}</h1>
   <form class="card" id="smartForm" onsubmit="submitSmartSchedule(event)" novalidate>
     <p>${refazendo?"Seu histórico de desempenho será mantido. As aulas já concluídas não voltam ao cronograma e as revisões pendentes são aproveitadas.":"O cronograma distribui as aulas do edital pelos dias que você escolher e agenda revisões depois de cada aula concluída. Ele é calculado por regras simples, sem inteligência artificial."}</p>
     <label>Nome do cronograma (opcional)<br><input id="smartNome" class="law-input" maxlength="60" value=""></label>
-    <div class="row"><label>Data da prova<br><input id="smartProva" class="law-input" type="date" value="${data}" required></label>
-    <label>Horas por dia<br><input id="smartHoras" class="law-input" type="number" min="0.5" max="12" step="0.5" value="${horas}" required></label></div>
-    <fieldset><legend><b>Dias da semana disponíveis</b></legend><div class="row">${SMART_DIAS.map((nome,i)=>`<label><input type="checkbox" name="smartDia" value="${i}" ${dias.includes(i)?"checked":""}> ${nome}</label>`).join("")}</div></fieldset>
+    <div class="row"><label>Data da prova<br><input id="smartProva" class="law-input" type="date" value="${data}" required></label></div>
+    <fieldset><legend><b>Horas disponíveis por dia (0 a 12)</b></legend><p class="mut">Informe sua disponibilidade habitual para cada dia. Use 0 quando não puder estudar. Você poderá alterar essa distribuição ao refazer o cronograma.</p><div class="history-summary-grid">${SMART_DIAS.map((nome,i)=>`<label>${nome}<input class="law-input smart-horas-dia" type="number" min="0" max="12" step="0.5" name="smartHorasDia" data-dia="${i}" value="${Number(horasSemana[i]||0)}" required></label>`).join("")}</div></fieldset>
     <fieldset><legend><b>Disciplinas prioritárias</b></legend><p class="mut">Elas recebem mais aulas no início. Se não marcar nenhuma, a distribuição segue o peso de cada matéria na prova.</p>${S.map((linha,i)=>`<label class="smart-check"><input type="checkbox" name="smartDisc" value="${i}" ${prioritarias.includes(i)?"checked":""}> ${escapeAcademyHtml(linha[2])}</label>`).join("")}</fieldset>
     <p id="smartMsg" role="alert" class="history-disclaimer" hidden></p>
     <div class="row"><button class="p" type="submit">${refazendo?"Gerar novo cronograma":"Criar cronograma"}</button></div>
@@ -187,9 +201,12 @@ function submitSmartSchedule(evento){
   evento.preventDefault();
   const marcados=nome=>[...document.querySelectorAll(`input[name="${nome}"]:checked`)].map(campo=>Number(campo.value));
   const mensagem=$("smartMsg"),repo=smartRepo();smartEnsureMigrated(repo);
+  const horasPorDiaSemana=[...document.querySelectorAll('input[name="smartHorasDia"]')].map(campo=>Number(campo.value));
+  const diasDaSemana=horasPorDiaSemana.map((horas,i)=>horas>0?i:-1).filter(i=>i>=0);
+  const media= diasDaSemana.length?diasDaSemana.reduce((s,i)=>s+horasPorDiaSemana[i],0)/diasDaSemana.length:0;
   const resultado=PCMGSmart.refazerCronograma(repo,{
-    nome:$("smartNome").value,dataProva:$("smartProva").value,horasPorDia:Number($("smartHoras").value),
-    diasDaSemana:marcados("smartDia"),disciplinas:marcados("smartDisc")
+    nome:$("smartNome").value,dataProva:$("smartProva").value,horasPorDia:media,horasPorDiaSemana,
+    diasDaSemana,disciplinas:marcados("smartDisc")
   },smartCatalog(),smartPesos(),new Date());
   if(resultado.erro){mensagem.textContent=resultado.erro;mensagem.hidden=false;mensagem.scrollIntoView({block:"center"});return}
   const {agendadas,pendentes,porDia}=resultado.cobertura;
@@ -239,7 +256,7 @@ function renderSmartView(repo,cronograma,hoje){
   ${aviso?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(aviso)}</p>`:""}
   <section class="card"><h2>${escapeAcademyHtml(cronograma.nome)}</h2>
     <div class="history-summary-grid"><div class="history-stat"><b>${restantes>0?restantes:0}</b><span>dias até a prova (${smartDate(cronograma.dataProva,{day:"2-digit",month:"2-digit",year:"numeric"})})</span></div><div class="history-stat"><b>${estudosFeitos}/${estudos.length}</b><span>aulas do cronograma concluídas</span></div><div class="history-stat"><b>${revisoesFeitas}/${revisoes.length}</b><span>revisões feitas</span></div><div class="history-stat"><b>${repo.aulas().filter(a=>a.concluida).length}</b><span>aulas concluídas no total</span></div></div>
-    <p class="mut">${cronograma.horasPorDia} h por dia · ${cronograma.diasDaSemana.map(i=>SMART_DIAS[i]).join(", ")}${nomes.length?` · prioridade: ${escapeAcademyHtml(nomes.join(", "))}`:""}</p>
+    <p class="mut">Média de ${Number(cronograma.horasPorDia||0).toFixed(1)} h nos dias disponíveis · ${cronograma.diasDaSemana.map(i=>SMART_DIAS[i]).join(", ")}${nomes.length?` · prioridade: ${escapeAcademyHtml(nomes.join(", "))}`:""}</p>
     <div class="row"><button type="button" onclick="smartAskRedo()">Refazer cronograma</button></div><div id="smartRedoBox"></div>
   </section>
   ${smartListHtml("Hoje",visao.hoje,"Nada agendado para hoje.",hojeTexto)}
