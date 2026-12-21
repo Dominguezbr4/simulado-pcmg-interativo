@@ -99,6 +99,7 @@ function distribuirAulas(catalogo,concluidas,pesos,prioritarias,capacidade){
 
 function criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados=[]){
   const solicitados=[...new Set((parametros.diasDaSemana||[]).map(Number))].filter(n=>n>=0&&n<=6).sort();
+  if(Array.isArray(parametros.diasDaSemana)&&!solicitados.length)return {erro:"Escolha ao menos um dia da semana."};
   const horasSemana=Array.isArray(parametros.horasPorDiaSemana)
     ?parametros.horasPorDiaSemana.map(Number)
     :Array(7).fill(Number(parametros.horasPorDia));
