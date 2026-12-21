@@ -182,7 +182,7 @@ function openSmartSchedule(forcarFormulario=false,refazendo=false){
 
 function renderSmartForm(anterior,refazendo){
   const padrao=new Date();padrao.setDate(padrao.getDate()+90);
-  const data=anterior?.dataProva||dateValue(padrao),horasSemana=anterior?.horasPorDiaSemana||Array(7).fill(anterior?.horasPorDia||2),dias=anterior?.diasDaSemana||[0,1,2,3,4,5,6],prioritarias=anterior?.disciplinas||[];
+  const data=anterior?.dataProva||dateValue(padrao),horasSemana=anterior?.horasPorDiaSemana||Array(7).fill(anterior?.horasPorDia||0),dias=anterior?.diasDaSemana||[0,1,2,3,4,5,6],prioritarias=anterior?.disciplinas||[];
   $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button>${anterior?`<button onclick="openSmartSchedule()">Voltar ao cronograma</button>`:""}</div>
   <h1>${refazendo?"Refazer cronograma":"Criar cronograma inteligente"}</h1>
   <form class="card" id="smartForm" onsubmit="submitSmartSchedule(event)" novalidate>
@@ -250,13 +250,14 @@ function renderSmartView(repo,cronograma,hoje){
   const estudosFeitos=estudos.filter(i=>i.status==="feito").length,revisoesFeitas=revisoes.filter(i=>i.status==="feito").length;
   const restantes=PCMGSmart.diffDays(hojeTexto,cronograma.dataProva);
   const nomes=cronograma.disciplinas.map(i=>S[i]?S[i][2]:"").filter(Boolean);
+  const disponibilidade=(cronograma.horasPorDiaSemana||Array(7).fill(cronograma.horasPorDia||0)).map((h,i)=>`${SMART_DIAS[i]} ${Number(h||0).toFixed(1)}h`).join(" · ");
   const aviso=smartNotice;smartNotice="";
   $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button><button onclick="openStudyHistory()">Meu desempenho</button><button onclick="openPlanner(true)">Plano semanal clássico</button></div>
   <h1>Cronograma inteligente</h1>
   ${aviso?`<p class="history-disclaimer" role="status">${escapeAcademyHtml(aviso)}</p>`:""}
   <section class="card"><h2>${escapeAcademyHtml(cronograma.nome)}</h2>
     <div class="history-summary-grid"><div class="history-stat"><b>${restantes>0?restantes:0}</b><span>dias até a prova (${smartDate(cronograma.dataProva,{day:"2-digit",month:"2-digit",year:"numeric"})})</span></div><div class="history-stat"><b>${estudosFeitos}/${estudos.length}</b><span>aulas do cronograma concluídas</span></div><div class="history-stat"><b>${revisoesFeitas}/${revisoes.length}</b><span>revisões feitas</span></div><div class="history-stat"><b>${repo.aulas().filter(a=>a.concluida).length}</b><span>aulas concluídas no total</span></div></div>
-    <p class="mut">Média de ${Number(cronograma.horasPorDia||0).toFixed(1)} h nos dias disponíveis · ${cronograma.diasDaSemana.map(i=>SMART_DIAS[i]).join(", ")}${nomes.length?` · prioridade: ${escapeAcademyHtml(nomes.join(", "))}`:""}</p>
+    <p class="mut">Média de ${Number(cronograma.horasPorDia||0).toFixed(1)} h nos dias disponíveis · ${cronograma.diasDaSemana.map(i=>SMART_DIAS[i]).join(", ")}</p><p class="mut">Disponibilidade semanal: ${disponibilidade}${nomes.length?` · prioridade: ${escapeAcademyHtml(nomes.join(", "))}`:""}</p>
     <div class="row"><button type="button" onclick="smartAskRedo()">Refazer cronograma</button></div><div id="smartRedoBox"></div>
   </section>
   ${smartListHtml("Hoje",visao.hoje,"Nada agendado para hoje.",hojeTexto)}
