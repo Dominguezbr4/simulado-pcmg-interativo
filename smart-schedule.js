@@ -98,29 +98,38 @@ function distribuirAulas(catalogo,concluidas,pesos,prioritarias,capacidade){
 }
 
 function criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados=[]){
-  const dias=[...new Set((parametros.diasDaSemana||[]).map(Number))].filter(n=>n>=0&&n<=6).sort();
-  const horas=Number(parametros.horasPorDia);
+  const solicitados=[...new Set((parametros.diasDaSemana||[]).map(Number))].filter(n=>n>=0&&n<=6).sort();
+  const horasSemana=Array.isArray(parametros.horasPorDiaSemana)
+    ?parametros.horasPorDiaSemana.map(Number)
+    :Array(7).fill(Number(parametros.horasPorDia));
   if(!/^\d{4}-\d{2}-\d{2}$/.test(parametros.dataProva||""))return {erro:"Informe a data da prova."};
-  if(!Number.isFinite(horas)||horas<0.5||horas>12)return {erro:"Informe de 0,5 a 12 horas por dia."};
-  if(!dias.length)return {erro:"Escolha ao menos um dia da semana."};
+  if(horasSemana.length!==7||horasSemana.some(h=>!Number.isFinite(h)||h<0||h>12))return {erro:"Informe de 0 a 12 horas para cada dia da semana."};
+  const dias=solicitados.length?solicitados.filter(d=>horasSemana[d]>0):horasSemana.map((h,i)=>h>0?i:-1).filter(i=>i>=0);
+  if(!dias.length)return {erro:"Informe disponibilidade de pelo menos 0,5 hora em um dia da semana."};
   const inicio=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate()),ultimo=addDays(fromYmd(parametros.dataProva),-1);
   if(ultimo<inicio)return {erro:"A data da prova precisa ser depois de hoje."};
   const diasDeEstudo=[];
-  for(let d=inicio;d<=ultimo;d=addDays(d,1))if(dias.includes(d.getDay()))diasDeEstudo.push(ymd(d));
-  if(!diasDeEstudo.length)return {erro:"Nenhum dos dias escolhidos ocorre antes da prova."};
-  const porDia=Math.max(1,Math.floor(horas*60*FRACAO_ESTUDO/MIN_POR_AULA));
-  const {sequencia,pendentes}=distribuirAulas(catalogo,concluidas,pesos,parametros.disciplinas||[],diasDeEstudo.length*porDia);
-  const itens=sequencia.map((aula,i)=>({id:novoId("it"),data:diasDeEstudo[Math.floor(i/porDia)],aulaId:aula.aulaId,tipo:"estudo",status:"pendente"}));
+  for(let d=inicio;d<=ultimo;d=addDays(d,1))if(dias.includes(d.getDay()))diasDeEstudo.push({data:ymd(d),capacidade:Math.floor(horasSemana[d.getDay()]*60*FRACAO_ESTUDO/MIN_POR_AULA)});
+  if(!diasDeEstudo.length)return {erro:"Nenhum dos dias disponíveis ocorre antes da prova."};
+  const capacidadeTotal=diasDeEstudo.reduce((n,d)=>n+d.capacidade,0);
+  const {sequencia,pendentes}=distribuirAulas(catalogo,concluidas,pesos,parametros.disciplinas||[],capacidadeTotal);
+  const itens=[];let cursor=0;
+  for(const dia of diasDeEstudo)for(let n=0;n<dia.capacidade&&cursor<sequencia.length;n++,cursor++){
+    const aula=sequencia[cursor];
+    itens.push({id:novoId("it"),data:dia.data,aulaId:aula.aulaId,tipo:"estudo",status:"pendente"});
+  }
   for(const item of herdados)if(item.data<parametros.dataProva)itens.push({...item});
   itens.sort((a,b)=>a.data.localeCompare(b.data)||(a.tipo===b.tipo?0:a.tipo==="revisao"?-1:1));
+  const diasComCarga=dias.filter(d=>horasSemana[d]>0);
+  const mediaHoras=diasComCarga.length?diasComCarga.reduce((n,d)=>n+horasSemana[d],0)/diasComCarga.length:0;
   const cronograma={
     id:novoId("cr"),
     nome:(parametros.nome||"").trim()||`Cronograma até ${fromYmd(parametros.dataProva).toLocaleDateString("pt-BR")}`,
     criadoEm:new Date().toISOString(),
-    dataProva:parametros.dataProva,horasPorDia:horas,diasDaSemana:dias,
+    dataProva:parametros.dataProva,horasPorDia:mediaHoras,horasPorDiaSemana:horasSemana,diasDaSemana:dias,
     disciplinas:[...(parametros.disciplinas||[])],itens,arquivado:false
   };
-  return {cronograma,cobertura:{agendadas:sequencia.length,pendentes,porDia}};
+  return {cronograma,cobertura:{agendadas:itens.filter(i=>i.tipo==="estudo").length,pendentes,porDia:Math.max(...diasDeEstudo.map(d=>d.capacidade)),horasSemana}};
 }
 
 function atualizarStatus(cronograma,hoje){
@@ -233,7 +242,12 @@ function agendarRevisaoQuestao(repo,tentativa,hoje){
   for(let i=historico.length-1;i>=0&&historico[i].correta===true;i--)acertosSeguidos++;
   const intervalos=[3,7,15,30,45,60],status=tentativa.statusMateria||"atencao";
   const intervalo=tentativa.correta===false?1:(status==="critico"?1:(acertosSeguidos<=intervalos.length?intervalos[Math.max(0,acertosSeguidos-1)]:30));
-  const data=ymd(addDays(base,intervalo));
+  const alvo=addDays(base,intervalo),limite=addDays(fromYmd(cronograma.dataProva),-1);
+  const dataObj=alvo<=limite
+    ?(diaDisponivel(alvo,limite,cronograma.diasDaSemana,1)||diaDisponivel(alvo,addDays(base,1),cronograma.diasDaSemana,-1))
+    :diaDisponivel(limite,addDays(base,1),cronograma.diasDaSemana,-1);
+  if(!dataObj)return false;
+  const data=ymd(dataObj);
   for(const item of cronograma.itens)if(item.questaoId===tentativa.questaoId&&item.tipo==="revisao-questao"&&item.status!=="feito")item.status="feito";
   cronograma.itens.push({id:novoId("qrv"),data,questaoId:tentativa.questaoId,
     exerciseId:tentativa.exerciseId||null,subjectIndex:Number.isInteger(tentativa.subjectIndex)?tentativa.subjectIndex:null,
