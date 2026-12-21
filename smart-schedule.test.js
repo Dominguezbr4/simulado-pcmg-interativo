@@ -206,7 +206,7 @@ test("disponibilidade variável por dia distribui aulas conforme as horas inform
   for (const item of repo.ativo().itens.filter(i => i.tipo === "estudo")) aulasPorData.set(item.data, (aulasPorData.get(item.data)||0)+1);
   for (const [data, total] of aulasPorData) {
     const dia = S.fromYmd(data).getDay();
-    const capacidade = Math.floor(horasPorDiaSemana[dia] * 60 * 0.75 / 40);
+    const capacidade = Math.floor(horasPorDiaSemana[dia] * 60 / 40);
     assert.ok(total <= capacidade);
   }
   assert.ok(repo.ativo().itens.every(i => i.tipo !== "estudo" || horasPorDiaSemana[S.fromYmd(i.data).getDay()] > 0));
@@ -228,4 +228,29 @@ test("revisão de questão nunca é agendada depois da prova nem duplicada", () 
   const tentativa = {questaoId:"q-fim", correta:false, data:"2026-12-19", subjectIndex:0, disciplina:"Português", tema:"Teste"};
   assert.equal(S.agendarRevisaoQuestao(repo, tentativa, new Date(2026,11,19)), false);
   assert.ok(repo.ativo().itens.every(i => i.tipo !== "revisao-questao" || i.data < "2026-12-20"));
+});
+
+
+test("capacidade diária reconhece 1h, 1h30 e 5h no sábado sem usar média semanal", () => {
+  const repo = S.criarRepositorio(armazenamento());
+  const horasPorDiaSemana = [0, 1, 1.5, 0, 1, 0, 5];
+  const diasDaSemana = [1, 2, 4, 6];
+  const resultado = S.refazerCronograma(repo, parametros({horasPorDiaSemana, diasDaSemana}), catalogo, pesos, HOJE);
+  assert.ok(resultado.cronograma);
+  const porDia = new Map();
+  for (const item of repo.ativo().itens.filter(i => i.tipo === "estudo")) {
+    porDia.set(item.data, (porDia.get(item.data) || 0) + 1);
+  }
+  const dataParaDia = new Map();
+  for (let d = new Date(HOJE); d < new Date("2027-03-15T00:00:00"); d.setDate(d.getDate() + 1)) {
+    const dia = d.getDay();
+    if (horasPorDiaSemana[dia] > 0) dataParaDia.set(S.ymd(d), dia);
+  }
+  for (const [data, dia] of dataParaDia) {
+    const esperado = Math.floor(horasPorDiaSemana[dia] * 60 / 40);
+    assert.equal(porDia.get(data) || 0, esperado);
+  }
+  assert.equal(Math.floor(1 * 60 / 40), 1);
+  assert.equal(Math.floor(1.5 * 60 / 40), 2);
+  assert.equal(Math.floor(5 * 60 / 40), 7);
 });
