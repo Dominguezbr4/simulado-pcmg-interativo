@@ -19694,7 +19694,7 @@ function guide2(){
   let h=`<details class="card"><summary><b>🎯 Guia de pegadinhas da FGV</b></summary><p>Pegadinha é o jeito que a banca usa para você errar mesmo sabendo a matéria. Os exemplos abaixo foram identificados na prova PCMG aplicada pela FGV em 2025. Toque em cada uma para ver o exemplo.</p><p><b>Rotina de 3 passos para toda questão:</b><br>1. Leia o comando e escreva CERTA ou ERRADA.<br>2. Sublinhe números, prazos, palavras absolutas e quem faz a ação.<br>3. Marque V ou F em cada alternativa e escolha a que destoa.</p>`;
   G2.forEach((g,k)=>{h+=`<details style="margin:8px 0;border-top:1px solid var(--bd);padding-top:6px"><summary><b>${k+1}) ${g[0]}</b></summary><p><b>O que a banca faz:</b> ${g[1]}</p><p><b>Exemplo da prova:</b> ${g[2]}</p><p><b>Como escapar:</b> ${g[3]}</p></details>`});
   return h+`</details>`}
-const L="ABCDE",KEY="pcmg_sim_v1",DUR=4*3600*1000,PLAN_DONE_KEY="pcmg_plan_done_v1",PLAN_SETTINGS_KEY="pcmg_plan_settings_v1",PRACTICE_KEY="pcmg_practice_original_v1",OTHER_ANSWERS_KEY="pcmg_other_exams_answers_v1",ACADEMY_PROGRESS_KEY="pcmg_academy_progress_v1",STUDY_HISTORY_KEY="pcmg_study_history_v1",MAX_STUDY_HISTORY=10000;
+const L="ABCDE",KEY="pcmg_sim_v1",DUR=4*3600*1000,PLAN_DONE_KEY="pcmg_plan_done_v1",PLAN_SETTINGS_KEY="pcmg_plan_settings_v1",PLAN_SNAPSHOT_KEY="pcmg_plan_snapshot_v1",PRACTICE_KEY="pcmg_practice_original_v1",OTHER_ANSWERS_KEY="pcmg_other_exams_answers_v1",ACADEMY_PROGRESS_KEY="pcmg_academy_progress_v1",STUDY_HISTORY_KEY="pcmg_study_history_v1",MAX_STUDY_HISTORY=10000;
 let st=null,tick=null,flt="all",quickTraining=false;
 let lsOrder=[],lsState=Array(LS.length).fill(null),lsChoiceOrder=[];
 let planDates=[],practiceState=null,practiceSaveWarning="",originalPracticeOrigin={type:"home"},generatedExerciseSettings=null,otherPdfUrl=null,otherAnswers={},otherSaveWarning="",otherRevealed={},academyProgressWarning="",studyHistoryWarning="",studyHistoryReadFailed=false,glossaryDialogHistorySessionId="",glossaryDialogHistorySubject=-1,glossaryDialogHistoryTopic="",glossaryDialogHistorySource="",leiSecaSessionId="",otherAttemptIds={};
@@ -20232,10 +20232,13 @@ function openPlanner(classic){
   clearInterval(tick);
   const exam=new Date();exam.setHours(0,0,0,0);exam.setDate(exam.getDate()+90);
   const settings=savedPlanSettings(),savedDate=/^\d{4}-\d{2}-\d{2}$/.test(settings.examDate||"")?settings.examDate:dateValue(exam),savedHours=Number(settings.hours)>=1&&Number(settings.hours)<=12?Number(settings.hours):3;
+  const snapshot=loadSavedStudyPlan();
   $("app").innerHTML=`<div class="row"><button onclick="navBack()">← Voltar</button><button onclick="home()">Início</button></div><h1>Cronograma inteligente de estudos</h1>
-  <div class="card"><p>Plano diário até a prova, com revisões, simulados e correções. O prazo padrão é de 90 dias; a distribuição dá mais espaço às disciplinas de maior peso e reforça as que ficaram abaixo de 60% no último resultado salvo.</p><p class="mut">Em cada bloco, abra o tópico para estudar a explicação antes de praticar. Quando houver questão FGV de Investigador associada ao assunto, o treino apresenta o link para o caderno oficial; as questões autorais são identificadas separadamente.</p>
+  <div class="card"><p>Plano diário até a prova, com matérias, revisões e questões. O cronograma gerado fica salvo neste perfil e pode ser retomado sem recalcular os tópicos.</p><p class="mut">Em cada bloco, abra o tópico para estudar a explicação antes de praticar. Quando houver questão FGV de Investigador associada ao assunto, o treino apresenta o link para o caderno oficial; as questões autorais são identificadas separadamente.</p>
   <div class="row"><label>Data da prova <input id="examDate" class="law-input" type="date" value="${savedDate}"></label><label>Horas médias por dia <input id="studyHours" class="law-input" type="number" min="1" max="12" step="0.5" value="${savedHours}"></label><button class="p" onclick="generateStudyPlan()">Gerar cronograma</button></div>
+  <div class="row">${snapshot?`<button type="button" class="p" onclick="openLastStudyPlan()">Abrir último cronograma</button><button type="button" onclick="regenerateStudyPlan()">Gerar novo cronograma da semana</button>`:"<span class=\"mut\">Ainda não há cronograma salvo neste perfil.</span>"}</div>
   <p id="planMessage" class="mut"></p><p id="planProgress" class="mut"></p></div><div id="planResult"></div>`;
+  if(snapshot) $("planMessage").textContent=`Último cronograma salvo em ${new Date(snapshot.savedAt).toLocaleString("pt-BR")}.`;
 }
 function savedPlanSettings(){try{const value=JSON.parse(localStorage.getItem(profileStorageKey(PLAN_SETTINGS_KEY))||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
 function savedPlanDays(){try{const value=JSON.parse(localStorage.getItem(profileStorageKey(PLAN_DONE_KEY))||"{}");return value&&typeof value==="object"?value:{}}catch(e){return {}}}
@@ -20271,6 +20274,47 @@ function nextPlanTopic(subjectIndex,cursors,progress){
 function planExamFocus(subjectIndex){
   const lesson=STUDY_LESSONS.find(item=>S.findIndex(row=>row[2]===item.subject)===subjectIndex);
   return lesson?lesson.pcmg.replace("Prova PCMG/FGV, ",""):null
+}
+function loadSavedStudyPlan(){
+  try{const value=JSON.parse(localStorage.getItem(profileStorageKey(PLAN_SNAPSHOT_KEY))||"null");return value&&value.version===1&&Array.isArray(value.weeks)?value:null}catch(e){return null}
+}
+function saveStudyPlanSnapshot(weeks,examDate,hours){
+  const snapshot={version:1,savedAt:Date.now(),examDate,hours,weeks:Object.entries(weeks).map(([week,items])=>({week:Number(week),items:items.map(item=>({key:item.key,phase:item.phase,task:item.task,topics:(item.topics||[]).map(({subjectIndex,topic})=>({subjectIndex,topic:{code:topic.code,title:topic.title}}))}))}))};
+  try{localStorage.setItem(profileStorageKey(PLAN_SNAPSHOT_KEY),JSON.stringify(snapshot));return true}catch(e){return false}
+}
+function renderStudyPlanSnapshot(snapshot){
+  const done=savedPlanDays(),weeks=snapshot.weeks||[],dates=[];
+  let html="";
+  weeks.forEach(group=>{
+    const items=group.items||[];if(!items.length)return;
+    html+='<details class="card"'+(group.week===1?' open':'')+'><summary><b>Semana '+group.week+'</b> · '+dateFromValue(items[0].key).toLocaleDateString("pt-BR")+' – '+dateFromValue(items[items.length-1].key).toLocaleDateString("pt-BR")+'</summary>';
+    items.forEach(item=>{
+      dates.push(item.key);
+      html+='<div class="box"><label><input type="checkbox" '+(done[item.key]?'checked':'')+' onchange="togglePlanDay(\''+item.key+'\',this.checked)"> <b>'+dateFromValue(item.key).toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit"})+'</b> · '+escapeAcademyHtml(item.phase)+'</label><p>'+escapeAcademyHtml(item.task)+'</p>';
+      (item.topics||[]).forEach(({subjectIndex,topic})=>{
+        const topicName=escapeAcademyHtml(topic.code+' · '+topic.title),focus=escapeAcademyHtml(planExamFocus(subjectIndex)||"");
+        html+='<p><b>Tópico do edital:</b> '+topicName+(focus?'<br><span class="mut">Referência da prova anterior: '+focus+'</span>':'')+'</p><button type="button" onclick="openPlanTopic('+subjectIndex+',\''+topic.code+'\')">Estudar e treinar esta aula</button>';
+      });
+      html+='</div>';
+    });
+    html+='</details>';
+  });
+  planDates=dates;
+  const completed=dates.filter(date=>done[date]).length,progress=$("planProgress");
+  if(progress)progress.textContent=completed+' de '+dates.length+' dias concluídos.';
+  const result=$("planResult");if(result)result.innerHTML=html;
+}
+function openLastStudyPlan(){
+  const snapshot=loadSavedStudyPlan();if(!snapshot)return;
+  const message=$("planMessage");if(message)message.textContent='Retomando o cronograma salvo em '+new Date(snapshot.savedAt).toLocaleString("pt-BR")+'.';
+  renderStudyPlanSnapshot(snapshot);
+}
+function regenerateStudyPlan(){
+  const settings=savedPlanSettings();openPlanner(true);
+  const date=$("examDate"),hours=$("studyHours");
+  if(date&&settings.examDate)date.value=settings.examDate;
+  if(hours&&settings.hours)hours.value=String(settings.hours);
+  generateStudyPlan();
 }
 function generateStudyPlan(){
   const message=$("planMessage"),start=new Date();start.setHours(0,0,0,0);
@@ -20328,7 +20372,10 @@ function generateStudyPlan(){
     });
     h+=`</details>`
   });
-  $("planResult").innerHTML=h
+  $("planResult").innerHTML=h;
+  const snapshotSaved=saveStudyPlanSnapshot(weeks,examValue,hours);
+  if(!snapshotSaved)message.textContent+=" Não foi possível salvar a cópia do cronograma neste navegador.";
+  else message.textContent+=" Cronograma salvo: você pode sair e usar “Abrir último cronograma” ao retornar.";
 }
 function openPlanTopic(subject,code){
   if(!PCMG_EDITAL_TOPICS[subject]?.topics.some(topic=>topic.code===code))return;
