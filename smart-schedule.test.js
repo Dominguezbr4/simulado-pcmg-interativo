@@ -194,3 +194,38 @@ test("entradas inválidas são recusadas com mensagem", () => {
   assert.match(S.refazerCronograma(repo, parametros({horasPorDia: 20}), catalogo, pesos, HOJE).erro, /horas/);
   assert.equal(repo.ativo(), null);
 });
+
+test("disponibilidade variável por dia distribui aulas conforme as horas informadas", () => {
+  const repo = S.criarRepositorio(armazenamento());
+  const horasPorDiaSemana = [0, 4, 2, 0, 3, 1, 0];
+  const resultado = S.refazerCronograma(repo, parametros({horasPorDia: 2, horasPorDiaSemana, diasDaSemana: [1,2,4,5]}), catalogo, pesos, HOJE);
+  assert.ok(resultado.cronograma);
+  assert.deepEqual(resultado.cronograma.diasDaSemana, [1,2,4,5]);
+  assert.deepEqual(resultado.cronograma.horasPorDiaSemana, horasPorDiaSemana);
+  const aulasPorData = new Map();
+  for (const item of repo.ativo().itens.filter(i => i.tipo === "estudo")) aulasPorData.set(item.data, (aulasPorData.get(item.data)||0)+1);
+  for (const [data, total] of aulasPorData) {
+    const dia = S.fromYmd(data).getDay();
+    const capacidade = Math.floor(horasPorDiaSemana[dia] * 60 * 0.75 / 40);
+    assert.ok(total <= capacidade);
+  }
+  assert.ok(repo.ativo().itens.every(i => i.tipo !== "estudo" || horasPorDiaSemana[S.fromYmd(i.data).getDay()] > 0));
+});
+
+test("disponibilidade zero em todos os dias é recusada sem substituir cronograma", () => {
+  const repo = S.criarRepositorio(armazenamento());
+  const resultado = S.refazerCronograma(repo, parametros({horasPorDiaSemana: [0,0,0,0,0,0,0], diasDaSemana: []}), catalogo, pesos, HOJE);
+  assert.match(resultado.erro, /disponibilidade/);
+  assert.equal(repo.ativo(), null);
+});
+
+test("revisão de questão nunca é agendada depois da prova nem duplicada", () => {
+  const repo = S.criarRepositorio(armazenamento());
+  S.refazerCronograma(repo, parametros({dataProva: "2026-12-20"}), catalogo, pesos, new Date(2026,11,15));
+  const cronograma = repo.ativo();
+  cronograma.dataProva = "2026-12-20";
+  repo.atualizarCronograma(cronograma);
+  const tentativa = {questaoId:"q-fim", correta:false, data:"2026-12-19", subjectIndex:0, disciplina:"Português", tema:"Teste"};
+  assert.equal(S.agendarRevisaoQuestao(repo, tentativa, new Date(2026,11,19)), false);
+  assert.ok(repo.ativo().itens.every(i => i.tipo !== "revisao-questao" || i.data < "2026-12-20"));
+});
