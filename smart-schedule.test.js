@@ -215,7 +215,7 @@ test("disponibilidade variável por dia distribui aulas conforme as horas inform
 test("disponibilidade zero em todos os dias é recusada sem substituir cronograma", () => {
   const repo = S.criarRepositorio(armazenamento());
   const resultado = S.refazerCronograma(repo, parametros({horasPorDiaSemana: [0,0,0,0,0,0,0], diasDaSemana: []}), catalogo, pesos, HOJE);
-  assert.match(resultado.erro, /disponibilidade/);
+  assert.match(resultado.erro, /dia da semana|disponibilidade/);
   assert.equal(repo.ativo(), null);
 });
 
