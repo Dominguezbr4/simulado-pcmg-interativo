@@ -273,3 +273,27 @@ test("refazer preserva aulas de estudo pendentes, datas e IDs sem duplicar ou ex
   }
   assert.ok(!novo.itens.some(i => i.tipo === "estudo" && i.aulaId === aulaOriginal.aulaId && i.id !== "estudo-preservado-1"));
 });
+
+test("recupera aula pendente que ficou apenas no cronograma arquivado mais recente", () => {
+  const repo = S.criarRepositorio(armazenamento());
+  S.refazerCronograma(repo, parametros(), catalogo.slice(1), pesos, HOJE);
+  const ativo = repo.ativo();
+  const arquivado = {
+    ...ativo,
+    id: "cronograma-arquivado-com-aula",
+    arquivado: true,
+    arquivadoEm: "2026-12-20T12:00:00.000Z",
+    itens: [{id: "aula-portugues-original", data: "2026-12-21", aulaId: "0:1", tipo: "estudo", status: "pendente"}]
+  };
+  const todos = repo.cronogramas();
+  todos.push(arquivado);
+  repo.salvarCronogramas(todos);
+
+  const resultado = S.refazerCronograma(repo, parametros(), catalogo, pesos, HOJE);
+  assert.ok(resultado.cronograma);
+  const recuperada = repo.ativo().itens.filter(i => i.tipo === "estudo" && i.aulaId === "0:1");
+  assert.equal(recuperada.length, 1);
+  assert.equal(recuperada[0].id, "aula-portugues-original");
+  assert.equal(recuperada[0].data, "2026-12-21");
+  assert.equal(recuperada[0].status, "pendente");
+});
