@@ -97,7 +97,7 @@ function distribuirAulas(catalogo,concluidas,pesos,prioritarias,capacidade){
   return {sequencia,pendentes};
 }
 
-function criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados=[]){
+function criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados=[],ocupacaoExistente={}){
   const solicitados=[...new Set((parametros.diasDaSemana||[]).map(Number))].filter(n=>n>=0&&n<=6).sort();
   if(Array.isArray(parametros.diasDaSemana)&&!solicitados.length)return {erro:"Escolha ao menos um dia da semana."};
   const horasSemana=Array.isArray(parametros.horasPorDiaSemana)
@@ -110,7 +110,7 @@ function criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados=[]){
   const inicio=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate()),ultimo=addDays(fromYmd(parametros.dataProva),-1);
   if(ultimo<inicio)return {erro:"A data da prova precisa ser depois de hoje."};
   const diasDeEstudo=[];
-  for(let d=inicio;d<=ultimo;d=addDays(d,1))if(dias.includes(d.getDay()))diasDeEstudo.push({data:ymd(d),capacidade:Math.floor(horasSemana[d.getDay()]*60/MIN_POR_AULA)});
+  for(let d=inicio;d<=ultimo;d=addDays(d,1))if(dias.includes(d.getDay()))const data=ymd(d),ocupadas=Math.max(0,Number(ocupacaoExistente[data])||0);diasDeEstudo.push({data,capacidade:Math.max(0,Math.floor(horasSemana[d.getDay()]*60/MIN_POR_AULA)-ocupadas)});
   if(!diasDeEstudo.length)return {erro:"Nenhum dos dias disponíveis ocorre antes da prova."};
   const capacidadeTotal=diasDeEstudo.reduce((n,d)=>n+d.capacidade,0);
   const {sequencia,pendentes}=distribuirAulas(catalogo,concluidas,pesos,parametros.disciplinas||[],capacidadeTotal);
@@ -274,8 +274,16 @@ function agendarRevisaoQuestao(repo,tentativa,hoje){
 function refazerCronograma(repo,parametros,catalogo,pesos,hoje){
   const anterior=repo.ativo();
   const concluidas=new Set(repo.aulas().filter(a=>a.concluida).map(a=>a.aulaId));
-  const herdados=anterior?anterior.itens.filter(i=>(i.tipo==="revisao"||i.tipo==="revisao-questao"||i.tipo==="revisao-assunto")&&i.status!=="feito"):[];
-  const resultado=criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados);
+  const estudosConcluidos=anterior?anterior.itens.filter(i=>i.tipo==="estudo"&&i.status==="feito").map(i=>i.aulaId):[];
+  for(const aulaId of estudosConcluidos)concluidas.add(aulaId);
+  const estudosHerdados=anterior?anterior.itens.filter(i=>i.tipo==="estudo"&&i.status!=="feito"&&!concluidas.has(i.aulaId)&&i.aulaId):[];
+  const idsHerdados=new Set(estudosHerdados.map(i=>i.aulaId));
+  const ocupacaoExistente={};
+  for(const item of estudosHerdados)ocupacaoExistente[item.data]=(ocupacaoExistente[item.data]||0)+1;
+  const catalogoRestante=catalogo.filter(a=>!idsHerdados.has(a.aulaId));
+  const revisoesHerdadas=anterior?anterior.itens.filter(i=>(i.tipo==="revisao"||i.tipo==="revisao-questao"||i.tipo==="revisao-assunto")&&i.status!=="feito"):[];
+  const herdados=[...estudosHerdados,...revisoesHerdadas];
+  const resultado=criarCronograma(parametros,catalogoRestante,pesos,concluidas,hoje,herdados,ocupacaoExistente);
   if(resultado.erro)return resultado;
   const todos=repo.cronogramas();
   if(anterior){
