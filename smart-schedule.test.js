@@ -246,3 +246,54 @@ test("capacidade diária reconhece 1h, 1h30 e 5h no sábado sem usar média sema
   assert.equal(porDia.get("2026-12-19"), 7, "sábado com 5h recebe até sete aulas de 40 minutos");
   assert.equal(porDia.get("2026-12-21"), 1, "segunda com 1h recebe uma aula");
 });
+
+test("refazer preserva aulas de estudo pendentes, datas e IDs sem duplicar ou exceder a capacidade", () => {
+  const repo = S.criarRepositorio(armazenamento());
+  S.refazerCronograma(repo, parametros(), [catalogo[0]], pesos, HOJE);
+  const anterior = repo.ativo();
+  const aulaOriginal = anterior.itens.find(i => i.tipo === "estudo");
+  aulaOriginal.id = "estudo-preservado-1";
+  aulaOriginal.data = "2026-12-21";
+  repo.atualizarCronograma(anterior);
+
+  const resultado = S.refazerCronograma(repo, parametros(), catalogo, pesos, HOJE);
+  assert.ok(resultado.cronograma);
+  const novo = repo.ativo();
+  const preservada = novo.itens.filter(i => i.tipo === "estudo" && i.aulaId === aulaOriginal.aulaId);
+  assert.equal(preservada.length, 1, "a aula pendente aparece uma única vez");
+  assert.equal(preservada[0].id, "estudo-preservado-1");
+  assert.equal(preservada[0].data, "2026-12-21");
+  assert.equal(preservada[0].status, "pendente");
+
+  const porData = new Map();
+  for (const item of novo.itens.filter(i => i.tipo === "estudo")) porData.set(item.data, (porData.get(item.data) || 0) + 1);
+  for (const [data, total] of porData) {
+    const capacidade = Math.floor(2 * 60 / 40);
+    assert.ok(total <= capacidade, `data ${data}: ${total} aulas excedem ${capacidade}`);
+  }
+  assert.ok(!novo.itens.some(i => i.tipo === "estudo" && i.aulaId === aulaOriginal.aulaId && i.id !== "estudo-preservado-1"));
+});
+
+test("recupera aula pendente que ficou apenas no cronograma arquivado mais recente", () => {
+  const repo = S.criarRepositorio(armazenamento());
+  S.refazerCronograma(repo, parametros(), catalogo.slice(1), pesos, HOJE);
+  const ativo = repo.ativo();
+  const arquivado = {
+    ...ativo,
+    id: "cronograma-arquivado-com-aula",
+    arquivado: true,
+    arquivadoEm: "2026-12-20T12:00:00.000Z",
+    itens: [{id: "aula-portugues-original", data: "2026-12-21", aulaId: "0:1", tipo: "estudo", status: "pendente"}]
+  };
+  const todos = repo.cronogramas();
+  todos.push(arquivado);
+  repo.salvarCronogramas(todos);
+
+  const resultado = S.refazerCronograma(repo, parametros(), catalogo, pesos, HOJE);
+  assert.ok(resultado.cronograma);
+  const recuperada = repo.ativo().itens.filter(i => i.tipo === "estudo" && i.aulaId === "0:1");
+  assert.equal(recuperada.length, 1);
+  assert.equal(recuperada[0].id, "aula-portugues-original");
+  assert.equal(recuperada[0].data, "2026-12-21");
+  assert.equal(recuperada[0].status, "pendente");
+});
