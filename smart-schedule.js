@@ -273,15 +273,25 @@ function agendarRevisaoQuestao(repo,tentativa,hoje){
 }
 function refazerCronograma(repo,parametros,catalogo,pesos,hoje){
   const anterior=repo.ativo();
+  const todosCronogramas=repo.cronogramas();
+  const arquivadoMaisRecente=todosCronogramas
+    .filter(c=>c.arquivado&&c.itens&&Array.isArray(c.itens))
+    .sort((a,b)=>String(b.arquivadoEm||b.criadoEm||"").localeCompare(String(a.arquivadoEm||a.criadoEm||"")))[0]||null;
   const concluidas=new Set(repo.aulas().filter(a=>a.concluida).map(a=>a.aulaId));
-  const estudosConcluidos=anterior?anterior.itens.filter(i=>i.tipo==="estudo"&&i.status==="feito").map(i=>i.aulaId):[];
+  const itensAtivos=anterior?anterior.itens:[];
+  const estudosConcluidos=itensAtivos.filter(i=>i.tipo==="estudo"&&i.status==="feito").map(i=>i.aulaId);
   for(const aulaId of estudosConcluidos)concluidas.add(aulaId);
-  const estudosHerdados=anterior?anterior.itens.filter(i=>i.tipo==="estudo"&&i.status!=="feito"&&!concluidas.has(i.aulaId)&&i.aulaId):[];
+  const estudosAtivos=itensAtivos.filter(i=>i.tipo==="estudo"&&i.status!=="feito"&&!concluidas.has(i.aulaId)&&i.aulaId);
+  const idsAtivos=new Set(itensAtivos.filter(i=>i.tipo==="estudo").map(i=>i.aulaId));
+  const estudosRecuperados=arquivadoMaisRecente
+    ?arquivadoMaisRecente.itens.filter(i=>i.tipo==="estudo"&&i.status!=="feito"&&!concluidas.has(i.aulaId)&&i.aulaId&&!idsAtivos.has(i.aulaId))
+    :[];
+  const estudosHerdados=[...estudosAtivos,...estudosRecuperados];
   const idsHerdados=new Set(estudosHerdados.map(i=>i.aulaId));
   const ocupacaoExistente={};
   for(const item of estudosHerdados)ocupacaoExistente[item.data]=(ocupacaoExistente[item.data]||0)+1;
   const catalogoRestante=catalogo.filter(a=>!idsHerdados.has(a.aulaId));
-  const revisoesHerdadas=anterior?anterior.itens.filter(i=>(i.tipo==="revisao"||i.tipo==="revisao-questao"||i.tipo==="revisao-assunto")&&i.status!=="feito"):[];
+  const revisoesHerdadas=itensAtivos.filter(i=>(i.tipo==="revisao"||i.tipo==="revisao-questao"||i.tipo==="revisao-assunto")&&i.status!=="feito");
   const herdados=[...estudosHerdados,...revisoesHerdadas];
   const resultado=criarCronograma(parametros,catalogoRestante,pesos,concluidas,hoje,herdados,ocupacaoExistente);
   if(resultado.erro)return resultado;
