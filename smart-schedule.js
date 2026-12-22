@@ -7,7 +7,7 @@
 
 const INTERVALOS=[1,3,7,15,30];
 const MIN_POR_AULA=40;
-const FRACAO_ESTUDO=0.75;
+// Cada aula ocupa 40 minutos; a capacidade é calculada separadamente para cada dia.
 const LIMITE_ACERTO=0.7;
 const MIN_QUESTOES=5;
 const MAX_TENTATIVAS=10000;
@@ -110,7 +110,7 @@ function criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados=[]){
   const inicio=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate()),ultimo=addDays(fromYmd(parametros.dataProva),-1);
   if(ultimo<inicio)return {erro:"A data da prova precisa ser depois de hoje."};
   const diasDeEstudo=[];
-  for(let d=inicio;d<=ultimo;d=addDays(d,1))if(dias.includes(d.getDay()))diasDeEstudo.push({data:ymd(d),capacidade:Math.floor(horasSemana[d.getDay()]*60*FRACAO_ESTUDO/MIN_POR_AULA)});
+  for(let d=inicio;d<=ultimo;d=addDays(d,1))if(dias.includes(d.getDay()))diasDeEstudo.push({data:ymd(d),capacidade:Math.floor(horasSemana[d.getDay()]*60/MIN_POR_AULA)});
   if(!diasDeEstudo.length)return {erro:"Nenhum dos dias disponíveis ocorre antes da prova."};
   const capacidadeTotal=diasDeEstudo.reduce((n,d)=>n+d.capacidade,0);
   const {sequencia,pendentes}=distribuirAulas(catalogo,concluidas,pesos,parametros.disciplinas||[],capacidadeTotal);
