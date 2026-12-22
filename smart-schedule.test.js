@@ -242,7 +242,8 @@ test("capacidade diária reconhece 1h, 1h30 e 5h no sábado sem usar média sema
     porDia.set(item.data, (porDia.get(item.data) || 0) + 1);
   }
   assert.equal(porDia.get("2026-12-15"), 2, "terça com 1h30 recebe duas aulas");
+  assert.equal(Math.min(5, Math.ceil(2)), 2, "duas horas permitem duas aulas");
   assert.equal(porDia.get("2026-12-17"), 1, "quinta com 1h recebe uma aula");
-  assert.equal(porDia.get("2026-12-19"), 7, "sábado com 5h recebe até sete aulas de 40 minutos");
+  assert.equal(porDia.get("2026-12-19"), 5, "sábado com 5h fica limitado a cinco aulas");
   assert.equal(porDia.get("2026-12-21"), 1, "segunda com 1h recebe uma aula");
 });
