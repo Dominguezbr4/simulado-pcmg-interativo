@@ -110,7 +110,12 @@ function criarCronograma(parametros,catalogo,pesos,concluidas,hoje,herdados=[],o
   const inicio=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate()),ultimo=addDays(fromYmd(parametros.dataProva),-1);
   if(ultimo<inicio)return {erro:"A data da prova precisa ser depois de hoje."};
   const diasDeEstudo=[];
-  for(let d=inicio;d<=ultimo;d=addDays(d,1))if(dias.includes(d.getDay()))const data=ymd(d),ocupadas=Math.max(0,Number(ocupacaoExistente[data])||0);diasDeEstudo.push({data,capacidade:Math.max(0,Math.floor(horasSemana[d.getDay()]*60/MIN_POR_AULA)-ocupadas)});
+  for(let d=inicio;d<=ultimo;d=addDays(d,1)){
+    if(dias.includes(d.getDay())){
+      const data=ymd(d),ocupadas=Math.max(0,Number(ocupacaoExistente[data])||0);
+      diasDeEstudo.push({data,capacidade:Math.max(0,Math.floor(horasSemana[d.getDay()]*60/MIN_POR_AULA)-ocupadas)});
+    }
+  }
   if(!diasDeEstudo.length)return {erro:"Nenhum dos dias disponíveis ocorre antes da prova."};
   const capacidadeTotal=diasDeEstudo.reduce((n,d)=>n+d.capacidade,0);
   const {sequencia,pendentes}=distribuirAulas(catalogo,concluidas,pesos,parametros.disciplinas||[],capacidadeTotal);
