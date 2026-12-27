@@ -341,7 +341,7 @@ function smartAbrirAulaHtml(tentativa,aula){
 
 function smartRedoScheduledQuestion(questaoId){
   const id=String(questaoId||"");
-  const m=id.match(/^pcmg2025-(\\d+)$/),numero=m?Number(m[1]):0,index=numero-1;
+  const m=id.match(/^pcmg2025-(\d+)$/),numero=m?Number(m[1]):0,index=numero-1;
   if(m){
     if(index<0||index>=70||AN.includes(index))return;
     clearInterval(tick);
@@ -349,12 +349,9 @@ function smartRedoScheduledQuestion(questaoId){
     save();exam();return;
   }
   if(/^pcrj-/.test(id)&&typeof rjAbrir==="function"){rjAbrir(id);return}
-  const lei=id.match(/^app:(?:3|7):lei-seca-(\\d+)%7C/);
+  const lei=id.match(/^app:(?:3|7):lei-seca-(\d+)%7C/);
   if(lei&&typeof leiSecaRedoQuestion==="function"){leiSecaRedoQuestion(Number(lei[1]));return}
-
-  // Questões autorais e de outros módulos usam app:<matéria>:<id>|<tópico>.
-  // Reabre diretamente o tópico associado; sem código reconhecível, abre a matéria.
-  const gerada=id.match(/^app:(-?\\d+):(.+)$/);
+  const gerada=id.match(/^app:(-?\d+):(.+)$/);
   if(gerada){
     const subject=Number(gerada[1]);
     if(Number.isInteger(subject)&&subject>=0&&subject<S.length){
@@ -362,14 +359,11 @@ function smartRedoScheduledQuestion(questaoId){
       try{contexto=decodeURIComponent(gerada[2])}catch(e){contexto=gerada[2]}
       const separador=contexto.indexOf("|");
       const topico=separador>=0?contexto.slice(separador+1):"";
-      const codigo=topico.match(/^(\\d+(?:\\.\\d+)*)\\s·/);
-      if(codigo&&PCMG_EDITAL_TOPICS[subject]?.topics.some(item=>item.code===codigo[1])){
-        openPlanTopic(subject,codigo[1]);return;
-      }
+      const codigo=topico.match(/^(\d+(?:\.\d+)*)\s·/);
+      if(codigo&&PCMG_EDITAL_TOPICS[subject]?.topics.some(item=>item.code===codigo[1])){openPlanTopic(subject,codigo[1]);return}
       openSubjectLessons(subject);return;
     }
   }
-  // Não apresenta o histórico como se fosse o destino da revisão.
   openStudyHistory();
 }
 function smartRedoWrong(){
