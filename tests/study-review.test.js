@@ -75,3 +75,42 @@ test("keeps topics independent and ignores duplicate question attempts", () => {
   assert.equal(result[0].correct, 3);
   assert.equal(result[1].correct, 0);
 });
+
+test("opens the subject topic for spaced reviews of generated exercises", () => {
+  const ui = fs.readFileSync(path.join(__dirname, "..", "smart-schedule-ui.js"), "utf8");
+  const start = ui.indexOf("function smartRedoScheduledQuestion(");
+  const end = ui.indexOf("function smartRedoWrong(", start);
+  assert.ok(start >= 0 && end > start);
+  const calls = [];
+  const context = vm.createContext({
+    S: [[], ["", "", "Raciocínio Lógico"]],
+    PCMG_EDITAL_TOPICS: [null, {topics: [{code: "1.1.1"}]}],
+    AN: [],
+    openPlanTopic: (subject, code) => calls.push("topic:" + subject + ":" + code),
+    openSubjectLessons: subject => calls.push("subject:" + subject),
+    openStudyHistory: () => calls.push("history")
+  });
+  vm.runInContext(ui.slice(start, end), context);
+  const id = "app:1:" + encodeURIComponent("glossary-1|1.1.1 · Tipos textuais");
+  context.smartRedoScheduledQuestion(id);
+  assert.deepEqual(calls, ["topic:1:1.1.1"]);
+});
+
+test("opens the subject when a generated review has no resolvable syllabus topic", () => {
+  const ui = fs.readFileSync(path.join(__dirname, "..", "smart-schedule-ui.js"), "utf8");
+  const start = ui.indexOf("function smartRedoScheduledQuestion(");
+  const end = ui.indexOf("function smartRedoWrong(", start);
+  const calls = [];
+  const context = vm.createContext({
+    S: [[], ["", "", "Raciocínio Lógico"]],
+    PCMG_EDITAL_TOPICS: [null, {topics: []}],
+    AN: [],
+    openPlanTopic: (subject, code) => calls.push("topic:" + subject + ":" + code),
+    openSubjectLessons: subject => calls.push("subject:" + subject),
+    openStudyHistory: () => calls.push("history")
+  });
+  vm.runInContext(ui.slice(start, end), context);
+  context.smartRedoScheduledQuestion("app:1:" + encodeURIComponent("exercise-123|Tema sem código"));
+  assert.deepEqual(calls, ["subject:1"]);
+});
+
