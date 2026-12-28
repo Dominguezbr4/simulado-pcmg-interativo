@@ -21644,7 +21644,11 @@ function renderAcademyPracticeDialog(title,subject,lesson,practice,dialogId,body
   html+=officialPractice;
   html+=`<div id="glossaryHistorySummary" aria-live="polite"></div>`;
   body.innerHTML=html;
-  dialog.showModal()
+  dialog.showModal();
+  if(practice.length)requestAnimationFrame(()=>{
+    const target=dialog.querySelector("#academy-practice-questions");
+    if(target){target.scrollIntoView({block:"start",behavior:"auto"});target.setAttribute("tabindex","-1");target.focus({preventScroll:true})}
+  })
 }
 function openAcademyTopicPractice(subject,code){
   const topic=PCMG_EDITAL_TOPICS[subject]?.topics.find(item=>item.code===code);
