@@ -85,4 +85,10 @@ test("planner opens the exact scheduled topic and its practice dialog", () => {
   context.openPlanTopic(0, "1.1.9");
   assert.equal(calls.length, 2);
   assert.match(html.slice(html.indexOf("function generateStudyPlan("), start), /openPlanTopic\(\$\{subjectIndex\}/);
+  const dialogStart = html.indexOf("function renderAcademyPracticeDialog(");
+  const dialogEnd = html.indexOf("function openAcademyTopicPractice(", dialogStart);
+  const dialogSource = html.slice(dialogStart, dialogEnd);
+  assert.match(dialogSource, /requestAnimationFrame\(\(\)=>\{/);
+  assert.match(dialogSource, /target\.scrollIntoView\(\{block:"start",behavior:"auto"\}\)/);
+  assert.match(dialogSource, /target\.focus\(\{preventScroll:true\}\)/);
 });
